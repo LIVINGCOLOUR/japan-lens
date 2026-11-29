@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T03:28:51.150688+00:00",
+ "generated_at": "2026-11-29T01:59:57.732152+00:00",
  "rules": {
   "min_countries": 3,
   "min_areas": 2,
@@ -2294,55 +2294,6 @@
    "n_areas": 2
   },
   {
-   "id": "afaadec0-2a02-4436-b259-66e02285d8b2",
-   "title_ja": "アイゼンコット氏がリクードを連立協議に招待",
-   "fact_ja": "ガディ・アイゼンコット氏率いるヤシャル党が、ネタニヤフ首相のリクードを連立協議に招待した。",
-   "category": "政治",
-   "first_seen": "2026-11-21T20:41:17+00:00",
-   "updated_at": "2026-11-27T16:51:16+00:00",
-   "country_views": [
-    {
-     "country": "AU",
-     "view_ja": "ヤシャル党がリクードを連立協議に招いたという事実を簡潔に伝えている。"
-    },
-    {
-     "country": "DE",
-     "view_ja": "アイゼンコット氏の招待を、超正統派やアラブ政党との連携、あるいはネタニヤフ氏が求める挙国一致政権という選択肢の中で位置づけている。招待の直後にリクードが条件を示したことにも触れている。"
-    },
-    {
-     "country": "SG",
-     "view_ja": "ヤシャル党が中道政党だと紹介し、「できるだけ幅広い政権をつくる真摯な意思」の表れだという同党の説明を引いている。"
-    },
-    {
-     "country": "PK",
-     "view_ja": "両党が協議の新たな回を始めたと伝えている。リクードが主要政策の維持を主張していることや、ヘルツリヤのホテルで代表団が協議した様子を載せている。"
-    },
-    {
-     "country": "HK",
-     "view_ja": "協議を前に、イランの脅威をめぐって両氏が対立したことに焦点を当てている。アイゼンコット氏は即時攻撃の理由はないとし、暫定首相のネタニヤフ氏は脅威を軽視しないよう警告した。"
-    }
-   ],
-   "difference_ja": "オーストラリアとシンガポールは招待そのものを伝えている。ドイツは連立の組み合わせの選択肢とリクードが示した条件を、パキスタンは協議の進行とリクードの政策維持の主張を取り上げている。香港はイラン政策をめぐる両氏の対立を前面に出し、協議の先行きに緊張があることを強調している。",
-   "japan_main": [
-    {
-     "outlet": "TBS",
-     "title": "イスラエル総選挙の結果と組閣の行方 過半数割れとアイゼンコット氏への組閣指名",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sZUJOS0ZiYW16MkVjZklJN29xOHg1LUJDTWxQOF9lbmU5UHYxMHhFU0tQajgtMnhlNU9RNThSRmtIZnNPVW9lNEY4OEVhNUVCcXUxd1dzcjVaZDJuQVBraWdjNHZxTHpPb0lJQW5mdUJaZFFL?oc=5",
-     "published_at": "2026-11-21T22:00:00+00:00"
-    }
-   ],
-   "japan_view_ja": "TBSは総選挙の結果、過半数割れ、アイゼンコット氏への組閣指名という流れの中で組閣の行方を伝えている。招待そのものよりも、政局の全体像に焦点を当てている。",
-   "japan_main_checked_at": "2026-11-24T05:31:11.198519+00:00",
-   "place_countries": [
-    "IL"
-   ],
-   "day": "2026-11-22",
-   "n_outlets": 11,
-   "n_countries": 8,
-   "n_independent_countries": 7,
-   "n_areas": 3
-  },
-  {
    "id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6",
    "title_ja": "COP31が合意文書を採択できないまま閉幕",
    "fact_ja": "トルコのアンタルヤで開かれたCOP31は、議長国のトルコとオーストラリアが示した最終案をEUなどが弱すぎるとして拒否し、化石燃料の扱いなどで対立したまま、延長の末に合意なしで閉幕した。",
@@ -2533,25 +2484,6 @@
    "n_areas": 3
   },
   {
-   "id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed",
-   "title_ja": "エヌビディアが米当局の会計調査を受けていると報道",
-   "fact_ja": "",
-   "category": "経済",
-   "first_seen": "2026-11-21T23:56:00+00:00",
-   "updated_at": "2026-11-26T05:17:58+00:00",
-   "country_views": null,
-   "difference_ja": null,
-   "japan_main": null,
-   "japan_view_ja": null,
-   "japan_main_checked_at": null,
-   "place_countries": null,
-   "day": "2026-11-22",
-   "n_outlets": 8,
-   "n_countries": 5,
-   "n_independent_countries": 5,
-   "n_areas": 3
-  },
-  {
    "id": "7e26677c-1453-481f-9f88-a4153cebec00",
    "title_ja": "韓国の教育相がAI不正問題で辞任",
    "fact_ja": "",
@@ -2590,182 +2522,22 @@
    "n_areas": 3
   },
   {
-   "id": "8e477db9-14a5-4154-98fb-ea64883ee7d6",
-   "title_ja": "メキシコ軍がFBI最重要指名手配の「チャポ・イシドロ」を拘束",
-   "fact_ja": "メキシコ軍は北西部シナロア州での特殊部隊の作戦で、FBIの最重要指名手配10人に入るファウスト・イシドロ・メサ・フローレス（通称チャポ・イシドロ）を拘束した。作戦では銃撃戦となり、兵士4人と武装した容疑者7人の計11人が死亡したと伝えられている。",
-   "category": "社会",
-   "first_seen": "2026-11-21T14:00:45+00:00",
-   "updated_at": "2026-11-24T09:09:41+00:00",
-   "country_views": [
-    {
-     "country": "HK",
-     "view_ja": "軍の発表を軸に、FBI指名手配の大物拘束と、兵士4人・容疑者7人が死亡した銃撃戦の規模を伝えている。"
-    },
-    {
-     "country": "SG",
-     "view_ja": "一連の摘発の最新例として位置づけ、FBIの最重要指名手配10人の一人だったことを簡潔に伝えている。"
-    },
-    {
-     "country": "DE",
-     "view_ja": "tagesschauは、米国が以前からメキシコに求めてきたカルテル対策の文脈で拘束を伝えている。Die Weltは拘束後に北西部で車両炎上や銃撃など暴力が広がり、死者11人が出ていることに焦点を当てている。"
-    },
-    {
-     "country": "TH",
-     "view_ja": "軍が土曜に発表した、FBI最重要指名手配10人の一人である麻薬組織指導者の拘束を簡潔に伝えている。"
-    },
-    {
-     "country": "QA",
-     "view_ja": "国営・政府系の媒体は、人物紹介の形で、シナロアでの拘束、FBIの指名手配、米国での麻薬容疑での訴追を伝えている。"
-    },
-    {
-     "country": "US",
-     "view_ja": "人物像の解説に加え、拘束はメキシコ政府にとっての成果だと位置づけている。WSJは国境州ソノラの密輸ルートを握っていた点を、NYTは米墨当局が数週間情報を共有して追跡した経緯を伝えている。"
-    },
-    {
-     "country": "GB",
-     "view_ja": "ガーディアンは10年以上逃れていた人物が特殊部隊の急襲で幹部2人とともに捕まったことを、BBCは麻薬密売と拷問の容疑があることと銃撃戦を伝えている。"
-    },
-    {
-     "country": "KR",
-     "view_ja": "AP通信などを引用し、FBIが約67億ウォンの懸賞金をかけていた点と、組織の2人目の幹部を含む8人の拘束を伝えている。"
-    }
-   ],
-   "difference_ja": "拘束の事実とFBI最重要指名手配という点はどの国もほぼ共通して淡々と伝えている。違いは焦点で、ドイツのDie Weltは拘束後の街の暴力、米国は人物像や米墨の情報共有と政府の成果、韓国は懸賞金額に注目している。",
-   "japan_main": [],
-   "japan_view_ja": "",
-   "japan_main_checked_at": "2026-11-22T01:16:56.800650+00:00",
-   "place_countries": [
-    "MX",
-    "US"
-   ],
-   "day": "2026-11-21",
-   "n_outlets": 13,
-   "n_countries": 8,
-   "n_independent_countries": 7,
-   "n_areas": 3
-  },
-  {
-   "id": "4271f052-81fb-497f-93b3-0bc2095ff172",
-   "title_ja": "フィンランド湾でロシア貨物船がドローン攻撃を受け炎上",
-   "fact_ja": "フィンランド湾の国際水域でロシアの貨物船「スパルタII」がドローンに攻撃されて火災が起き、フィンランド軍はウクライナによる攻撃の可能性が高いとした。フィンランド国境警備隊などが現場に向かい、ロシア側の救助船も接近した。",
+   "id": "ba3ccc2b-d226-4b8a-b512-849900966128",
+   "title_ja": "フィンランド湾で攻撃を受けたロシア船「スパルタII」を曳航",
+   "fact_ja": "",
    "category": "紛争・安全保障",
-   "first_seen": "2026-11-21T10:36:31+00:00",
-   "updated_at": "2026-11-21T23:19:12+00:00",
-   "country_views": [
-    {
-     "country": "RU",
-     "view_ja": "国営・政府系のTASSは、州知事の発言を軸に、国際水域での攻撃、乗組員の退避、カリーニングラードへの供給に脅威はないことを伝えた。ロシア側救助船の接近や、フィンランド軍がウクライナの関与を可能性が高いとみていることも報じた。"
-    },
-    {
-     "country": "SG",
-     "view_ja": "独立系のストレーツ・タイムズは、炎上と乗組員の退避、フィンランドがウクライナによる攻撃の可能性を指摘したことを伝えた。政府系のCNAは、フィンランド首相の「戦争が周辺地域に波及している」との発言と、フィンランドの警備強化を取り上げた。"
-    },
-    {
-     "country": "TH",
-     "view_ja": "バンコク・ポストは、フィンランド軍がドローン攻撃を探知し、貨物船が火災を起こしたという当局発表を通信社電で簡潔に伝えた。"
-    },
-    {
-     "country": "FR",
-     "view_ja": "ル・モンドは、ドローン被弾と炎上というフィンランド当局の発表に加え、ロシアのヘリコプターによるフィンランド領空侵犯の疑いにも触れた。"
-    },
-    {
-     "country": "DE",
-     "view_ja": "ターゲスシャウは、国際水域での攻撃と火災を伝え、乗組員についての情報が食い違うと指摘した。南ドイツ新聞は、フィンランドが空と海の交通を予防的に制限したことを伝え、ウクライナ戦争の文脈に位置づけた。"
-    },
-    {
-     "country": "GB",
-     "view_ja": "BBCは、ロシア向けの船がフィンランド湾で攻撃され、フィンランド軍がウクライナの関与の可能性が高いとみていることを簡潔に伝えた。"
-    },
-    {
-     "country": "CN",
-     "view_ja": "国営・政府系のCGTNは、速報形式で、ロシアのヘリによる領空侵犯の疑い、ロシア救助船の接近、貨物船にロシア軍との関係があり軍事物資の可能性も排除できないというフィンランド側の説明を並べた。"
-    },
-    {
-     "country": "AU",
-     "view_ja": "ABCは、スパルタIIが炎上したことと、フィンランドがウクライナによる攻撃の可能性が高いとみていることを伝えた。"
-    },
-    {
-     "country": "IN",
-     "view_ja": "タイムズ・オブ・インディアは、ドローンがロシア貨物船に命中したことと、フィンランドが警備を強めたことを伝え、ウクライナの関与の可能性が高いとするフィンランド軍の見方を見出し級で示した。"
-    }
-   ],
-   "difference_ja": "多くの媒体がフィンランド当局の発表を軸に、攻撃と炎上、ウクライナ関与の可能性を伝えており、事実関係に大きな食い違いはない。ロシアの国営TASSは州知事の発言を使って、供給への脅威がないことや救助の動きを強調した。CGTNは、船とロシア軍との関係や軍事物資の可能性、ヘリの領空侵犯疑いなど、フィンランド側の説明を断片的に並べた。ドイツやシンガポールのCNAは、フィンランドの交通制限や警備強化、首相の発言といった周辺国への影響に触れている。",
-   "japan_main": [
-    {
-     "outlet": "テレビ朝日",
-     "title": "北欧の海でロシア貨物船が攻撃され炎上漂流 「戦争が近くに…」フィンランド首相",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Ui1wbDk2VXFlZTdlbWtIQVdrTmdFUS1vNW5QT2hBWDg2YXlzUm1zMEpNT2NENm9jQ0tiMzZxaXNNeER1TDlreEJuRWZuamhDUkhSV0kwR19fc2FDME5XQ0Ftd2FCeUZtRTJpOFNYNjNGRjA5UF9GZ2l3?oc=5",
-     "published_at": "2026-11-21T15:10:17+00:00"
-    }
-   ],
-   "japan_view_ja": "テレビ朝日は、貨物船が攻撃されて炎上・漂流したことと、フィンランド首相の「戦争が近くに」という発言を見出しに据えており、周辺国への戦争の波及という点に焦点を当てているようだ。",
-   "japan_main_checked_at": "2026-11-22T01:16:34.197054+00:00",
-   "place_countries": [
-    "FI",
-    "RU",
-    "UA"
-   ],
-   "day": "2026-11-21",
-   "n_outlets": 11,
-   "n_countries": 9,
-   "n_independent_countries": 7,
-   "n_areas": 3
-  },
-  {
-   "id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88",
-   "title_ja": "EU首脳会議議長が予算案を修正、デジタル税を提案",
-   "fact_ja": "",
-   "category": "経済",
-   "first_seen": "2026-11-21T11:23:35+00:00",
-   "updated_at": "2026-11-21T16:51:50+00:00",
+   "first_seen": "2026-11-22T11:41:16+00:00",
+   "updated_at": "2026-11-23T22:02:37+00:00",
    "country_views": null,
    "difference_ja": null,
    "japan_main": null,
    "japan_view_ja": null,
    "japan_main_checked_at": null,
    "place_countries": null,
-   "day": "2026-11-21",
-   "n_outlets": 6,
-   "n_countries": 6,
-   "n_independent_countries": 6,
-   "n_areas": 2
-  },
-  {
-   "id": "d84973a8-76e6-4298-83b8-d329c3a6ee72",
-   "title_ja": "米FBIと農務省がハッカー攻撃を受けたと報道",
-   "fact_ja": "",
-   "category": "社会",
-   "first_seen": "2026-11-21T06:51:20+00:00",
-   "updated_at": "2026-11-22T00:10:44+00:00",
-   "country_views": null,
-   "difference_ja": null,
-   "japan_main": null,
-   "japan_view_ja": null,
-   "japan_main_checked_at": null,
-   "place_countries": null,
-   "day": "2026-11-21",
+   "day": "2026-11-22",
    "n_outlets": 5,
-   "n_countries": 5,
-   "n_independent_countries": 4,
-   "n_areas": 2
-  },
-  {
-   "id": "431dd1f0-14ca-4fe6-9087-2ad4eece6cdf",
-   "title_ja": "イタリアのデ・ジェンナーロ元警察長官が死亡、自殺とみられる",
-   "fact_ja": "",
-   "category": "社会",
-   "first_seen": "2026-11-21T10:45:28+00:00",
-   "updated_at": "2026-11-21T18:21:02+00:00",
-   "country_views": null,
-   "difference_ja": null,
-   "japan_main": null,
-   "japan_view_ja": null,
-   "japan_main_checked_at": null,
-   "place_countries": null,
-   "day": "2026-11-21",
-   "n_outlets": 4,
    "n_countries": 4,
-   "n_independent_countries": 4,
+   "n_independent_countries": 3,
    "n_areas": 2
   }
  ],
@@ -7721,166 +7493,6 @@
    "story_id": "9a4b412e-b4f3-4498-a7c9-3311783b413c"
   },
   {
-   "id": "f38ead95-a391-4f09-aac0-1006a2319168",
-   "outlet_id": "welt",
-   "url": "https://www.welt.de/politik/ausland/article6b020ec639a3e8110f0e5d96/israel-eisenkot-laedt-netanjahus-likud-partei-doch-zu-koalitionsgespraechen-ein.html",
-   "title": "Eisenkot lädt Netanjahus Likud-Partei doch zu Koalitionsgesprächen ein",
-   "published_at": "2026-11-21T22:12:03+00:00",
-   "summary_ja": "招待は連立の選択肢の中にあり、直後にリクードが条件を示したと伝えている。",
-   "angle": "連立の選択肢",
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "2b1c36ac-430a-41d2-91a9-bcb5feb1b6a5",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-invites-netanyahus-party-for-israeli-coalition-talks",
-   "title": "Gadi Eisenkot invites Netanyahu’s party for Israeli coalition talks",
-   "published_at": "2026-11-21T23:47:00+00:00",
-   "summary_ja": "中道のヤシャル党が、幅広い政権を目指す意思の表れだと説明したと伝えている。",
-   "angle": "幅広い政権",
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "3171c73f-8b8d-4911-8f3f-19a658ae4d90",
-   "outlet_id": "abc",
-   "url": "https://www.abc.net.au/news/2026-11-22/gadi-eisenkot-invites-benjamin-netanyahu-israeli-coalition-talks/107413714",
-   "title": "Eisenkot invites Netanyahu's party to Israeli coalition talks",
-   "published_at": "2026-11-21T20:41:17+00:00",
-   "summary_ja": "ヤシャル党がネタニヤフ氏のリクードを連立協議に招待したと伝えている。",
-   "angle": "招待の事実",
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "46431e31-0acc-45dc-830c-6552a8e41d40",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3375535/israel-leadership-rivals-clash-over-iran-threat-ahead-coalition-talks",
-   "title": "Israel leadership rivals clash over Iran threat ahead of coalition talks",
-   "published_at": "2026-11-23T23:58:57+00:00",
-   "summary_ja": "協議を前に、イランの脅威をめぐってアイゼンコット氏とネタニヤフ氏が対立したと伝えている。",
-   "angle": "イラン巡る対立",
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "4bdbc203-18ee-420b-a7e6-f91394a4e9b1",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046448/netanyahu-and-eisenkots-parties-resume-talks-to-form-coalition-govt-in-israel",
-   "title": "Netanyahu and Eisenkot’s parties resume talks to form coalition govt in Israel",
-   "published_at": "2026-11-23T05:16:22+00:00",
-   "summary_ja": "両党が協議を再開し、リクードは主要政策の維持を主張したと伝えている。",
-   "angle": "協議の再開",
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "5efcc4e1-2dd7-4255-bf80-6d6fd9a0fbc4",
-   "outlet_id": "toi",
-   "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-govt-formation-eisenkot-lieberman-seal-first-coalition-pact-as-rivals-step-up-push-to-oust-netanyahu/articleshow/136145374.cms",
-   "title": "Israel govt formation: Eisenkot, Lieberman join hands in bid to oust Netanyahu",
-   "published_at": "2026-11-25T01:32:32+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "823be0c9-97dd-46c1-9a2f-c84cdfcc204c",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government",
-   "title": "Israel’s Eisenkot clinches first coalition agreement in bid to form government",
-   "published_at": "2026-11-24T22:22:47+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "fc747687-4388-4f84-80ed-ee82ef7e4d43",
-   "outlet_id": "aljazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government?traffic_source=rss",
-   "title": "Israel’s Eisenkot secures first coalition partner in bid to form government",
-   "published_at": "2026-11-25T01:30:44+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "3e1cd078-04e2-4b60-a0a6-3c7e3c74215e",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/international/article/2026/11/25/israeli-left-wing-party-halts-coalition-talks-with-eisenkot_6787818_4.html",
-   "title": "Israeli left-wing party halts coalition talks with Eisenkot",
-   "published_at": "2026-11-25T01:33:19+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "d3c07e74-257c-4e7a-966c-55f46d084724",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-netanjahu-100.html",
-   "title": "Israel nach der Wahl: Schwierige Sondierungen zwischen Rivalen",
-   "published_at": "2026-11-25T05:18:30+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "03ccedd9-74bc-4b67-9836-edf1dc0e3698",
-   "outlet_id": "toi",
-   "url": "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-bags-1st-coalition-pact-in-govt-formation-talks/articleshow/136176184.cms",
-   "title": "Eisenkot bags 1st coalition pact in govt formation talks",
-   "published_at": "2026-11-26T02:23:10+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "1e84a702-49a2-4fd3-b7b8-92dcc03f5442",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046976/eisenkot-clinches-first-coalition-agreement-in-bid-to-form-israels-government",
-   "title": "Eisenkot clinches first coalition agreement in bid to form Israel's government",
-   "published_at": "2026-11-25T06:54:15+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "8deb0624-d56b-4940-9075-318caac4d0f6",
-   "outlet_id": "sz",
-   "url": "https://www.sueddeutsche.de/politik/liveblog-nahost-israel-news-eisenkot-jair-golan-netanjahu-koalition-regierungsbildung-li.3586371",
-   "title": "Newsblog zu Nahost: Eisenkot einigt sich mit linksliberalen Demokraten auf Koalitionsvereinbarung",
-   "published_at": "2026-11-26T16:11:57+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "d7ee66c2-d3da-42d8-953b-b3fa91a47140",
-   "outlet_id": "faz",
-   "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-einigt-sich-mit-weiterer-partei-auf-koalitionsvereinbarung-faz-200583539.html",
-   "title": "Liveblog Nahost: Eisenkot einigt sich mit weiterer Partei auf Koalitionsvereinbarung",
-   "published_at": "2026-11-26T15:56:17+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "2d1205a3-5ab0-4d9d-8a68-79344e37a948",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/middle-east/eisenkot-accuses-netanyahus-party-of-stalling-israeli-coalition-talks",
-   "title": "Eisenkot accuses Netanyahu’s party of stalling Israeli coalition talks",
-   "published_at": "2026-11-27T15:39:51+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
-   "id": "2c73439b-b8b7-43d2-9684-a31e3e66fc1a",
-   "outlet_id": "faz",
-   "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-wirft-likud-vor-koalitionsverhandlungen-zu-verzoegern-faz-200583539.html",
-   "title": "Liveblog Nahost: Eisenkot wirft Likud vor, Koalitionsverhandlungen in die Länge zu ziehen",
-   "published_at": "2026-11-27T16:51:16+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "afaadec0-2a02-4436-b259-66e02285d8b2"
-  },
-  {
    "id": "40c22f4a-2cb7-4295-8821-d573d0e0ca55",
    "outlet_id": "nyt",
    "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
@@ -8101,126 +7713,6 @@
    "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
   },
   {
-   "id": "1ac13b67-0a6d-42a1-a4a3-42fec2dda334",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/united-states/nvidia-faces-us-accounting-probe-amid-deepening-turmoil-media",
-   "title": "Nvidia faces US accounting probe amid deepening turmoil: Media",
-   "published_at": "2026-11-21T23:56:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "3758fe65-a049-4e41-b74a-995d6b994050",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/24/G4YTMMZXHEYTMMJUGVSTGMTCHA/",
-   "title": "주정부부터 연방 규제당국까지…복귀한 젠슨 황, 전방위 조사에 직면",
-   "published_at": "2026-11-24T02:15:47+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "46042ba7-3307-40d7-83fd-5035b7f9c63a",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/united-states/what-are-the-various-us-federal-and-state-probes-faced-by-nvidia-and-jensen-huang",
-   "title": "What are the various US federal and state probes faced by Nvidia and Jensen Huang?",
-   "published_at": "2026-11-24T01:35:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "cc72f15c-4cab-4034-87f3-8fe8cb44dcfd",
-   "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
-   "title": "Republican lawmakers break with Trump over alleged Nvidia chip smuggling after Jensen Huang’s reinstatement – as it happened",
-   "published_at": "2026-11-24T03:04:41+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "2fd830a8-8d4d-4b37-a8d8-067a6392bd7d",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/24/business/stocks-sp500-huang-nvidia.html",
-   "title": "Stock Markets Slip as Nvidia and A.I. Stocks Erase Some of Monday’s Rally",
-   "published_at": "2026-11-24T21:12:54+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "8840f48c-3726-45e3-9c0b-12cb5306b5f0",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-   "title": "US attorney general dodges questions about Nvidia investigation",
-   "published_at": "2026-11-25T03:44:07+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "267a7cf7-9f64-4e9d-88ce-296e8aa2d07e",
-   "outlet_id": "cna",
-   "url": "https://www.channelnewsasia.com/world/stocks-wall-street-nvidia-anthropic-ai-6579601",
-   "title": "Nvidia, Anthropic end sharply lower as AI selloff resumes",
-   "published_at": "2026-11-24T21:46:55+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "3cd3dfa7-9873-47d6-86fc-c2f6ca351850",
-   "outlet_id": "koreaherald",
-   "url": "https://www.koreaherald.com/article/10948452",
-   "title": "Seoul shares open sharply lower on US tech losses",
-   "published_at": "2026-11-25T00:59:34+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "9d619356-af35-43d9-922d-00167495f86e",
-   "outlet_id": "koreaherald",
-   "url": "https://www.koreaherald.com/article/10948351",
-   "title": "Seoul shares down over 5% late Wed. morning on tech rout",
-   "published_at": "2026-11-25T00:24:06+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "e7c6a499-5a6b-4555-a55a-b595a64efb93",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/25/MY3DIYRQMVRDSMRVGZSTENBVG4/",
-   "title": "뉴욕증시, 차익실현 매물 쏟아지며 혼조 마감… 엔비디아 6%↓",
-   "published_at": "2026-11-24T22:18:09+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "c687aed1-1568-47ec-815d-a57689578a81",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/economy/article/2026/11/25/behind-the-nvidia-case-a-vast-network-diverting-ai-chips-to-china_6787816_19.html",
-   "title": "Behind the Nvidia case, a vast network diverting AI chips to China",
-   "published_at": "2026-11-25T00:35:19+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
-   "id": "bf33f4a8-859c-4cab-8243-0bcdaf976a6b",
-   "outlet_id": "cna",
-   "url": "https://www.channelnewsasia.com/business/s-and-p-nvidia-board-compromised-rating-downgrade-watch-6582441",
-   "title": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
-   "published_at": "2026-11-26T05:17:58+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "38751ebd-2ed1-469f-9da4-2db7bfa680ed"
-  },
-  {
    "id": "abf72627-a81f-4156-912f-221523e9d8c6",
    "outlet_id": "nyt",
    "url": "https://www.nytimes.com/2026/11/22/world/asia/korea-csat-exam-ai-cheating.html",
@@ -8371,574 +7863,64 @@
    "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
   },
   {
-   "id": "c6496405-c2b5-4d2f-b1b4-a87dfdf9f986",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/21/world/americas/mexico-captures-drug-kingpin.html",
-   "title": "Drones, Texts and Diversions: How Mexico Captured a Most Wanted Man",
-   "published_at": "2026-11-22T01:02:29+00:00",
-   "summary_ja": "米墨当局が数週間情報を共有し、ドローンなどで追跡した経緯を伝える。",
-   "angle": "追跡の舞台裏",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "68b62dc4-b5dc-4e34-bc72-46149418cd30",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/21/world/americas/mexico-el-chapo-isidro-captured-drugs.html",
-   "title": "Top Drug Kingpin Is Captured by Mexican Army as Gunfire Erupts",
-   "published_at": "2026-11-21T21:12:23+00:00",
-   "summary_ja": "銃声が響く中での拘束を、メキシコ政府にとっての成果として伝える。",
-   "angle": "政府の成果",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "ea0dbb24-469b-4df9-b3a3-29dfdeb0d215",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/21/world/americas/mexico-el-chapo-isidro-drug-kingpin.html",
-   "title": "Who Is the Mexican Drug Kingpin Known as El Chapo Isidro?",
-   "published_at": "2026-11-21T16:30:35+00:00",
-   "summary_ja": "暴力的な作戦で拘束された人物の人物像を解説する。",
-   "angle": "人物像",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "ee854545-8eac-4437-8039-a4391efb6352",
-   "outlet_id": "wsj",
-   "url": "https://www.wsj.com/world/americas/mexico-captures-top-drug-boss-in-fierce-gunfight-b16709ce?mod=rss_worldnews",
-   "title": "Mexico Captures Top Drug Boss in Fierce Gunfight",
-   "published_at": "2026-11-21T19:41:00+00:00",
-   "summary_ja": "ソノラ州の密輸ルートを握った人物が、11人死亡の銃撃戦の末に拘束されたと伝える。",
-   "angle": "密輸網と銃撃戦",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "fe37f0b5-9e23-4980-9809-08ca4a55d801",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/ckz749ey0r75o?at_medium=RSS&at_campaign=rss",
-   "title": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
-   "published_at": "2026-11-21T23:31:17+00:00",
-   "summary_ja": "麻薬密売と拷問で訴えられている人物が、銃撃戦の末に拘束されたと伝える。",
-   "angle": "容疑と銃撃戦",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "f5bffb75-258d-4de8-9050-048e2457d226",
+   "id": "a894f9bf-c989-4fa2-b65f-95fd47fc1a36",
    "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/americas/article/3375342/mexico-captures-drug-kingpin-fbis-most-wanted-list",
-   "title": "Mexico captures drug kingpin on FBI’s most wanted list in firefight that left 11 dead",
-   "published_at": "2026-11-21T14:00:45+00:00",
-   "summary_ja": "軍発表として、FBI指名手配の大物を拘束し、兵士4人と容疑者7人が死亡したと伝える。",
-   "angle": "作戦と死者数",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375406/russia-starts-towing-its-ship-hit-drones-baltic-finland-says",
+   "title": "Russia starts towing ship hit by drones in Baltic Sea, Finland says",
+   "published_at": "2026-11-22T21:32:37+00:00",
+   "summary_ja": null,
+   "angle": null,
+   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
   },
   {
-   "id": "4bfb9964-7df6-4669-a0bf-b099c1c42a22",
-   "outlet_id": "welt",
-   "url": "https://www.welt.de/politik/ausland/article6b022ab65842ff528b9e34ce/chapo-isidro-schon-elf-tote-festnahme-von-drogen-boss-loest-in-mexiko-heftige-gewalt-aus.html",
-   "title": "Schon elf Tote – Festnahme von Drogen-Boss löst in Mexiko heftige Gewalt aus",
-   "published_at": "2026-11-21T23:46:51+00:00",
-   "summary_ja": "拘束後、北西部で車両の炎上や銃撃が続き、死者11人が出たと伝える。",
-   "angle": "拘束後の暴力",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "7eacae96-c31d-4362-a016-8987caffe9ab",
+   "id": "ed96760b-423c-4ac5-b12d-ba0c44cbd7da",
    "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/amerika/mexiko-drogenkartell-chef-festnahme-100.html",
-   "title": "Mexiko nimmt einen der meistgesuchten Drogenbosse fest",
-   "published_at": "2026-11-21T15:36:57+00:00",
-   "summary_ja": "米国が求めるカルテル対策の流れの中で、指名手配の大物が拘束されたと伝える。",
-   "angle": "対米関係の文脈",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
+   "url": "https://www.tagesschau.de/ausland/europa/finnland-ostsee-frachter-drohne-102.html",
+   "title": "Nach Drohnenangriff: \"Sparta II\" wird in russische Gewässer geschleppt",
+   "published_at": "2026-11-22T19:53:03+00:00",
+   "summary_ja": null,
+   "angle": null,
+   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
   },
   {
-   "id": "a71cdbcf-b092-46b1-9948-9a49fde0776b",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/22/MRRTOOLBMU2TMMRQGJTGCM3BMU/",
-   "title": "멕시코군, ‘FBI 현상금 67억원’ 마약 카르텔 두목 검거",
-   "published_at": "2026-11-21T22:31:13+00:00",
-   "summary_ja": "FBIの懸賞金約67億ウォンの組織首領と幹部ら8人が拘束されたと伝える。",
-   "angle": "懸賞金と拘束者数",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
+   "id": "aa8a6a61-984c-41ee-a11b-b30eacf14e3b",
+   "outlet_id": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/europa/finnland-ostsee-frachter-drohne-100.html",
+   "title": "Nach Drohnenangriff: Löscharbeiten an der \"Sparta II\" dauern an",
+   "published_at": "2026-11-22T11:41:16+00:00",
+   "summary_ja": null,
+   "angle": null,
+   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
   },
   {
-   "id": "ab98c842-5574-4c6f-adda-6941986616ac",
+   "id": "fde8ddba-956e-4f35-8a8c-14a186f833c4",
    "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/mexico-captures-top-drug-lord-el-chapo-isidro-latest-in-string-of-captures",
-   "title": "Mexico captures top drug lord ‘El Chapo Isidro,’ latest in string of arrests",
-   "published_at": "2026-11-21T14:50:38+00:00",
-   "summary_ja": "一連の摘発の最新例として、FBI最重要指名手配の一人の拘束を伝える。",
-   "angle": "連続摘発の一例",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "2bd7ecd7-1a9c-40e3-851c-4cb05c1178d7",
-   "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/21/alleged-mexican-drug-cartel-boss-el-chapo-isidro-meza-flores-arrested",
-   "title": "Alleged Mexican drug cartel boss ‘El Chapo Isidro’ arrested in special forces raid",
-   "published_at": "2026-11-21T17:46:55+00:00",
-   "summary_ja": "10年以上逃れていた人物が特殊部隊の急襲で、他の幹部2人と拘束されたと伝える。",
-   "angle": "長年の逃亡と急襲",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "7ead1c43-6ccc-4b00-8ff7-e28ce6dddfd3",
-   "outlet_id": "aljazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/21/who-is-el-chapo-isidro-the-alleged-cartel-boss-arrested-in-mexico?traffic_source=rss",
-   "title": "Who is El Chapo Isidro, the alleged cartel boss arrested in Mexico?",
-   "published_at": "2026-11-21T16:03:16+00:00",
-   "summary_ja": "拘束された人物の素性を解説し、FBI指名手配と米国での訴追に触れる。",
-   "angle": "人物の解説",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "06cf8f4f-33c8-4a67-911f-c6fbd1a3ff85",
-   "outlet_id": "bangkokpost",
-   "url": "https://www.bangkokpost.com/world/3358905/mexico-captures-drug-kingpin-on-fbis-most-wanted-list",
-   "title": "Mexico captures drug kingpin on FBI's most wanted list",
-   "published_at": "2026-11-21T15:45:00+00:00",
-   "summary_ja": "軍が土曜に、FBI最重要指名手配の組織指導者を拘束したと発表したと伝える。",
-   "angle": "軍の発表",
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "f3c2d8e4-7e5f-4fa5-9371-db548697eacd",
-   "outlet_id": "wsj",
-   "url": "https://www.wsj.com/world/americas/mexico-took-down-a-top-drug-kingpin-can-it-dismantle-his-cartel-be03308a?mod=rss_worldnews",
-   "title": "Mexico Took Down a Top Drug Kingpin. Can It Dismantle His Cartel?",
-   "published_at": "2026-11-24T03:00:00+00:00",
+   "url": "https://www.straitstimes.com/world/europe/russian-cargo-ship-under-tow-after-being-hit-by-drones-arrives-in-st-petersburg",
+   "title": "Russian cargo ship under tow after being hit by drones arrives in St Petersburg",
+   "published_at": "2026-11-23T22:02:37+00:00",
    "summary_ja": null,
    "angle": null,
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
+   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
   },
   {
-   "id": "18882698-69e2-4a09-a785-68cdbe525d5f",
-   "outlet_id": "wsj",
-   "url": "https://www.wsj.com/world/americas/drug-kingpins-capture-in-mexico-threatens-to-touch-off-bloody-succession-battle-8df2bff0?mod=rss_worldnews",
-   "title": "Drug Kingpin’s Capture in Mexico Risks Bloody Succession Battle",
-   "published_at": "2026-11-22T21:10:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "33bd3b9e-2af1-48a3-a3e6-9c5fb354e694",
-   "outlet_id": "koreaherald",
-   "url": "https://www.koreaherald.com/article/10947449",
-   "title": "Alleged drug lord &apos;El Chapo Isidro&apos; will be tried in Mexico despite US extradition request",
-   "published_at": "2026-11-24T04:06:05+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "3b52a6f2-6fa8-472c-99de-35763f1bf031",
+   "id": "b21f7156-e508-403b-b9b8-503ae24e120a",
    "outlet_id": "faz",
-   "url": "https://www.faz.net/aktuell/politik/ausland/11-tote-bei-festnahme-von-drogenboss-fausto-isidro-meza-in-mexiko-accg-201706370.html",
-   "title": "Drogenboss verhaftet: Bei der Jagd auf „El Chapo Isidro“ gibt es elf Tote",
-   "published_at": "2026-11-22T14:06:45+00:00",
+   "url": "https://www.faz.net/aktuell/politik/ausland/russisches-frachtschiff-sparta-ii-warum-finnland-es-nicht-beschlagnahmte-201708325.html",
+   "title": "Bergung „Sparta II“: Die erstaunlich reibungslose Kooperation zwischen Finnland und Russland",
+   "published_at": "2026-11-23T18:58:08+00:00",
    "summary_ja": null,
    "angle": null,
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
+   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
   },
   {
-   "id": "5c187879-a7a1-4812-aca9-d33a0969dc48",
-   "outlet_id": "aljazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/24/mexico-to-try-el-chapo-isidro-despite-us-extradition-request?traffic_source=rss",
-   "title": "Mexico to try ‘El Chapo Isidro’ despite US extradition request",
-   "published_at": "2026-11-24T03:20:55+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "4d16beb0-70a2-4f33-a72c-bfaba1d877be",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/videos/cm62p9y3y04qo?at_medium=RSS&at_campaign=rss",
-   "title": "Watch: Moment troops raid home and capture Mexican drug lord",
-   "published_at": "2026-11-24T09:09:41+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "8e477db9-14a5-4154-98fb-ea64883ee7d6"
-  },
-  {
-   "id": "8b262e92-b331-48a9-8c34-29e15b08baaf",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-   "title": "Russia-bound ship attacked in Gulf of Finland",
-   "published_at": "2026-11-21T19:20:22+00:00",
-   "summary_ja": "ロシア向けの船がフィンランド湾で攻撃され、軍はウクライナが関与した可能性が高いとみていると伝えた。",
-   "angle": "ウクライナ関与説",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "393d7925-c9b0-4e48-9fdd-801e0040445f",
-   "outlet_id": "cna",
-   "url": "https://www.channelnewsasia.com/world/russian-cargo-ship-hit-drones-in-baltic-finland-tightens-security-6571981",
-   "title": "Russian cargo ship hit by drones in Baltic, Finland tightens security",
-   "published_at": "2026-11-21T20:19:00+00:00",
-   "summary_ja": "スパルタIIへの攻撃を受け、首相が戦争の周辺波及に言及し、フィンランドが警備を強めたと伝えた。",
-   "angle": "首相発言と警備",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "3e8c5a32-9dba-4c07-8621-a510088526b4",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/europa/finnland-ostsee-drohnenangriff-russland-frachter-100.html",
-   "title": "Finnland meldet Drohnenangriff auf russischen Frachter in der Ostsee",
-   "published_at": "2026-11-21T19:10:03+00:00",
-   "summary_ja": "国際水域で貨物船が被弾して出火し、乗組員についての情報が食い違うと伝えた。",
-   "angle": "乗組員情報の食違い",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "ed7b6084-8e98-4621-98e8-0775975c27ab",
-   "outlet_id": "toi",
-   "url": "https://timesofindia.indiatimes.com/world/europe/drones-hit-russian-cargo-ship-in-baltic-finland-tightens-security/articleshow/136065032.cms",
-   "title": "Drones hit Russian cargo ship in Baltic, Finland tightens security",
-   "published_at": "2026-11-21T23:19:12+00:00",
-   "summary_ja": "ドローンがロシア貨物船に命中し、フィンランドが警備を強化、軍はウクライナ関与の可能性が高いとみていると伝えた。",
-   "angle": "警備強化",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "125e440c-93c4-4c8c-8280-6b42004659e3",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/europe/russia-says-cargo-vessel-struck-by-drones-finland-says-it-is-on-fire-in-its-waters",
-   "title": "Russian cargo ship ablaze in Baltic Sea after drone strike, crew evacuates",
-   "published_at": "2026-11-21T11:55:28+00:00",
-   "summary_ja": "ロシア貨物船がバルト海でドローン攻撃を受けて炎上し、フィンランドはウクライナによる攻撃の可能性を指摘したと伝えた。",
-   "angle": "炎上と退避",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "0b01489a-c7d2-4a36-9992-27f33cbc2b19",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-21/news-1Sg745JkUBq/p.html",
-   "title": "Finland: The targeted cargo ship in the Baltic Sea has links to the Russian military",
-   "published_at": "2026-11-21T22:00:00+00:00",
-   "summary_ja": "攻撃された貨物船にロシア軍とのつながりがあるとフィンランドが述べたと伝えた。",
-   "angle": "船の軍との関係",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "4546e9cf-6c11-4ea2-b882-8c4338f29113",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-21/news-1Sg6WP58JdS/p.html",
-   "title": "FINLAND BORDER GUARD: WE HAVE NO CONFIRMED INFORMATION ON CARGO ON SPARTA II BUT IT CANNOT BE RULED OUT THERE IS MILITARY MATERIEL ON BOARD",
-   "published_at": "2026-11-21T21:58:00+00:00",
-   "summary_ja": "積み荷は未確認だが、軍事物資が積まれていた可能性は排除できないと国境警備隊が述べたと速報した。",
-   "angle": "積み荷の可能性",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "05cccff2-1307-4006-b0db-e3e11ab22ba8",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-21/news-1Sg6RdsLz6o/p.html",
-   "title": "FINLAND BORDER GUARD: CARGO VESSEL SPARTA II IS KNOWN TO HAVE LINKS TO THE RUSSIAN ARMED FORCES",
-   "published_at": "2026-11-21T21:57:00+00:00",
-   "summary_ja": "フィンランド国境警備隊が、スパルタIIはロシア軍とのつながりが知られていると述べたと速報した。",
-   "angle": "船の軍との関係",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "dd62ddc6-53bc-4f75-aaac-3ce9bea63207",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-21/news-1Sg6C7lFMeQ/p.html",
-   "title": "Finnish Defense: The entry of the Russian helicopter may be linked to a surveillance or rescue operation of the targeted ship in the Gulf of Finland",
-   "published_at": "2026-11-21T21:53:00+00:00",
-   "summary_ja": "ロシアのヘリの進入は、標的となった船の監視か救助に関連する可能性があるとフィンランド国防当局が述べたと速報した。",
-   "angle": "ヘリの目的",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "3db4836b-829d-4e06-bf40-652d03c1e9ac",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-21/news-1Sg5V3ccLLy/p.html",
-   "title": "A Russian rescue vessel approached the Russian dry cargo ship attacked by a drone in the international waters of the Gulf of Finland, reported the governor of the Leningrad region, Alexander Drozdenko",
-   "published_at": "2026-11-21T21:44:00+00:00",
-   "summary_ja": "レニングラード州知事の話として、ロシアの救助船が攻撃された貨物船に近づいたと速報した。",
-   "angle": "救助船の接近",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "1b7f487a-a70b-472d-b076-4b7038609e64",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-21/news-1Sg5QY0illC/p.html",
-   "title": "FINLAND DEFENCE MINISTRY: RUSSIAN HELICOPTER SUSPECTED OF VIOLATING FINNISH AIRSPACE",
-   "published_at": "2026-11-21T21:43:00+00:00",
-   "summary_ja": "フィンランド国防省がロシアのヘリによる領空侵犯の疑いを発表したと速報した。",
-   "angle": "領空侵犯の疑い",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "a9576d98-905c-4d3e-bcd6-b3c2b9772f2f",
-   "outlet_id": "sz",
-   "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-drohnen-frachter-finnland-li.3571967",
-   "title": "Krieg in der Ukraine: Drohnen greifen Schiff im Finnischen Meerbusen an",
-   "published_at": "2026-11-21T19:20:00+00:00",
-   "summary_ja": "フィンランドが燃える貨物船のため空と海の交通を予防的に制限したと、戦争の文脈で伝えた。",
-   "angle": "交通制限",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "cdd7ecd2-4aa3-4cd6-be32-f8402fc3f0be",
-   "outlet_id": "abc",
-   "url": "https://www.abc.net.au/news/2026-11-22/russian-cargo-ship-burns-in-baltic-sea-after-drone-strike/107413782",
-   "title": "Russian cargo ship burns in Baltic Sea after drone strike",
-   "published_at": "2026-11-21T21:52:45+00:00",
-   "summary_ja": "スパルタIIが炎上し、フィンランドはウクライナによる攻撃の可能性が高いとみていると伝えた。",
-   "angle": "炎上とウクライナ説",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "b356378b-4671-4746-9d72-424a4be37d43",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/international/article/2026/11/21/russian-cargo-ship-struck-by-drone-in-baltic-finnish-authorities_6786298_4.html",
-   "title": "Russian cargo ship struck by drone in Baltic: Finnish authorities",
-   "published_at": "2026-11-21T15:58:58+00:00",
-   "summary_ja": "貨物船の被弾と炎上に加え、ロシアのヘリがフィンランド領空を侵犯した疑いがあると伝えた。",
-   "angle": "領空侵犯の疑い",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "77fb5e17-82af-4270-b99b-8cbe005eebf4",
+   "id": "cd73b86e-93e6-4772-8c2d-2d1e23e8c3ed",
    "outlet_id": "tass",
-   "url": "https://tass.com/world/2222939",
-   "title": "Finnish military sees likely Ukrainian involvement in attack on Russian ship in Baltic Sea",
-   "published_at": "2026-11-21T20:00:01+00:00",
-   "summary_ja": "フィンランド軍がウクライナ関与の可能性を指摘する一方、標的になった理由は不明だと伝えた。",
-   "angle": "関与説と動機不明",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "72d36fa0-6796-4f75-a58c-e885f2d0f152",
-   "outlet_id": "tass",
-   "url": "https://tass.com/emergencies/2222893",
-   "title": "Russian rescue vessel approaches drone-hit commercial ship",
-   "published_at": "2026-11-21T14:24:55+00:00",
-   "summary_ja": "ロシアの救助船が被弾した船に近づき、乗組員は退避不要と報告したと伝えた。",
-   "angle": "救助船の接近",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "4ebeffde-1f87-4fb5-aa39-d232c7137009",
-   "outlet_id": "tass",
-   "url": "https://tass.com/world/2222887",
-   "title": "Finnish border guards head towards drone-hit cargo ship",
-   "published_at": "2026-11-21T13:43:20+00:00",
-   "summary_ja": "フィンランド国境警備隊が、被弾した貨物船の現場へ向かっていると伝えた。",
-   "angle": "警備隊の出動",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "b2206e9d-31cb-40c3-bc80-f058a85028f1",
-   "outlet_id": "tass",
-   "url": "https://tass.com/emergencies/2222885",
-   "title": "No threat to Kaliningrad supplies after exclave-bound ship comes under attack — governor",
-   "published_at": "2026-11-21T12:50:03+00:00",
-   "summary_ja": "カリーニングラード行きの船が攻撃されたが、供給に脅威はないと知事が述べたと伝えた。",
-   "angle": "供給への影響",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "df0ab719-8e68-4ac8-9362-419212dd3330",
-   "outlet_id": "tass",
-   "url": "https://tass.com/emergencies/2222875",
-   "title": "Cargo ship attacked in Gulf of Finland international waters — governor",
-   "published_at": "2026-11-21T10:36:31+00:00",
-   "summary_ja": "州知事の話として、フィンランド湾の国際水域で貨物船が攻撃され、乗組員が退避中だと伝えた。",
-   "angle": "知事発表と退避",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "42ca2ce6-2cd7-443e-bc08-6c3b97a9ef7c",
-   "outlet_id": "bangkokpost",
-   "url": "https://www.bangkokpost.com/world/3358911/russian-cargo-ship-hit-by-drone-in-baltic-finland-says",
-   "title": "Russian cargo ship hit by drone in Baltic, Finland says",
-   "published_at": "2026-11-21T16:56:00+00:00",
-   "summary_ja": "ロシア貨物船がバルト海でドローンに被弾して炎上したとフィンランド当局が述べたと伝えた。",
-   "angle": "当局発表",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "056cfe18-2602-4f0d-b0d1-c8856fb0d28b",
-   "outlet_id": "bangkokpost",
-   "url": "https://www.bangkokpost.com/world/3358894/drone-attack-detected-on-russian-cargo-ship-in-baltic",
-   "title": "Drone attack detected on Russian cargo ship in Baltic",
-   "published_at": "2026-11-21T13:30:00+00:00",
-   "summary_ja": "フィンランド軍が土曜朝にロシア貨物船へのドローン攻撃を探知し、船が火災を起こしたと伝えた。",
-   "angle": "当局の探知発表",
-   "story_id": "4271f052-81fb-497f-93b3-0bc2095ff172"
-  },
-  {
-   "id": "b9f1f9ec-633a-40d7-a45f-4b08364b249b",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/europe/article/3375333/eu-eyes-tax-big-tech-boost-budget",
-   "title": "EU eyes tax on Big Tech to boost budget",
-   "published_at": "2026-11-21T11:51:18+00:00",
+   "url": "https://tass.com/economy/2223597",
+   "title": "Crew of vessel attacked by drones in Gulf of Finland returns to Russia",
+   "published_at": "2026-11-23T18:02:05+00:00",
    "summary_ja": null,
    "angle": null,
-   "story_id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88"
-  },
-  {
-   "id": "6a9c8c48-29f0-4962-a8f8-6f13edc74ea4",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/21/MYYTANZSGRSTEMJQMJTGMOJTMQ/",
-   "title": "美 중간선거 참패 틈타… EU, 빅테크 겨냥 디지털세 도입 추진",
-   "published_at": "2026-11-21T14:47:22+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88"
-  },
-  {
-   "id": "a02508c8-2b9e-4e80-bab9-bd8ce4975bee",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/eu-leaders-chair-proposes-new-cuts-to-eu-2028-2034-budget-draft-suggests-digital-tax",
-   "title": "EU leaders' chair proposes new cuts to EU 2028-2034 budget draft, suggests digital tax",
-   "published_at": "2026-11-21T13:30:36+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88"
-  },
-  {
-   "id": "92742d4f-8a15-453d-a661-3524c1889269",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/europe/latest-eu-budget-proposal-is-very-disappointing-french-presidency-says",
-   "title": "Latest EU budget proposal is 'very disappointing', French presidency says",
-   "published_at": "2026-11-21T11:25:35+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88"
-  },
-  {
-   "id": "99374c4e-9163-4075-ab68-11d5b66ce762",
-   "outlet_id": "sz",
-   "url": "https://www.sueddeutsche.de/politik/eu-antonio-costa-eu-haushalt-friedrich-merz-steuer-digitalkonzerne-li.3582105",
-   "title": "Europa: EU-Ratspräsident Costa will Tech-Konzerne zur Kasse bitten",
-   "published_at": "2026-11-21T16:51:50+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88"
-  },
-  {
-   "id": "252adb7f-82b7-468f-8669-ce9be4da0966",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/economy/article/2026/11/21/eu-proposes-big-tech-tax-to-boost-budget_6786068_19.html",
-   "title": "EU proposes Big Tech tax to boost budget",
-   "published_at": "2026-11-21T11:23:35+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88"
-  },
-  {
-   "id": "be8186db-57ad-4f4d-9a15-a8482c82b4da",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046129/eu-proposes-tax-on-big-tech-to-boost-budget",
-   "title": "EU proposes tax on Big Tech to boost budget",
-   "published_at": "2026-11-21T15:03:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "a220f9a3-1079-4a91-a205-2a7e4d9b3b88"
-  },
-  {
-   "id": "d6259ec5-a2a4-4e61-add9-50a5588a1727",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss",
-   "title": "FBI reportedly investigating apparent hack of its criminal database",
-   "published_at": "2026-11-22T00:10:44+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "d84973a8-76e6-4298-83b8-d329c3a6ee72"
-  },
-  {
-   "id": "804a5266-0abd-4fa3-87ad-f6389835a2f0",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/amerika/usa-hackerangriffe-100.html",
-   "title": "Offenbar Hackerangriffe auf FBI und US-Agrarministerium",
-   "published_at": "2026-11-21T06:51:20+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "d84973a8-76e6-4298-83b8-d329c3a6ee72"
-  },
-  {
-   "id": "20a557c9-6cb8-4638-8430-b158593f5819",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/22/HA3GGYZTGE4GMMLDHAYWGMLCHA/",
-   "title": "FBI 범죄정보망마저 뚫렸는데… 트럼프 “긍정적으로 보고 싶다”",
-   "published_at": "2026-11-21T22:19:09+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "d84973a8-76e6-4298-83b8-d329c3a6ee72"
-  },
-  {
-   "id": "61f94df3-f21a-4eb5-a21e-0a4c33149a88",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/21/GRTDSZTDHE4DGNLCGY2WEYLDHE/",
-   "title": "美 FBI 범죄정보망에 외부 침입 정황… “해커 소행 의심”",
-   "published_at": "2026-11-21T08:57:05+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "d84973a8-76e6-4298-83b8-d329c3a6ee72"
-  },
-  {
-   "id": "a2da289e-1dde-46dc-9173-dc919c839c04",
-   "outlet_id": "aljazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/21/fbi-national-crime-database-suffers-suspected-breach-reports?traffic_source=rss",
-   "title": "FBI national crime database suffers suspected breach: Reports",
-   "published_at": "2026-11-21T18:19:10+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "d84973a8-76e6-4298-83b8-d329c3a6ee72"
-  },
-  {
-   "id": "c1ca407f-77b4-4a97-94c5-63ae20652857",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046105/fbi-us-agriculture-department-breached-by-hackers-reports",
-   "title": "FBI, US Agriculture Department breached by hackers: reports",
-   "published_at": "2026-11-21T07:31:03+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "d84973a8-76e6-4298-83b8-d329c3a6ee72"
-  },
-  {
-   "id": "d89b981e-5c7a-4d11-bd8b-caa5af2545b7",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/europe/article/3375349/former-italian-police-chief-de-gennaro-takes-own-life-amid-mafia-probe",
-   "title": "Former Italian police chief De Gennaro takes own life amid mafia probe",
-   "published_at": "2026-11-21T18:21:02+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "431dd1f0-14ca-4fe6-9087-2ad4eece6cdf"
-  },
-  {
-   "id": "94d97611-0199-4475-89de-6604bb9e4d5b",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/europa/italien-polizeichef-de-gennaro-tot-100.html",
-   "title": "Italiens Ex-Polizeichef De Gennaro nimmt sich das Leben",
-   "published_at": "2026-11-21T12:48:02+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "431dd1f0-14ca-4fe6-9087-2ad4eece6cdf"
-  },
-  {
-   "id": "b954ec67-3901-44f2-877d-8900e4a8d5a1",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/europe/former-italian-police-chief-de-gennaro-takes-own-life-amid-mafia-probe",
-   "title": "Former Italian police chief De Gennaro takes own life amid mafia probe",
-   "published_at": "2026-11-21T10:45:28+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "431dd1f0-14ca-4fe6-9087-2ad4eece6cdf"
-  },
-  {
-   "id": "4fb1c468-d7f6-4afd-9e97-7aff6735951e",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/international/article/2026/11/21/italian-ex-police-chief-accused-in-killing-of-judge-found-dead-in-apparent-suicide_6786166_4.html",
-   "title": "Italian ex-police chief accused in killing of judge found dead in apparent suicide",
-   "published_at": "2026-11-21T13:49:43+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "431dd1f0-14ca-4fe6-9087-2ad4eece6cdf"
+   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
   }
  ]
 }
