@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:59:57.732152+00:00",
+ "generated_at": "2026-11-30T02:40:21.460386+00:00",
  "rules": {
   "min_countries": 3,
   "min_areas": 2,
@@ -2103,74 +2103,6 @@
    "n_areas": 4
   },
   {
-   "id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee",
-   "title_ja": "リビア・ベンガジの港でロシア艦が攻撃され沈没、ウクライナが関与を表明",
-   "fact_ja": "リビア東部ベンガジの港でロシア海軍のコルベット「メルクーリ」が無人艇の攻撃を受けて沈没した。ゼレンスキー大統領は23日、ウクライナが無人艇7隻で実行し、ロシア船2隻を攻撃したと明らかにした。",
-   "category": "紛争・安全保障",
-   "first_seen": "2026-11-22T21:33:44+00:00",
-   "updated_at": "2026-11-27T17:52:02+00:00",
-   "country_views": [
-    {
-     "country": "GB",
-     "view_ja": "ガーディアンは当初「ウクライナによるとみられる攻撃」と伝え、のちにSBUが無人艇7隻を母船から発進させたと報じた。BBCは映像公開や、戦争が地理的に広がることの意味を解説し、イタリアが懸念を伝えたことも載せた。"
-    },
-    {
-     "country": "HK",
-     "view_ja": "サウス・チャイナ・モーニング・ポストは、ゼレンスキー大統領が国産の無人艇7隻による奇襲でロシア艦を沈めたと述べた点を中心に伝えている。"
-    },
-    {
-     "country": "DE",
-     "view_ja": "ターゲスシャウ、ヴェルト、南ドイツ新聞、タズは、攻撃の事実とウクライナの表明に加え、リビアが巻き込まれる不安、戦争の拡大・エスカレーションの危険、地中海がロシアの拠点になっている点を論じている。ピストリウス国防相が戦火のバルト海への拡大に警告したことも報じた。"
-    },
-    {
-     "country": "PK",
-     "view_ja": "ドーンは、ゼレンスキー氏がロシア船2隻への攻撃を認めたことを伝え、国連が攻撃を非難したことにも触れている。戦線から遠い場所への攻撃が増えている流れとして位置づけている。"
-    },
-    {
-     "country": "US",
-     "view_ja": "ウォール・ストリート・ジャーナルは、戦場から遠い場所への攻撃が続く流れの一つとして伝え、特殊部隊が数か月かけてロシア船の動きを調べていたことを内幕として報じた。ニューヨーク・タイムズは無人艇の到達範囲を示すものと位置づけている。"
-    },
-    {
-     "country": "KR",
-     "view_ja": "朝鮮日報は、ロシア軍艦と武器輸送船がリビア沖でウクライナの無人機に攻撃されたと簡潔に伝えている。コリア・ヘラルドはAP通信の配信で、ゼレンスキー大統領が攻撃を称賛したと報じた。"
-    },
-    {
-     "country": "FR",
-     "view_ja": "ル・モンドは、武器を運ぶロシア船への攻撃が、ウクライナがロシアの利益をどこでも攻撃できる能力を示すと伝え、リビアのトリポリ政府が非難して公式な説明を求めたことも報じた。"
-    },
-    {
-     "country": "NG",
-     "view_ja": "プレミアム・タイムズは、ウクライナが対ロシア戦争を拡大しているとの見方を否定したと伝え、貨物船が武器・弾薬・無人機を積んでいたとしている。"
-    },
-    {
-     "country": "RU",
-     "view_ja": "国営・政府系のタス通信は、ロシア側の外交官によるウクライナ非難、リビア側が攻撃を宣戦布告に等しいと非難したこと、リビア政府が説明を求めたこと、アルバニアが関与を否定したことを中心に伝えている。"
-    },
-    {
-     "country": "CN",
-     "view_ja": "国営・政府系のCGTNは、リビア当局が攻撃を非難したことと、攻撃で負傷したリビア兵2人が死亡したことを伝えている。"
-    },
-    {
-     "country": "QA",
-     "view_ja": "国営・政府系のアルジャジーラは、攻撃の数日後にリビアのハフタル氏がトルコを訪れたことを取り上げ、リビアの対立勢力を仲介するトルコの動きとして伝えている。"
-    }
-   ],
-   "difference_ja": "西側や各国の独立系媒体は、ウクライナの作戦の規模や到達範囲、戦争の地理的拡大とエスカレーションの危険に焦点を当てている。ドイツ・英国の媒体は、リビアやバルト海への波及を懸念する声や専門家の見方も載せている。国営・政府系のタス通信やCGTNは、リビア側の非難、説明要求、被害を前面に出しており、作戦の中身にはあまり触れていない。アルジャジーラはリビア国内の政治・外交の動きに目を向けている。",
-   "japan_main": [],
-   "japan_view_ja": "",
-   "japan_main_checked_at": "2026-11-25T04:23:14.934332+00:00",
-   "place_countries": [
-    "LY",
-    "UA",
-    "RU"
-   ],
-   "day": "2026-11-23",
-   "n_outlets": 18,
-   "n_countries": 12,
-   "n_independent_countries": 9,
-   "n_areas": 4
-  },
-  {
    "id": "d4f1ebd7-dc1e-43db-85c3-33fbb520abad",
    "title_ja": "ロシアが核搭載衛星を打ち上げる計画とドイツメディアが報道",
    "fact_ja": "ドイツメディアが、ロシアが核弾頭を搭載した衛星を近く（年内または数週間以内）に打ち上げる計画だと報じた。これを受けてNATOのルッテ事務総長は、宇宙での脅威に対処すると述べた。",
@@ -2229,52 +2161,6 @@
    "n_areas": 2
   },
   {
-   "id": "1319273f-6c68-42eb-9ac4-2c814c643c28",
-   "title_ja": "ロシア軍の攻撃でキーウ州の集合住宅が崩れ死者",
-   "fact_ja": "ロシア軍の攻撃がキーウ州を襲い、集合住宅の一部が崩壊して死者が出た。がれきの下に住民が取り残された可能性があり、救助活動が続いている。",
-   "category": "紛争・安全保障",
-   "first_seen": "2026-11-22T18:32:59+00:00",
-   "updated_at": "2026-11-23T04:43:07+00:00",
-   "country_views": [
-    {
-     "country": "HK",
-     "view_ja": "キーウ州の攻撃で少なくとも15人が死亡したとウクライナ側が発表したと伝え、がれきの下の住民を捜す救助活動と、冬を前にした夜間空爆の継続に焦点を当てている。"
-    },
-    {
-     "country": "GB",
-     "view_ja": "BBCは記者が崩壊した住宅の現場から、行方不明者を捜すウクライナの人々の様子を伝え、危険が増していると感じる現地の声を軸にしている。"
-    },
-    {
-     "country": "PK",
-     "view_ja": "ウクライナ側の発表として、集合住宅の一部崩壊を含むキーウ州への攻撃で少なくとも6人が死亡し、がれきの下にさらに犠牲者がいる恐れがあると伝えている。"
-    },
-    {
-     "country": "DE",
-     "view_ja": "ロシア軍が民間人への攻撃を弱めていないとの書き出しで、キーウ州の住宅への攻撃で少なくとも10人が死亡したと伝えている。"
-    }
-   ],
-   "difference_ja": "死者数は報道ごとに6人、10人、15人と異なり、捜索が進むにつれて増えたことがうかがえる。ドイツの媒体は民間人への攻撃という点を前面に出し、英国の媒体は現場の声、香港とパキスタンの媒体はウクライナ側の発表と冬を前にした空爆の継続を伝えている。",
-   "japan_main": [
-    {
-     "outlet": "テレビ朝日",
-     "title": "ロシア軍の攻撃で11人死亡 22時間ぶり高齢女性救出",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhc1Vmazh6STZTQXJ3YkQ2aFpHUFpSR0dWZmg5RzRnc0RVNkRxX29KNGtqY3UwOTM4T1FRVThEd1ItcF9QMGVxZHc2aFJFY090dlNxSVB5bzFQSjRRckNfaHpRVF9OV0dhMXJ0cEEwVTBZTU5sbndkeF93?oc=5",
-     "published_at": "2026-11-24T04:29:18+00:00"
-    }
-   ],
-   "japan_view_ja": "テレビ朝日は死者11人と、22時間ぶりの高齢女性の救出を見出しにしており、救助の経過に焦点を当てている点で各国の伝え方と近い。",
-   "japan_main_checked_at": "2026-11-24T05:30:11.055799+00:00",
-   "place_countries": [
-    "UA",
-    "RU"
-   ],
-   "day": "2026-11-23",
-   "n_outlets": 4,
-   "n_countries": 4,
-   "n_independent_countries": 4,
-   "n_areas": 2
-  },
-  {
    "id": "9a4b412e-b4f3-4498-a7c9-3311783b413c",
    "title_ja": "台湾の地方選を前に中国の介入に警告",
    "fact_ja": "",
@@ -2294,251 +2180,63 @@
    "n_areas": 2
   },
   {
-   "id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6",
-   "title_ja": "COP31が合意文書を採択できないまま閉幕",
-   "fact_ja": "トルコのアンタルヤで開かれたCOP31は、議長国のトルコとオーストラリアが示した最終案をEUなどが弱すぎるとして拒否し、化石燃料の扱いなどで対立したまま、延長の末に合意なしで閉幕した。",
-   "category": "科学・環境・保健",
-   "first_seen": "2026-11-22T11:19:54+00:00",
-   "updated_at": "2026-11-27T15:18:58+00:00",
+   "id": "87038a90-3320-4adf-b376-6feb45bd5022",
+   "title_ja": "インドネシア・セランの菓子工場で火災、24人死亡",
+   "fact_ja": "インドネシアのセランにある菓子工場で土曜日に火災が起き、24人の死亡が確認された。約30人の行方が分かっておらず、捜索が続いている。",
+   "category": "災害・事故",
+   "first_seen": "2026-11-23T04:52:19+00:00",
+   "updated_at": "2026-11-24T13:12:42+00:00",
    "country_views": [
     {
-     "country": "DE",
-     "view_ja": "ドイツのタゲスシャウは、シュナイダー環境相が決議案を「ドイツは同意できない」と退け、一部の国を批判したことを伝えた。taz は同相が「世界にこの成果文書は要らない」と失敗を相対化したことや、決裂後の代替の枠組み、途上国の失望と新たな連携を取り上げた。"
-    },
-    {
-     "country": "HK",
-     "view_ja": "サウスチャイナ・モーニング・ポストは、EUなどが議長国案を弱すぎると拒否して決裂したと報じた。世界の政府が野心的な行動をまとめられない現状の表れと位置づけ、過去のCOPの失敗の歴史も整理した。"
-    },
-    {
-     "country": "PK",
-     "view_ja": "ドーンは、EUなどが最終案を拒否して決裂した経緯を伝えた。その後、全会一致ルールの見直しや法的手段、有志国の協定を求める声を紹介し、小島嶼国の交渉官の証言としてサウジアラビアの影響力の大きさも報じた。"
-    },
-    {
-     "country": "US",
-     "view_ja": "ウォール・ストリート・ジャーナルは、化石燃料からの脱却に触れない案を欧州などが拒否した点を中心に伝えた。ニューヨーク・タイムズは、サウジなど産油国が段階的廃止への言及を阻んだことを挙げ、決裂後は小規模な協定や地方の指導者、クリーンエネルギーの拡大に焦点が移ると論じた。"
-    },
-    {
      "country": "ID",
-     "view_ja": "ジャカルタ・ポストは、COP31が混乱のうちに終わり、気候合意が崩れたと見出しで伝えた。"
+     "view_ja": "独立した媒体のジャカルタ・ポストは、工場が焼け落ち、遺体袋24体が搬出されたことや、死者が24人に達し多数が行方不明であることを、経過に沿って伝えている。"
     },
     {
      "country": "GB",
-     "view_ja": "BBCは、史上最長の会議となったことや、産油国の利害、米国のボイコット、資金をめぐる対立が決裂の背景にあると分析した。ガーディアンは、17年ぶりに主要合意に至らなかったことと、化石燃料や脆弱国支援での膠着を説明し、COPへの信頼自体を疑う識者の声も載せた。"
+     "view_ja": "ガーディアンは、不安定な構造物の中で救助隊が行方不明者約30人を捜していることや、身元確認にDNAが必要なこと、出火原因が調査中であることを伝えている。"
     },
     {
-     "country": "SG",
-     "view_ja": "国営・政府系の媒体であるCNAは、決裂後にサウジアラビアが妨害役だと非難されていることや、戦争に伴う経済的圧力が同国の石油依存を強めていることを伝えた。現地取材した編集者による、最終局面の混乱を描く論評も載せた。"
+     "country": "US",
+     "view_ja": "ニューヨーク・タイムズは、敷地内に数百人がいた中で火災が起き、数時間燃え続けたことを軸に、24人が死亡したと伝えている。"
     }
    ],
-   "difference_ja": "どの国も決裂という事実と化石燃料をめぐる対立は共通して伝えているが、焦点は異なる。ドイツは自国の環境相の発言を軸にし、米国や英国、パキスタンはサウジなど産油国の役割や構造的な背景に踏み込んだ。決裂後の展望を扱う記事では、小規模な連携や制度改革、COPそのものへの疑問など、論点が分かれている。",
+   "difference_ja": "各媒体とも死者24人という事実を中心に伝えており、大きな違いは見られない。ガーディアンは捜索の困難さと身元確認、原因調査に触れ、ニューヨーク・タイムズは当時の工場内の人数と火災の長さを描いている。",
    "japan_main": [
     {
-     "outlet": "朝日新聞",
-     "title": "COP31、脱化石燃料めぐり採択できず閉幕 反対意見相次ぐ",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uYzEwUTkyX3Z2dXowTFRlbENyT08zY1NRYkxHS2VEUlhWZEgxZmItOUxockxxVHl3bEhIeHVQdWxCNGw2ckk4d0kyMVp3dW9JNVJYcE5vUlVLV1pJMXpMYlk2MjRXN3M?oc=5",
-     "published_at": "2026-11-23T02:27:51+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "【まとめてわかる】COP31、決裂の背景は？議論された内容は？",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBacmI0REJXQ1kwck1ZODYwd0xndl9Tbk5mMEl1bmRJdWF2UGRIN3NBR2I1Y2tZZERtdVJLLWFNX1pBTzVvNENEdGhRV3pkenpweWEyTU1wbERvSzYwT2VoUUFFX09oaUk?oc=5",
-     "published_at": "2026-11-23T04:30:00+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "ＣＯＰ３１、採択できず 脱化石燃料紛糾「電化３５％」見送り",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BOE81a0VyRDVSUW9zSEcycVgyRHJlRUY1VVFrYW5yUWJFOUhzYUdncWRObnI1bllyUWtXM2YxdlVRY2czd2NVS3hEUmJBMlZaSF9Lc2NSLXQ5cHh2?oc=5",
-     "published_at": "2026-11-22T20:00:00+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "「史上最悪」のCOP31 採択失敗でも見えてきた三つのこと",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZ2ZjR0U5MDRxR1c1MFNDNFFJODBrT24xXy14d01XMFRTb1FueHpFdVBZeUFKMndEdEhiR1BQRWNNaGQ1SnlCUmhMalEwd1NvMU1hOVZmcmROczV0QjI3VVdSNUhCbXc?oc=5",
-     "published_at": "2026-11-23T02:30:00+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "閉幕への会議6時間超、脱化石燃料めぐり反対続出【COP31報告】",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUN5ZmRrM1hrSUQyTXl4MjgxOUdONXlDTWNNdUdhbG5BUzRtVFhhaVdiQlJUdFd1SGFqU19yQkNKdUt2Sk90RGRyS1NNandsR1MtQWJRNnBvVlVVcWlmUElBcTRhbUsxOFFidHI0WXpYRWJ3UlV1bVVOWmtmenBXZUxDdVpwUmxaSXVnQ3pB?oc=5",
-     "published_at": "2026-11-22T02:46:27+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "化石燃料巡り交渉決裂のＣＯＰ３１が閉幕、各国の溝埋まらず…合意文書の採択なしは２００９年以来",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oTHN1VkhJZ3dkYWVGSFgxUjFYdnFobUxGNE01R2tfd3hORktSdFFLX1NpVUE5NXEtNHNpMk8xVjAtaFd1OTNjQjF4Q2xqZXZlblBmUXgwdFlhYUozY203eEVnYklHQQ?oc=5",
-     "published_at": "2026-11-22T17:00:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "合意文書の採択断念しＣＯＰ３１閉幕、国連事務総長「強い失望を共有」…化石燃料の扱い巡り意見対立",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PVWhSLWhqeWZndWM0ckVUalV6ZkZfcGZfdkJ2Q0VUbktIWENRbGtEbXFXdDZzdmNUMThpakxjT3hEVTdjTUJGVnZHVDJIVEozd19VYVlsSzZOUURVRHFzcWZR?oc=5",
-     "published_at": "2026-11-23T12:14:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "「化石燃料」一言も言及ない議長案、ＣＯＰ３１は異例の「交渉決裂」…欧州などから批判相次ぎ",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHaS03VklhMFFSak1FN2NveVotMFFrNzJ4bHV0RTFza3RtUGdQTHQ4YmkycmN6dkY0N2tlejdJSjBDbXAxb01RUml6Y19DajZoLWkxN09razI1WGd3SHRLYktn?oc=5",
-     "published_at": "2026-11-22T20:00:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "ＣＯＰ、合意文書の採択断念し閉幕へ…「化石燃料からの脱却加速」巡り交渉決裂",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uVUZNczVtb29NcFBjZXVHV0poT2lkc2V4bTdJaEZhYy1BUkNwOXhXLUY5VG1uLXRBMWFQekU3YnRjdjVzUjlCUFFEbEVVamVvekRMREdqM1pYYzk5emlLZmtpNnR4QQ?oc=5",
-     "published_at": "2026-11-22T13:51:00+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "COP31、交渉決裂 「脱化石」溝埋まらず合意文書の採択断念",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DNDB0RVdpSWhCM1gwTENZNHcyWlV1WmNtcjRTaEN2ZmVtMkpmQjFoVjNtWGRkSlh4VHZELWFGV1JpMDk4dmNHbTZtbVY4ZDVsWlVNS0ZJbjVBWlQ4cGg4NTYybmhwS1BG?oc=5",
-     "published_at": "2026-11-22T13:52:23+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "COP31、決裂し閉幕 過去最長49時間半延長も成果とぼしく",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BQ09VWTFhUm5YOFY4NHZ3a2oxQTl0Q0ZtYUplRFJ2cWpuNzRYZ1JjZldkRnZld1BULWR4bTVCVTQtNWV6Q3hfZ1R2bjRtVVJETDNyLThYdzBwRUxQMUpBVlZHcWJTQWJS?oc=5",
-     "published_at": "2026-11-23T08:43:48+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "「史上最悪」 COP31決裂 国際情勢が狂わせた歯車",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fZ3NJakhjUXhqT19pZVZpTS1td0ZPY3BaVjFXMzhWRWJNZTBtUXNualRyM1NMcnppeWtrVy1WSEUyTDVjbm9idGd0NGstOFRMSUY2MlQtY3VvVEJ1ZkRNRWJLVjhvd2E0?oc=5",
-     "published_at": "2026-11-23T08:57:35+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "「目玉ない」のになぜ対立？ 決裂したCOP31の現場で何が",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZUNNU0VZcHZpUTNJNlc1N0VKWXVxbzZPZ3NHQlJIMVBNclVYc1RSVDFLcm1vR29fRzh2OE5VU01lQlMzWDc3SGhhUTFDMll4TUNvWVBucFRjdV9kdzMyYmRzVGpnajlh?oc=5",
-     "published_at": "2026-11-23T12:20:40+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "COP31、トルコで閉幕 17年ぶり交渉決裂「脱化石燃料」巡り意見対立、成果出せず",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVkthc2x3UnRrT09wNUhKUENnS05VMHRhaHZHV1JxMGxaZlBlTExxWUNGRmx3WmdiVHBXQ3g2bjdHTDltQmd0LXZOVVNyLXUyTDNXUTdCdUphQ2ZWekVwX2puaEU5WDlCaHZmVUJZMVB2RDNoazljcU5GWXA3bWtBRERJNW9WTTdkTFZzNQ?oc=5",
-     "published_at": "2026-11-23T11:46:17+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "COP31は17年ぶり決裂へ 議長国トルコ、途中退席「新たな文書は出さない」",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOE15QmgyLUxUR0ZnSEhxRC0wWFkySnhJRjlaajIyX2hZSFFrT05sTDI2dXR4bzZNREhFbE1FYmctQ0RsQmhUTDhXX1NPb0E1M3lwUF9IeTB4T29fVlFYUmNjck5hcHNqZE54S2tQWFUxMGpWeV80RzVocFM2QVdfYnk0RE40WG5wcWJSbw?oc=5",
-     "published_at": "2026-11-22T14:30:50+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "グテレス国連事務総長「全ての人と極めて深い失望を共有」 COP31採択失敗",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlb1ZNUVJsTDNHcTRrUnlNRTdXZlBiVjJlakRVTjh4eHBhU1ZKQVlydTA0cF9Cc18wdG1tNTVaQkFqY0o3bWpWc0Z1RG1ISHhxdGVSN3gtYVd5bEZ3ZVAzbGFHamxvbktmbHd6UkhCUGp0UnBBZWc?oc=5",
-     "published_at": "2026-11-22T15:15:19+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "脱炭素へ折り合えぬ世界 COP31決裂、｢化石燃料｣消えた合意案で紛糾",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Q2tQcGlvbXhlOUR0RFdzUVpwX20wdm5DeFEtRW82Wnlnd3QyWXRKTUNQQmt4ZHR2OTJKRG9TM1NZOG5ycFBiOWdibksxRVQxNUxhVEFhMmxSWkwxYkZtSUFvbjA3YUlOT25Jeg?oc=5",
-     "published_at": "2026-11-22T18:21:33+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "COP31、合意文書の採択断念し閉幕 「脱化石燃料」明記なくEU反発",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HRUdHQlJwc3c0TE5HejJhWjBIdlN4VGR6Sm1ibG15TTBsQmVjb0FtMG1HRnVVM2FmakU0YmNJaXRIQ0l0ZkVWZGZlaXd6Rm84M0FTNTI3NUZKT0xsd2l5N2p5eTZwNXphbE9NdA?oc=5",
-     "published_at": "2026-11-22T12:20:00+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "COP31大詰め 「化石燃料の削減」記載無しにEU・島しょ国が反発",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aOWxvWkgzS0swU0pNNFZEYmltVWFrTzlsYmRPSUw2QzVwakFVR3E2QjY3SDE5djVISU5GTGJvTUVrdHh1TFJ1QTFPNlN4YmI4VHlfdllzdkZYZ3R1aklBTktDaXMxa2pBa1pyMg?oc=5",
-     "published_at": "2026-11-22T10:10:00+00:00"
+     "outlet": "TBS",
+     "title": "インドネシアの菓子工場で火災 3人死亡30人超行方不明",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Za2Q1WUhpc0NMZ1BYRmRTQ1Yxd3FseU91cTY4YjB6YmpfYXJKazZqTExIc1dkN21RNkxSSWZOMVBXREM5c3J3Z1c5aVJRNERabTJTUUZ6NDdPOWtidFRHWEgycFhpSkJiWUhXbGJPeVA3X016?oc=5",
+     "published_at": "2026-11-22T13:49:22+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "COP31決裂、合意文書なき閉幕－化石燃料寄りとEUなど反発 2日延長し徹夜討議",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVlVOOEFnTFZHOXRvd2EtRGNBbmtaZ2RTb1VuVzVfeGNXNFZ2VlBPblljUy1tZFBwMHVJenNCSWlWSUkzczZYUGJydG1DeEhxenQzbWxvbFpZUFNGUmpxazk1eF9EeS1OdXJrdXd2RldJdGQ5?oc=5",
-     "published_at": "2026-11-23T03:09:00+00:00"
+     "title": "インドネシアの菓子工場で火災 3人死亡30人超行方不明",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42NFVoVGkxWE1QOVRYMG5GcVdqTEIxZEJJZ0Z6T3VrdlpkR0FuYW1sWFp5VUlKNVA2MlNxeXNRZjVxODhBYkhkRnlDeTR5bXd6emZGZHhncw?oc=5",
+     "published_at": "2026-11-22T13:49:22+00:00"
     },
     {
-     "outlet": "TBS",
-     "title": "COP31 合意文書の採択断念 「化石燃料からの脱却」草案に盛り込めずEUなどが採択拒否 会期2日延長も 国連・グテーレス事務総長「深く失望している」",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVmVSdS13Rk5SdEZUVWF0Qlhxa3J4QVh6elNjM1BaZmREeFFjalhWRXZfbFlfdnp2WjcxVnFkLS1UM3VtTWxPYUZDUUZmZk5qM3BKZ0lGRjloU1ByRkNHN3dscVhTYmJxc0dERHN1SFVYUDJl?oc=5",
-     "published_at": "2026-11-23T02:44:30+00:00"
+     "outlet": "テレビ朝日",
+     "title": "インドネシア 菓子工場で火災 15人救助も39人行方不明",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43MWFGRE9IOTdVOWRJaml4Wm94X3dfYVRiYzd5RGJRcFJsZGVicU1udzhGZ2hGdFR0ZlJRWWwtSDRXTWR6c01RSm9Nd1VKc0tvR0NTOTZOdkl3V01LQk5yRF9hN0hKZ1JwZjNBZFZUNFV2QVVjM3FJQmR3?oc=5",
+     "published_at": "2026-11-22T08:38:28+00:00"
     },
     {
-     "outlet": "TBS",
-     "title": "「化石燃料からの脱却」めぐり対立続き延長2日目に 気候変動対策を話し合う「COP31」で中東諸国が反対表明…去年も合意文書に明記されず",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0NU1MVTRoV3BGaVBXX1RZV19hQ1pma2dCYmFESW9HTE9Rc1ZGcUJWRHZhdlRUZ2NWTk8yS2tGZmdpX2ZHRWQxYkQydUxpVDdoODRrSHJPVEI4Y2plS0ZzS1ZLU1lwUWJ0cS1lblFDQWk1SUxx?oc=5",
-     "published_at": "2026-11-22T09:02:21+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "「COP31」合意文書の採択断念 「化石燃料からの脱却」草案に盛り込めずEUなどが採択拒否 会期2日延長も",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KZ3RsUlppUllLZ0hVRnZ4M0k0QVEySGdCcXBDNFhVN0NscVVibFNyWmFmLUhGX01lOUIyeVdLYzhvUFRCY182Qm1VU1l1YjBvSmxIZTVyaWhjT2xVam5jaEo4aExUWG9ycVdvbFBOSUk2Y2Ez?oc=5",
-     "published_at": "2026-11-22T17:58:22+00:00"
+     "outlet": "テレビ朝日",
+     "title": "インドネシアの菓子工場で火災 26人死亡 34人が行方不明",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WOXBkdWV3QWZFUm44N0U0a2xXNzBJZGZYQkZSa0lGdzk4bFo1RmhaeDQ2RHdrWlp5ZGtMWXRhdDZWX3huVFdLTlhKdjlJOV9HSEUxYTBxaUNTUGR2YXBTM0NIN0VYcjZEekdvZlVWUXZRMG5uMWtVUXB3?oc=5",
+     "published_at": "2026-11-23T20:55:09+00:00"
     }
    ],
-   "japan_view_ja": "日本の主要媒体は、化石燃料からの脱却をめぐる対立とEUなどの反発、17年ぶりの決裂という点を中心に、経緯と背景を詳しく伝えている。グテレス国連事務総長の失望や電化率35%目標の見送りなど、会議の中身にも触れている。",
-   "japan_main_checked_at": "2026-11-24T05:30:54.375290+00:00",
+   "japan_view_ja": "TBSとテレビ朝日は、死者数と行方不明者数の推移を中心に速報的に伝えている。海外各紙と同じく被害の規模に焦点を当てており、見出しからは日本人の被害などへの言及は読み取れない。",
+   "japan_main_checked_at": "2026-11-24T05:30:26.367330+00:00",
    "place_countries": [
-    "TR",
-    "AU"
+    "ID"
    ],
-   "day": "2026-11-22",
-   "n_outlets": 11,
-   "n_countries": 7,
-   "n_independent_countries": 6,
-   "n_areas": 3
-  },
-  {
-   "id": "7e26677c-1453-481f-9f88-a4153cebec00",
-   "title_ja": "韓国の教育相がAI不正問題で辞任",
-   "fact_ja": "",
-   "category": "政治",
-   "first_seen": "2026-11-22T08:35:05+00:00",
-   "updated_at": "2026-11-24T11:25:15+00:00",
-   "country_views": null,
-   "difference_ja": null,
-   "japan_main": null,
-   "japan_view_ja": null,
-   "japan_main_checked_at": null,
-   "place_countries": null,
-   "day": "2026-11-22",
-   "n_outlets": 6,
-   "n_countries": 5,
-   "n_independent_countries": 5,
-   "n_areas": 3
-  },
-  {
-   "id": "043961a6-a1bc-4f73-bd58-e134aad9aadf",
-   "title_ja": "バングラデシュ、ハシナ元首相が帰国すれば逮捕と表明",
-   "fact_ja": "",
-   "category": "政治",
-   "first_seen": "2026-11-22T14:34:02+00:00",
-   "updated_at": "2026-11-27T00:47:43+00:00",
-   "country_views": null,
-   "difference_ja": null,
-   "japan_main": null,
-   "japan_view_ja": null,
-   "japan_main_checked_at": null,
-   "place_countries": null,
-   "day": "2026-11-22",
-   "n_outlets": 6,
-   "n_countries": 6,
-   "n_independent_countries": 4,
-   "n_areas": 3
-  },
-  {
-   "id": "ba3ccc2b-d226-4b8a-b512-849900966128",
-   "title_ja": "フィンランド湾で攻撃を受けたロシア船「スパルタII」を曳航",
-   "fact_ja": "",
-   "category": "紛争・安全保障",
-   "first_seen": "2026-11-22T11:41:16+00:00",
-   "updated_at": "2026-11-23T22:02:37+00:00",
-   "country_views": null,
-   "difference_ja": null,
-   "japan_main": null,
-   "japan_view_ja": null,
-   "japan_main_checked_at": null,
-   "place_countries": null,
-   "day": "2026-11-22",
-   "n_outlets": 5,
-   "n_countries": 4,
+   "day": "2026-11-23",
+   "n_outlets": 3,
+   "n_countries": 3,
    "n_independent_countries": 3,
-   "n_areas": 2
+   "n_areas": 3
   }
  ],
  "articles": [
@@ -6683,436 +6381,6 @@
    "story_id": "154e1a9c-7dd1-4ad9-9571-97172a87f376"
   },
   {
-   "id": "aecd0e61-b3c0-4a21-98f3-ec57f8417e97",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/23/world/europe/ukraine-libya-russian-ships.html",
-   "title": "Ukraine Attack Off Coast of Libya Shows Reach of Its Naval Drones",
-   "published_at": "2026-11-23T18:09:46+00:00",
-   "summary_ja": "特殊部隊が関わる攻撃でコルベットが沈み、無人艇の到達範囲の広さを示したと伝えている。",
-   "angle": "無人艇の能力",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "0d4d343c-43f1-4ba1-8648-4d37048ea388",
-   "outlet_id": "wsj",
-   "url": "https://www.wsj.com/world/inside-the-ukrainian-attack-that-sank-russian-warship-docked-in-libya-2dbd658b?mod=rss_worldnews",
-   "title": "Inside the Ukrainian Attack That Sank Russian Warship Docked in Libya",
-   "published_at": "2026-11-23T21:45:00+00:00",
-   "summary_ja": "ウクライナ特殊部隊が数か月かけてロシア艦船の動きを調べ、攻撃に至った経緯を報じた。",
-   "angle": "作戦の内幕",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "6887b8f1-2fbc-4d45-88f2-387969360779",
-   "outlet_id": "wsj",
-   "url": "https://www.wsj.com/world/europe/russian-ships-struck-in-attacks-far-from-ukraine-as-wars-fallout-spreads-a51964cb?mod=rss_worldnews",
-   "title": "Ukraine Sinks Russian Warship, Hits Cargo Vessels Far From Warzone",
-   "published_at": "2026-11-23T11:19:00+00:00",
-   "summary_ja": "ウクライナがロシア艦を沈め貨物船も攻撃した。戦場から遠い場所への攻撃が続いている。",
-   "angle": "攻撃範囲の拡大",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "b02acd44-5aa0-48fa-b025-35e4423f1a88",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-   "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-   "published_at": "2026-11-23T20:48:35+00:00",
-   "summary_ja": "リビアでの攻撃が戦争の賭け金を一段引き上げると、BBCの記者が分析している。",
-   "angle": "戦争拡大の解説",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "0fc277b2-3874-43c2-b3c6-0e440f31fac8",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-   "title": "Ukraine shares video of strikes on Russian ships off Libya",
-   "published_at": "2026-11-23T11:34:10+00:00",
-   "summary_ja": "ゼレンスキー氏が攻撃の映像を公開し、ロシア艦が沈み貨物船も被害を受けたと述べた。",
-   "angle": "映像の公開",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "db73fb44-9c20-4420-9944-6123db41d270",
-   "outlet_id": "koreaherald",
-   "url": "https://www.koreaherald.com/article/10947444",
-   "title": "Zelenskyy hails Ukraine&apos;s attack on a Russian warship docked at naval base in Libya",
-   "published_at": "2026-11-24T04:02:42+00:00",
-   "summary_ja": "ゼレンスキー氏が港に停泊中のロシア艦への攻撃を称賛し、無人艇7隻の使用を述べた。",
-   "angle": "大統領の表明",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "b44e3765-5b85-44ef-b1cf-0bfa7b076f6c",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/africa/article/3375407/suspected-ukrainian-sea-drones-hit-russian-warship-libyan-naval-base-officials-say",
-   "title": "Zelensky says Ukraine sank Russian warship in sea drone attack at Libya base",
-   "published_at": "2026-11-22T22:46:18+00:00",
-   "summary_ja": "ゼレンスキー氏が、国産の無人艇7隻でリビアのロシア艦を沈めたと述べた。",
-   "angle": "大統領の表明",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "2562773c-eaa3-49f9-976d-75934fcc8a75",
-   "outlet_id": "welt",
-   "url": "https://www.welt.de/politik/ausland/video6b040dad5842ff528b9e531c/libysche-kueste-russisches-kriegsschiff-im-mittelmeer-versenkt-ukraine-reklamiert-wasserdrohnen-angriff-fuer-sich.html",
-   "title": "Russisches Kriegsschiff im Mittelmeer „versenkt“ – Ukraine reklamiert Wasserdrohnen-Angriff für sich",
-   "published_at": "2026-11-23T10:21:24+00:00",
-   "summary_ja": "ベンガジ沖で2隻が無人機に攻撃され、ウクライナが無人艇攻撃を認めたとしている。",
-   "angle": "状況の解説",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "a82aac8e-ff24-4f09-a453-03677d7087a6",
-   "outlet_id": "taz",
-   "url": "http://www.taz.de/Ukraine-greift-russische-Schiffe-an/!6227614/",
-   "title": "Ukraine greift russische Schiffe an: So sieht „Krieg dem Krieg“ aus",
-   "published_at": "2026-11-23T18:42:00+00:00",
-   "summary_ja": "リビアとフィンランド沖で武器を積んだロシア船が攻撃されたことを扱っている。",
-   "angle": "複数海域の攻撃",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "f3988c74-454c-4081-b0a3-fb00098f2425",
-   "outlet_id": "taz",
-   "url": "http://www.taz.de/Ukraine-versenkt-Schiff-vor-Libyen/!6232425/",
-   "title": "Ukraine versenkt Schiff vor Libyen: „Exemplarische Operation“ gegen Russlands Kriegsmaschine",
-   "published_at": "2026-11-23T13:58:00+00:00",
-   "summary_ja": "ウクライナがベンガジでの攻撃を認め、コルベットが沈み貨物船も被害を受けたと伝えている。",
-   "angle": "作戦の評価",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "52d08f5b-599b-4f9e-99d1-cf9486e613d3",
-   "outlet_id": "taz",
-   "url": "http://www.taz.de/-Nachrichten-im-Ukraine-Krieg-/!6232378/",
-   "title": "+++ Nachrichten im Ukrainekrieg +++: Ukraine bestätigt Angriff auf russisches Schiff",
-   "published_at": "2026-11-23T08:27:00+00:00",
-   "summary_ja": "ウクライナ戦争の速報の中で、ゼレンスキー氏が攻撃を認めたと伝えている。",
-   "angle": "速報まとめ",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "454da3b1-5626-48f1-8a81-dba1336f06d6",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/afrika/angriff-russisches-kriegsschiff-libyen-100.html",
-   "title": "Russisches Kriegsschiff versenkt: \"Für Russland ist Libyen eine Art Rückzugsort\"",
-   "published_at": "2026-11-23T13:34:43+00:00",
-   "summary_ja": "戦争で初めて地中海の港が被害を受け、リビアでは巻き込まれる不安が高まっている。",
-   "angle": "リビアの不安",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "804d7800-3c59-41e6-8c31-bcfed47339b6",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/afrika/russisches-kriegsschiff-zerstoert-100.html",
-   "title": "Ukraine bekennt sich zu Zerstörung von russischem Kriegsschiff",
-   "published_at": "2026-11-23T08:24:41+00:00",
-   "summary_ja": "就役3年のコルベット「メルクーリ」が沈み、ウクライナが無人艇での実行を認めた。",
-   "angle": "ウクライナの表明",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "d50f29c3-12b9-4f50-aaca-7e3970c39eae",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/afrika/russisches-schiff-libyen-100.html",
-   "title": "Russisches Kriegsschiff nach Explosion in Libyen gesunken",
-   "published_at": "2026-11-23T07:20:04+00:00",
-   "summary_ja": "ベンガジの港でロシア艦が沈み、ウクライナの関与が報じられている。",
-   "angle": "第一報",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "0bc903c5-6dfa-4fc4-998c-575a3fbec9b5",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/24/3TAIKFTJTZGENIN2KC5UAFZVSA/",
-   "title": "리비아서 우크라 공격받은 러시아軍",
-   "published_at": "2026-11-23T15:44:00+00:00",
-   "summary_ja": "リビアでウクライナに攻撃されたロシア軍について、見出しで伝えている。",
-   "angle": "見出しのみ",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "5d2e8230-4a6d-45bb-9330-3fcf742e93c3",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-24/Libyan-authorities-condemn-Ukrainian-attacks-on-vessels-off-Libya-1SkflcxNIze/p.html",
-   "title": "Libyan authorities condemn Ukrainian attacks on vessels off Libya",
-   "published_at": "2026-11-24T11:35:00+00:00",
-   "summary_ja": "リビア当局が、リビア沖でのウクライナの船舶攻撃を非難したと伝えている。",
-   "angle": "リビアの非難",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "8fb880d7-c3e4-4d44-9367-44d9cd28eabe",
-   "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
-   "title": "Ukraine confirms it used naval drones to strike two Russian ships off Libya",
-   "published_at": "2026-11-23T11:42:51+00:00",
-   "summary_ja": "SBUが母船から無人艇7隻を発進させ、メルクーリを沈めたと確認した。",
-   "angle": "作戦の詳細",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "9177bedd-5f5c-4eb2-abba-14d689a0560a",
-   "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
-   "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
-   "published_at": "2026-11-22T21:33:44+00:00",
-   "summary_ja": "ベンガジに停泊中のロシア艦が未明にウクライナ製とみられる無人艇に攻撃され沈没した。",
-   "angle": "攻撃の第一報",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "51330743-9695-482b-b423-709ab48426b1",
-   "outlet_id": "sz",
-   "url": "https://www.sueddeutsche.de/projekte/artikel/politik/ukraine-russland-libyen-drohnenangriffe-selenskyj-e940260/",
-   "title": "Drohnenkrieg: Ukraine versenkt modernes russisches Kriegsschiff vor Afrika",
-   "published_at": "2026-11-23T13:13:00+00:00",
-   "summary_ja": "ウクライナの攻撃はより遠い標的に及び、ロシア船はどこでも安全でないと示す狙いだとしている。",
-   "angle": "攻撃の狙い",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "d4184ad1-482d-42a0-9391-b3087181714b",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/international/article/2026/11/23/tripoli-condemns-ukraine-attack-on-russian-ships-at-benghazi-port_6787354_4.html",
-   "title": "Tripoli condemns Ukraine attack on Russian ships at Benghazi port",
-   "published_at": "2026-11-23T21:07:00+00:00",
-   "summary_ja": "トリポリがベンガジの攻撃を非難し、ウクライナに公式な説明を求めた。",
-   "angle": "リビアの非難",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "abba91f2-db06-4b76-a03a-ce16021c3499",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/11/23/attacks-on-two-russian-ships-in-libyan-waters-mark-new-turn-in-ukraine-war_6787337_124.html",
-   "title": "Attacks on two Russian ships in Libyan waters mark new turn in Ukraine war",
-   "published_at": "2026-11-23T17:26:35+00:00",
-   "summary_ja": "武器を運ぶロシア船への攻撃は、ウクライナの打撃能力が広がったことを示すとしている。",
-   "angle": "戦争の新局面",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "31c4aac2-3aa0-44bb-8244-f7cdc7173a4b",
-   "outlet_id": "tass",
-   "url": "https://tass.com/world/2223649",
-   "title": "Albania denies drones in Libya attack launched from its territory",
-   "published_at": "2026-11-23T23:22:58+00:00",
-   "summary_ja": "アルビニアが、無人機が自国領から発進したとの報道を証拠がないと否定した。",
-   "angle": "アルバニア否定",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "32b805c3-7918-4ad1-bfb0-513889ccace9",
-   "outlet_id": "tass",
-   "url": "https://tass.com/world/2223635",
-   "title": "Tripoli-based Libyan cabinet demands explanations from Kiev about its ops in Benghazi",
-   "published_at": "2026-11-23T21:02:27+00:00",
-   "summary_ja": "トリポリの内閣が、リビア領土の使用の可能性を含め、キーウに説明を求めている。",
-   "angle": "説明要求",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "f9ab310b-168e-48ee-910c-b21f17227a72",
-   "outlet_id": "tass",
-   "url": "https://tass.com/world/2223623",
-   "title": "Libya condemns Ukraine’s actions as being tantamount to declaration of war",
-   "published_at": "2026-11-23T19:46:08+00:00",
-   "summary_ja": "リビア大統領評議会副議長が攻撃を宣戦布告に等しいと非難し、民間人の負傷にも触れた。",
-   "angle": "リビアの非難",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "03c6b27c-c39f-4ca4-8cb7-afab1de3046e",
-   "outlet_id": "tass",
-   "url": "https://tass.com/russias-foreign-policy/2223621",
-   "title": "Russian envoy blames Kiev for Black Sea ‘escalation’",
-   "published_at": "2026-11-23T19:17:37+00:00",
-   "summary_ja": "ロシアの外交官がウクライナを黒海などでのエスカレーションの原因だと非難した。",
-   "angle": "ロシアの非難",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "9e80496d-1bc0-4154-8349-161cd8d61fd1",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046530/ukraine-claims-strikes-on-two-russian-boats-off-libya",
-   "title": "Ukraine claims strikes on two Russian boats off Libya",
-   "published_at": "2026-11-23T08:52:05+00:00",
-   "summary_ja": "ロシア船2隻への攻撃をゼレンスキー氏が認め、国連が非難したと伝えている。",
-   "angle": "国連の非難",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "3125fedc-02b6-4d3c-ae69-4a3e902626e2",
-   "outlet_id": "welt",
-   "url": "https://www.welt.de/politik/ausland/plus6b0540247ad921347675fe61/angriff-in-libyen-kriegsschauplatz-mittelmeer-die-neue-dimension-von-kiews-kampf-gegen-russland.html",
-   "title": "Kriegsschauplatz Mittelmeer – Die neue Dimension von Kiews Kampf gegen Russland",
-   "published_at": "2026-11-24T13:33:56+00:00",
-   "summary_ja": "リビアはロシアの武器などの拠点で、攻撃はNATO南翼への脅威に打撃を与えたとしている。",
-   "angle": "地中海の意味",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "ab753a4d-9ae0-4b56-aa35-eaa59074d542",
-   "outlet_id": "welt",
-   "url": "https://www.welt.de/politik/ausland/video6b0520025842ff528b9e67ec/ukraine-krieg-krieg-darf-sich-nicht-auf-ostsee-ausweiten-pistorius-mahnt-ukraine.html",
-   "title": "„Krieg darf sich nicht auf Ostsee ausweiten“ – Pistorius mahnt Ukraine",
-   "published_at": "2026-11-24T05:28:12+00:00",
-   "summary_ja": "ピストリウス国防相が、戦争のバルト海への拡大に警告した。",
-   "angle": "ドイツの警告",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "7b7ec029-018e-486c-99fb-1944083aff30",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-ostsee-libyen-100.html",
-   "title": "Angriffe auf russische Schiffe: \"Das kann brandgefährlich für uns alle werden\"",
-   "published_at": "2026-11-23T17:59:22+00:00",
-   "summary_ja": "専門家は攻撃をウクライナの成功としつつ、ロシアの報復を招くエスカレーションだと指摘する。",
-   "angle": "拡大の危険",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "30e7490d-6467-4db1-a1c7-284ff5c93fb4",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/24/YQSSLCBG2NDABGWP7JKF7CCKQI/",
-   "title": "러 군함과 무기 수송선, 지중해 리비아 앞바다서도 우크라 드론에 당했다",
-   "published_at": "2026-11-24T06:19:16+00:00",
-   "summary_ja": "ロシアの軍艦と武器輸送船がリビア沖でウクライナの無人機に攻撃されたと伝えている。",
-   "angle": "攻撃の概要",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "98ab1ab3-665b-479c-b077-6764724efffd",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-25/news-1SlQNHJ4mFG/p.html",
-   "title": "Two Libyan soldiers die from injuries sustained in Ukraine's attack on Russian vessels: authorities",
-   "published_at": "2026-11-25T08:58:00+00:00",
-   "summary_ja": "ウクライナの攻撃で負傷したリビア兵2人が死亡したと当局が発表した。",
-   "angle": "リビア兵の死亡",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "c0648c25-3e39-46d1-8622-9a619e1c0b77",
-   "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
-   "title": "Italy expresses concern to Ukraine over Libya ship attacks – as it happened",
-   "published_at": "2026-11-24T16:24:49+00:00",
-   "summary_ja": "イタリアがリビア沖の船舶攻撃について、ウクライナに懸念を伝えたと報じている。",
-   "angle": "イタリアの懸念",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "76e15880-a86f-44cf-b7a5-45dcba2d6819",
-   "outlet_id": "aljazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/24/libyas-haftar-visits-turkiye-days-after-ukraine-hits-russian-warship?traffic_source=rss",
-   "title": "Libya’s Haftar visits Turkiye days after Ukraine hits Russian warship",
-   "published_at": "2026-11-24T20:35:03+00:00",
-   "summary_ja": "攻撃の数日後、ハフタル氏がトルコを訪れ、トルコが対立勢力の仲介を探っていると伝えている。",
-   "angle": "リビア政治",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "78bc371b-4619-40c5-bf03-c7f7086eed22",
-   "outlet_id": "premiumtimes",
-   "url": "https://www.premiumtimesng.com/foreign/world-foreign/927776-ukraine-denies-expanding-war-with-russia-after-libya-attack.html",
-   "title": "Ukraine denies expanding war with Russia after Libya attack",
-   "published_at": "2026-11-24T19:47:51+00:00",
-   "summary_ja": "ウクライナが戦争拡大を否定し、貨物船は武器や無人機を積んでいたと伝えている。",
-   "angle": "拡大の否定",
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "4c7b2f7b-458a-46e9-ab83-ccb9c8d52fa7",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/25/world/middleeast/libya-ukraine-russia-haftar.html",
-   "title": "Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships",
-   "published_at": "2026-11-25T19:02:51+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "81b8045e-82de-4bd6-a504-efff3c906d6f",
-   "outlet_id": "taz",
-   "url": "http://www.taz.de/Nach-den-Angriffen-auf-Russlands-Schiffe/!6233326/",
-   "title": "Nach den Angriffen auf Russlands Schiffe: Vereinigt die Ukraine aus Versehen Libyen?",
-   "published_at": "2026-11-25T16:49:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "16886208-db66-46e6-83a0-d307d40a8b58",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/11/25/how-ukraine-is-disrupting-russia-s-africa-operations-by-hitting-arms-shipments-in-the-mediterranean_6788476_124.html",
-   "title": "How Ukraine is disrupting Russia's Africa operations by hitting arms shipments in the Mediterranean",
-   "published_at": "2026-11-25T17:05:17+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "aba2a7a2-470d-44c6-9e54-e108daaeff6c",
-   "outlet_id": "lemonde",
-   "url": "https://www.lemonde.fr/en/international/article/2026/11/25/french-foreign-minister-defends-ukraine-attacks-on-russian-ships-in-libya_6787983_4.html",
-   "title": "French foreign minister defends Ukraine attacks on Russian ships in Libya",
-   "published_at": "2026-11-25T07:55:13+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "9ed4e386-81c0-4da9-9706-b9889e257771",
-   "outlet_id": "tass",
-   "url": "https://tass.com/world/2224877",
-   "title": "European Parliament moves to amend Libya resolution so that it condemns Ukrainian attack",
-   "published_at": "2026-11-25T17:46:13+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "9e5b4bc1-8e95-4721-9852-9187c7e36ca3",
-   "outlet_id": "chosun",
-   "url": "https://www.chosun.com/international/international_general/2026/11/26/GMZGEZDCMI3DKNBVGRRWEOBZGM/",
-   "title": "북아프리카에도 전쟁 여파… 리비아軍, 러시아 군함 공격한 우크라이나에 보복 경고",
-   "published_at": "2026-11-26T06:21:44+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "ff4ce558-77a8-4c54-999d-e4e56e33e14d",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/europe/ukrainian-foreign-minister-says-military-action-was-never-directed-against-libya",
-   "title": "Ukrainian foreign minister says military action was never directed against Libya",
-   "published_at": "2026-11-26T23:42:11+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "28034863-2044-4991-b3e0-d434e4ed5872",
-   "outlet_id": "tass",
-   "url": "https://tass.com/world/2225579",
-   "title": "Libya’s Presidential Council head calls for probe into Benghazi port attack",
-   "published_at": "2026-11-26T21:03:55+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
-   "id": "3ae2db08-6dda-40cd-bcb1-4edbda58e1aa",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/europe/russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-on-nov-22-sources-says",
-   "title": "Russian military flotilla bound for Libya turns around after warship sunk on Nov 22, sources says",
-   "published_at": "2026-11-27T17:52:02+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "46f2e681-00ac-4b94-a561-0e2a1b03b9ee"
-  },
-  {
    "id": "3569211a-72a1-4d3e-b876-9d1d70b0eca7",
    "outlet_id": "bbc",
    "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
@@ -7363,46 +6631,6 @@
    "story_id": "d4f1ebd7-dc1e-43db-85c3-33fbb520abad"
   },
   {
-   "id": "5e9e7b90-f5dc-4581-8c92-de52daf7928c",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-   "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-   "published_at": "2026-11-22T22:37:43+00:00",
-   "summary_ja": "BBC記者が崩壊した住宅の現場から、行方不明者を捜す人々の様子を報じる。",
-   "angle": "現場の捜索",
-   "story_id": "1319273f-6c68-42eb-9ac4-2c814c643c28"
-  },
-  {
-   "id": "73867716-f363-4a4c-ac46-97c30a0d68e4",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/europe/article/3375401/russian-strikes-kill-6-kyiv-region-ukraine-says",
-   "title": "Russian strikes kill at least 15 in Kyiv region, Ukraine says",
-   "published_at": "2026-11-22T18:32:59+00:00",
-   "summary_ja": "キーウ州への攻撃で少なくとも15人が死亡し、崩れた集合住宅で救助が急がれていると伝える。",
-   "angle": "死者15人と救助",
-   "story_id": "1319273f-6c68-42eb-9ac4-2c814c643c28"
-  },
-  {
-   "id": "6a28c65a-e1ef-4b7b-bbb6-0e2207b00c62",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-wohnhaeuser-104.html",
-   "title": "Krieg gegen die Ukraine: Tote nach Angriff auf Mehrfamilienhaus",
-   "published_at": "2026-11-23T04:43:07+00:00",
-   "summary_ja": "キーウ州の集合住宅への攻撃で少なくとも10人が死亡し、民間人への攻撃が続くと伝える。",
-   "angle": "民間人への攻撃",
-   "story_id": "1319273f-6c68-42eb-9ac4-2c814c643c28"
-  },
-  {
-   "id": "a0b6f0a3-6377-4efa-b9e1-21af1c89aae2",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046446/ukraine-says-russian-strikes-kill-six-in-kyiv-region",
-   "title": "Ukraine says Russian strikes kill six in Kyiv region",
-   "published_at": "2026-11-23T04:22:51+00:00",
-   "summary_ja": "キーウ州への攻撃で少なくとも6人が死亡し、がれきの下に犠牲者がいる恐れがあると伝える。",
-   "angle": "初期の死者6人",
-   "story_id": "1319273f-6c68-42eb-9ac4-2c814c643c28"
-  },
-  {
    "id": "6ad69274-a282-4f99-a118-aac213bda5b6",
    "outlet_id": "focustaiwan",
    "url": "https://focustaiwan.tw/politics/202611230016",
@@ -7493,434 +6721,74 @@
    "story_id": "9a4b412e-b4f3-4498-a7c9-3311783b413c"
   },
   {
-   "id": "40c22f4a-2cb7-4295-8821-d573d0e0ca55",
+   "id": "5d072509-a564-479f-bae7-5c973642c2ee",
    "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
-   "title": "COP31 Talks Collapse in Turkey in a Clash Over Fossil Fuels",
-   "published_at": "2026-11-23T19:27:13+00:00",
-   "summary_ja": "サウジなど産油国が化石燃料の段階的廃止への言及を阻み、欧州や脆弱国が案を拒んだと伝える。",
-   "angle": "産油国の阻止",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
+   "url": "https://www.nytimes.com/2026/11/23/world/asia/indonesia-factory-fire.html",
+   "title": "24 Killed After Fire Rips Through Candy Factory in Indonesia",
+   "published_at": "2026-11-24T00:35:20+00:00",
+   "summary_ja": "数百人がいた敷地で火災が起き、数時間燃え続け24人が死亡したと伝えている。",
+   "angle": "火災の規模",
+   "story_id": "87038a90-3320-4adf-b376-6feb45bd5022"
   },
   {
-   "id": "dcd4c254-ae8a-4cbd-8646-3570d7371b51",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/23/climate/cop31-collapse-what-next.html",
-   "title": "COP31 Climate Talks Broke Down. Now What?",
-   "published_at": "2026-11-23T16:18:49+00:00",
-   "summary_ja": "外交努力が行き詰まる中、小規模な協定や地方の指導者、クリーンエネルギーの拡大が焦点になると論じる。",
-   "angle": "決裂後の展望",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "abac51be-1033-4f81-a580-6798455ce34f",
-   "outlet_id": "wsj",
-   "url": "https://www.wsj.com/world/u-n-climate-talks-collapse-over-fossil-fuel-rift-c70ee620?mod=rss_worldnews",
-   "title": "U.N. Climate Talks Collapse Over Fossil Fuel Rift",
-   "published_at": "2026-11-22T16:59:00+00:00",
-   "summary_ja": "化石燃料からの脱却に触れない草案を欧州などが拒み、交渉が崩れたと報じる。",
-   "angle": "化石燃料の対立",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "62479c6e-2b42-42d1-b52a-4cf8f3d34632",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_medium=RSS&at_campaign=rss",
-   "title": "What failure of COP31 reveals about a divided world",
-   "published_at": "2026-11-23T17:24:25+00:00",
-   "summary_ja": "産油国の利害、米国のボイコット、資金をめぐる対立が、分断された世界を映して交渉を壊したと分析する。",
-   "angle": "分断する世界",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "ba655818-3403-4de9-8a16-bbd06246b992",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-   "title": "Five takeaways from the failed climate talks COP31",
-   "published_at": "2026-11-23T06:33:50+00:00",
-   "summary_ja": "史上最長となった失敗のCOP31から、五つの要点を整理する。",
-   "angle": "要点整理",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "ee411e44-6d7b-4b1f-a411-c8a81c1a54c4",
-   "outlet_id": "cna",
-   "url": "https://www.channelnewsasia.com/commentary/cop31-climate-conference-united-nations-fall-apart-6574376",
-   "title": "Commentary: What it was like to watch crucial COP climate talks fall apart at the last minute",
-   "published_at": "2026-11-23T21:59:00+00:00",
-   "summary_ja": "最後の3日間が急展開の連続だったCOP31の現場を、取材した編集者が振り返る。",
-   "angle": "現場の論評",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "16ce45f0-2fa0-4924-a8ad-8436e758651d",
-   "outlet_id": "cna",
-   "url": "https://www.channelnewsasia.com/world/saudi-arabia-cop31-fossil-fuels-climate-6575771",
-   "title": "Saudi Arabia accused of playing spoiler after COP failure",
-   "published_at": "2026-11-23T17:45:45+00:00",
-   "summary_ja": "決裂後にサウジアラビアが妨害役と非難され、戦争による経済圧力で石油依存が強まっていると伝える。",
-   "angle": "サウジへの批判",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "5cd9f97f-6367-4642-b56b-211af9c87fd0",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/europe/article/3375400/major-cop-meetings-ended-failure-deadlock-or-disappointment",
-   "title": "A history of UN Cop failures, deadlocks and disappointments",
-   "published_at": "2026-11-22T18:04:45+00:00",
-   "summary_ja": "COP31の失敗を、1995年以来の国連環境会議の行き詰まりや失敗の歴史に位置づけて振り返る。",
-   "angle": "過去の失敗史",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "b87811d4-8e0d-4396-926d-18a366a9c668",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal",
-   "title": "Cop31 climate talks collapse with no deal over fossil fuels",
-   "published_at": "2026-11-22T14:57:45+00:00",
-   "summary_ja": "EUなどが議長国案を弱すぎると拒否し、化石燃料をめぐって国連気候交渉が決裂したと伝える。",
-   "angle": "決裂の速報",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "362e5b88-ab54-4edb-b5d0-6c754856f117",
-   "outlet_id": "taz",
-   "url": "http://www.taz.de/Alternativen-zur-COP/!6232460/",
-   "title": "Alternativen zur COP: Nicht der einzige Ort für Klimaschutz",
-   "published_at": "2026-11-23T18:45:00+00:00",
-   "summary_ja": "交渉決裂を受け、気候対策を進めるCOP以外の三つの道を紹介する。",
-   "angle": "COP以外の道",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "8d6e9a41-ab7a-4046-94c8-6876b64841fa",
-   "outlet_id": "taz",
-   "url": "http://www.taz.de/Nach-der-Weltklimakonferenz-in-Antalya/!6232456/",
-   "title": "Nach der Weltklimakonferenz in Antalya: Bündnisse geben Hoffnung",
-   "published_at": "2026-11-23T18:45:00+00:00",
-   "summary_ja": "決裂に失望する途上国が、新たな連携で対策を続けようとしていると伝える。",
-   "angle": "南の国の連携",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "7679974b-d2fd-40bf-9ae6-6b2172d56dad",
-   "outlet_id": "taz",
-   "url": "http://www.taz.de/Kein-Ergebnis-bei-der-Klimakonferenz/!6232380/",
-   "title": "Kein Ergebnis bei der Klimakonferenz: Schneider: Die Welt braucht diese Abschlusserklärung nicht",
-   "published_at": "2026-11-23T07:36:00+00:00",
-   "summary_ja": "最終文書で合意できず、シュナイダー環境相が失敗を相対化し、この文書は不要だと述べたと伝える。",
-   "angle": "独環境相の見方",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "04a22a55-0463-4f74-9777-7ea8a237af4d",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/weltklimakonferenz-cop-droht-zu-scheitern-100.html",
-   "title": "COP31: Beschlusstext \"für Deutschland nicht zustimmungsfähig\"",
-   "published_at": "2026-11-22T11:19:54+00:00",
-   "summary_ja": "延長中のCOP31で、シュナイダー環境相が決議案をドイツは同意できないと退け、一部の国を批判した。",
-   "angle": "独環境相の拒否",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "e51c6651-7372-4274-b6ce-6ea9e648dd25",
+   "id": "79c5b823-138e-4847-b784-b63c85bf0052",
    "outlet_id": "jakartapost",
-   "url": "https://www.thejakartapost.com/world/2026/11/23/climate-deal-collapses-in-chaotic-end-to-cop31",
-   "title": "Climate deal collapses in chaotic end to COP31",
-   "published_at": "2026-11-23T02:06:09+00:00",
-   "summary_ja": "COP31が混乱のうちに終わり、気候合意が崩れたと伝える。",
-   "angle": "混乱の閉幕",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
+   "url": "https://www.thejakartapost.com/indonesia/2026/11/23/death-toll-hits-24-in-factory-blaze-as-dozens-remain-missing",
+   "title": "Death toll hits 24 in factory blaze as dozens remain missing",
+   "published_at": "2026-11-23T09:57:02+00:00",
+   "summary_ja": "工場火災の死者が24人に達し、数十人が行方不明のままだと伝えている。",
+   "angle": "死者数と不明者",
+   "story_id": "87038a90-3320-4adf-b376-6feb45bd5022"
   },
   {
-   "id": "06048729-34e7-4907-80a3-c764390e740c",
+   "id": "3d6cb1b6-9627-4d3a-a6a7-54ac352ee8ee",
+   "outlet_id": "jakartapost",
+   "url": "https://www.thejakartapost.com/indonesia/2026/11/23/fire-razes-serang-candy-factory-24-body-bags-evacuated-so-far",
+   "title": "Fire razes Serang candy factory, 24 body bags evacuated so far",
+   "published_at": "2026-11-23T04:52:19+00:00",
+   "summary_ja": "セランの菓子工場が全焼し、これまでに遺体袋24体が搬出されたと伝えている。",
+   "angle": "遺体の搬出",
+   "story_id": "87038a90-3320-4adf-b376-6feb45bd5022"
+  },
+  {
+   "id": "c170c877-1484-4013-b63f-596cd1a49039",
    "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/environment/2026/nov/24/robert-macfarlane-trust-cop-climate-summit-deliver-change-misplaced",
-   "title": "Robert Macfarlane says trust in Cop to deliver change on climate is ‘misplaced’",
-   "published_at": "2026-11-24T00:01:00+00:00",
-   "summary_ja": "作家のマクファーレン氏が、COPの変革力への信頼は見当違いで、新たな連携にこそ希望があると語った。",
-   "angle": "COPへの疑問",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
+   "url": "https://www.theguardian.com/world/2026/nov/22/fire-confectionary-factory-indonesia-jakarta",
+   "title": "At least 24 killed and dozens missing in confectionery factory fire in Indonesia",
+   "published_at": "2026-11-23T05:45:12+00:00",
+   "summary_ja": "死者24人、行方不明約30人で、救助隊が不安定な構造の中を捜索し、身元確認にDNAが要ると伝えている。",
+   "angle": "捜索と身元確認",
+   "story_id": "87038a90-3320-4adf-b376-6feb45bd5022"
   },
   {
-   "id": "14e1d84c-13a7-4cc0-aad8-75d3a5e9f2a2",
-   "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/news/audio/2026/nov/23/cop31-collapses-why-did-climate-talks-fall-apart-the-latest",
-   "title": "Cop31 collapses: why did climate talks fall apart? - The Latest",
-   "published_at": "2026-11-23T17:19:55+00:00",
-   "summary_ja": "17年ぶりに主要合意に至らなかった理由を、化石燃料と脆弱国支援をめぐる対立から説明する。",
-   "angle": "決裂の理由",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "f8f11e8c-a65d-4f6f-8bfa-b9801f344565",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046686/saudi-arabias-influence-loomed-large-over-cop31-negotiator",
-   "title": "Saudi Arabia’s influence loomed large over COP31: negotiator",
-   "published_at": "2026-11-24T04:17:51+00:00",
-   "summary_ja": "小島嶼国の交渉官らが、サウジが会議で大きな影響力を持っていたと語った。",
-   "angle": "サウジの影響力",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "df43ab7a-7225-4ab8-a62c-ebec22963c53",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046511/bad-cop-worse-cop-whats-next-after-climate-talks-fail",
-   "title": "Bad COP, worse COP: What’s next after climate talks fail?",
-   "published_at": "2026-11-23T06:01:36+00:00",
-   "summary_ja": "決裂を受け、全会一致ルールの見直しや法的手段、有志国の協定を求める声が出ていると伝える。",
-   "angle": "決裂後の選択肢",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "f95cca48-01eb-4468-9e25-b918ebb0f6b1",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046327/cop31-climate-talks-collapse-as-eu-and-others-reject-deal",
-   "title": "COP31 climate talks collapse as EU and others reject deal",
-   "published_at": "2026-11-22T15:33:20+00:00",
-   "summary_ja": "EUなどが議長国トルコとオーストラリアの最終案を拒否し、交渉が決裂したと伝える。",
-   "angle": "EUの案拒否",
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "5a96c14b-22e3-4477-bcd3-9fce68384837",
-   "outlet_id": "cna",
-   "url": "https://www.channelnewsasia.com/world/cop31-unlikely-derail-clean-energy-transition-experts-6577531",
-   "title": "COP31 failure exposes deep divisions, but unlikely to derail clean energy transition: Experts",
-   "published_at": "2026-11-24T08:56:15+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "3f1ae586-6cff-4f6d-90a9-2d41c9eb8ea7",
-   "outlet_id": "faz",
-   "url": "https://www.faz.net/aktuell/politik/ausland/gescheiterte-klimakonferenz-der-frust-der-inselstaaten-201712087.html",
-   "title": "COP31 gescheitert: „Eine Antwort, die Öl und Gas befördert“",
-   "published_at": "2026-11-25T20:54:52+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
-  },
-  {
-   "id": "6de03b26-bc9c-4925-999c-78917f09441b",
+   "id": "eb1197dc-671f-4fef-b941-faa9c5fc2f18",
    "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-   "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-   "published_at": "2026-11-27T15:18:58+00:00",
+   "url": "https://www.nytimes.com/2026/11/24/world/asia/indonesia-factory-fire-deaths-missing.html",
+   "title": "Death Toll From Indonesia Factory Fire Rises to 26 With Dozens Unaccounted for",
+   "published_at": "2026-11-24T13:12:42+00:00",
    "summary_ja": null,
    "angle": null,
-   "story_id": "8e45ae9e-b435-4794-af28-0bbd5af30bd6"
+   "story_id": "87038a90-3320-4adf-b376-6feb45bd5022"
   },
   {
-   "id": "abf72627-a81f-4156-912f-221523e9d8c6",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/22/world/asia/korea-csat-exam-ai-cheating.html",
-   "title": "South Korea’s Education Minister Resigns Over Anti-A.I. Cheating Rules",
-   "published_at": "2026-11-22T08:35:05+00:00",
+   "id": "6d68625c-7b69-4f2d-80e8-5bf28ff9ee17",
+   "outlet_id": "jakartapost",
+   "url": "https://www.thejakartapost.com/indonesia/2026/11/24/death-toll-from-candy-factory-fire-rises-to-26-police",
+   "title": "Death toll from candy factory fire rises to 26: Police",
+   "published_at": "2026-11-24T12:00:56+00:00",
    "summary_ja": null,
    "angle": null,
-   "story_id": "7e26677c-1453-481f-9f88-a4153cebec00"
+   "story_id": "87038a90-3320-4adf-b376-6feb45bd5022"
   },
   {
-   "id": "44451715-f581-4eff-906d-c2b9fed021f7",
-   "outlet_id": "guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams",
-   "title": "South Korean minister quits after AI cheating scandal engulfs university exams",
-   "published_at": "2026-11-22T12:12:07+00:00",
+   "id": "ab661c3c-8e0d-46c1-aea6-2e2108282c0b",
+   "outlet_id": "jakartapost",
+   "url": "https://www.thejakartapost.com/indonesia/2026/11/24/more-remains-recovered-as-search-continues-for-34-missing-in-candy-factory-fire",
+   "title": "More remains recovered as search continues for 34 missing in candy factory fire",
+   "published_at": "2026-11-24T10:27:42+00:00",
    "summary_ja": null,
    "angle": null,
-   "story_id": "7e26677c-1453-481f-9f88-a4153cebec00"
-  },
-  {
-   "id": "11dac6af-fc04-45dd-a224-37b6f107bea1",
-   "outlet_id": "faz",
-   "url": "https://www.faz.net/aktuell/politik/ausland/ki-betrug-bei-pruefungen-suedkoreas-bildungsminister-tritt-zurueck-201709093.html",
-   "title": "Kameras in Prüfungen: Südkoreas Bildungsminister tritt nach KI-Skandal zurück",
-   "published_at": "2026-11-23T14:53:10+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "7e26677c-1453-481f-9f88-a4153cebec00"
-  },
-  {
-   "id": "34173813-bfce-40c2-974f-4016586fd7ac",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046449/s-korea-education-minister-resigns-amid-ai-cheating-scandal",
-   "title": "S. Korea education minister resigns amid AI cheating scandal",
-   "published_at": "2026-11-23T00:03:53+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "7e26677c-1453-481f-9f88-a4153cebec00"
-  },
-  {
-   "id": "97d4fd85-01e7-42c1-ae52-a171f2e59aa2",
-   "outlet_id": "wsj",
-   "url": "https://www.wsj.com/world/asia/south-korea-offers-375-000-reward-to-catch-test-cheaters-using-ai-5908db9d?mod=rss_worldnews",
-   "title": "South Korea Offers $375,000 Reward to Catch Test Cheaters Using AI",
-   "published_at": "2026-11-24T08:21:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "7e26677c-1453-481f-9f88-a4153cebec00"
-  },
-  {
-   "id": "ba8ce0a0-dc06-4c55-a342-ebaf6fc871ee",
-   "outlet_id": "koreaherald",
-   "url": "https://www.koreaherald.com/article/10948018",
-   "title": "TEPS test-takers to wear gowns, aprons to curb AI cheating",
-   "published_at": "2026-11-24T11:25:15+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "7e26677c-1453-481f-9f88-a4153cebec00"
-  },
-  {
-   "id": "ac0a7fc2-4c92-42fb-8162-b91bec7a9f4f",
-   "outlet_id": "nyt",
-   "url": "https://www.nytimes.com/2026/11/21/world/asia/bangladesh-protests-sheikh-hasina-what-to-know.html",
-   "title": "Deadly Protests Erupt in Bangladesh Over Exiled Former Leader. What to Know.",
-   "published_at": "2026-11-22T14:34:02+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "42995459-9ebe-4de2-a123-9fc7122627ce",
-   "outlet_id": "cna",
-   "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-december-return-6576891",
-   "title": "Sheikh Hasina seeks to return to Bangladesh on Dec 16 on state carrier",
-   "published_at": "2026-11-24T04:06:24+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "24320e74-a26b-44da-ac42-ab35b6ab45be",
-   "outlet_id": "toi",
-   "url": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-requests-december-16-return-picks-bangladesh-victory-day-for-comeback/articleshow/136118389.cms",
-   "title": "Sheikh Hasina requests Dec 16 return, picks Bangladesh Victory Day for comeback",
-   "published_at": "2026-11-24T03:41:49+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "42ed057f-097a-47b2-b9e9-1bbd5cfb74f6",
-   "outlet_id": "cgtn",
-   "url": "https://news.cgtn.com/news/2026-11-24/news-1Skk9O5Y6nC/p.html",
-   "title": "SHEIKH HASINA PLANS TO RETURN TO BANGLADESH ON DECEMBER 16, SEEKS STATE AIRCRAFT, SPOKESPERSON SAYS",
-   "published_at": "2026-11-24T10:53:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "58d37da0-37d4-4dcc-8e8b-34fbb185bc52",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046532/bangladesh-vows-to-arrest-hasina-if-she-returns-from-india",
-   "title": "Bangladesh vows to arrest Hasina if she returns from India",
-   "published_at": "2026-11-23T09:22:44+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "5046ac92-fab2-415e-bf2e-93f1ec847fad",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss",
-   "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
-   "published_at": "2026-11-24T06:23:01+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "d6b42b8d-758b-41f7-bda2-d878792bd95f",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2046735/sheikh-hasina-seeks-to-return-to-bangladesh-on-december-16-on-state-carrier",
-   "title": "Sheikh Hasina seeks to return to Bangladesh on December 16 on state carrier",
-   "published_at": "2026-11-24T05:49:00+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "707268a7-ca8d-4d9f-b2c2-35f7ac3e71a8",
-   "outlet_id": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
-   "title": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-   "published_at": "2026-11-27T00:47:43+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "15eb40fb-579f-4a42-900b-e8837d896e1a",
-   "outlet_id": "dawn",
-   "url": "https://www.dawn.com/news/2047140/india-separates-hasinas-return-from-extradition",
-   "title": "India separates Hasina’s return from extradition",
-   "published_at": "2026-11-26T01:55:17+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "043961a6-a1bc-4f73-bd58-e134aad9aadf"
-  },
-  {
-   "id": "a894f9bf-c989-4fa2-b65f-95fd47fc1a36",
-   "outlet_id": "scmp",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375406/russia-starts-towing-its-ship-hit-drones-baltic-finland-says",
-   "title": "Russia starts towing ship hit by drones in Baltic Sea, Finland says",
-   "published_at": "2026-11-22T21:32:37+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
-  },
-  {
-   "id": "ed96760b-423c-4ac5-b12d-ba0c44cbd7da",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/europa/finnland-ostsee-frachter-drohne-102.html",
-   "title": "Nach Drohnenangriff: \"Sparta II\" wird in russische Gewässer geschleppt",
-   "published_at": "2026-11-22T19:53:03+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
-  },
-  {
-   "id": "aa8a6a61-984c-41ee-a11b-b30eacf14e3b",
-   "outlet_id": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/europa/finnland-ostsee-frachter-drohne-100.html",
-   "title": "Nach Drohnenangriff: Löscharbeiten an der \"Sparta II\" dauern an",
-   "published_at": "2026-11-22T11:41:16+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
-  },
-  {
-   "id": "fde8ddba-956e-4f35-8a8c-14a186f833c4",
-   "outlet_id": "straitstimes",
-   "url": "https://www.straitstimes.com/world/europe/russian-cargo-ship-under-tow-after-being-hit-by-drones-arrives-in-st-petersburg",
-   "title": "Russian cargo ship under tow after being hit by drones arrives in St Petersburg",
-   "published_at": "2026-11-23T22:02:37+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
-  },
-  {
-   "id": "b21f7156-e508-403b-b9b8-503ae24e120a",
-   "outlet_id": "faz",
-   "url": "https://www.faz.net/aktuell/politik/ausland/russisches-frachtschiff-sparta-ii-warum-finnland-es-nicht-beschlagnahmte-201708325.html",
-   "title": "Bergung „Sparta II“: Die erstaunlich reibungslose Kooperation zwischen Finnland und Russland",
-   "published_at": "2026-11-23T18:58:08+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
-  },
-  {
-   "id": "cd73b86e-93e6-4772-8c2d-2d1e23e8c3ed",
-   "outlet_id": "tass",
-   "url": "https://tass.com/economy/2223597",
-   "title": "Crew of vessel attacked by drones in Gulf of Finland returns to Russia",
-   "published_at": "2026-11-23T18:02:05+00:00",
-   "summary_ja": null,
-   "angle": null,
-   "story_id": "ba3ccc2b-d226-4b8a-b512-849900966128"
+   "story_id": "87038a90-3320-4adf-b376-6feb45bd5022"
   }
  ]
 }
