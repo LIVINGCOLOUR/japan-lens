@@ -7663,22 +7663,26 @@
    "fact_ja": "高市政権は食料品などの消費税率を2027年4月から2年間8%から1%に下げ、2029年4月に8%へ戻す法案を提出した。低中所得の勤労者向けに所得連動型の給付も導入する。野党は給付の詳細不足や効果を追及し、法案は11月6日に衆院を通過して参院で審議が続いている。",
    "category": "経済政策",
    "target": "高市政権の食料品消費税減税法案",
-   "judged_count": 17,
+   "judged_count": 18,
    "first_seen": "2026-10-09T06:29:00+00:00",
-   "updated_at": "2026-11-25T01:38:00+00:00",
+   "updated_at": "2026-12-04T05:30:00+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "高市首相は食料品の消費税減税を看板政策と位置づけ、物価高による家計負担を和らげるものとして、1人あたり約3万6千円の負担軽減になり、税率引き下げは基本的に価格に反映されると説明している。減税終了後は所得連動型の給付に移行する計画で、給付は勤労者の少なくとも5割への支給を検討するとしている。法案の早期成立に向け、国会審議には誠意をもって臨む考えを示した。",
+   "japan_position_ja": "高市首相は食料品の消費税減税を看板政策に位置づけ、物価高による家計負担を和らげるものだと説明している。減税分は基本的に価格に反映されるとし、1人あたり約3万6000円の負担軽減になると述べた。給付は勤労者の少なくとも5割への支給を検討するとしている。財源や価格低下の保証には政府として明確に答えられていない面がある。",
    "japan_basis": "japanese_media",
    "japan_views": [
     {
      "outlet": "The Japan Times",
-     "view_ja": "法案提出から衆院通過、参院審議までを追い、野党が給付の詳細や減税の効果、財源を問いただす構図を中心に伝える。IMF高官の歓迎と財政悪化への警告、減税が価格に十分反映されない可能性も併せて報じている。"
+     "view_ja": "国会審議の経過を中心に、野党が給付の詳細や効果を追及する様子を淡々と伝える。企業の価格設定の難しさや、コスト上昇で減税効果が薄れる可能性にも触れている。"
+    },
+    {
+     "outlet": "JAPAN Forward",
+     "view_ja": "政府が価格が下がるかを断言できない点を軸に、小売業者の負担やメーカーの値上げ前倒し、専門家の厳しい評価を紹介し、減税を「社会実験」と位置づけている。"
     }
    ],
    "japan_split": false,
-   "overseas_view_ja": "朝鮮日報は、高市首相が法案成立を急ぐ一方で、物価押し下げ効果、約10兆円の財源、2年後に税率を戻せるかが論争になっていると伝える。国債発行をめぐる発言の揺れや、財政不安が円安を通じて物価を押し上げる可能性にも触れ、世論調査で減税賛成が56%にとどまることも紹介した。別の記事では外食業界への影響を取り上げ、大手の値下げや持ち帰り需要への対応を紹介する一方、零細店の不安を強調している。中国の国営メディアCGTNは、閣議決定の事実だけを見出しで伝えている。",
-   "search_ja": "消費税 食料品 減税法案 参院",
+   "overseas_view_ja": "朝鮮日報は、減税で実際に物価が下がるか、年10兆円規模の財源をどう確保するか、2年後に元に戻せるかといった論点を挙げ、懐疑的に伝えている。財政悪化が円安や物価高を招く恐れにも触れている。別の記事では、外食業界、特に小規模店への打撃への懸念を取り上げた。中国の国営メディアCGTNは、閣議決定を見出しで事実として伝えるにとどまる。",
+   "search_ja": "食料品 消費税 減税法案 参院 高市",
    "japan_main": [
     {
      "outlet": "NHK",
@@ -8594,48 +8598,42 @@
   },
   {
    "id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
-   "title_ja": "日米が在日米軍の勤務外行動規範を見直し、沖縄の殺害事件を受け再発防止策も",
-   "fact_ja": "沖縄で米海兵隊員が容疑者となっている女性殺害事件を受け、茂木外相は在日米軍の基地外での行動規範を米側と見直していると述べた。巡回や夜間外出管理、リバティ制度が協議対象で、高市首相も日米協議を始めたと説明した。その後、日米は再発防止策として、沖縄での米軍向け教育の強化などで合意した。",
+   "title_ja": "日米が在日米軍の勤務外行動規範を見直し、沖縄の殺害事件を受け新ルールを導入",
+   "fact_ja": "沖縄で米海兵隊員が容疑者となっている女性殺害事件を受け、茂木外相は在日米軍の基地外での行動規範を米側と見直していると述べ、高市首相も日米協議を始めたと説明した。日米は再発防止策として沖縄での教育強化などで合意し、在日米軍は12月7日から基地外の飲酒施設を午前0時から5時まで利用禁止とする新たな外出規則を導入する。",
    "category": "安全保障",
    "target": "在日米軍の行動規範の見直し",
-   "judged_count": 6,
+   "judged_count": 9,
    "first_seen": "2026-10-13T07:48:00+00:00",
-   "updated_at": "2026-11-07T03:24:00+00:00",
+   "updated_at": "2026-12-04T07:13:00+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "茂木外相は、既存の規則が実効的に機能しているかを含め、巡回や夜間外出管理などを米側と協議して見直すと説明した。高市首相は、事件への対処と再発防止に全力を尽くすと述べた。その後、日米は再発防止策として、外務省の沖縄担当特使による講義や、沖縄の文化・歴史に関する新たな教育プログラム（2027年度開始）などで合意した。",
+   "japan_position_ja": "茂木外相は、既存の規則が有効に機能しているかを含め、巡回や夜間外出管理などを米側と協議すると述べた。高市首相は事件への対応と再発防止に全力を尽くすとし、その後政府は在沖縄米軍向けの教育プログラム強化で米側と合意したと説明した。木原官房長官は新措置が確実に実施され再発防止につながることが重要だと述べた。",
    "japan_basis": "japanese_media",
    "japan_views": [
     {
      "outlet": "The Japan Times",
-     "view_ja": "外相の発言を中心に、行動規範の見直しを淡々と伝えた。続報では、米軍向け教育の強化など日米が合意した再発防止策を報じた。"
+     "view_ja": "茂木外相の見直し表明、沖縄向け教育プログラムの強化、米軍の新たな飲酒時間規制と若手兵の夜間外出禁止を、政府・米軍の発表に沿って段階的に伝えている。"
     }
    ],
    "japan_split": false,
-   "overseas_view_ja": "独立した媒体のうちストレーツ・タイムズ（AFP配信）は、米軍関係者による犯罪が沖縄で抗議を招いてきたと背景を説明した。2024年に改定された現行方針や、米軍が逮捕後に取った活動停止と夜間外出禁止の措置も添えている。サウスチャイナ・モーニング・ポストは見出しで見直しを伝えるのみで、論評は見られない。全体として事実を淡々と伝える報じ方が中心。シンガポールのCNAは同内容を報じ、CGTNは高市首相が米軍の勤務外行動規則の厳格化を協議中と伝えた。",
-   "search_ja": "茂木 在日米軍 行動規範 沖縄 殺害",
+   "overseas_view_ja": "独立系のストレーツ・タイムズ（AFP配信）は、米軍関係者による犯罪が日米関係の悩みの種になってきたと背景を添えつつ、見直しと新ルールの内容を淡々と伝えている。新ルールでは基地外飲酒施設の利用が午前0時から5時まで禁じられ、従来の午前1時から前倒しされると報じた。事件が米軍基地の集中をめぐる論争を再燃させたとも伝えている。SCMPは見出しのみで、評価は読み取れない。シンガポールのCNAは国営・政府系の媒体で、新規則や流れ弾とみられる物体の発見も伝え、中国のCGTNは国営・政府系の媒体で、高市首相の協議の説明を報じている。",
+   "search_ja": "在日米軍 行動規範 沖縄 茂木外相",
    "japan_main": [
     {
-     "outlet": "読売新聞",
-     "title": "米兵強盗殺人事件受け「夜間パトロール」拡充、「沖縄の文化・歴史」学ぶ講習新設も…再発防止策で日米合意",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRNl91WHJCYS1tRHR3MmdwcWZnSXpib0tfZDZTOEoxYjRhQ2VEbmhMR2RBQ1NOUjRKUmxPZWIwZTR6dWV3RnBXME1FdE5Ya2Z3WV84UWNmY1ZTVXRRenRmU0pTQUo2UQ?oc=5",
-     "published_at": "2026-11-07T00:50:00+00:00"
+     "outlet": "TBS",
+     "title": "米兵逮捕の強盗殺人事件 県議会が沖縄防衛局などに要請行動",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KSUJobU9sOHlfblFIbmRBRUlEOHI5UHozUW13YUFKMHR5UHFlaWU1NTBSN05HTVRtdFNwN0NURTNsTWlkanExODljek5Lb09jeHpqX0VkOUllV05ENVV3TmgtR3Fja2s?oc=5",
+     "published_at": "2026-10-27T07:00:00+00:00"
     },
     {
-     "outlet": "毎日新聞",
-     "title": "米兵犯罪防止策、茂木氏急ぐ方針 沖縄強殺事件受け",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRaDBiNk5UZ2I4NmFJX1JRVDh5c05qOV9mRmVLaWJtRG8zNUZuQ2ZBMElYVHpWUVFvSW1WVU4tTlpBVl9OOXNDTm1DRUhBbHZrRVF2YjU2NUVINUl4cFl6ek41SktvZ0Rx?oc=5",
-     "published_at": "2026-10-17T07:00:00+00:00"
-    },
-    {
-     "outlet": "フジテレビ",
-     "title": "高市首相 米軍の再発防止策「不十分」 那覇市の女性殺害事件",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CQ25nQ1pfZVNTcUp4R2JPZ0dGQXoxWnBQekRLNzBZVDVxUFV3ZUFDbzkyUkhEVDZ1OWI0X3F0NFlyYlVHUjdNaXFmV3o5Zw?oc=5",
-     "published_at": "2026-10-13T07:00:00+00:00"
+     "outlet": "TBS",
+     "title": "米兵逮捕の強盗殺人事件 県議会が沖縄防衛局などに要請行動",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ndlJiUGpTZkFOcWxKUjZyOW8ybWdoUDgyelVQZGxmLUpsT0dPMG5jOHg0VlVCUE5wYmFhMFlJSXpWemZhSDVhdk5MSEpHMFhkdHVFNGNNM3l6Zw?oc=5",
+     "published_at": "2026-10-27T07:00:00+00:00"
     }
    ],
-   "japan_main_count": 6,
-   "japan_main_checked_at": "2026-11-08T00:34:29.311228+00:00"
+   "japan_main_count": 9,
+   "japan_main_checked_at": "2026-12-04T10:46:28.721615+00:00"
   },
   {
    "id": "f6bbd43d-6f93-4971-b169-1fd744bf7108",
@@ -17551,13 +17549,37 @@
   },
   {
    "id": "1a3c1ff3-de2f-4079-add0-a5c086551b5f",
-   "title_ja": "入国記録に法令順守の意思を問う項目を追加する案",
-   "fact_ja": "出入国在留管理庁が、入国記録に「日本の法令を順守する意思があるか」を問う項目を加える省令改正案のパブリックコメントを実施している。2027年1月の施行を想定している。",
+   "title_ja": "入国記録に法令順守の意思を問う項目を追加へ",
+   "fact_ja": "出入国在留管理庁が、入国記録に「日本の法令を順守する意思があるか」を問う項目を加える省令改正を進めている。パブリックコメントを経て、2027年1月の施行を予定している。",
    "category": "社会政策",
    "target": "入国記録への法令順守の質問追加",
-   "judged_count": 0,
+   "judged_count": 2,
    "first_seen": "2026-11-06T18:40:54+00:00",
-   "updated_at": "2026-11-06T18:40:54+00:00"
+   "updated_at": "2026-12-04T10:25:00+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "出入国在留管理庁は、訪日外国人の増加に伴い、一部に法令や規則を守らない行為への懸念が出ていることを背景に挙げている。上陸審査の段階で順守の意思を確認するのが適切だとし、2027年1月の施行を目指している。",
+   "japan_basis": "overseas_reports",
+   "japan_views": [],
+   "japan_split": false,
+   "overseas_view_ja": "インドのTimes of Indiaは、案の内容と意見募集の日程を淡々と伝え、回答がどう評価され、「いいえ」で入国拒否になるのかが案に示されていないと指摘している。シンガポールのStraits Timesは、日本のメディア配信記事として、「いいえ」と答えた人は入国を拒否される仕組みや、オンライン手続きで先に進めなくなる点を詳しく伝えている。両紙とも批判や称賛を前面に出さず、制度の中身と背景の説明が中心である。",
+   "search_ja": "入国記録 法令順守 出入国在留管理庁 省令改正",
+   "japan_main": [
+    {
+     "outlet": "朝日新聞",
+     "title": "「日本の法令、守る意思ある？」入国カードに新質問、なぜ外国人だけ",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2dU5lYmFrdDQtWlZuZVJTY1VWNnA0SlNJQUpMS2JISnVWUjNLQWl2ODdyQWNZVUYtdkZwSk05b2FZSVVKblBWQS0zREJKYk0yZ3pPQUZZZzZyNDBkQ0czaTN0enhBbEE?oc=5",
+     "published_at": "2026-11-30T01:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "訪日外国人に「法令守る」意思の有無確認、来年１月から入国審査で…「ない」と判断なら入国認めず",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiRl9walA4NFVkWEhwcDhqMjZodFl1NUtabkRLTFNrVTNhVF81bHFBRC0yRmgxYmNOM0YzWEx1Z3V6ZHdfVGJQWTdXcVdkc2NNckw4eTMzOWIxZE56Ynl4YXo2SVBEQQ?oc=5",
+     "published_at": "2026-12-04T06:00:00+00:00"
+    }
+   ],
+   "japan_main_count": 2,
+   "japan_main_checked_at": "2026-12-04T10:46:39.615030+00:00"
   },
   {
    "id": "324f70a0-246a-4b08-8aa0-af9c60ca1e0f",
@@ -18088,44 +18110,38 @@
    "fact_ja": "中国・深圳でのAPEC首脳会議（11月18〜19日）を前に、日本政府は習近平主席が高市首相を他の首脳と同等に扱うよう中国側に求めたと報じられた。18日の空港での出迎えは他の首脳より簡素で、歓迎夕食会で両首脳は握手し、19日にも短く言葉を交わしたが、正式会談は行われなかった。木原官房長官は慣例的な礼遇があったとの認識を示し、高市首相は台湾への基本的立場は変わらないと述べた。",
    "category": "外交",
    "target": "高市首相のAPEC出席をめぐる対中調整",
-   "judged_count": 45,
+   "judged_count": 46,
    "first_seen": "2026-11-08T20:01:27+00:00",
-   "updated_at": "2026-11-28T00:40:21+00:00",
+   "updated_at": "2026-12-03T01:27:00+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "日本政府は事前に、習主席が高市首相を他の首脳と同等に扱うよう中国側に求め、異例の措置には抗議する方針だった。木原官房長官は、開催国として他の首脳と同様の慣例的な礼遇があったとの認識を示した。高市首相は会見で、台湾への基本的立場は1972年の日中共同声明のとおり変わらず、中国は重要な隣国で対話を続けると述べた。",
+   "japan_position_ja": "日本政府は事前に習主席が高市首相を他の首脳と同等に扱うよう求めた。木原官房長官は、ホスト側は他国首脳と同様の慣例的な礼遇をしたとの認識を示し、冷遇との見方を退けた。高市首相は台湾への基本的立場は1972年の共同声明のとおりで変わらないとし、安定した対中関係に向けた対話を続ける考えを述べた。",
    "japan_basis": "japanese_media",
    "japan_views": [
     {
      "outlet": "The Japan Times",
-     "view_ja": "事前は冷遇を避けようとする日本の動きを伝え、当日の握手を「温かい」ものと描いた。後には、中国の冷遇が高市首相の国内での立場を強める可能性や、日本が孤立したとは言い切れないとの見方も載せた。"
+     "view_ja": "握手を和やかな接触と伝え、冷遇が国内の支持固めにつながり得るとの見方も紹介した。タラップの隙間を扱う論説では、対応が外交問題にしたと批判し、別の寄稿は実質が重要で疎外論は当たらないとした。"
     },
     {
      "outlet": "JAPAN Forward",
-     "view_ja": "中国とロシアの圧力下で日米同盟の強化が必要と論じ、到着時の対応を「控えめ」と報じた。寄稿では冷遇を中国の不当な扱いとし、発言を撤回しない高市首相の姿勢を評価した。"
+     "view_ja": "低調な歓迎を中国との緊張の表れと伝え、中国が対話の扉を閉ざしていると日本側が見ていると紹介した。寄稿は冷遇を意図的とし、高市首相の毅然とした姿勢を評価した。"
     }
    ],
-   "japan_split": false,
-   "overseas_view_ja": "ロイター配信やブルームバーグ配信などを載せた独立系の媒体は、空港での簡素な出迎え、集合写真で後列だったこと、正式会談がなかったことを他の首脳との対比で伝え、「孤立」「冷遇」と描く傾向が強い。ブルームバーグ配信の記事は、握手や笑顔、プーチン大統領との会話を小さな成果とし、「予想以上」と評価しつつ突破口ではないとした。朝鮮日報は冷遇を強い言葉で報じる記事と、日本が負けたとは限らないとする論説の両方を載せた。中国の国営メディア・環球時報は、日本の懸念を「やましさの表れ」で冷遇ではなく日本自身の政策の結果だと主張し、中国外務省も礼遇は国際慣行に沿うと説明している。",
+   "japan_split": true,
+   "overseas_view_ja": "ロイターやブルームバーグなどを載せる独立系の媒体は、他の首脳が盛大に迎えられる中、高市首相の出迎えは簡素で、席次も端に置かれ、正式会談もなかったと伝えた。ガーディアンや朝鮮日報は冷遇や孤立を強調した。ブルームバーグ配信の分析は、握手や笑顔があり予想より良かったが突破口ではないと評価した。朝鮮日報の寄稿には、冷遇は日米同盟を強めるとの見方もあった。中国の国営・政府系メディアのグローバル・タイムズは、日本の不安は後ろめたさの表れだと主張し、中国外務省は儀礼は国際慣例に沿い、日本は台湾での誤った言動を正すべきだと述べている。",
    "search_ja": "高市 習近平 APEC 深圳 握手",
    "japan_main": [
     {
-     "outlet": "朝日新聞",
-     "title": "高市首相の「外交ウィーク」問われた対中姿勢と存在感 見えた課題は",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpcE16TjF2VHF6cDNmMkE3NmVzY3ljYmdqaFZUZXEzcVdUTzUtaEx0X21NWEtwRURxbzRkN0NyaTNaRE5jTzRsSWRydGp5dWswX2xHVzFncGl3dGVmV1BYYmFfMHJtSEE?oc=5",
-     "published_at": "2026-11-29T23:00:00+00:00"
+     "outlet": "NHK",
+     "title": "APEC 高市首相 習近平国家主席と握手 プーチン氏と意見交わす",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QcFE5UzVDMEc5VTV5X3RRVUs3eTBrclMtWmZVeDEwbXRfTWhOUGNUNGJ1NXp0WGZsT2ozZE1yWFBsenlkZkkwYWk4Q3d0c0R3ZVpxdlEzWmJKOVRreTJJ?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "高市首相の「外交ウィーク」問われた対中姿勢と存在感 見えた課題は",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwT2lWSWM4SnE3MzdYelpsQ1V1Mzk0V2EzeEZXeDhuSWk3WGNwa01ad2ZUNVFKZkRPRWFINWxtc0hFeFEzLWtUenk5aEw1VjBsWERIN1lqdW43STRGWHNnMFJlX0hDWVFBNEJodHpn?oc=5",
-     "published_at": "2026-11-29T23:00:00+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "高市首相を中国が冷遇 冷たくする理由は？",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hTUFsMWN6am9TUVppUTh2dDBrejBTcnpBRUs4dWJQS2t2ZjlWcTFfZmI5ZDlRdGNpMUREbDFyT2JTT0NucUdpOUh2ci1qZ3ZLb1FsT3B3?oc=5",
-     "published_at": "2026-11-25T22:39:35+00:00"
+     "title": "高市首相の「約10秒間の握手」 大国主義の危機に問われる外交手腕",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXoxYTJ2VUJzQzM3YzZNQmEwX1F2VFdiWXhSdHY0Si1NR3BIYlR5RkM5bkVLMVhmS1ZjVnVYQVlBRzNadlI1UVdNTjhtczlRWGsxamV6TW53UEwzamxVZTk2eHE4TlhFRlVUWHNuVXhGVXRqRlMxdkpsNG1vcDNTdXV3R2MyUk9YQzh3NEE1UjdpRnA3dTFqQ2VJb0RWYXFsZVAwUw?oc=5",
+     "published_at": "2026-11-19T08:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
@@ -18144,6 +18160,12 @@
      "title": "【動画】高市首相と習近平氏が２日連続で握手、首相は１０秒ほど語りかける…習氏は和やかな表情で軽くうなずくも口は開かず",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnb25rTzlnRHYxb1owcWRHcGJSalltcXZqa04tanVPU1VzOEJxTHlDSFNEb1NLREpwWm1saUlLYzJ6MHJ6UWx6MlEyT2hhU3RhRkp6VHNkQUx1ZlU?oc=5",
      "published_at": "2026-11-19T08:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "高市首相きょう就任後初の訪中へ、プーチン氏と短時間接触か…習近平氏との正式会談は見送りの方向",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1c1VRUGZzak5SMG1uWWZieFV2Zk5YYTlIbE9pWnF5MGZNWGl5SFJSMndxckd4ZjF5OVJpZWIwamJHeDlJUHEtUHAyU0drMlBmN3RhS3hwMXMxUWNoajY0UnVQOGQxQQ?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -18171,57 +18193,57 @@
     },
     {
      "outlet": "産経新聞",
-     "title": "中国の「塩対応」は大人げない？ 公明・山口那津男氏「高市さんの発言がきっかけだ」",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlgwT1kwbU8wemRzb3ZncEg2WDBzbVYwcFNabVJ4eEJmanFKMXBvSFM4N2sxV2pBOHF3cmFybEpvajNDR2lhV3ZvN0lHNDFVZzA4UEphNEh1UEYtRzBjRXNxVi1kd0JadWV4MTlGVjlVdmRIcGJxYURSU1R3MjA3RWl2bXg2NmRfUlFxYQ?oc=5",
-     "published_at": "2026-11-23T12:41:48+00:00"
+     "title": "高市早苗首相、初訪中も冷遇 習近平氏と握手し声かけも返答なし、首脳会談は困難か",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVDI1Q1NlZlhlYWhlTWtJdmZGbXc3R185d3dnVlJ2T1dPTzEzcUlCbHlRVXFHQndYbFlkQjJEZE5pVmZ1T0ZTZXpjbmxBS2ltaDhDRC1SSzlUaDlHTjNOc29XQXRnOEJnY1c4R1hjTzc4X1NaV2lPNjUtNFg3TEg5dExtbzI2cTQtVHQ3Sg?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "習近平氏の顔つきが映す外交姿勢 APECで高市氏と握手も言葉返さず",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZREE5V0lDM3g4UURaSFNFYTA3Q1dGUTVUTUt6SmxWX040cEF0dkk3N0xrYWNpVVdSUHdaNmN0dHMzZS1zZ1laQ1pUMUo2SHpvdVJpY3U5dWZ2eHpiSTlsSGQyVVJjakgtU0tqOQ?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "高市首相、中国の習近平氏と再び握手 APEC会合で2日連続",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pSlFzcU1YV3BWTFd2SU5iaXFBaDZhcjBMcnlKNTlMX2lNVER0aDk5dHBTbjBuVkN0bVhrcjd3dkNDQ3lpN0NwRFVxR2w3a1VaXzBmSTBRdzFVbTh4RWczMF9nb0FRUjNsemdFOQ?oc=5",
+     "published_at": "2026-11-19T08:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "高市早苗首相と習近平氏が握手、中国・深圳のAPEC首脳会議に合わせ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFZkRYUjhaUkp6RnRDMW4zMmVIQ0duNGFVdHRMeXF3LXJsbE9PTHExZ1JBU2ZpZlN1XzFUUHVmUXpVRzhlWS1Rdlk3N2tJMklXRG5yUnFaQ2d6SVlWem4xWEk5bGt0TzM3RGJZXw?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "高市首相の中国到着時「タラップ段差」…出迎え“差”に批判の声も 木原官房長官「事前に把握し対応」",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1URy1pZENxVG9rZ1haZThMcEJGR2EzbXhqenNLLVd5dnV6aVhnQ1hUXzc4OFZPY3M4b2JTRjBUb3lNQ09qdVZ5M3J0TUVZd040bHhicWh4dVJ5cWtZcmVGdDRrN3dxWExDVE9ZdmhVYUN6SzIxaXpQS0t4YURfZw?oc=5",
-     "published_at": "2026-11-20T08:00:00+00:00"
-    },
-    {
-     "outlet": "日本テレビ",
-     "title": "高市首相 習近平氏と握手…米露には“ダンサー” 日本は冷遇か、歓迎は国によって“差”",
+     "title": "高市首相 習近平氏と握手…米露には“ダンサー” 日本は冷遇か、歓迎は国によって“差”（2026年11月18日掲載）",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4RnZiQjdIemVpaGRrRzZaaF9YTUVGOUV2SnZDYWF3azk1cWdpcHgwdXdzRTlScjNPcUhDeDlLenZyMjZuTUxCOUNaYmJ3S3NFQzdScVBjT2t2NkkxNDB3V05xMDl4VlBqbkJnYTRoVFR0c194ZU50RGlZem9jZw?oc=5",
      "published_at": "2026-11-18T08:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "APEC首脳会議の夕食会で高市首相が習近平主席と握手 直後にはプーチン大統領と意見交換も “日本人記者拘束問題”などで約30分間",
+     "title": "APEC首脳会議の夕食会で高市首相が習近平主席と握手 直後にはプーチン大統領と意見交換も “日本人記者拘束問題”などで約30分間（2026年11月18日掲載）",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LeXFWQTYzOHk2ZEJkZFpmN3p5NVI4XzFLRGJuaUExSm12SG9HVE1QMmpud3VhTTdoZ21fVWpQM2JlR2tMRkIzdVlSV0FfSW90RzhialhENUJCY1I0Z0hkOXJiZXJDeml4eGRrZUpWZUNuQWFIVmlyNlpDZF9zQQ?oc=5",
      "published_at": "2026-11-18T08:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "初の米中露首脳会談 高市首相と無言で握手も…中国による対応に各国と“差”（2026年11月19日掲載）｜日テレNEWS NNN",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUR1ZTNsNHdyRTRJTDlla3gyM0NOTjB6NE1HZlN2a3VEUGhHWTQtVnlEcVFoZ09EakRVMEdEOHlBUDBkX2VFSXRDQU00WlJaQ3RDNlRrQVVhdGhhTTJWS3kxUlpGcmFoRGFQRkxsZk8yZUMyYmpha09MVzg4ak1NbFI1c0k?oc=5",
-     "published_at": "2026-11-19T08:00:00+00:00"
+     "title": "高市首相の中国到着時「タラップ段差」…出迎え“差”に批判の声も 木原官房長官「事前に把握し対応」（2026年11月20日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1URy1pZENxVG9rZ1haZThMcEJGR2EzbXhqenNLLVd5dnV6aVhnQ1hUXzc4OFZPY3M4b2JTRjBUb3lNQ09qdVZ5M3J0TUVZd040bHhicWh4dVJ5cWtZcmVGdDRrN3dxWExDVE9ZdmhVYUN6SzIxaXpQS0t4YURfZw?oc=5",
+     "published_at": "2026-11-20T08:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "高市首相、中国到着 歓迎は国によって大きな差 米露には“ダンサー”日本は… 中国・ロシアとどう接触？",
+     "title": "高市首相、中国到着 歓迎は国によって大きな差 米露には“ダンサー”日本は… 中国・ロシアとどう接触？（2026年11月18日掲載）",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsVlNJU1c5LW83b3VsaXJ6dURKZUU2VmhSYVJWZExZdjFIaXZ5anZnNk42bk5vWXdzdFVwcmhrV1gxbVV0Rk9QOEgtWUpaakd0TzRETkVZUjBDbGl5Mkp3dFRGU2xBb05saTRIS0N3Ynh3bERvUmtCRV85aTdSZw?oc=5",
      "published_at": "2026-11-18T08:00:00+00:00"
     },
     {
-     "outlet": "TBS",
-     "title": "深圳APECでの習主席の笑みと冷遇…日本に対する振る舞いの意図とは | TBS NEWS DIG (2ページ)",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5a2NMbjdpMlpLSW9GSzJZV1RIVmpFZlFlaGpKQjdhQU5DYkxFTVdPdGNGa3dzWXo5VFhHdGlzLWhMTjI4R2gzdDRQaGVpaUM0cjJ1Vm9vOW95M3YwX2c5NA?oc=5",
-     "published_at": "2026-11-24T06:01:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "【速報】高市総理と習主席が握手 APEC首脳会議の晩餐会出迎えで",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DRzV5YldVbGdOQXk1eXFHS3JUSW9Rc0VLSlp3ZHFqS1ZOZEN5ay10SmNIclN1YTNfdXRucWFkdkYydlMxQ21JbjVKU05IR1R1TFBTQnQxYw?oc=5",
-     "published_at": "2026-11-18T08:00:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "【速報】高市総理と習主席が握手 APEC首脳会議の晩餐会出迎えで",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KY1ZXOFBBQzBBUEtlZ0lHM3ZwTEVXMW5CTF9POVMxd3hEV3VSYmF5TVlya2ZOSVBvbFhfUVVIbTJTNUM0emRMcnd6c00xZWNxb081a2FRUGVXSHRBRGFDVm9ZaFZuV2FGd2EwRFJwalFvNG9Y?oc=5",
-     "published_at": "2026-11-18T08:00:00+00:00"
+     "outlet": "日本テレビ",
+     "title": "初の米中露首脳会談 高市首相と無言で握手も…中国による対応に各国と“差”（2026年11月19日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUR1ZTNsNHdyRTRJTDlla3gyM0NOTjB6NE1HZlN2a3VEUGhHWTQtVnlEcVFoZ09EakRVMEdEOHlBUDBkX2VFSXRDQU00WlJaQ3RDNlRrQVVhdGhhTTJWS3kxUlpGcmFoRGFQRkxsZk8yZUMyYmpha09MVzg4ak1NbFI1c0k?oc=5",
+     "published_at": "2026-11-19T08:00:00+00:00"
     },
     {
      "outlet": "TBS",
@@ -18230,9 +18252,27 @@
      "published_at": "2026-11-18T08:00:00+00:00"
     },
     {
+     "outlet": "TBS",
+     "title": "APEC首脳会議開幕 晩さん会で高市総理が習主席と握手 2人の対面は約1年ぶり 中国・深セン",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CUWJHZnVZekZJRExwT2d5czdPMjhWQTVoakg5TE1IZUdZNUZTa0xWZVZma2E2NkFNb0tEOVZSUmRSakNsYVJKQ29LTjNQeDV6anRYdU95dkVFazh5TlRvSVdkUXJDVDZLNTI1NGItREdnVTIw?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "高市総理が中国・深センに到着も“歓迎”なく…各国首脳との晩さん会出席へ 習主席と「挨拶」や「握手」あるか 米中ロ首脳会談の見通しは【記者解説】",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNXRHX0RBV1dnRF9MNERJeG5rOFo0S1FLWG1MbE5zUExzSkFydDVQa3Z1bUp1dDRWdW02RXRFV05SUnRlWTJoWlVMREpoRTV4cmFheHNWMGhRcXJqTmxIZDBjempNMHBTTFVieDFMOHZaNzE0?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "【速報】高市総理と習主席が握手 APEC首脳会議の晩餐会出迎えで",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DRzV5YldVbGdOQXk1eXFHS3JUSW9Rc0VLSlp3ZHFqS1ZOZEN5ay10SmNIclN1YTNfdXRucWFkdkYydlMxQ21JbjVKU05IR1R1TFBTQnQxYw?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
+    },
+    {
      "outlet": "テレビ朝日",
      "title": "日本は中国の「弟分」に？高市総理への“冷遇”から読み解く次の一手…レアアース輸入に影響、訪日客半減で冷え込む日中関係のゆくえは",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3JBS2dRQzBxQTE3MmRibjNlX1A2c2ludFY2V2tIM25DM2FBMFItWVVwUTJITnNUVHprVThheTRKTGFMSk5MRzJieVo1dFpQQU82Z19FYjduWFNGTlJuaFRWRi1McUdYYXhveXdlM3lJazBTSDNqblFoYlFXZS1RWGl6U1Y?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzdG5nM252ZTdsREU3OVlDLUtNSmtZR3VFdWVTQy0xSlg4UDliV2xjQ0k2azZ4VGpoLUFsdnlWUEc0ZTFYajJEamc0Q3l1OHN0cUhDS1dRQ251bkRfVDQ3Q0V3cnlfVWZjdS1FU0R6cS1OX0U?oc=5",
      "published_at": "2026-11-25T08:00:00+00:00"
     },
     {
@@ -18263,19 +18303,19 @@
      "outlet": "フジテレビ",
      "title": "オバマもやられた「中国タラップ」事件。米中露3人の老人が新秩序を作るのは無理だろう",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94T2hicUNNVlF5aURPZmY0Z0RpaGFoUGJEcTEzQ2RaVm1sQ3Bzb18yWlo1OFhLWHRvT1hBQXhGMWVqZGwxVFltWVpWVnNqdw?oc=5",
-     "published_at": "2026-11-24T08:30:00+00:00"
+     "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "高市総理 中国・習近平主席に「ご招待に感謝」「すべてのコーディネートに対しお礼」 ほか【“10秒の握手”記事まとめ】",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZcUNFWDExcHRKVnBQSmtvTVJaQnU2SUpmaU96ZDlDTzZOTmxodWRsNWNfV0NSRE1DQ2FKQmx0djM4SF9Id1FSZUNpa1VzSjR1eExIYnFrZVVhLUJHbDlz?oc=5",
+     "published_at": "2026-11-21T08:00:00+00:00"
     },
     {
      "outlet": "フジテレビ",
      "title": "高市総理が中国・習近平国家主席と約10秒間の握手 話しをするも習氏は言葉を発した様子なし 記念撮影は後列",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54MjdBb1YyM2tDeE9zdUlONWt0TVUtV0dmbVI5QVpXWk9iSDRIQmhyZWVFdWdrMkUxbnRMeno1anV1cDhSaW5CZEhjY25VZw?oc=5",
      "published_at": "2026-11-19T08:00:00+00:00"
-    },
-    {
-     "outlet": "フジテレビ",
-     "title": "高市総理 中国・習近平主席に「ご招待に感謝」「すべてのコーディネートに対しお礼」 ほか【“10秒の握手”記事まとめ】",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3RGhXa08xZVMzcjZkemdNcTlVb1RkM0hPdW40OTk5U1A3X1JPaFJVQ2xDaUtTQnBXaUprN19tMUhnMUpSYk9hanlNeHhIUQ?oc=5",
-     "published_at": "2026-11-21T08:00:00+00:00"
     },
     {
      "outlet": "フジテレビ",
@@ -18290,8 +18330,8 @@
      "published_at": "2026-11-19T08:00:00+00:00"
     }
    ],
-   "japan_main_count": 45,
-   "japan_main_checked_at": "2026-12-01T10:06:26.170208+00:00"
+   "japan_main_count": 46,
+   "japan_main_checked_at": "2026-12-04T10:46:50.360459+00:00"
   },
   {
    "id": "605cf496-dde9-4505-9d29-0f9d3831b761",
@@ -20755,81 +20795,99 @@
    "japan_main": [
     {
      "outlet": "NHK",
-     "title": "【記者解説】関文科相への問責決議案 なぜ否決",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UVTUxMl9zUGF5ZUEwY1lhbmNJdFZXVEhWUEotb2NnQ1poV0JJWmw2WFBqWUhZR3VVZzRwaTc4SXpfd2wtOHdyeW1RbnVlZFdiblpjMWJjTUxucVhsbEpF?oc=5",
-     "published_at": "2026-11-27T03:51:49+00:00"
+     "title": "関文科相“2021年の政治資金パーティーに高市首相が出席”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zUXFVUGwwWVRHbHVBZ1dmd2U4anRrNUlrak5aTzk3X0FsQURjbmZnWldMb19MNG1DMy1QUV93NEFMM3hWLXVsQnl5Z2ROZHpBOUk0ZEV3MTNGbzQ5Rkpz?oc=5",
+     "published_at": "2026-12-04T02:01:02+00:00"
     },
     {
      "outlet": "NHK",
-     "title": "関文科相の問責決議案 否決 今後の政権運営 法案審議の行方は",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1WTVuckN1RHZUanVHVk1qLU9UaF9pZC1PMzU0Wm1PWW9GUVBLWmEzeVdhNVQ3WThsRXNra2pacnFEM1NvZXdRTDlJWWRnX3c4c0dIcVB0MmNhMDNGWEFJ?oc=5",
-     "published_at": "2026-11-27T12:59:00+00:00"
+     "title": "関文科相 政治資金パーティー 去年は計13回開催",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yNUFtVUVEaVdwckZBM1VEVlBvQVdjUWhXOHZnQXYzQUZ0R1R2dk9ITV9NdkpwVXpUckZoZDN5dVBYR29EVDVLLU50RHloekM5TDhNSnFfMDNnclJFX0JR?oc=5",
+     "published_at": "2026-11-30T02:59:04+00:00"
     },
     {
      "outlet": "NHK",
-     "title": "関文科相への問責決議案 4票差で否決 参院本会議",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnajZkNFFlUzNHX1ZPQWhVRVp2ZUhuVHJPQ3dvTFpGRnVzS3JLNlV1SktpWHFyRzlOQ2RwMC1zaXl5WEM4Znh1M0htWlRkM0kzY1pkQWFrdUMyeV9CWEFJ?oc=5",
-     "published_at": "2026-11-26T19:45:08+00:00"
+     "title": "関文科相 パーティー指摘で陳謝 “今後も丁寧に説明\"",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSFVoTTJzaWQycC1GX2ktazV1Z05HMWp1aTRLZExybXExR3RmZUt0MDFiVGI1S2lzbmZMODZBM2NvR2x6U0RidzlTX0J1Y3lnSDU2U0t4cEN1XzlENVow?oc=5",
+     "published_at": "2026-12-02T02:52:00+00:00"
     },
     {
      "outlet": "NHK",
-     "title": "関文科相への問責決議案 反対多数で否決 参院本会議",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vQWp6TTJOVlN4UGJvMVlsZXFENy1RYmJZQUtha3Mxams3THJTZ0g0MjRhWVRJQUpmR2lpaW10YVFqa3NBTU81NHljcl9hcWI2dEFhQk10clZtSGNLZTFN?oc=5",
-     "published_at": "2026-11-27T10:57:19+00:00"
+     "title": "関文科相“2025年のパーティー3回に国の職員ら 法令従い開催”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoOE93dWI1U21xcGF2aWZxMDdrZF9jM3FyUDEwb0xMdUIxT09YUWRReENnczRxYjFEMUh3T1lHVm80MDRaZXNpUHprUGR6SkNyd0lyZlhmajktdzBVU0hZ?oc=5",
+     "published_at": "2026-12-01T03:31:34+00:00"
     },
     {
      "outlet": "NHK",
-     "title": "参院 野党側 関文科相の問責決議案を提出 27日に採決へ",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wNjJxQTRMdU5OUlE5XzJrOHNzcF8xTWZyS05GREd0b3VwOGJTZ3dVejhfMFkxa290S1I2Sy1VQUs4dUJXX2NKeEs5Rml3azU4eUR3YzBvcXhGMVFDRnlF?oc=5",
-     "published_at": "2026-11-25T20:04:06+00:00"
+     "title": "関文科相 ことしのパーティー2回に防衛省や経産省の職員が参加",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tNkhNeUFFLWJQc2kzRVB1OGZfanIwcjZzaFZ2Q1hiMTI1ZXdJeUYxWDhPeExMcGxYbGtVUUtJQlI4Y1F2RW51Wl8tNDJPaWdlQUV1MFVISlN3bGRTQlUw?oc=5",
+     "published_at": "2026-12-02T05:43:51+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "問責否決「これで全部いける」政権攻勢へ 政治倫理に「愕然」の声も [高市早苗首相][自由民主党（自民党）][日本保守党]",
+     "title": "「もう厳しいのでは」関文科相の「後出し」説明に与野党で高まる批判",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gb3libS1UcnFBTWx0UzdXcWZldnlsd2lhRkhUVmphN245NzlwaU1yNU5KNTdJa1ZRSmIxNWtvT0JubXBDMDNkQmVxejc1LW9yclhaMlpMazhqQnlNb2lhVlJ3eFFtRjQ?oc=5",
+     "published_at": "2026-12-02T12:44:20+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "関文科相側、25年に「官僚呼んだ」と同じ名称パーティー8回開催",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CRXVSakcxNV9zcy1mYlpVcWRiTDA0T05qdW1nd1JBS3RsRHNGY0VZNE1vYVZYVjdleXBpcVVSTEgtZkZMaUNLcVhBdU5qVU5NMzFlbW5Sd1ZNUXdkWUNuQi1QSXMtRVU?oc=5",
+     "published_at": "2026-11-29T20:46:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "関文科相のパーティー問題とは何? 官僚を講師に、利益率92%",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IXzVCbEVWVnM1M3VVUzBwSXFrYVpTX0lmMkJkYW5IYW5iaExLTFdqSk9RRHpxLWx3SVcxSDM4YmtpazRqX0FYa3NZcWNkNFhnSTVXQ0tqdkw2Um9Ka0lNREw2aVo3OTQ?oc=5",
+     "published_at": "2026-11-26T02:23:27+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "問責否決「これで全部いける」政権攻勢へ 政治倫理に「愕然」の声も",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51WnJrc084UF9GSXBBNktvOGw1Yi1ZSXdpYTdMTVNTM1IwM0p4MG5aYm11aGg4TUVxOFVIS2hTRDBZQjJNeU1leENJNWRDRk1ZWDcyWlBhUWFvVHZMdEZaZG5KZGs1VXM?oc=5",
      "published_at": "2026-11-27T11:55:00+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "関文科相の問責の行方は「今国会、一番の山場」 60日ルールも浮上",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YSmZMRnRUbS1rV1BBQXZ5NUFyaGphSXlWQUpoc090aWQ4c09iVUJnYWRqQlg4TXQxRF9uNmEzQzVRMGo5VXl2TWRRSXZrUEpBUllrN1NseHA4MXpyWXdjYUhQMlRkclE?oc=5",
-     "published_at": "2026-11-25T11:14:25+00:00"
+     "title": "関文科相のパーティー、26年も官僚が2回参加 問責案否決後に説明",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KRHZiWm9JUno3dG5aemEwRHN0QTNBQzZ1clJoVFFmX09ZWi1HcUp2cDVYeEZGd2tNQkpBeGU4NjNtVWVBQlREcDUwcmJIX25EcHRBaHRxU2ZrMFR0QVNSa1FFUGhvS1U?oc=5",
+     "published_at": "2026-12-02T13:23:37+00:00"
     },
     {
-     "outlet": "朝日新聞",
-     "title": "「猛省促したい」与党からも 採決前に苦言 関文科相問責",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01RFFSU3FNekJrc0NSRlZCdGRRa0JRV0psSWV2NndTZkZZT2E4NFNlQU5SSXAxRlc4bFhsMGNKVjRCTlQteU5QSTdva2ZKclhZUjJObVA4VUlsQVdv?oc=5",
+     "outlet": "読売新聞",
+     "title": "問責否決直後の関文科相に「新たな火種」、昨年も官僚招きパーティー…「かばい続ければ政権にダメージ」",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yc1hkcF9lcTBFSm9IcWJMekJlUmpIYWJNVFhZNWRidEVvci1JdGhzUjcyU082WFFyMS15X0xua1E1QVRwblZiU1Fjakl4aDMtZDNQRnNaY1p1ZU0tWHh5WHExWnVRZw?oc=5",
+     "published_at": "2026-11-30T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "自民・小野寺税制調査会長、問責案否決の関文科相に「国民の疑念晴らすためにもさらなる説明が必要」",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTVRLa09TX1R4Smp4UEplaHc2bVlId1hxc3VuWXY4bjdQUWRnNE9xNzFXMHBUSVQzamN0dWVnaDRZSTN0LXdmVHBsemtNNHJfLS1rWTZJV0JabG1ueW5fVXNCSEM2Zw?oc=5",
+     "published_at": "2026-11-29T23:10:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "［深層ＮＥＷＳ］問責決議案が提出された関文科相、参政・神谷代表「ずるいし恥ずかしくないのか」",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NMExMVG9YVnFQY1RrdUhUeXNKZjFKSi1ZVzJpTlBQZkszQldNMnp4ZGNtdVlCSWt0N0JTM2pFdFoyVklCbTNnYVphSmI1NFViOG9DTTJOemRWRnJWY2RhLTY2VC1SQQ?oc=5",
+     "published_at": "2026-11-26T14:57:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "［スキャナー］首相が自ら多数派工作、保守党議員に電話で説得…関文科相問責決議案否決",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oQlNHRHJwbjVjSW5BcHBuc2Z5YzhocmgxMHRfZDY1N3lLRUMyWGwwQ0Vsck0zaENMVklzRmNiQldMc2lUYzBaN1dfbml4eGRGQi1JNmFIVzA2NTRvYUQ1S0YxVlp4QQ?oc=5",
      "published_at": "2026-11-27T20:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
-     "title": "関文科相、問責案否決を受け陳謝「問責決議案が出されたことを重く受け止める」「全力で頑張っていく」",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TaXdWX2M4aXFXcjZ1TXFEaktud3dPZUJHMHZBM0dYa1dGQTJPTVdwcFpvZnUwWXRCRjRaYU84T3Jlc2o0R0RyTkJsdndfMW9GWmpmYUlVcWw1bHF4ZUhKTnB5NU9EQQ?oc=5",
-     "published_at": "2026-11-27T08:24:00+00:00"
+     "title": "問責案否決の関氏「文部科学行政にしっかりと励む」、今後の焦点は消費税減税法案の審議へ",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBybWpNQ3NxNGp6ZzZzWmRrX1owOWU4c19zU09UWFRYX25ReHc4c05HODRQTUVVNjQ2OHlxN1ppSzVya1RiRkNjc2xQdkNBUW9FX1poWVdqNDNRMnd0NW42MHdob0JBUQ?oc=5",
+     "published_at": "2026-11-27T11:38:00+00:00"
     },
     {
-     "outlet": "読売新聞",
-     "title": "関文科相の問責決議案、自民・維新の与党などの反対多数で否決…高市首相は続投させる意向",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ieFdEa1hHMDBBTDJJMTdYbmZXSnVVWUJEcFBZNU1CaUczZnAwYXRHUURzRVkzUFBPdHNfZnh0bWJyWUNVeUpOZGg2cU5NTTh4QmlpWEJGN2JuLXZUWWR1NDVnclJPQQ?oc=5",
-     "published_at": "2026-11-27T02:40:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "関文科相に自民議員から「猛省を促したい」、問責案反対の百田氏も「国会後に即刻辞めてもらいたい」",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sY3VOVjRhYURBYVdrYXl2ZHNFNnpIdmV2VHRTMXFYWVY0SXhTOG96eHpCRWV3MmNrc0w5cEVQb1JWWWttT01LVTE1ZEIyTVB6QTBQX0lqTTFaR1V4V3otS2JFSmlEQQ?oc=5",
-     "published_at": "2026-11-27T12:35:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "高市首相、関文科相の問責案否決に「コメントは控える」…「疑念を持たれないよう襟を正すべきだ」とも",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00Yjg5STFDX3dYekNGRWFrME1JczI5RGt4WXgxdVdvSERnQXJBTVhMYWExdnlBRDR0U0tNdWRmbWJfRmdqa1lVTzFhalRYbFVUTHltX21JUXM0LXpjWjFhUW1LbTJGQQ?oc=5",
-     "published_at": "2026-11-27T09:34:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "関文科相の問責決議案、無所属議員が採決のカギ…与野党ギリギリの攻防・双方が直前まで取り込み",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jMGhZOVROZ0oyNTFkRmdibnVxbE9UUTQxSnZFWjJEVlZmaE5FcDhpdjJzWFVhWU9rVW1RbXlHM3Jfc0VvWFViOVBzUmwtelNPaHNYcEl2UGk0ZWxLcm9PUGU0Vmhidw?oc=5",
-     "published_at": "2026-11-25T20:00:00+00:00"
+     "outlet": "毎日新聞",
+     "title": "関文科相問責、4票差否決",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMNzZZWGxKWkFjTE93cVlXdUJFOXRsWmNPS1ZicnFBdllVRlFET2NNbFhDWTRJWWFxUmx1WE5XTkEwTmZqdGl5dlpLNm0yQmNObzliZEZOOFdlTzhIZVhRYlFieVRxT1ZZc255N2Z2S00?oc=5",
+     "published_at": "2026-12-03T08:00:00+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -20839,33 +20897,33 @@
     },
     {
      "outlet": "毎日新聞",
-     "title": "「次から次へと問題点」 関文科相の問責決議案、参院野党が一致",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VZWk2UWZxaXNfX3RuM0hWQldjQkQ1SGgxeGdPR1d4SFFnSU5DWG4zbXdseVRsRFdKQzBVeUxKelBHSG1Celp2NFZ5NWQtdDNJRkdlRXVxRkhQS0pTU3c2MDIwY0wzS3lk?oc=5",
-     "published_at": "2026-11-24T10:35:22+00:00"
+     "title": "「関氏守る」強気の辞任ドミノ阻止 首相が問責否決に賭けたワケ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhWkF5TGNDblVmTnQ1VGhMTER5X0wtR3VGdVBMOThUVjBFTjBqM2lWSEFKcl85TXFSSmlmQ2hMbWxzbG5pY2tCS2dFdWpaQWVjeHhQQmhZWFByYmpVUnVlRm54LUJHMXl6?oc=5",
+     "published_at": "2026-11-27T10:44:52+00:00"
     },
     {
      "outlet": "毎日新聞",
-     "title": "政治の動きを写真で：政治の動きを写真で「11月27日」 関文科相の参院問責決議案否決 [写真特集1/30]",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFN1LUZoOXM1allsZmhIMi1XMVZSbXZmS1NOanpqMDNfc0ZlRi1pWmRseG9uUng2M3l6d0ZSeTlMajlkQmpuWndjVUc1Vy1acDFqV081UjZNbGU1YUNLUkpxYjBqSVpXLVZyRl9YSHBKUnVqTzRKaGhmWm1DR1laN2Noa01WSVE?oc=5",
-     "published_at": "2026-11-27T00:16:41+00:00"
+     "title": "「国民の受け止めとずれた結果」 関氏問責否決も野党は追及継続",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VSmk2M3ppbTJRNjV5X3pNamRYWHFKa0pUMVVrM0I2dUFKeTdLMFZMb0Nrb1ozS3hzZjFvdXdiSFUtVjFReHNpcDdyUUlCdV9aaGZZU1h1ZVItVXJEcmEweGRuT0t2ZmZt?oc=5",
+     "published_at": "2026-11-27T11:33:32+00:00"
     },
     {
      "outlet": "毎日新聞",
-     "title": "関文科相の問責決議案否決 高市首相「コメント差し控える」",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBieGt3XzlxOURVRTBPQWpVblpCQjVJbGxsbkhMc0Z4Y1hPUXhLQlFNbWkyY2EyUUVndDBVQjVFbkhfbVRpNEJ4ek1zQzdmVUJhRWNJY3Y0TjNWOV9OdUpocndLZnNwaXpG?oc=5",
-     "published_at": "2026-11-27T10:15:40+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "関文科相「丁寧に説明重ねたい」 問責決議案否決受け陳謝",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xeHVXZ3g5UUM4U3NPcDh0Si1sUk9ialcxR0lldzVuaUV1aUNqWWNGV3ZqRzBqTl84YkduNE4zdFB4bFlPWmVJQnVHWk9kYXFESVhrUVQ0X1o1alBMVS0wS1ZhVWptOTJt?oc=5",
-     "published_at": "2026-11-27T08:42:45+00:00"
+     "title": "「丁寧に説明」のはずが… 省内もいぶかしむ関文科相の行動",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnSWJWN1NFdnozS2JPYklhZHdDcXVJVHNDRklwbXhoX1BsWkY1cnNjT3R1NnBhRDhyR2dVWkdBNmRpZ1VtQUlveEZ0NlRoRU5rcUhQQnk5aEZWSGN3MWNCb1VOQ2VGdkZk?oc=5",
+     "published_at": "2026-11-27T11:23:25+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "関芳弘文科相問責決議案を反対多数で否決 パーティー問題巡り 参院本会議",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaXYzQWNJN2N2NVctR2NhYUhFbGRabnEzS0JTeUlyODdZaXFfdEt2TnNsTGJCR1IxMTJFZzlab3BtM1o4THF4SUlQRWNQSEtkWXlyTkZtZ3ZNazZrY2FJb0Z2eHBtZVl2RVhkbDZGbTNWaVJjV21fczhHX1Q0LWJpd0sycFVRdkdLV1E0SQ?oc=5",
-     "published_at": "2026-11-27T02:41:16+00:00"
+     "title": "＜政治部取材メモ＞関芳弘文科相の問責「否決」が追い風か 無所属議員の動向に再び注目",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ET0h6UnYtbS1ibFBZT0pvbUl6SGVRdjB4UFBXSDlfUUZPZnJJWkRUMGlvTUkzNWNUNVNqWGtQYVktT05Oa1RmM0EyMlZyMlByVlk1dkUtOUdrN1RrVmJGZzVZb2dtV2VXR2pKMTNVaHRuV0ZKX1E?oc=5",
+     "published_at": "2026-12-03T22:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "防衛費50兆円台なら保守層「高市離反」も、関文科相「問責否決」とブーメラン 岩田明子",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBZQklfTTdZVVRfakUxRVQwOWt0X1dDMUFmMGgzcFdEQzhuMFd1ZzFwOWZoT2JhUEdvMk1uRU10bFoyTGdobENQcWc0ekdzUkRtY3Y3NTNxcEk4dzRtdGtNRXlDd0pzdnFfMWJET2h1QThXY1VIRkxicUo2TXQtSUhiRE1Cbmh4UDdxV2ctWmcwUUgxdXhSaEtIXzA?oc=5",
+     "published_at": "2026-11-29T03:00:00+00:00"
     },
     {
      "outlet": "産経新聞",
@@ -20875,21 +20933,9 @@
     },
     {
      "outlet": "産経新聞",
-     "title": "「むかつくが反対票入れた」 保守党・百田氏、関文科相問責巡り「何としても消費減税を」",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1BTWDB6RlRxUGE5ZG1Fcll1NkJhQjh0ZlJJeWo5aFV1NHViTkNHckRGdHdGc3NDUktXeElMaVROU2g1bFlxem0ySGdqUEs0b0ZuOEJYUmJscDRCNVZSWGRqY0k5azFUcTJPUVdfNHdoY0RoS2JJNjFIU0FPWksxNVFZZkJPR2RzTVFyTw?oc=5",
-     "published_at": "2026-11-27T03:30:38+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "自民・松山政司参院会長「否決に向け全力尽くす」 野党提出の関文科相問責決議案巡り",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMWdUZzhIaXhTLXVaM2dpdnRuTkVvTjVheFRJMG5Oa0Z5V3VBSVNhZTc0Q2ZEOFZua3o3VC00aDNlRzRUakhnWk5SbEJDZnh2X2Y3SWpMaEhnWWo1eVJiR3RPM1BRRHNUQklqdm5LVGltcjdXdkItalVSdmhXUFhkeTNMTUtqVXVOM2lfNA?oc=5",
-     "published_at": "2026-11-26T03:26:58+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "関芳弘文科相への問責決議案否決 賛成120票、反対124票 参院本会議",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEV1NG9yNlBwSVBRVThTcFFNcTBGOF9OWHFSbmc0YjBOdU1Sci11NUc3czJjTDVaNGI5U1J5aXdQQXlFTkJiYzhiVkhXMTVfQUZfaWhHNkRuamh0SmV1SXJxS29ZTWpGc0loMG5DcG1JUEpuUHVDLUdDdHNlSGhKRVdOMUNwbEhpRHdQbQ?oc=5",
-     "published_at": "2026-11-27T11:36:31+00:00"
+     "title": "関文科相の「問責騒動」で重要法案に影 政権安堵も…敗北の野党「日程闘争」視野",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kQWtvUnpVYXhrOUQwQmE5cUpCWUk0YjZzQnp6TVlob1VmUkRiTHcxSU50dDY0c0ZzOTNlaUN6cWJvbmZaSldqa1M4STlfYnJna3Z6OE81M0F2bTBPcHk4VlBEeTY2Zlc3cUpDcm5RaVA5b2o5aWc?oc=5",
+     "published_at": "2026-11-27T11:47:39+00:00"
     },
     {
      "outlet": "日本経済新聞",
@@ -20899,27 +20945,33 @@
     },
     {
      "outlet": "日本経済新聞",
-     "title": "関文科相の問責決議案、4票差で否決 参院は減税法案の審議再開へ",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wOUpycmlWZTZMTVFQUThnSklqcjBsVEFReUxxdXFGYVE1QzB5amtReXpndVpoZkpTQ0lqeTV2NGxZalVoa2pXMmlKbDM0V0JtQTU4UldWb1ctaFVza1duUjhDS2RYc2RBcHk0ZA?oc=5",
-     "published_at": "2026-11-27T02:33:18+00:00"
+     "title": "関文科相「調査に時間、おわび」 パーティー問題、辞任は改めて否定",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IOFBqdmo0U25VSjhvcVVWdlhoNGh3U3RGZDVjaTl3WnFBcTVRTnctR1c0RFNaRWVBMWZ2TFkzazM3anlTQ25kODlHUzJGLUVsRjRWUkVpVEg0TXhSb2lnaWU0akhmRW1NTnE0WA?oc=5",
+     "published_at": "2026-12-04T00:36:40+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "関芳弘文科相の問責案、27日参院本会議で採決 高市政権は否決狙う",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLRUdKZ204ZTF2MzBhVGlFaDlNa0VldjF6Y2Focm9xRk5jUy0tLVhBYWhRWk5JV1Fic0VGSUhHclh1U3JFNmRxbjlFMW1PUE14SW9lY0FBLXpUX2FaNGFZMjBRcEZaOFVhV2hUbg?oc=5",
-     "published_at": "2026-11-26T20:00:00+00:00"
+     "title": "関文科相、新たにパーティー官僚出席3件 野党は追及継続へ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CVEluT0FETl84NUxUZnJWbkdUTG5vQ1ZuT0hwSlFROFlVSC1XcHBpMFZQOXpTZHJicTJaWWdhdWdEcTlxVXc1Rm9hbWJaWkEtdkFnQUloNzdhemREZmtjYlNxX1doUDNhelNvbg?oc=5",
+     "published_at": "2026-11-30T08:30:00+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "関芳弘文科相の問責決議案、野党8党派が提出 27日採決へ賛否拮抗",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PaW0xd1FNdUpDZWNBeG9wdVcxOFpIMkVwRjZYXzRFeWgzVGlFcExUdXBqajB2OUU0U2RRN3dUWHp3M3psdVMzajgxMWsxOE1NeEtiTFk4SVZuWXc0cGR1TVc0N1poWXpNbEdzQw?oc=5",
-     "published_at": "2026-11-26T01:19:22+00:00"
+     "title": "関文科相、今年のパーティー2件でも官僚出席 参院特別委で明らかに",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fZFB0OGhMaTZSLU00T1BuQkZyZXh0aEZ1ZGRzUkF5Umg5UFRLM1lieTFTbXd5NV8tcTk2RzNubHJDZGNKTkgtNUFDbUctN3NUeXBQN3JXaFlyYTZNRDRxYXlvWm00YXA0OERZVQ?oc=5",
+     "published_at": "2026-12-02T05:16:44+00:00"
     },
     {
-     "outlet": "日本経済新聞",
-     "title": "関文科相の問責、26日提出・27日採決 与野党が多数派工作",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CM2tVaU9rYlJIZWZ0LXBjUDgwQjhsdnMxNFplMG9QeFltSTNyQ29zeVNqckpFcUhMTVpuTjJETzBwYnNaaThUenNsY3hpTnQ1NlF3eFYydXlJYXJnOTB6Rkd2bU1RV1hYdGViSQ?oc=5",
-     "published_at": "2026-11-25T06:55:59+00:00"
+     "outlet": "日本テレビ",
+     "title": "問責決議案否決後に“新事実” 関文科相 政治資金パーティーを“後出し”説明で野党が厳しく追及「隠ぺいではないか」",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42dndndllYaE9TdFhHR19aZWFOWHBmbEI5Yll0WmZEV3JUT2hBT3hXYktGekRmWXdXU0JobUxNMl9WYWp2Q1V6eF95R3NEalJueVhEU2xuVExHRlFoSE8wbzQyRGk5dGZtVUpvWm1RTEZXX1ZvY1pCQUdiNHB3QQ?oc=5",
+     "published_at": "2026-12-02T15:43:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【中継】関文科相、問責否決後に新たな説明 野党側「隠ぺいではないか」と追及（2026年12月1日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByZWNJRHVQTDdQb0poNUNseHFQVXE0YzRkTURBTmUwOE1sbkowby1XQXhzSC1tYjBPZFdQYXN5bkM2TDdobUJQeDNlb2dKTGtyNW5jclhCTUdkZHprWnkyTnk5bl90WVBfMEVXR3ZNUTlQMTlOei1BbjdQb003UQ?oc=5",
+     "published_at": "2026-12-02T03:03:00+00:00"
     },
     {
      "outlet": "日本テレビ",
@@ -20929,121 +20981,109 @@
     },
     {
      "outlet": "日本テレビ",
-     "title": "関文科相の問責決議案、否決 4票差…与党からも注文相次ぐ（2026年11月26日掲載）｜日テレNEWS NNN",
+     "title": "関文科相の問責決議案、否決 4票差…与党からも注文相次ぐ（2026年11月26日掲載）",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pWlNLVHN2d3BmckNadHZ2a00yaTFWcThwalFwWGtkWTc5VVhKOEs0N19EaDZKSDh1NmcxTVIwbnM5RGxVTTVQbW00RlliMnZiTDR6clNxTlZudmtGOXk5NzhwdFlaZjR5VGhBTnI4RjV4bngzZHc2b2VhQzkxdw?oc=5",
      "published_at": "2026-11-27T05:44:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "関文科相、大臣職続投の意思示す 問責決議案の採決に先立ち（2026年11月26日掲載）｜日テレNEWS NNN",
+     "title": "関文科相、大臣職続投の意思示す 問責決議案の採決に先立ち（2026年11月26日掲載）",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LX0FUNi1OM0hJdVdWeldheVNBc0UzWUd3TU1GcG1pVmUxWXFFMXo2X0Y1bHZZcjZOZlNKeE45b3F2azJnaFJJY0s2YWp5OGp6a1pJckN4a0JwdVcwNWM1UE95T1ZzSEx3Y0tfQVhvUy1PVC1wbEo0NEF4aF8?oc=5",
      "published_at": "2026-11-27T03:33:00+00:00"
     },
     {
-     "outlet": "日本テレビ",
-     "title": "【動画】関文科相の問責決議案、否決 政治資金パーティーめぐり 参院本会議（2026年11月26日掲載）｜日テレNEWS NNN",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SV20zTVVWM3dJVEtfZzhqaXc4VFNBTGdrd3JobXZGYXE3bndiS3VwWXY0VnhkdTBfdWJsSWFOTnNhaGJDZWctMTRXeFVYcDlNZWpmUXVLTVVkU3U4cE94U2psaUxpeXhnX2Rwck9wRm5MNW1aXzRhLXp0ZkoxQQ?oc=5",
-     "published_at": "2026-11-27T03:18:00+00:00"
-    },
-    {
-     "outlet": "日本テレビ",
-     "title": "【中継解説】関文科相への問責決議案あす提出 “否決で大臣続投”強気の官邸 4議席めぐり…「最後の最後まで票は読めない」と話す幹部も",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UOG4tWlpYejY3SDQ0cXFsbHI2LVAwek1UQjhyUkR0Q0pjWTR2RHd4T1hVMm5PVzVqUE5Md2pHYS1NMW04dURGRHZyN3J1bm42N1Rsdlc3OE1qQ0M3TVBrazktaC11UVdyZW1yX3VxVHBJenM2dEtOY1hpTEFvQQ?oc=5",
-     "published_at": "2026-11-25T09:45:00+00:00"
+     "outlet": "TBS",
+     "title": "関文科大臣への問責決議案 わずか4票差で否決… 自民党からも「猛省を促す」と苦言 高市総理は“大臣続投”質問に答えず【news23】",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RcG9OQ2JfSEFiaWd2OE93NDZWMExmX2RwWjljZUc0ZGJtRXpQVHdROFFsQVJwbUJuWmxhVFZhTjFIZ2oyTy11ekQtWHVHVDBYSUZMNVVHVjZINVRQVEw1Szh2LU9lZEVLZWxnRlVNVFZsaHpK?oc=5",
+     "published_at": "2026-11-27T17:25:00+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "【速報】関文科大臣の問責決議案が反対多数で否決 参議院本会議",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40MENuR3ZNYS1OeEUybUY3OEZSSEM2andSb2lvMy12bjNuVUVZU1M5bkpvR2ViWjVfVUQ2VHBVZFRpMjMxTDFWNXJkWlZ3Ql9WdmdPV2gwWHA2WTQydGZ4ZHJILWV0SmU4LTFzaElrR3pzTmZ1?oc=5",
-     "published_at": "2026-11-27T02:34:00+00:00"
+     "title": "関文部科学大臣への追及続く 問責決議案否決後も新事実判明「やり過ごすために隠ぺいした？」参議院本会議で立憲・小西議員が迫る",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80a295c214N19LbXVDZWwwRmljcjE0Y2Y0NWdNTUVXZ0NwaXBvUC1XSlJJd05TcFFvbndoZGRpNkUwNDdDQVVvUWpfZWtDZ25UOXlhVE5PcnBMc0x0c0ZoNDJqMGhXbTFWZVpINnMtYVEyUHd3?oc=5",
+     "published_at": "2026-12-02T02:44:22+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "「説明重ねてまいりたい」関文科大臣の問責決議案“4票差”で否決 与党は食料品の消費税減税法案の審議再開目指すも野党は追及継続へ",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40bGRONDNHR3ZVbTh4NmtHdDRwbVd2aDBrWGRTWmNrUFpmejBDVVRYNWdRX1d3TzdqWUNtTFJyU19vWUo2Qy05blhFMk5GTzhFX0hPMWF1MFc1d2kta2xSbFdUS2pWOFh5SGZPQkhRSUFEcEMw?oc=5",
-     "published_at": "2026-11-27T09:36:24+00:00"
+     "title": "「消費税減税も議員定数削減もほぼ確実に成立」ジャーナリスト・武田一顕氏の見立て 関文科相の問責決議案採決を「与党も野党も最大の山場と位置づけていた」 | MBSニュース | 関西の最新ニュースを分かりやすく。 (2ページ)",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84b1BONEZxcHpmQTlHNlFScTB2b09QWkhEdEpuQm5mMEdVbUF5dVNYcnZ3ZjUtVnRFclVQd3BUb1lLQl9VT3NlQXp0R1k3RXNqclFsazlMd0RwS3lmRW1OazNBZw?oc=5",
+     "published_at": "2026-11-27T22:00:00+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "関文科大臣の問責決議案 きょう参院本会議で採決へ 可決なら他の法案審議に大きな影響も",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXX1BwQ1VreC04U2x2ZFZ3N25ud1BGZE9GRVA4LUZKWFZUZTNKckRxMURERzVNM2podFpqUHNzODZQYXpWZEJQelhEZTdqU2lPM0ZTS3NaenVoNmhzRktoLU0ySG93cmVXUjVuZS1QQ2FZUm0z?oc=5",
-     "published_at": "2026-11-26T18:57:26+00:00"
+     "title": "実質同数だった？関文科大臣の問責「否決」なぜ日本保守党は反対したのか…「消費税減税」「定数削減」残り2週間の国会攻防【Nスタ解説】",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjdDVhTXY2S0l6WkZTYXB4ZkF2RDEtZF9MRUNUM3ZDTDZvMXZqbUQwX0hzdmZSYUo0Z2FfQTIzQTZYdXNLdng5QVBSV1RWcVRENmxaanNfNA?oc=5",
+     "published_at": "2026-11-27T13:38:00+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "「国会停滞許されない」「否決に全力尽くす」 関文科大臣に対する問責決議案提出受け自民・松山参院会長が会見",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IS2E3WGJOZ2R4ZmtvdEVFREJMT3JNc3lFSXRtZXltdmlwWUZLU1FGMERGcGUtN0Fqbnh6V1dINkNrSHZaN3luVEtXWEMzNDFTaklxTDJNMXpkeWdSQnplTl9oMXBXbzIyendpTmpSOVo4elNr?oc=5",
-     "published_at": "2026-11-26T05:42:34+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "官僚出席パーティー「2回→5回」関文科相に野党が問責決議案26日提出へ 高市総理は続投容認も参院過半数めぐり緊迫の攻防【Nスタ解説】",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qSFJvaGZzZFN1QUEtdEhEbjc0a0lQU3ZxYVlybWQweDV2RHM2aDUySVhka0JMYXY3M2xoN1VDNjV0YWhRal9uNzRPVFN5aHFLT2d1UlVCenR6QmwyVlNJbW8zUVdfWHBBR1VfMmNldExyRkRz?oc=5",
-     "published_at": "2026-11-25T12:15:00+00:00"
+     "title": "自民・鈴木幹事長「国民の疑念が払拭されるよう引き続き丁寧な説明を」 関文科大臣の問責決議案 否決うけ",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rdVVYQk9JU1RlNmdsUDNxclVhRDV5QlBvQlMxbWI3UVBnd1Rua2txeU13aXd4S3FHeFJNd2tKSVBLbEowYmxwSmRSWlhrd3IxTTJBOWY0VQ?oc=5",
+     "published_at": "2026-11-30T11:54:25+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "関文科大臣への問責決議案を提出 野党8会派 無所属議員の動向が焦点",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HYUJldktZVmpOQkZCcnN3WC0waWtlX1BvaVBlazE2ckxXV0xDRWlXcWJ2QnhScjRmRnZmT2wyb0h4ckZKVDI1QmhCR01tVzdYMk9TaURUNDMwSlhzeml5RFAwUDNPRTRMTkdrZWF4c2ktcmc?oc=5",
-     "published_at": "2026-11-26T03:05:12+00:00"
+     "title": "関文科大臣が“隠ぺい”を否定 新たな問題公表は「慎重に確認を行ってきた」",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISm9jeDhrSWxaUVlRelZVUDlmNlRXal85Y25IeWZWYUp6T2ZCSjlSMWtpLU5mMkZydFNmdlFRbzEwcy1TQmdZWXBQTVp0akNkbGZJTVRqZVdnaEVOWmhVUjhWeXNYYmpGZVlwUC1xdEZCVGM?oc=5",
+     "published_at": "2026-12-02T03:24:11+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "自民・松山参院会長「問責否決に全力尽くす」",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XN2VrX2VTMEFPclBDOVJITnRMSWZWcklCbTNRNDlXZDJJQWpLajVyNm1RNTZ4S1FPWGhUdUY2cjRreDFjdnJ4aWJ3Zkc4TWFIcmw1UkJMengxUU5HeGRVcTl1V3N4cFdzc2x5dmtBeDJYQ3M?oc=5",
-     "published_at": "2026-11-26T05:00:13+00:00"
+     "title": "関大臣 問責否決から3日で新事実…去年も政治資金パーティーに官僚が3回出席",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pVEprM1NVTy0wREEwNVk1QlZWTjM5dWtGeHc3MmxwelZTVXpWaVFpUVFYWWhnM1JWX3ZCbkVPTXE3MW1pZXNsWG5veGtDd0g0MDFlLTRkcDZoMXVNRkUzMnA4c1JNcjNVNldXcVk2eTYtWHc?oc=5",
+     "published_at": "2026-11-30T14:46:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "立憲など野党8会派 関文科大臣に対する問責決議案を参議院に提出",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGSGFGXzEybTFUSGNzVDRoMHFtT0g3M0pJZnVHZVdtd0F4b1VkWW0zWHhqVTgzTTZvVU5JLXJUa1h1UUR2WHQySTBDYjBkZy1ldFlNaTZGZEhIWXBkMDVSZVNaekpJbUZVdlVmY2NoUU5sVTg?oc=5",
-     "published_at": "2026-11-26T01:11:37+00:00"
+     "title": "関文科大臣問責決議に反対した議員からも辞任論 総理、続投への明言避ける",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTDRXcGhvXzFNenk2QWJvWmdkd3Q5enVETkdiYy13Nlo0c3dtV3QtRUg2YVo5YWFZblFHeFc1MWcwSXozOG5XSDVBcVRob2dPNUJHMWZlaElSNm01ZnUtV0dlS2R4NkJSaVQ1RS1PZDFWMVE?oc=5",
+     "published_at": "2026-11-28T02:10:47+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "関文科大臣“問責決議案”は紙一重の否決",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02ekFVMnBHbUJpb3pteW9oUlhNVTFBZHZrXzIzQjZzSHZaWTdkcDRueUNoNS1qOVU1V0xyUHE4TUlWeUdnRHpTYXJ2d2ZQOGdfUUhXZFAxa0dtaEE2OHlMZW9ndGNFck1OMEdmQ0NldDI2TFU?oc=5",
-     "published_at": "2026-11-27T08:49:59+00:00"
+     "title": "関文科相パーティー問題 会見で「確認中」連発 「記憶の有無」も答えず紛糾",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wZl82Ymk2bWtTNzNTWnhHS0lPNm04X0Z6Wk9wVFZlQk5CYXBPRU9sUHFlb1dVZWR5ZEJ1U1owRTdEUElGQS1QdEc5SkgzTTdOemFPV0NUWjFIRE9sSUNCMU55RzlRNlFFWmhhVEl2S3Q3Z3c?oc=5",
+     "published_at": "2026-12-02T03:10:29+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "【速報】関文科大臣、問責決議案の否決を受け「丁寧に説明を重ねてまいりたい」",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FeUhMVFhxNXZQNnZQQ1FYa0UzV3h6OW96LURGTjYyb3hVSG43SHdmVEYxbk1rYlBkOTZXV1k4Njdhdjh5dDkyMmZ2NUtsUGxlcVNaSmhoZWhmVmtpQ1BEN2N5clZVamNNWXNXMDVrYlA5QQ?oc=5",
-     "published_at": "2026-11-27T08:37:52+00:00"
+     "title": "関大臣に与党幹部からも苦言相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtZ1VXd1NoT3J5eXdndEhpSUlkaGlZdnNRWV9RcTd0dXlsdExXRUUtaENLUm02dUh2d1VUTFNwMnFHS1Y3aDNwSnlWcDYxNXdqWHREcTk4dnhzeEl0TW1xSWFSWnM1bGdlQkl6YllRSFVCOUk?oc=5",
+     "published_at": "2026-12-02T07:44:44+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "関文科大臣の問責決議案 野党が提出 あす採決 過半数巡り与野党攻防",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pUzlHVkJiV3RpMWtNaDd0OWhaT2U4VVFIMzdVa2FTOFZzd0NIcEw1MW5ldVRWTjV1cU1ZWTAybzBQWjFDdC02WVNIdEQ5Zw?oc=5",
-     "published_at": "2026-11-26T15:13:00+00:00"
+     "title": "「高市総理が『守る』と話しているので…関文科大臣はかなり強気の姿勢」関大臣の問責決議案否決 高市総理の胸のウチは？政治ジャーナリスト青山氏解説 関大臣も簗氏も“旧安倍派”「相次いでクビは避けたかった」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JRmx5TVhlNFoyYnNMWEUtS21vQTdIeFlzX0tUODN6Q1hsOHk4UFRQZTlnUWpDdjR5Q1VDOExPeFBYTGlIVzNQTXdKR1BRQQ?oc=5",
+     "published_at": "2026-11-27T08:30:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "「不透明な政官財の癒着構造を主導」関文科大臣の問責決議案 野党がきょう午前10時に提出へ 参院9会派が賛同",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zRWpkNEpTRFRKak1pc3VqMlJwbUwwSVVEc3pNVkxVQ0VXYkxkMTNyODVSUlBqSUZMWHhNbTlDSnVyRllveXFYai1BMl8zQQ?oc=5",
-     "published_at": "2026-11-25T21:54:00+00:00"
+     "title": "関大臣問責決議案“4票差”で否決 高市総理「コメントは控える」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BOEJIMHhseENlYUYwQnZ2V3U4NHVxczBfc3FuRTVPaXRZU01BLW43czJ1LTVndlk1aHFkelA0b29LQWhkSS1HOUp0QU5iQQ?oc=5",
+     "published_at": "2026-11-27T15:37:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "【速報】野党が関文科大臣の問責決議案を提出 立憲・国民・公明・参政など8党派 あす参院本会議で採決へ",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QbFE0ckp1alhTLTAtODMzZkxodHlPWTl2aExKd1o5X3JMelA5NEw1R0FMZUV2SVh3aGFLZGlqb1llMEVRMERuNkNaLWFOZw?oc=5",
-     "published_at": "2026-11-26T01:02:00+00:00"
+     "title": "関大臣の問責決議案否決 総理「説明責任果たすべき」 自民・麻生副総裁らが会食 政権運営など意見交換か",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53aHlvWmdVMktVSldYTHZMNE5pWDVuMDF5SExXVGRxNERRcHk3aFk0V0k2aFQ4RGpiQWNTVnppRG1tWFp5Zm9mNUhSZzQ5UQ?oc=5",
+     "published_at": "2026-11-27T22:49:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "関大臣の問責決議案 野党が共同提出 あすの採決までギリギリの攻防",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXZ0VLbDY0bEp6Y0dmNHR1QUFPdjd0djVVODRzWHJlQ2VsSjRHQTJZWERJMDVTbjhFV251RGJlX3Z6UUszaG1jeTBUajkyQQ?oc=5",
-     "published_at": "2026-11-26T06:08:00+00:00"
+     "title": "高市総理「コメントは控える」 関大臣の「問責」4票差で否決 「国民に疑念持たれないよう襟を正すべき」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jQ1czZ2c2ZmcyOE8wQ0ZTQkNkZWdCeWdTNVVsQ1ZOMFVjUkVXU1Q1VG1BWmI4dU8xdFVPcGJtYVNTR3dxblFQM2ZPeE1jdw?oc=5",
+     "published_at": "2026-11-27T11:03:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "自民党幹部「戦う時は戦う」関大臣の問責決議案提出に徹底抗戦の構え あすの採決までギリギリの多数派工作へ",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUGNJVVJ0bmlWbUFUSEw2SXJ5X1hndkxwU3FHUWtoRzBGaEFOMVdRT2xMcVNoc0pLRGFPb2FYNWNXb1RpNUF2bThtdkhqUQ?oc=5",
-     "published_at": "2026-11-26T04:13:00+00:00"
+     "title": "高市総理「会期内の成立に向け協力を」 消費税減税法案など 吉村氏は関大臣めぐり「猛省を促したい」 政府与党会議",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OV0xfa29SeWdWXzdoNWo4S1pWbkFVZE50ZFFKV3BMTDhDQ0otYVYteXotWExuUGdZT0lrMkdfZWFVRTNCQ2FteXExQzNTUQ?oc=5",
+     "published_at": "2026-11-30T08:42:00+00:00"
     }
    ],
-   "japan_main_count": 10,
-   "japan_main_checked_at": "2026-12-01T10:07:14.096130+00:00"
+   "japan_main_count": 11,
+   "japan_main_checked_at": "2026-12-04T10:47:06.307077+00:00"
   },
   {
    "id": "079fc20f-f46e-4c60-a10d-851259c68b39",
@@ -22734,7 +22774,7 @@
     },
     {
      "outlet": "日本テレビ",
-     "title": "日本政府「遺憾だ」米通商代表部が新たな関税案 （2026年11月25日掲載）｜日テレNEWS NNN",
+     "title": "日本政府「遺憾だ」米通商代表部が新たな関税案 （2026年11月25日掲載）",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tbnl0aTh4NlBzNnVZWm1FSFVzdU1Qd3dVVVZ1TVdkRldEbDRKLXV2UU5QQkNNRWtVMDJ2VjItYVEtd3VfcExZQVVodGdBVTJWNXA0cHJfaTkyUFFTM0VGTzlLdTBNTGpMcXFnVTl5UHRTSkVPMjRDcGN0aGpKUQ?oc=5",
      "published_at": "2026-11-26T02:47:00+00:00"
     },
@@ -22745,50 +22785,26 @@
      "published_at": "2026-11-26T03:06:11+00:00"
     },
     {
-     "outlet": "TBS",
-     "title": "トランプ新関税、米経済にどのように影響－日本含む14の貿易相手対象",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92aTZNSHhwWjdoWUhyNGZDeGl4ZEhqY1ptSk5MejFlcDZJRnR0bHdqMkItT3ZzeFQ0SWJnUUhlOXlqLXF4MDlMeDZEdkN6N1BCNm92bDVfX1duQ2VVMXp5bGZHZUYzUW5SNHZXWUpSU1F4SzFh?oc=5",
-     "published_at": "2026-11-26T02:31:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "トランプ政権が14の国と地域に追加関税案 日本には最大15％…政府関係者「去年の日米合意の内容に沿っている」",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tbTZaRHpfLXVOeE8tajhHZHVNOHNnZzZhRkF0T3FEUjdaYW5qdF9OQW1XWXRILTRlWVNhWDBVOG0xWVdUUFQ2alBIMGs0ck5HcV8zSVdQSnlkbVlpLVg0Um15V2V0V29XTXF6bS1XanROdUVk?oc=5",
-     "published_at": "2026-11-26T02:51:24+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "シンガポール、トランプ新関税計画に「非常に失望」－見直し求める",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WRDRNbTVLS2xueTMzYm1BR081SHlBZTlJVnBBMEFDNEh4dm1fRW9UTlBlRWZBaU1uSDF3R2NWWVVLMnJsUjhZRlcwY1VkMjlvSEdST01VUHlZTFJXZ0g2aDhJVWY1MXJCRWZnajlsaDhQb1Fk?oc=5",
-     "published_at": "2026-11-26T08:03:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "トランプ新関税、生産移転の「脱中国」に水指す恐れ－各国・企業警戒",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95T1diZ3ZMbjNHQWlqdnZhQm5HdG9IODdyaVE5VTZzQ2xVRWtHcEMwVkpvM3dRYTN4MFc4dDJrMXFpcUozdkJJWGk2bWRyRUswdGR4YURtRTBzUUxhT0hTLUlmdDk2SWFQckN2U3hpMDRRWjlS?oc=5",
-     "published_at": "2026-11-27T02:01:00+00:00"
-    },
-    {
      "outlet": "テレビ朝日",
      "title": "木原長官 新関税案でアメリカに「遺憾」申し入れ",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tOHBuN1E5TjFGZmdVajVuTUlwc2xQRFpBeGxXOGNUVnpiTVcyWjF1Q1FFS0JLLTBGSlpnc0poWTdlSHlTZ1hubmRwZ095SEV4OVY4RHFOUDNuNDJFUTE1OWpXem02ZlMySzNkQ1B0VEpVdTQ?oc=5",
      "published_at": "2026-11-26T04:09:16+00:00"
     },
     {
+     "outlet": "テレビ朝日",
+     "title": "アメリカが14の国と地域に新関税 日本は15％上限",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3UFB2eVpiVXM0UmdtdVJ2VExqcmlVYWFobGx4QnVhR3F3TWZSM0I2azlaTTRuNkJNaEZCVzZkeW11UHhXR1RQVzd2eE9LNXVtTjB1YmdZOUJpNzU2YjNFS25WeWZGNzBoTFB2MTltVElvTy1IaUYxOEFn?oc=5",
+     "published_at": "2026-11-25T18:31:54+00:00"
+    },
+    {
      "outlet": "フジテレビ",
      "title": "トランプ政権の新関税「極めて遺憾」アメリカ政府に申し入れ 木原官房長官",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UMUNYazVna2h1dlVNRmZYYW1SaEZMTEtsSF9GT0ZKSFA5dGF2UHh4cGdtNXZaTlFrU0p2eHdpX1I1UHRjdFVITjl1Z3R5Zw?oc=5",
      "published_at": "2026-11-26T03:12:00+00:00"
-    },
-    {
-     "outlet": "フジテレビ",
-     "title": "トランプ政権が14の国や地域に新たな追加関税か 日本は最大で15% 中国は新たに20％追加も一部除外",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3VG50R3QtS1FxclBsSmxITzBiZGktREpxM3BXdldLNTlya2gtaWx6Vk1KSXF2c0lFMHc4VnB4OFk5TF95QzlmajVRUVNkdw?oc=5",
-     "published_at": "2026-11-25T22:00:00+00:00"
     }
    ],
-   "japan_main_count": 5,
-   "japan_main_checked_at": "2026-11-28T03:22:58.015224+00:00"
+   "japan_main_count": 6,
+   "japan_main_checked_at": "2026-12-04T10:47:16.805178+00:00"
   },
   {
    "id": "48b5b154-cebe-479d-9a85-2c0b379a9f2a",
@@ -23014,7 +23030,125 @@
    "japan_views": [],
    "japan_split": false,
    "overseas_view_ja": "独立した媒体の南華早報は、迎撃されにくいミサイルで日本が反撃能力を高めると、配備を防衛力強化の動きとして伝えた。平和憲法の範囲内での大きな転換とも書いている。中国の国営系の環球時報は、高市政権が軍国主義を復活させ、攻撃力を拡大していると強く批判した。北海道住民の反対の声やロシアの報復示唆にも触れ、日本自身が代償を負うと主張している。",
-   "search_ja": "北海道 上富良野 高速滑空弾 配備"
+   "search_ja": "北海道 上富良野 高速滑空弾 配備",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "【詳しく】長射程ミサイルの装置 上富良野駐屯地に搬入 背景は",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mcTJNUmQ1WGRZT2dsUFpqN1FYdWVsR1l2Mi1GWWJXRW81Q01ZSGhSQUo5R2hRZ0hBeGlWdm5uWjA1S2xyLVZ6a2NuWW5rQVNwYkN2Sng2ZGRESnBMRHBv?oc=5",
+     "published_at": "2026-12-03T02:32:05+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "陸自長射程ミサイル 12月上旬に北海道 上富良野に搬入・配備へ",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkMXRVSEhKc3NBNTBMYUJMcDNENE1wWjZJaG9ic0pwT1NGS01ZUXFCSjBqbDRHWlBVRW1rdzlaN2ZILWVyWmYyQ2ItMGRNV0RrSHg3S2tKNGtUNWZtazFr?oc=5",
+     "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "陸上自衛隊の長射程ミサイルの装置 上富良野駐屯地に搬入",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mbmQxdjBVZUFucTZEdkhmM29tZ2t5NUI5R2hobkt1NGsxLWJkVFA2c29fWGpJdlAxY0VnYW9EMEFTbk1BWXdCNHFEejdRVEpmOWFsTmNYT3luT1JvVXRn?oc=5",
+     "published_at": "2026-12-02T21:22:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "反撃能力持つミサイル 上富良野町への配備今月中に 陸自 [北海道]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82czJSMkg3UUxUQkFUMnJZTm5saTJMTk53Q2RzNEtTaEFYLTVXb0k4alJYNFltTWotNUpaMVdYcDB4ckw3Y1VPOWZCYTViYXdta21LSUNBekJQWHdlaHdOYWF1Y3gwUGM?oc=5",
+     "published_at": "2026-12-02T01:00:01+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "長射程弾 11日配備 陸自 上富良野に発射装置搬入 ／北海道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82TXg5cEFXOXhBSUxGZTdOSlF2eFNGSG82T1hOM2QzNGFhNW1DWklVWmNLV0NXUEltcmJSTzFPR25XcURETGZLUUFxWDM0bGI4cHpoc2lLSm5OcmZ4VVZPaWl2anFIemF5?oc=5",
+     "published_at": "2026-12-03T20:00:20+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "長射程ミサイル「25式高速滑空弾」3日に上富良野駐屯地搬入へ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFTnFzdEpJT3lOOTZGOXZ2Zy1mLTdQZExESGZFVFl2SjAwYkJzTDNlYmZCclhYRjRoNzMxanhSTWpRMHpZRmRPNk5YVDI4UGJXYzRXSGRaZGYwWFYySHh1NjFDQjdkZy04?oc=5",
+     "published_at": "2026-12-01T13:17:37+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "陸自長射程ミサイル 上富良野に来月配備 防衛省 ／北海道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwZVMwNzE2dHZWX2xaR0RNaUpKb05mV0F1ekxGbVVtRkF5Z0hia3VGbVM2cHZ3bXBqUG5Jelp1X1I4ZUlxdTFEa0pDT3BPWnQ1VGpzQlFpSUhBemFFSDdTR1VrdEl2c2o2?oc=5",
+     "published_at": "2026-11-26T20:00:15+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "陸自、12月に北海道へ長射程ミサイル配備 離島防衛の抑止力に",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHZlllYWtvcUtiMl9IY0IzUzJ3al8tbzZlVV92RGVObk44MEFyRTl4VHJ2aUpxNW5tai15c2RCcU5wWHpGZDlpUTQ2VVpQZUI5MERSSmI3aERteHU4RmdpOEdHSnR5NmlmWUFrTA?oc=5",
+     "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "「２５式高速滑空弾」を搬入 全国６か所配備…北海道は初 敵の射程外から攻撃できる“長射程ミサイル” 陸自・上富良野駐屯地",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EbGFuSmJhc3lkWXVUb0UyS0J5aTUyMFRUSGVVMktDMmNrall4R0tsRDk4X0FQN0dDaUxQWFQ2ekZpXzhfeWdNcDBXaXRsVEE2djJiaDU1SXUxUElVRVVBVThuQ1NhTVRHYm9tazdvMmtyc3hVcGw0UnRxQXFXd0k?oc=5",
+     "published_at": "2026-12-03T09:47:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に早朝搬入 11日の部隊配備へ 周辺では市民団体が「十分な説明がない」と抗議 北海道",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zNFpXR01XM011VWdkbExsanlBVDVoMFp2dXpXbGNpQ202UWhmRDdOanlJX3ZWT0dtaXRNN1MwNkFtMUotOWNSV05EbnBJR1JxeE40ejdZb1R5dw?oc=5",
+     "published_at": "2026-12-03T04:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "長射程ミサイル「25式高速滑空弾」が上富良野駐屯地に、防衛能力強化に地域理解進むか 町民「怖いなとは思った。なんだかんだ狙われるかもと」 | 北海道のニュース｜HBC北海道放送 (1ページ)",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53YmNOLWIzNmxybnc3UXFOQ0N5ZGdpc0h3ZlpYdk56VFpSR19qcE8wa0RMNnNWYlJPNzdjaU1kc3UtZFE0SWFXYUpDU2JiNXV4NHJfS0pHUjczX3VPaC1idFdfZy1BTGM?oc=5",
+     "published_at": "2026-12-03T10:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に早朝搬入 11日の部隊配備へ 周辺では市民団体が「十分な説明がない」と抗議 北海道",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZ251YUtMc1Awc19VZ3lNZTNmcVl0VDZ0eXFQVGtxbFowekFuZDZNM3ZSeDVqOGpIVTBRb0k4Sjc3RnNtNzVfc3pUcW90djJxR1JGV3dRV1VrX3Y4dDVYYmJIa1dtSmtvVEUtX0xJNnBfVXY0YktyUUxPM3ZHQWd3SHFpOXVCTW5PMTRZbUh5RGxFWGhBRUxzYjRvNjVJUlZHWE0zand5TU1ZU0tZR2FuZ1dJLVJxSkhoZ1VROF9wZkhqamFnUGRWR1dPZlowR2xmaXRvdkFJR1JMTENPa1p3OU5jdUJzdE9aMkFTQ2s4S0lyYjF5SGc?oc=5",
+     "published_at": "2026-12-03T02:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に12月配備へ 住民への説明会は現時点で未開催",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zcXZRUnRFaGlnX2ZiSHR1QUp5QW1lVWZXRjBhSEdUYXh1T2Y5OURrQThBbWg5NUhrZHZBbVV3bEViRDJ2X3Z0dGdKVWU2TVNfekVSOUxYTQ?oc=5",
+     "published_at": "2026-12-02T08:44:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に12月配備へ 住民への説明会は現時点で未開催",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZWpuTkhFNHBxXzJjYVd6VkN5T01GRzRGZzR2SGVOeTFQMjlzMHZJbWt2RkQwdzNjTUdHTDdSLUNhbVc5TlhiOXQxUUJxaGp5Zkp5R2phTDlhcEtzeng4?oc=5",
+     "published_at": "2026-12-02T08:44:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "陸自 長射程ミサイル発射装置 北海道の駐屯地に搬入",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MeXpTXzgwdUgzb2hpOVg4ZU5DNWJBV2h4eTRuTmNmMG4xSVpVZU04U2YtTjltNU1VcDQ4bENwTFhBSGVXVEdORnE4c25QRmd1OHE1ZzczTkhyODJ2LWdYUE5VSk5EazZxNDVoRXQxdTJGZw?oc=5",
+     "published_at": "2026-12-03T03:32:12+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "北海道で初の長射程ミサイル配備へ…上富良野駐屯地に「25式高速滑空弾」発射装置を搬入＿射程は数百キロ―反撃能力担う一方で説明求める住民の声も",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uZUt4d3VUdVhNdDd3Zm9QV1RXeDBqT2VVYXdVMDNyTkdjVFc5ZVpfY3FUc3V3WHJYQ29MbmFfOTdFbFJkRk9jb2VsN0cxUQ?oc=5",
+     "published_at": "2026-12-03T10:30:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "【北海道内では初配備】陸自の長射程ミサイル「25式高速滑空弾」発射装置など上富良野駐屯地に搬入_射程“数百キロ”…相手の射程圏外から攻撃する「反撃能力」新たな運用部隊も配備へ〈北海道〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jeS11cW50azlHdnF6SkVfbDRlVGlrRWMzczRkaUEzWlZRa24wLTFCdmZxVWhOcTRXd2RBcGMwMnJKOVpxbUtvYzk4RTRrZw?oc=5",
+     "published_at": "2026-12-03T02:55:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "【北海道に初配備】長射程ミサイル「25式高速滑空弾」12月3日に陸上自衛隊上富良野駐屯地へ搬入～2日に苫小牧港に陸揚げ『敵基地攻撃能力』有し射程は数百キロ〈北海道〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hV0NRMXZmeVRFUjRpaU5oNXJRQUlpekdrSmlGMklkLXFPeXJnYUJXLUJhd0JlMXNzYmZPa3hpcmI0X1dUUi1mVDVaU2I0dw?oc=5",
+     "published_at": "2026-12-02T02:55:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "【北海道内に初の長射程ミサイルー来月配備】射程数百キロの「25式高速滑空弾」12月に「訓練環境などの観点から」上富良野駐屯地に配備…有事の際に相手基地など攻撃する反撃能力として使用〈北海道上富良野町〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uQUcxU3hpUnZhLWVaNmY2ZlhtOWJqR2Jlb1pPbThZNVRhSmlRUGFQMFZCendOeGUzMFhKMWhScXZOR0NBdzFvVThtQ3ZNUQ?oc=5",
+     "published_at": "2026-11-26T20:30:00+00:00"
+    }
+   ],
+   "japan_main_count": 2,
+   "japan_main_checked_at": "2026-12-04T10:47:28.564225+00:00"
   },
   {
    "id": "5d2c8c80-4377-4847-8be2-dc750260ace4",
@@ -23372,7 +23506,17 @@
    "japan_views": [],
    "japan_split": false,
    "overseas_view_ja": "SCMPとストレーツ・タイムズは、機構の累積損失が国内スタートアップへの投資の不振によって540億円に膨らんだと、ほぼ同じ内容で伝えている。ストレーツ・タイムズ（共同通信配信）はさらに、経産省の要求額が4倍超に増えていることや、与党幹部の「魅力があれば政府の支援なしでも成功できる」との声、ストリーミングで外国企業が優勢という財務省の見方も載せている。両紙とも見直しを淡々と報じており、特に強い批判や称賛は見られない。",
-   "search_ja": "クールジャパン機構 累積損失 予算 財務省"
+   "search_ja": "クールジャパン機構 累積損失 予算 財務省",
+   "japan_main": [
+    {
+     "outlet": "朝日新聞",
+     "title": "クールジャパン機構、名ばかり「官民」の無責任 積極財政にも課題",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwajF0MDh1MDdPNUk4VUNJZ1hUTUVZRFRrN0V3T1Y5c1ZuR3ZKMl9CWGNPSXlVWGpPVXhxUlZCVVZsUTdVZ0h6ZWdSQUtITExtT25reHJvandJWGlNc2VyUTlCNkhsUm8?oc=5",
+     "published_at": "2026-11-30T22:30:00+00:00"
+    }
+   ],
+   "japan_main_count": 2,
+   "japan_main_checked_at": "2026-12-04T10:47:38.397113+00:00"
   },
   {
    "id": "d2787f34-af39-41cb-aed5-c53f357a178a",
@@ -23550,7 +23694,10 @@
    "japan_views": [],
    "japan_split": false,
    "overseas_view_ja": "独立した媒体のストレーツ・タイムズは、ロイター配信の記事として、前田氏が12月に1.5%へ利上げし、3月に1.75%、2027年に2.0〜2.25%へ進むとの見方を伝えている。AI主導の市場急落は健全な調整で景気後退には至らず、エネルギー高と円安による物価高が利上げ継続の理由だと説明している。ロイター調査では多数のアナリストが12月に1.5%への利上げを予想しており、日銀内では中立金利の水準をめぐり意見が割れているとも補足している。国営・政府系のCNAも同じ内容を短く伝えている。",
-   "search_ja": "日銀 利上げ 12月 前田栄治"
+   "search_ja": "日銀 利上げ 12月 前田栄治",
+   "japan_main": [],
+   "japan_main_count": 2,
+   "japan_main_checked_at": "2026-12-04T10:47:45.863693+00:00"
   },
   {
    "id": "95914598-1716-46db-9e30-954b8d2f3385",
@@ -23573,7 +23720,29 @@
    ],
    "japan_split": false,
    "overseas_view_ja": "ストレーツ・タイムズ（ブルームバーグ配信）は、少子化で国内の成長が制約される日本の保険会社が海外買収を進める流れの中に位置づけ、過去に拒否された2回の提案にも触れている。独立した媒体の報じ方は事実中心で、強い批判や称賛は見られない。政府系に分類されるCNAは、前回提案を公正な価値を反映していないとして退けた経緯と、株価の上昇を伝えている。",
-   "search_ja": "第一生命 チャレンジャー 買収"
+   "search_ja": "第一生命 チャレンジャー 買収",
+   "japan_main": [
+    {
+     "outlet": "読売新聞",
+     "title": "第一ライフ、豪チャレンジャー買収へ独占資産査定を確保…成立すれば７０００億円規模の見込み",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IVkh2VlJ0Y0Z5eEhtM0xCc3dWTkVodlE3cXBTNjFVTExwcjRLZ2IyeVJNck0xSlczMllOYVk5c0VWd1gxV1hFblBvZFlXNGpwVWZXNjQ1QnpTdWU5bUZWNmk2MTE?oc=5",
+     "published_at": "2026-11-30T10:15:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "豪チャレンジャー、第一ライフの独占資産査定で合意 買収に向け前進",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmWHFvdmtLN1JHcFhhZkg0dHp4c0tLejlZVkx4RjRsUHVja3k5S29uQ2RoY3E3U0R0RDRuakxoR2RwcVdiSW41RFR2QXE0cUJyRy1XUnFCT0ZwSkwxSzFzV3NJTE5zS1ZUTnFGSA?oc=5",
+     "published_at": "2026-11-30T01:30:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "第一ライフ､豪チャレンジャー買収提示額引き上げ-1株12.40豪ドル",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DVUNlY1pNNnZzOTl3Y0V4dWNPdi1PYWRBLU9qUHYtT3E4b21JSzNqTWFtX2JTTzBEWE90ZlZXX3ZMWnluWE1QTEFCbGV1QU1CY1pTUzNMUGxycS1kLVFvc082aHh1dEU?oc=5",
+     "published_at": "2026-11-29T22:08:00+00:00"
+    }
+   ],
+   "japan_main_count": 3,
+   "japan_main_checked_at": "2026-12-04T10:47:57.264560+00:00"
   },
   {
    "id": "373ab898-cea0-4858-bfd7-44fc7e772ec3",
@@ -23618,12 +23787,137 @@
   {
    "id": "4eaa8cf6-5ad3-4d2c-b161-d423fff57aa7",
    "title_ja": "植田日銀総裁が12月利上げの可能性を示唆",
-   "fact_ja": "植田総裁は名古屋での講演で、基調的インフレが2%にほぼ達したとして、来月の会合を含め適切に判断すると述べた。",
+   "fact_ja": "植田総裁は名古屋での講演で、基調的インフレがほぼ2%に達したとして、来月の会合を含め適切に判断すると述べた。市場では12月17〜18日の会合での利上げ観測が強まった。",
    "category": "経済政策",
    "target": "日銀の利上げ判断",
-   "judged_count": 0,
+   "judged_count": 6,
    "first_seen": "2026-11-30T01:28:43+00:00",
-   "updated_at": "2026-12-01T11:02:00+00:00"
+   "updated_at": "2026-12-04T05:50:15+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "植田総裁は、各会合で経済・物価・金融情勢を分析して適切に判断するとし、来月の会合も含めると述べた。関係者の話では、日銀内では物価の上振れリスクを踏まえ、12月の利上げの可能性が高いとの見方がある。",
+   "japan_basis": "japanese_media",
+   "japan_views": [
+    {
+     "outlet": "The Japan Times",
+     "view_ja": "講演が12月利上げ観測を強めたと伝え、OISの織り込み確率が約86%、のちに約93%へ上がったと紹介した。関係者の話として、日銀内でも利上げの可能性が高いとの見方を報じた。"
+    }
+   ],
+   "japan_split": false,
+   "overseas_view_ja": "独立した海外媒体のシンガポールのストレーツ・タイムズ（ロイター配信）は、植田総裁の発言を事実上の利上げ予告と受け止める市場アナリストの声を載せ、円高や長期金利の上昇といった市場の反応を伝えた。米ウォール・ストリート・ジャーナルは、総裁が追加利上げに備える姿勢を改めて示したと簡潔に伝えた。全体として論調は淡々としており、インフレの上振れ防止が焦点とされている。シンガポールの政府系とされるCNAも、12月中旬の利上げの可能性が固まったと伝え、日銀は物価の上振れリスクに焦点を当てているとした。",
+   "search_ja": "植田総裁 名古屋 講演 12月 利上げ",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "日銀 植田総裁 利上げは“次回含め毎回の会合で適切に判断”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DMk9uM2h6elJwbi1GLXlpZzM4bFNCUFFsUFNBWEJpcHVsTWQxaUhYMU00ZEZERDFTeHRqb1R2U2FoXzhZNG82LUotQ1NaaDhfQkJGUzNIWUVidEg4dlM0?oc=5",
+     "published_at": "2026-11-30T03:01:19+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "日銀・植田総裁、次回の政策決定会合での追加利上げに含み…物価上昇率の上振れに警戒感",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15TmJhZVMyZFRIUVJ4bDRjR3pBMVAwZnV3ajFBWkIzQzJacU16NmlZc1E1aFh2R28wRTdsLTdXQUZkS2hkWElRdFpzWU4zaDlmLU9jVkp3c196MXNYUHI2X085T0o?oc=5",
+     "published_at": "2026-11-30T13:08:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "日銀・植田総裁、追加利上げは「次回の会合を含め適切に判断」…物価安定目標巡り「これからが正念場」",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xRmNDYzBEbWtSX1VyM1Z4ZXVNeVMtbWQzdjdUZFphS1FJTGFSbWhvVE9WLUhMM1JrRHZ1VXdTRkRERDdFdFk3dE5hUE1DYXBHNFd3VTZCank0eFY1d1c2djlsc0w?oc=5",
+     "published_at": "2026-11-30T03:11:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "日銀総裁、利上げ「12月会合含め適切に判断」 株安影響せず",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qdDdTUGtPc3ZsWTlSWVVXVzYzNC1IV2lsT3pFOUU2d1BmZzRjbUo0YUR6MlFDWlBDMVQxM3RjM3c3M0hMeHRaOXF4ZC1oR1czV19iRzhUa3Q0WFZLTGgtX0t2ZVJhQko1?oc=5",
+     "published_at": "2026-11-30T11:31:27+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "日銀：利上げ「今月含め判断」 日銀総裁",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JQzJRa01KQk5wN3g2R21rQ21Zb25fYmxWTkhBV1BkT0tFenFqNmxLcU5zcndaWnQ1aWJBRDJFanpOZW1sLTU4eFpreXI5eUp2U2oyYkZ2Zy1Qemx6QW1pLVIyMU9GSFdD?oc=5",
+     "published_at": "2026-11-30T17:00:50+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "日銀総裁、利上げ時期明言せず 金融環境は「引き続き緩和的」",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jSWFta0hGM3U2a1FfUC1ocnlsR215eWlQdTlKMW13eEoxbDhqNXJGaldBbTJnY2oxbkFxelVGWWJXNnRvd0lPVmlXRno5MkRjN3VrWm1Ra3p5RGRYc2RSLVg0T19rLTFi?oc=5",
+     "published_at": "2026-11-30T01:58:24+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "日銀の植田総裁、利上げ継続を強調「次回会合含め判断」 12月追加利上げへ「地ならし」",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXJqOTh0akRYVkNobnBQUDJsQW9NUFJXYzFOYUVua3dTMnM3X3dBRkJlTTNzMW1VR0w2ampNbDFpN21TTEdNMHpxVUt6cjZ4YzYwNllZbGtBdlhrV09zSFp5Q0ZhcEhiUVpCQ0FBVF9sY1Njcm1jSzVEMk5PMEsyaTZNWDhOSk9feEttYQ?oc=5",
+     "published_at": "2026-11-30T08:50:04+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "講演する日銀の植田総裁＝11月30日午前、名古屋市",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFJNRHlSeXdJWEc4cHhVeUhPUE1fT3ljZG4tVkZieUNoSVIwcERaS3dDSXpkS3pUV0FoeUVaS0pTUEhfZ2RMLTNZQklxSXlBSzhpSGlWeXB3VHhCRUltQ1NZMEdELUthVFNSanU0YXdxanRQRzgtOXBOVjdQLVNxb2MxU1AwZlhiTnJvMXhMV3pPNi1uNXZKVG5iUlpkVlNJNUE?oc=5",
+     "published_at": "2026-11-30T08:50:04+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KaEJXZmdraU5sU2lhcXhZbWhRLVJfNThJT0xQNkVNRXZBalVEdW5WMEh6TU8xdDFLWFlqMW01a1haVUNaNzV3aWlJVGtTdUIwRHZQVmkxUUNqSHJIWHJKdDY3b19SZllHN2pWbQ?oc=5",
+     "published_at": "2026-11-30T01:26:47+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "日銀12月利上げに前向き、総裁「物価上振れ警戒」 株安でもひるまず",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03TzAzaGFiSUJ3UWpYc0xKdUIzNnJOX0JMNlhHdHhkaVVGOTBVUnVzT1FrbjBlLWFjektrQkxDMTBMVFBpSWJLSG5ZSGRxaDhKc0xINWF6UjBaUW5iOG02OWlaYnJEZThDZlJpZw?oc=5",
+     "published_at": "2026-11-30T08:37:17+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "日銀総裁、利上げ判断は「12月含め毎会合で」 株安に警戒感薄く",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aUc2OHd0cmhBX3BhWFBxdmNyUVA3ODhSZG9keXlrMEcza29nT254MzVLUDNrOEIzd0dickt4SFF3azlmd3ZkZVZ1Rmh2V0hPSWMyd0lTMFlJQnk3TUZ3SzRhajFjUmNKcmJDdA?oc=5",
+     "published_at": "2026-11-30T04:21:01+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "日銀・植田総裁 引き続き利上げを進める認識を示す 次回会合含め判断へ 名古屋で講演",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2djT0lIWTBpLVQwU1c5Q0s3MjJsbW1VVFZGQ1hRbXhxaEN1UTdxaXVSVm91c1dqMHpWNGoyYlUtZS1TTk9rNjdVQ3VFbWR6Q0NyWmp3SXJUWHJGSkY4d0dqSi1HNnhRS1Z1clZITVJabm5icnNrOVd1c0MzVGNmUjlLYncyb0E?oc=5",
+     "published_at": "2026-11-30T10:08:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "植田日銀総裁、12月の利上げも示唆「次回含め毎回会合で適切に判断」",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yeEdDYUR6WGpxbjVLeGFWYWhPd3F0aDl5YXJPSmRTQUpkSUNuTlRPelFfWVdKRDdFamZOOVlrN2p0aUxDcjJmRTRmYzBZbTNzZzE2eV9PdXJYSHdLeFdrWkEtbmpWSU0?oc=5",
+     "published_at": "2026-11-30T01:30:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "日銀植田総裁、12月会合含め利上げ判断 株式市場・AI投資への警戒感は限定的",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSW5CRnBoM2s4bUFyUTFfdXFmejF0NU5nMEktS1VaMTZVeXU0eW9hb3hVeHZxVVcza1M0WVBZUnQtRjVNS1lNLUpwWHY1TlJ0VV9ZX1JmanNPMnp3SkExdm9XZjVIV1RlZmQ4MHJrTFdOcm00?oc=5",
+     "published_at": "2026-11-30T08:15:56+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "日銀・植田総裁 次の利上げについて“来月開く会合含め検討” 仮に利上げすると3か月ぶりで3か月に一度のペースが続くことに",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HLUU0Y19HNXBLTjNDQlNTa0pwQ2x4czZaOWJ4a3BhUGJXREpNNk5qdlNmU3Y3aU5DRUdVZnN0dG9ycXpsZUR4VXZBd3pKUzI1TXAtRUNhMmdwczJ3NWlQNTVtNlc1SEo4WllNbzAwWUlOYXpt?oc=5",
+     "published_at": "2026-11-30T02:49:19+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "2年債入札は「弱め」､利回りに魅力足りず－植田総裁の利上げ示唆重し",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yTmtaMGhrcG13WDB5T2hOa1VWcXBOQjhxX005UVlJSGhGUWxZODlMWm16dEZfc1E5dVY2ckRsN2NFSEMzSVFWXzh0MHBjckJmZUl4cG5razcwUTFERDVoS0lPd2toMWM?oc=5",
+     "published_at": "2026-11-30T06:00:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "日銀総裁 利上げ「次回含め毎会合で適切に判断」 物価の上振れリスクにも言及",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hZHRZUVRaeUdqZjVyUGFSaXIxZ0xmVlR5YVhJMnByZGF5Qzd4VmUyYzViVDByNVhkeW9MVlptS2JQVG1YMHZPR1ptSW54emxMLXdYb3l2amdKRkp0czdwTWI1OGYtRjdNRG1iMjJWZVJNZw?oc=5",
+     "published_at": "2026-11-30T07:13:32+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "日銀・植田総裁が名古屋で講演 次の利上げについて「来月の会合含めて適切に判断」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aeWZaSnAtZV9HaFJ1Wi02RUs3Z3I1b2twYUIzR0N3OUpSdGhpbDFidEx0ZUZuWDNJb0ZWZWg4MFlMLVJkNnpIeWRFUnBVdw?oc=5",
+     "published_at": "2026-11-30T08:21:56+00:00"
+    }
+   ],
+   "japan_main_count": 6,
+   "japan_main_checked_at": "2026-12-04T10:48:09.414547+00:00"
   },
   {
    "id": "29d6c1b3-a6b5-40d8-8394-7cb35419b5ca",
@@ -23708,12 +24002,30 @@
   {
    "id": "907b1d1a-3cc3-4c80-86a5-878ef6b50d6b",
    "title_ja": "日韓議員連盟が東京で合同総会、初の経済協力決議を採択",
-   "fact_ja": "日韓・韓日議員連盟が東京で第46回合同総会を開き、両国商工会議所の提案を受けた経済協力強化の決議を採択した。",
+   "fact_ja": "日韓・韓日議員連盟が11月30日に東京で第46回合同総会を開き、両国商工会議所の共同提案を受けた経済協力強化の共同決議を採択した。出入国の簡素化やデジタル決済、人材交流、スタートアップ支援などが提案された。",
    "category": "外交",
    "target": "日韓の経済協力強化",
-   "judged_count": 0,
+   "judged_count": 4,
    "first_seen": "2026-11-30T07:20:11+00:00",
-   "updated_at": "2026-11-30T15:48:00+00:00"
+   "updated_at": "2026-11-30T15:48:00+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "高市首相は、韓国側議員団の訪問を受け、日韓の経済協力のためIT分野などの必要性は感じていると述べたと韓国側代表団が伝えた。ただ、デジタル分野では日本は韓国より政府の支援が少ないとの認識も示したという。",
+   "japan_basis": "overseas_reports",
+   "japan_views": [],
+   "japan_split": false,
+   "overseas_view_ja": "韓国の媒体は、議連の初の経済協力決議を前向きな動きとして淡々と伝えている。コリア・ヘラルドは決議の意義と経済界の4つの提案を中心に報じた。朝鮮日報は決議に加え、出入国やデジタル決済の要請、高市首相のIT協力への言及、1月の李大統領訪日に向けた話題を取り上げた。一方で朝鮮日報は、周氏が実現の速度や範囲は簡単ではないとの趣旨も述べたと伝え、佐渡鉱山など歴史問題の要請も併せて報じている。",
+   "search_ja": "日韓議員連盟 合同総会 経済協力 決議",
+   "japan_main": [
+    {
+     "outlet": "TBS",
+     "title": "安全保障など継続的に協力へ 日韓・韓日議連合同総会 46回目の開催",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oUlVxUDEtVGVYZTNXYWFLYlVOb2U0RlNQZ1UzOVRwVTdQTkJRMFdzOWh5RjZrcjNpLTFhZU1HeGxBcEo0Y2RBVDVZclBVRHg4ODdJUzBjQ0lLT0FhZmE0djA4Z2wwQWVRaFQ2V1BIVnNtbHlQ?oc=5",
+     "published_at": "2026-11-30T12:02:22+00:00"
+    }
+   ],
+   "japan_main_count": 4,
+   "japan_main_checked_at": "2026-12-04T10:48:20.524950+00:00"
   },
   {
    "id": "99a5f27d-6133-42dc-bb4a-9deabf117629",
@@ -23773,7 +24085,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-11-30T14:23:28+00:00",
-   "updated_at": "2026-12-03T17:55:38+00:00"
+   "updated_at": "2026-12-03T23:45:00+00:00"
   },
   {
    "id": "80ef3a19-80bd-473f-b31d-0dd112ecbbd8",
@@ -24017,13 +24329,78 @@
   },
   {
    "id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "title_ja": "中国東部戦区が東シナ海で戦闘即応パトロールを発表",
-   "fact_ja": "中国軍東部戦区が、日本側の行動への対応として東シナ海上空で戦闘即応パトロールを行ったと発表した。",
+   "title_ja": "中国東部戦区が東シナ海で戦闘即応パトロールを発表、日本は受け入れ拒否",
+   "fact_ja": "中国軍東部戦区は12月2日、日本側の「挑発行為」への必要な対応として東シナ海上空で戦闘即応パトロールを行ったと発表したが、具体的な内容は示さなかった。日本の防衛省は主張を受け入れられないと反論した。",
    "category": "安全保障",
    "target": "日本の対中姿勢への中国軍の対応",
-   "judged_count": 0,
+   "judged_count": 9,
    "first_seen": "2026-12-02T02:31:41+00:00",
-   "updated_at": "2026-12-03T10:52:03+00:00"
+   "updated_at": "2026-12-03T10:52:03+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "日本の防衛省はXで、自衛隊の活動は国内法・国際法に基づき適法かつ professional に行っているとし、中国の主張は受け入れられないと表明した。木原官房長官は、中国が近年日本周辺で軍事活動を拡大・活発化させていると述べ、警戒を続ける姿勢を示した。抗議するかどうかは明言しなかった。",
+   "japan_basis": "japanese_media",
+   "japan_views": [
+    {
+     "outlet": "The Japan Times",
+     "view_ja": "中国軍が日本のどの活動を指すのか、日時や場所も明らかにしていない点を伝え、防衛省が「主張は受け入れられない」と反論したことを淡々と報じている。"
+    }
+   ],
+   "japan_split": false,
+   "overseas_view_ja": "独立系の媒体（サウスチャイナ・モーニング・ポスト、ストレーツ・タイムズ）は、中国軍の発表を伝えつつ、具体的な「挑発」の中身が示されていない点や、高市首相の台湾発言以降の日中関係悪化、尖閣諸島をめぐる対立という背景を淡々と説明している。ストレーツ・タイムズは、日本が警戒を続けると表明し、中国のH-6爆撃機などに対し戦闘機を緊急発進させたことも伝えた。タイムズ・オブ・インディアや南ドイツ新聞は、爆撃機の接近と緊急発進に焦点を当てている。中国の国営・政府系メディアのグローバル・タイムズは、パトロールは日本の違法で挑発的な行為への正当な対抗措置だと主張し、日本の軍拡や原子力潜水艦の検討を挙げて中国側の立場を詳しく伝えた。CGTNも中国軍の主張を伝えている。",
+   "search_ja": "中国軍 東部戦区 東シナ海 戦闘即応パトロール",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "中国軍が東シナ海パトロール 詳細は明らかにせず",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGLW00eURjNEZFN1EtekQ1b1hHVGJndk9BMGFlNEFFQ2VWdDk1ei05ZmFuUjVMUzhkUzhRZVVLTDRNdGNrNmdSd21DOVU1alhueHY4Q1pRN3pPanItQzBZ?oc=5",
+     "published_at": "2026-12-03T13:17:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "中国軍が東シナ海で戦闘に備えたパトロール実施「日本の権利侵害と挑発行為に対応」…木原官房長官「受け入れられない」",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Lc0EtcHRBbkh0cDFQb0x3REI3Qy1xaTd0Rlh0Y0VhdTRrZ016bGFrcjNkNWR0Y0UwSjdrcjBHTktXbUtjbEc3eXdkcEpjbjZoa2Rla2FqbkN6TTVCQlEwek5B?oc=5",
+     "published_at": "2026-12-03T12:35:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「正当かつプロフェッショナルな活動」防衛省が中国側に反論 「日本が挑発」受け入れず",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UQ3dWUGtPQy1BeGpfWnpxMVNTNEh5TWZZS05TdjBnR0p0blNsRFpyN1c0dE1GeUQxQjc4VlBwamtpT3RXVHR5QXhuSlhNVEs5cW04NVo2Z2xwX0gtMUlKclhwbzMxcWFHOWNkN3lWSW4wR0dXQ0E?oc=5",
+     "published_at": "2026-12-03T03:41:11+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "中国軍、東シナ海で戦備パトロール 「日本の挑発に対応」 高市政権の安保政策に反発か",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0hweFpwNHNkTXBnV0g0YWN0dExRWndlMlVwVUlnS2xOaGRYbzJHVy16UTUxUGNaVTRmaDhOc1F6eWFwN3JPZUxnOUMtakxVVlYzMFo2U095eTVtbFlyZEdLelRqeHJEMUNuYVBLVWdybUIwa3BVYmJlSk5jQ2pTNlYwbWdteXhaRWdwbg?oc=5",
+     "published_at": "2026-12-02T12:40:05+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "中国軍、東シナ海上空で実戦想定パトロール 「日本の挑発に対応」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVmkwUFhJcUtlcHY0QTNadEJzZjNqOUZkTndwNmFfbzZ3RnlaUFp4ckt3U0Y4WGhjdjdKTi13S0VCblpTYkJBZ1dzMk1rRGx3X2hSeHJRcnNTZ3BsTmN0UURLMWZkNmgtaG5nSw?oc=5",
+     "published_at": "2026-12-02T10:34:08+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "中国、日本の「挑発行為」巡り申し入れ 海空域での活動を問題視",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40TUJpZmg4R1JLRmUxTGU2NnRBRHJ0MzVlMFZzLXhBUzdtQnByNGhqdzZTa0pLbEo2MDlFeFpxVUVqRkF5NnRJYmNjUFk5MHZqQmMzWVhvMFlRZlZ6ODVDMllvb0NmR05wSS1jUg?oc=5",
+     "published_at": "2026-12-03T08:09:30+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "木原官房長官「中国側の指摘は受け入れられない」 中国軍が“日本の挑発行為”への対応として戦闘即応パトロールを実施",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jeEVNR3I0c0JTQUdQWm5PdFFIak9YUEhZWnNzV29QOFY0QW96S3dDc2lBWEFORnVva0NPSjkwQWVmWjdqZU5DVnVZZzR2aFhMSlI5SGc3SVlvanVqc1J0MVJsN3E0czdMS1dDaTlGbmd4NTcw?oc=5",
+     "published_at": "2026-12-03T03:56:23+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "木原官房長官 中国軍パトロール実施に反論「自衛隊は正当な活動を行っている」",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yZ1dVR1JmTWwtbEJSeG9lRXNweVZ0bzZpWk5hdVhNQlJKenZLelZFM0RVVm11V0gwbkx3anpWVE5wRWE2MDlFZGVrTEJPRnF4YTAxN05zRHkyV25Zby1ndldNU3J2dFFrMkMxV1hXV0VZNlE?oc=5",
+     "published_at": "2026-12-03T04:33:42+00:00"
+    }
+   ],
+   "japan_main_count": 9,
+   "japan_main_checked_at": "2026-12-04T10:48:32.662136+00:00"
   },
   {
    "id": "e6cabdbb-36c6-41ee-ab4a-abc6178d33a2",
@@ -24088,12 +24465,179 @@
   {
    "id": "639ac0b3-3807-4710-8200-28c0892f306f",
    "title_ja": "円が160円を割り込み、介入の時期が焦点に",
-   "fact_ja": "円は一時1ドル160.90円まで下落し、7月下旬以来の安値となった。",
+   "fact_ja": "円は一時1ドル160.90円まで下落し、7月下旬以来の安値となった。片山財務相は口先で警戒を示し、政府は米財務省との連携を続ける考えを示した。",
    "category": "経済政策",
    "target": "政府の為替介入判断",
-   "judged_count": 0,
+   "judged_count": 3,
    "first_seen": "2026-12-02T07:08:26+00:00",
-   "updated_at": "2026-12-03T03:25:00+00:00"
+   "updated_at": "2026-12-03T03:25:00+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "片山財務相は12月2日朝、市場に対し当局は行動の用意があると警告し、必要なら大胆に動く姿勢は変わらないと述べた。木原官房長官は米財務省と緊密に協力し適切に対応するとしつつ、為替の動きには具体的に言及しなかった。",
+   "japan_basis": "japanese_media",
+   "japan_views": [
+    {
+     "outlet": "The Japan Times",
+     "view_ja": "円の160円割れで再び介入を迫られる可能性や12月利上げ論の強まりを指摘し、片山財務相が丁寧な口調で当局の備えを市場に警告したと伝えた。"
+    }
+   ],
+   "japan_split": false,
+   "overseas_view_ja": "SCMPは、アナリストの見方として、日本は過去と違いすぐには介入せず、来週のFOMC後まで待つ可能性があると伝えた。Straits Times（ブルームバーグ配信）は、7月の日米協調介入や記録的な介入額を振り返り、日米の通貨協議の可能性に注目した。利上げがあっても、米利上げ観測が続けば円の支えは限られるとの見方も示した。",
+   "search_ja": "円安 160円 片山財務相 介入",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "円相場 一時161円台 日米財務相会談に注目集まる",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WFdjcE1tcUowd1YyT0oxSnRkaEZ1WVZfTWJ6ejhkeDFrOURDZlp0Nml1OVh4UGFFc2dQUzRrZk9FVkZNWnJPVEhiTVFrSGdia1h3UU5ESFc2bXVsTHZj?oc=5",
+     "published_at": "2026-12-02T20:23:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "円相場 4か月ぶりの円安水準に 夕方には1ドル＝161円台",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqN096ZEpvVjZxOTl0TW9qRXRnblgwMjN0V2pMc05DOE5qRzVyWjRwOUpPQ08zOWNiN0pDa285d1ZKRlJBRnE5Z29PdEN3ODg3MEl3a3ppR0NucWUzQVRv?oc=5",
+     "published_at": "2026-12-02T01:35:55+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "円相場 日米の財務相会談あるも円買いの材料にならず",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcGJfMVlJbGhQUGdPdTFoLWo1MjZpWGJJWG9zYXNGMzc4aDdxY3lJSmFfUmlvTW5kMDhySURTT3Bzdng3bmlIOXRoRjFwRk5JVlk1NjBYOThsUUVhZFNn?oc=5",
+     "published_at": "2026-12-04T09:56:07+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "日米財務相がオンライン会談、片山氏「一方的な動きには果断な措置」",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yaGpfdmFLaXFDU2VOMHNrNlRJbTNjZDlrcXgyX09kVDBBNFVtMElFeEtDU0N1c2ZYRUtnZXNKX29EdzZwdzdpTmY4YWJ3MzB5dXZzVjFhSHJ0UkZQMFdKOXRZVUhLTDg?oc=5",
+     "published_at": "2026-12-03T15:01:53+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "日米財務相、3日夜にオンライン会談へ 為替相場めぐり意見交換か",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WZ1lnN3V3OHJWZk01N3dzQmZzOHZLdXdRSmhoY3JGbWUwTWlDYW9iZkppU0pwOFBHdFRvZC10bFBKa0ZzNzA5NjhQeldJU3oyVnBLZXlDTElOUUdFMHl4ZjFZLXRzaVk?oc=5",
+     "published_at": "2026-12-03T01:16:01+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "日米財務相が今夜オンライン会談、一時１６１円台半ばまで進んだ円安巡り意見交換か",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnUVNiM01aU1NFakJ2MkstLVJFQzJpUVhsNVYyU3ZHU3pualVld1BKR0NnZVRnMFRXQkRERWU2YmJNSFlMQnpmdFpJWlBwS0oyZGZ1cUctdUtfLW16T0lXbUloRFA?oc=5",
+     "published_at": "2026-12-03T03:09:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "円安、１ドル＝１６０円台後半…「日米協調介入」以来４か月ぶりの水準に",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GYVh4bWgyZVlvMFNzZVh3RGhGZUhZZndPeHJTejg0RDlGV09tRkNtVVpURHZYMnMwdWhaMjU4cG15STdzV2V4NEl1by1DcV9SbFc2bFNRVkNPdkx0ZTFKSndMclQ?oc=5",
+     "published_at": "2026-12-02T02:10:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "円売り加速１６１円台、「日米の経済の強さの差を反映」…米利上げ観測広がる",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Yclg2QklldFFLS0VoZHo1RUJWYl9qTEh0V2tnTHkzTkFnVWlEdHBLRUNyZmJ4V0hjRXNaX0RQSnVMYXkxdTFTNU1aSmxjYVl2MkhWYVh2VFJFX1ZNTi1DVmJ4T0k?oc=5",
+     "published_at": "2026-12-02T20:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "東京円、160円台後半 政府・日銀による円安是正に向けた為替介入への警戒感高まる",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03NWlXZFM0ZTFlcDFteVFiZmFLOHVEZHBoV1dzR1l4MjRLUHdoSFJuazhHY1pwZFV4RTBYMkJfRHhkSUJrRHJET3RfUjhQcFJKdWxqUFZObnpSQUxLa3hTN1pmTEY1ZnJ5V0NmQmJrVmFuSkMxMlE?oc=5",
+     "published_at": "2026-12-03T00:57:55+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "東京円、160円台後半 円安進行を受けた為替介入に警戒高まる",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VTDBoNl9UbUFfUXkteFB3SXRWWm1sUC1oNWdxMTFkWDBhSlpxdGpfUm5tVHBKeHJCSHpQWXZUeTdWUHRMNTBlcV9iTnRKN0F6QjBvOWw3SFl0MkRORTVnWmV2UUx6TjJ4U19LUlJvWUtUMEdsVnc?oc=5",
+     "published_at": "2026-12-03T09:41:44+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "円下落、一時161円台 介入時以来4カ月ぶり 米利上げ観測で 財務相は市場を牽制",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYajFaVmRnTVlicC1YZGFNNFg3RFJNYjRqRE84N2pFQjVtR3VFR09NWGpLTW9xXzQ5OC1ITVJULXRYTm5wSC1VLU9PT3gtbFJUNjVDWEFPNWVQRWU1U0pCbnFINU9vQ09RTjdSMk9uMElyLVdkS0E?oc=5",
+     "published_at": "2026-12-02T11:58:04+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "東京円、161円近辺 為替介入を警戒した円買い「力強さを欠いている」と外為ブローカー",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVnJ2VDllbXl2Y19kWW1jQWpRTjBoMmtsZlZ1NjNZZmhDMmxQVU1lekd5ek1WbzRqT2JITktCbG4tVGcxVWM5UEhnLUJfQ3F0R05ILVp0b1lRcDd0VE5wUnU3VHpBTnpBSV9JenliVHJ3MjNiRFE?oc=5",
+     "published_at": "2026-12-04T01:35:35+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "東京円、160円台後半 政府・日銀による円安是正に向けた為替介入への警戒感高まる（写真・画像 1/1）",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmVZTGpWU3lkVmxMODh6T0I0cjJ3Rl81SXY4RFZLZXc2LU1PQVljS1FJQkh5TElkUmpPTnB0N1FlbVI3UzdrbTRjNFhNejlrOGFoRWRkN1ZLcVoteTJWUXJibm9xT3VLcHh3WGx4RUE4TTJoWFA2RkdSQXQ4TTNwR3dXUjl2RWxWczhGaDdkV1pTUmQ2RktUYXhqZjZTVXZzbnc?oc=5",
+     "published_at": "2026-12-03T00:57:55+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "片山財務相とベッセント米財務長官、3日夜にオンライン会談へ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aEJnUV8xNnkzcUVNQWh2dEU4QVU1R2VLRUlDYS1FV2dSQktFbGhCVEc4YWJWeDZOU0FzbjJEM2JTQl9RRkQ0bXM1SWVob1JtNmNFQ2xQLUJuOEkzU09PV2RuNkpnaHBFYUJwYw?oc=5",
+     "published_at": "2026-12-02T14:31:03+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "円下落、4カ月ぶり161円台 協調介入前以来の安値水準に",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jTDJqQjcwcjlaV1N6ekhpUTdBaFAyazBDVi1ERGFiUjgtVlNtNl9sMklONGpUS0pTV3VNMkRuTjZCVHdlS0FYOFlnUkZVZmVhTHNDLWprRXFuVl9aV2V6ZGVmelRWOGdoYzU0cw?oc=5",
+     "published_at": "2026-12-02T08:50:11+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "日米財務相会談で試される「通貨同盟」 協調介入に新たなハードル",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ub0oxZVoxNTI3MWdUMi16R0htTlBodmFINDRjUXY4UUg4dm8tdHNnbU11NHpweDU0blROYU5mUGZyMExNYkU5cTFEM0VRRXVPbGkwb3IyRXdFd2FiTzVGanY2OV9LaWlvU0pmYg?oc=5",
+     "published_at": "2026-12-03T05:38:48+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "円一時161円、3度目の円買い介入あるか 相場環境は変化も侮れぬ理由",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xY2RFb3F1SDdfOXlDMjdTanFVVU1DeTQzOEFCam1pcFd4OUROQlVKTktUMnVKTlVXUEtYSkd2ZE1KS2VTVjR2ekkxcEhRd2E3MTBCRXRabHU3ZVl2ZWNCNGU3TUh5dE51cUE3OA?oc=5",
+     "published_at": "2026-12-02T20:28:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "片山財務相「断固たる措置変わらない」 円相場一時160円台後半",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jem14cDN2dXdVdGExNTFMUEU3S0FBUFZXZ1VoSzhHVktKMFE1WHdyTG5ra3Y4ejc0dUgwN2dBQVJyNjRBRlpWS3lvMTM3M21YcWk5WkRUclBQZWFkbHRyRmlVMl96S1lCVDJEOQ?oc=5",
+     "published_at": "2026-12-02T00:51:44+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【急速な円安】片山財務相、米財務長官とオンライン会談の予定 一時161円台半ばも（2026年12月2日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sRUpqU0paa0M2X1lXTFhRZ18xejVvMGhMRGRNNDhrS2hEdUo2djJLRnBqX04zMFNTQjFiRGdZWnllR3NBbXliQVQ2cjR4SlBQOTNiTjFtOEZsZzRDOE9MS3NjUVcwNDh1cWNaeFd3a3RxY3I5OGFMdHhnazU?oc=5",
+     "published_at": "2026-12-03T02:41:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "円安進行 1ドル＝161円 日米協調介入以来4か月ぶり水準 「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNTNZd1hEeTczTmhlU3pSa1EtQ2JQZkNaR3J4N3dDN0otQnBIVHhJYnJJc3JsbUUxUmQ4UlNfWVkwQmVCc3ZDaExQLVpQaDJWdGV0TXh4bWdnQmZjWFdvbGRPTG5WcVA1cnhGVld4Rk1QN21j?oc=5",
+     "published_at": "2026-12-02T08:58:21+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "日米財務相オンライン会談終了 片山大臣「断固とした措置、緊密な連携を確認」 円安けん制",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZEV1UUk4VHpMVXIzTFNvZVdwMHBZRUVYc1htdzVhb0ZweEtIbVBielBLVndGanJRaG5pMGdZQlRjaHJ2T0FYMjVFMkIwOHh4Ukd1dWdiRWZsSnhDX3pnOEJ3eHIyenk0UHBESmhZbFBPUjN3?oc=5",
+     "published_at": "2026-12-03T19:07:20+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "円安進行 1ドル＝161円 日米協調介入以来4か月ぶり水準 「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5N0tHdDlYMmxFOFZXcUpLLUVhekQ1bVBfYzRuUS1pTVN6MXNrQVVua3pNWXA0ODNhOC1leWpsLU5XUmd5elNRNWVOOWxPaUVjV3JxRHZJdkl3NDNJRW10OWpxRk1Ld0k?oc=5",
+     "published_at": "2026-12-02T08:58:21+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "1ドル160円台まで円安進行「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PcjJKdS0td241YVJrN3p1WUllbjkzWGswRF8wVi02eW1ER2hIMUxEQ2xHcWdZSVlmcUM2MWxhMHp4ajQ1VkhKOVdmTGJBVTVCbTQ4dnVtRjZWaWprTC02XzB4VGVybjkzN1p3VHJ6cnJnZ0cy?oc=5",
+     "published_at": "2026-12-02T04:13:22+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "1ドル160円台まで円安進行「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kcjZlUktPNUlkSm1wVmFvMVdkTEticVdVZFBDQ3ZYd19tNlFZY0VYY3pqWFhwLVZ2SEVCRERzbXJ4RTdyRXpWZjFmZHFUT1RKTFp6dGtpSQ?oc=5",
+     "published_at": "2026-12-02T04:13:22+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【独自】片山財務大臣と米ベッセント財務長官が3日に会談へ 円相場についても意見交換",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vb24xNEdXWUJvXzROS2xjM0YzZzRfbzVGMTlsbGRvdllwSFAyRWFQSTBxR0RxY2d3ZVlYX29IcXJfU2RJeVdoZnJ3T1RRVWcycUFEV3U1bHlTc0Q1X0owZzVmQWk0aDRkX0tKVmYwRVg2QQ?oc=5",
+     "published_at": "2026-12-02T13:05:30+00:00"
+    }
+   ],
+   "japan_main_count": 3,
+   "japan_main_checked_at": "2026-12-04T10:48:44.773741+00:00"
   },
   {
    "id": "ca6ece53-9f1b-4edd-b125-f51b2242e976",
@@ -24243,7 +24787,7 @@
    "target": "警察の運転免許証の不適切保管",
    "judged_count": 0,
    "first_seen": "2026-12-03T03:30:00+00:00",
-   "updated_at": "2026-12-03T03:30:00+00:00"
+   "updated_at": "2026-12-04T03:35:00+00:00"
   },
   {
    "id": "947d90d9-908a-46af-a9e0-36c33021de22",
@@ -24283,7 +24827,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-03T11:20:00+00:00",
-   "updated_at": "2026-12-03T11:20:00+00:00"
+   "updated_at": "2026-12-04T01:48:59+00:00"
   },
   {
    "id": "617e2cc8-f47b-462a-a11e-74f4afeccdbf",
@@ -24297,13 +24841,120 @@
   },
   {
    "id": "feb0596f-d9fa-438c-b567-1b22080a6e8a",
-   "title_ja": "ベッセント米財務長官と片山財務相が円相場を協議",
-   "fact_ja": "米財務省によると、ベッセント財務長官が片山財務相と話し、円の見通しや為替市場の動向を協議した。円は1ドル160円台で推移している。",
+   "title_ja": "ベッセント米財務長官と片山財務相が電話で為替を協議",
+   "fact_ja": "ベッセント米財務長官と片山財務相が12月3日に約25分オンラインで協議し、円の見通しや為替市場の動向を話し合った。円は1ドル160円台で推移している。",
    "category": "経済政策",
    "target": "日米の為替協調の対応",
-   "judged_count": 0,
+   "judged_count": 4,
    "first_seen": "2026-12-03T16:43:00+00:00",
-   "updated_at": "2026-12-03T22:56:00+00:00"
+   "updated_at": "2026-12-04T04:58:00+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "片山財務相は、為替を含む各市場の動きについて、高い緊張感を保ちつつ日米が緊密に連携を続けることで一致したと説明した。今年の協調介入の際に交わした声明の立場を維持することでも合意したという。",
+   "japan_basis": "japanese_media",
+   "japan_views": [
+    {
+     "outlet": "The Japan Times",
+     "view_ja": "円が160円を超えて下落した直後の協議と位置づけ、片山財務相の発言を中心に、緊密な連携と協調介入時の声明の維持で一致した点を伝えている。"
+    }
+   ],
+   "japan_split": false,
+   "overseas_view_ja": "ウォール・ストリート・ジャーナルは、今回の協議が円を支える共同介入への市場の期待を後押しし得ると、市場の観測に焦点を当てて報じた。円は1ドル160.6円前後の弱い水準にあるとしている。国営・政府系のCGTNは、米財務省声明の文言を伝え、日米同盟への強い信頼の再確認と、円の見通しや為替市場の協議があったことを紹介した。",
+   "search_ja": "ベッセント 片山 円相場 協議",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BcVlnS29FZ1hTeGVuRW5EejJTSTRsb1AwZzFBYU1URWtvTzlsckt6ei11R1RHdHVyWkNIUlpsNy1QejV4YURjZ3FqazFnYzgtekhzaEtFbVBmZFEyNkJB?oc=5",
+     "published_at": "2026-12-03T14:43:12+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "片山財務相と米ベッセント財務長官 オンライン会談へ調整 | NHKニュース | 株価・為替、アメリカ",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wZjBwMTI1cURmVjgyM0VHV0Rhd3RJMXdoNmliMXFMS1lyaGsyWVNvbG1iOVFmcm4ta2ZvcTFJdTVFd25XWGU1TWpLSERNSDM2RHVVbTNTVmRLLVgxS3FZ?oc=5",
+     "published_at": "2026-12-02T20:22:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "円相場 一時161円台 日米財務相会談に注目集まる",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WFdjcE1tcUowd1YyT0oxSnRkaEZ1WVZfTWJ6ejhkeDFrOURDZlp0Nml1OVh4UGFFc2dQUzRrZk9FVkZNWnJPVEhiTVFrSGdia1h3UU5ESFc2bXVsTHZj?oc=5",
+     "published_at": "2026-12-02T20:23:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "日米財務相が「円相場の見通し」協議、健全な経済条件の重要性も確認…米財務省が明らかに",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94VnB5VXFQb3FsRlJ0RmJKbi1XMDR4OENPc0MwMFRuRkRNZ2Y0WXJIN2wyZzdyUW9QM3N1YXRBZHpyN0EtOERvV2prRVMwQXdUWm44emktcXRpTmtIU25uc1JCMms?oc=5",
+     "published_at": "2026-12-03T17:20:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "片山財務相、為替動向「高い警戒感で日米連携」 ベッセント氏と協議",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pdDVGelI0WDhtOXp2U1k4bm9LLXdJZG0zUWNRTll2cGFSVmF3TmQ0VDRLdklfM3ZpdHJWSnU4RDVWbUdRWVVVSWZRNTQ0RW9jY0F1a1NxQThlYkVZZXJXRFZ4dS1NcXhkUW5BNQ?oc=5",
+     "published_at": "2026-12-03T15:25:19+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "片山財務相とベッセント米財務長官、3日夜にオンライン会談へ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aEJnUV8xNnkzcUVNQWh2dEU4QVU1R2VLRUlDYS1FV2dSQktFbGhCVEc4YWJWeDZOU0FzbjJEM2JTQl9RRkQ0bXM1SWVob1JtNmNFQ2xQLUJuOEkzU09PV2RuNkpnaHBFYUJwYw?oc=5",
+     "published_at": "2026-12-02T14:31:03+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "日米財務相会談で試される「通貨同盟」 協調介入に新たなハードル",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ub0oxZVoxNTI3MWdUMi16R0htTlBodmFINDRjUXY4UUg4dm8tdHNnbU11NHpweDU0blROYU5mUGZyMExNYkU5cTFEM0VRRXVPbGkwb3IyRXdFd2FiTzVGanY2OV9LaWlvU0pmYg?oc=5",
+     "published_at": "2026-12-03T05:38:48+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米ベッセント財務長官、片山財務相と電話会談 “円相場の見通しや通貨市場の動向について意見交換”SNSで明らかに",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1NzeFVsN0JuX0RKcUhMeGN2UUFydF9wZkdyLVp3bXY5cU9BX1I0b3h1aElsbWt4cm9yQlk3SG5FVnN4WjAzRlFFY3JONG1tZUZDSW5vaE8wcFhXRVZ0N0hkZEhNUGxuS3hGNWV0S3RGU3hRem14ODJKZjRsLUFoc2tIeW4?oc=5",
+     "published_at": "2026-12-03T17:08:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "日米財務相オンライン会談終了 片山大臣「断固とした措置、緊密な連携を確認」 円安けん制",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZEV1UUk4VHpMVXIzTFNvZVdwMHBZRUVYc1htdzVhb0ZweEtIbVBielBLVndGanJRaG5pMGdZQlRjaHJ2T0FYMjVFMkIwOHh4Ukd1dWdiRWZsSnhDX3pnOEJ3eHIyenk0UHBESmhZbFBPUjN3?oc=5",
+     "published_at": "2026-12-03T19:07:20+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「今の時点ではコメントできない」片山さつき財務大臣 今夜3日 日米財務相がオンライン会談へ きのう夜1ドル161円台と日米協調介入を行った7月末以来の水準",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1adWtqaUxzWU1xdTUtaGdDZWhYVHhuSmhsVmZKS3d1T2N0cWlhVVJaSU41Um9GZXJhUDV4MG9XMkY1eTZ0UTg0MUJMbEhaTTZsNGp2WmtWS3JCRjNIb1RKTzBzaEVvaV9OUUlsRC1UbDRKSW1J?oc=5",
+     "published_at": "2026-12-03T03:23:31+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "【独自】日米財務相会談 3日夜にも実施へ 協調介入以来4か月ぶり円安水準に一致した姿勢示せるか 防衛費増額に言及するかも焦点",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kNnBKYkdQYklla25hMEgzU3RHWHVfS2x5UE83M2xPcWtVQTN4dENtY3d2eXNjX1VOSVBmUXZTSEpQWkFPcE9WZDNHUVhDYlhuUFBJOUV5TXNZdnItRkN1Uk1ua2FNa1A5ZVc5MEduU01td2FU?oc=5",
+     "published_at": "2026-12-02T14:18:25+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "円に一段安リスク、米雇用統計が焦点－日米財務相は対応踏み込まず",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4VHIwNmozUFF4NG1aVmwwOUdiUHVyWFpUM0ZBUDl2dzJWNElMRjAwa09CVnEzR0owRXd4cmJMZFJDQ3JXeXZsZWt5b1JJUGd4c1JCVjhsaXkwT25FNjJ4WWJOd0RZdXdHeEg4aFFWVGxQYVNM?oc=5",
+     "published_at": "2026-12-04T05:24:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【独自】片山財務大臣と米ベッセント財務長官が3日に会談へ 円相場についても意見交換",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vb24xNEdXWUJvXzROS2xjM0YzZzRfbzVGMTlsbGRvdllwSFAyRWFQSTBxR0RxY2d3ZVlYX29IcXJfU2RJeVdoZnJ3T1RRVWcycUFEV3U1bHlTc0Q1X0owZzVmQWk0aDRkX0tKVmYwRVg2QQ?oc=5",
+     "published_at": "2026-12-02T13:05:30+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "円安めぐり日米財務相が会談「高い警戒感で連携」",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JeElrQXZWWC1yT2w5Zm1RQ1JzNzB4NlVfUU9HTkxMVlU1TG1ITHFtLVdqd2ZNNGZOWHpodjhWOGxRQjYxa2lfZW9NNFMwbjgyU2ljTHRLSHA0MmUxd3ktaXFIQ0xFRFpzb203c3pJYlh0QQ?oc=5",
+     "published_at": "2026-12-03T15:37:44+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "高市総理 米側の認識「安定」 片山財務大臣がベッセント財務長官との会談報告",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lU1dwVWpUazhIbVJqWjhYbWRUSHhJd0E5NVJkb3J2X25HV0RqZ25tQkMwZ0FnS3l3YmVDQWJJQU1Lb2lrSFpDQTZVVnRFWlp1ZWFMMG9BTkltNjhWYkQtTUV0dU9lSWRzb2lEZzVhTGRSSnM?oc=5",
+     "published_at": "2026-12-04T01:44:12+00:00"
+    }
+   ],
+   "japan_main_count": 4,
+   "japan_main_checked_at": "2026-12-04T10:48:58.151560+00:00"
   },
   {
    "id": "db481181-e92f-434c-b957-2e757651b457",
@@ -24314,6 +24965,227 @@
    "judged_count": 0,
    "first_seen": "2026-12-03T16:46:00+00:00",
    "updated_at": "2026-12-03T16:46:00+00:00"
+  },
+  {
+   "id": "99b6a703-f5e7-4cd0-aad0-6e231a7c4cfd",
+   "title_ja": "11月の個人向け国債販売額が2006年以来の高水準",
+   "fact_ja": "11月の個人向け国債の発行額は2.03兆円と、月間で2006年以来の大きさになった。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T01:21:00+00:00",
+   "updated_at": "2026-12-04T01:21:00+00:00"
+  },
+  {
+   "id": "e6874b29-3611-4ced-9983-a1e871e0aab7",
+   "title_ja": "ローソンがロボット調理のラーメンを3店舗で試験販売",
+   "fact_ja": "ローソンが12月3日、東京近郊の3店舗でロボットが調理するラーメンの試験販売を始めた。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T01:25:00+00:00",
+   "updated_at": "2026-12-04T01:25:00+00:00"
+  },
+  {
+   "id": "62f052e8-8640-45ef-beb3-bc981b1eca64",
+   "title_ja": "ヒューリックが学習塾の買収拡大を目指す",
+   "fact_ja": "不動産大手ヒューリックの会長が、教育分野で新たな学習塾の買収を検討していると述べた。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T01:28:00+00:00",
+   "updated_at": "2026-12-04T01:28:00+00:00"
+  },
+  {
+   "id": "49e0be81-e2ff-4649-a110-dea93768e57b",
+   "title_ja": "家裁が海外で結婚した同性カップルの婚姻を有効と判断",
+   "fact_ja": "神戸家裁尼崎支部が、フランスで結婚した日仏の女性カップルの婚姻を、戸籍法上も日本で有効と認め、市長に届け出の受理を命じた。木原官房長官は、憲法や民法は同性間の婚姻を想定していないという政府の見解を述べた。",
+   "category": "社会政策",
+   "target": "同性婚をめぐる日本の法制度",
+   "judged_count": 4,
+   "first_seen": "2026-12-04T02:00:00+00:00",
+   "updated_at": "2026-12-04T09:14:00+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "政府は、憲法・民法・戸籍法は同性間の婚姻を想定していないとの見解を示し、木原官房長官は現行の規則の下で適切に対応すると述べた。尼崎市は控訴を検討している。弁護団はこの判断を、海外での同性婚を戸籍法上有効と認めた初の司法判断だと説明している。",
+   "japan_basis": "overseas_reports",
+   "japan_views": [
+    {
+     "outlet": "The Japan Times",
+     "view_ja": "神戸家裁尼崎支部が、フランスで成立した婚姻を有効と認め、市長に証明書の受理を命じたと簡潔に伝えた。弁護団の説明として、戸籍法上は初の判断だとしている。"
+    }
+   ],
+   "japan_split": false,
+   "overseas_view_ja": "ストレーツ・タイムズが載せたロイター配信は、この判断を「画期的」とする弁護団の声を中心に、日本がG7で唯一同性婚を認めていない点や最高裁での争いを強調している。政府が現行の枠内で対応する姿勢であることや、尼崎市が控訴を検討していることも併せて伝えた。同紙の共同通信配信は、市長が受理を拒んだ経緯など事実を淡々と伝えている。シンガポールの国営系のCNAも同じロイター記事を掲載し、判断は他の裁判所を拘束しないとしている。",
+   "search_ja": "神戸家裁尼崎支部 同性婚 フランス 戸籍",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "同性カップルの海外の婚姻 国内で認める判断 家裁尼崎支部",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XR1hDZWIzaWgxODFGN3B1VUZEVFFidjFMejZKM0NRMzFOWVVrLXlIaUZqbHoxS0dRMlZxS1hBalVHRXF6bFJ4UVVQem82bWV3UllJQTdLRmh2LXpYTnJr?oc=5",
+     "published_at": "2026-12-03T19:55:44+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "海外同性婚カップルの婚姻認める判断 国内初か 尼崎",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jdENjQ3Vqak1faEZFLW9yT0pzMzlBUmxHZU41NVRiQWlSRHRrY0RsQ3U1T085LVptZGw5VDVHZHphUHpLVlZDLXdvc1lEUkJiajB3NDRwNnIzOFFFU1RR?oc=5",
+     "published_at": "2026-12-03T20:51:44+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "海外での同性婚、日本でも「有効」 初の司法判断か 神戸家裁支部",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZm1NUnRBb0U5OVlJSFhGWmVEMUwxT3NlS0pXbS1FSGJQd3FsYi0xb0pCZlFuTFVBbGJLZGtFWjZSME5jNGJFbHhqaURTc1ZZbDhnYmJGNjFnMXFQMG1DeFhrTU96c0E?oc=5",
+     "published_at": "2026-12-04T10:23:26+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "「憲法と民法は同性婚を許容する」 踏み込んだ司法判断、ポイントは",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcDVOZUlkYVlLcFZwU2M0ZTV1YWdiWmxuTWJIUkFZYjRCdk15WUJTQVpGM2JyaG5vQmE5bVY1T3RZUVJWbzRweGVlRFB5QWxDaTFmYWZ4MmdSS3FKSE1jdUhabnpCeXM?oc=5",
+     "published_at": "2026-12-04T09:10:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "海外での同性婚、国内でも有効 神戸家裁支部 弁護団「婚姻関係成立と認めた判断は初」",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IQ1N1RmxuSDZsczZHMkxMVW1PUTMtZktGVkJ1aDdaUXhPVlRiTldhSlREWGpNUkFPWFp5c2Y0LXcyQk9FaUFBVHlpNHc0WU9OWEhEVkhLQVh1YzFyWU5ldTRGaFY5OTVXLUhoeThwMzFvSXlsUGc?oc=5",
+     "published_at": "2026-12-03T13:28:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "海外での同性婚「有効」審判への対応を協議 兵庫県尼崎市、官房長官「コメント控える」",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vd2F5aGwtd2cyOVVrYTNsNDc5emtUd3RrbEZOTTlPVEVjQlZ3NENQa2lObWc1X0VPWkkwTGJkUDZ6a0FNY1I0anpITDlRdkc4OEN5LVhsR2J4Wms5by1qaWR5Nl9EeHJwZ0tzZ2s1b0hxb2NCZGc?oc=5",
+     "published_at": "2026-12-04T03:00:08+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "海外での同性婚「日本国内でも有効」、神戸家裁支部 初の司法判断か",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0aXh1YTh1M2FkZ2ZuOWJVSkU4aVBwa1VzNEdYX005VFU5QzN0dHU5ckVkM3lkeEpBWnlDS2FWM0RLTXd2YnVvUV9SM3RjUjEtbWVCdmh2NWZLcWV4NHVJSDgyMmVCcVdfZFFqbg?oc=5",
+     "published_at": "2026-12-04T04:00:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【速報】海外で結婚した同性カップルの訴え 婚姻証明は日本でも有効と判断 神戸家裁尼崎支部が国内初の判断",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YNERpcjY2YjdNLWdZMnF1RHo0anRGQ1dhV3Jsd0dDdjJPSWZFLWZRdVZ1RzROcmZBZGh2Unphb2QxSmN5VC05eFUySG9fVjFUczI0NE5qTm9KM1hVdjU2MEx1Y1VncjZTYmtKZnROQlVpY2lTalY2UzIzT2NOVE0?oc=5",
+     "published_at": "2026-12-04T05:41:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "海外での同性婚「日本でも有効」と家庭裁判所が判断 山下貴司法務大臣「現行の規定にのっとり適切に対応」尼崎市「国からの業務内容に基づいて実施している」 | MBSニュース | 関西の最新ニュースを分かりやすく。 (1ページ)",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NYlRPd1ZRQlh0bTdtVVZzNThBR2pGN2pSNktUaG45QXU5YVpoOE9YTVA4emZyNlVSYW5HN2lhWm1Mb3pnZzd4Y1lEMDRQenVGT3RjSE11SWlVYTdMYWI4T3E3QXBmSUU?oc=5",
+     "published_at": "2026-12-04T08:42:00+00:00"
+    }
+   ],
+   "japan_main_count": 4,
+   "japan_main_checked_at": "2026-12-04T10:49:08.578477+00:00"
+  },
+  {
+   "id": "652d9bde-759f-48d8-b5e1-20014aa2a8ea",
+   "title_ja": "金融庁の審議会が外国銀行・ファンドの融資規制緩和案を了承",
+   "fact_ja": "金融庁の諮問機関が、海外の金融機関や債券ファンドが日本企業に融資しやすくなる規則変更を盛った報告書案を大筋で了承した。",
+   "category": "経済政策",
+   "target": "金融庁の貸出規制緩和案",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T03:12:00+00:00",
+   "updated_at": "2026-12-04T03:12:00+00:00"
+  },
+  {
+   "id": "b91a745c-945b-4aea-94eb-809f5c92ddd1",
+   "title_ja": "北海道の酪農家が生乳の余剰で生産抑制",
+   "fact_ja": "北海道の酪農家が、乳製品の在庫積み上がりへの懸念から生産を抑えている。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T03:50:00+00:00",
+   "updated_at": "2026-12-04T03:50:00+00:00"
+  },
+  {
+   "id": "a2c52af4-861f-4380-9b2e-10e85ca55a2b",
+   "title_ja": "体操の塚原光男氏が78歳で死去",
+   "fact_ja": "五輪で金メダル5個を獲得した体操の塚原光男氏が12月1日に78歳で死去したと、東京の体操センターが発表した。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T05:33:15+00:00",
+   "updated_at": "2026-12-04T09:00:22+00:00"
+  },
+  {
+   "id": "ff45c67c-12c3-48a3-bfb9-57feac77b7cc",
+   "title_ja": "政府がクールジャパン機構を2年以内に解散へ",
+   "fact_ja": "赤沢経産相は、累積損失540億円を抱えるクールジャパン機構を前倒しで解散する方針を示した。有識者会議が前日、早期の解散を求める報告をまとめていた。",
+   "category": "経済政策",
+   "target": "クールジャパン機構の解散方針",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T05:37:00+00:00",
+   "updated_at": "2026-12-04T07:29:00+00:00"
+  },
+  {
+   "id": "dccb6405-134d-4ebd-8497-00de3df00aaf",
+   "title_ja": "高度専門職ビザの年収要件を引き上げへ",
+   "fact_ja": "出入国在留管理庁が高度専門職ビザの最低年収要件を引き上げる見通しで、3〜4月ごろの実施が見込まれる。",
+   "category": "社会政策",
+   "target": "高度専門職ビザの要件引き上げ",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T05:59:00+00:00",
+   "updated_at": "2026-12-04T05:59:00+00:00"
+  },
+  {
+   "id": "5f2ddc88-76e9-4c0e-8638-53e3aab22138",
+   "title_ja": "ウクライナ発のドローン企業が日本に生産拠点を計画",
+   "fact_ja": "ウクライナで創業した防衛テック企業Uforceが、2027年に日本で生産拠点を設ける計画で、提携先と用地を探している。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T07:05:00+00:00",
+   "updated_at": "2026-12-04T07:05:00+00:00"
+  },
+  {
+   "id": "dce004ee-a835-4ef6-adb5-cd017d1374b1",
+   "title_ja": "大阪万博の会場建設費が当初見積もりの約2倍に",
+   "fact_ja": "会計検査院は、大阪万博の会場建設費が2025年度までに2028億円となり、2017年の当初見積もり1250億円の約2倍になったと発表した。",
+   "category": "政治",
+   "target": "万博会場建設費の見積もりと管理",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T08:02:00+00:00",
+   "updated_at": "2026-12-04T08:02:00+00:00"
+  },
+  {
+   "id": "be75c235-5269-4408-8a47-933f0313fefc",
+   "title_ja": "公取委がウーバーイーツジャパンの契約を調査",
+   "fact_ja": "公正取引委員会が、ウーバーイーツジャパンが加盟飲食店に示した契約について独占禁止法違反の疑いで調べていると報じられた。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T09:12:00+00:00",
+   "updated_at": "2026-12-04T09:12:00+00:00"
+  },
+  {
+   "id": "c9f774a8-ba11-493a-95f3-776e5068bf76",
+   "title_ja": "GPIFが海外拠点の設置を検討",
+   "fact_ja": "GPIFは海外事務所の設置を検討しており、7月の理事会議事録で議論の内容が明らかになった。",
+   "category": "経済政策",
+   "target": "GPIFの海外拠点設置の検討",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T09:26:00+00:00",
+   "updated_at": "2026-12-04T09:26:00+00:00"
+  },
+  {
+   "id": "fa391c7e-7da5-497b-badd-a53f560193a8",
+   "title_ja": "日本のミサイル配備拡大をめぐる中国メディアの報道",
+   "fact_ja": "中国国営系メディアが、日本のミサイル配備の拡大を地域の安全保障上の懸念として報じた。",
+   "category": "安全保障",
+   "target": "日本のミサイル配備拡大",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T12:43:00+00:00",
+   "updated_at": "2026-12-04T12:43:00+00:00"
+  },
+  {
+   "id": "dd797a7d-34dc-42a1-aafe-1f961660eb3e",
+   "title_ja": "大阪府藤井寺市で複数の建物が火災",
+   "fact_ja": "大阪府藤井寺市で住宅を含む複数の建物が燃えていると報じられた。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-04T16:14:00+00:00",
+   "updated_at": "2026-12-04T16:14:00+00:00"
   }
  ],
  "articles": [
@@ -42059,7 +42931,7 @@
    "id": "ff193e9e-d0d8-4729-a939-1e5948f5eb57",
    "fetched_at": "2026-10-10T00:43:54.110696+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "日本の内閣が初の食料品消費税減税法案を閣議決定したと伝える。",
+   "summary_ja": "食料品の消費税減税法案を日本の閣議が承認したと見出しで伝える。",
    "angle": "閣議決定",
    "tone": "none",
    "evidence": "",
@@ -42503,7 +43375,7 @@
    "id": "15298c29-c59f-48f8-99f7-1bb360b13ca5",
    "fetched_at": "2026-10-10T00:43:56.766194+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "法案を国会に提出、来週の審議で経済へのリスクや代替策が論点になる見通し。",
+   "summary_ja": "政府が減税法案を国会に提出し、来週の審議で経済へのリスクや財源が問われる見通しと伝える。",
    "angle": "法案提出と論点",
    "tone": "neu",
    "evidence": "merits and risks to the economy",
@@ -43347,7 +44219,7 @@
    "id": "89ab65e7-b8fa-42df-ab95-0bdafb68c332",
    "fetched_at": "2026-10-11T00:12:45.351973+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "首相は減税で1人約3万6千円の負担軽減になり価格に反映されると説明した。",
+   "summary_ja": "首相が減税で1人約3万6000円の負担軽減になると説明したと伝える。",
    "angle": "首相の説明",
    "tone": "neu",
    "evidence": "reduce household financial burdens by about ¥36,000",
@@ -45403,13 +46275,13 @@
    "id": "e06ed5c2-d90f-4903-a4a0-95930b0b1eb2",
    "fetched_at": "2026-10-14T00:15:17.203773+00:00",
    "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
-   "summary_ja": "茂木外相が在日米軍の基地外行動規範を見直していると述べ、巡回や夜間外出管理が対象になると伝えた。",
+   "summary_ja": "沖縄の殺害事件を受け、日米が米兵の勤務外の行動規範を見直すと報じた。",
    "angle": "規範の見直し",
-   "tone": "neu",
-   "evidence": "whether the existing rules are effectively functioning",
+   "tone": "none",
+   "evidence": "",
    "processed_at": "2026-10-14T00:19:34.591078+00:00",
    "relevant": true,
-   "basis": "body"
+   "basis": "headline"
   },
   {
    "outlet_id": "cna",
@@ -45536,8 +46408,8 @@
    "id": "a5088044-c382-42a6-8956-3eda05d68c9d",
    "fetched_at": "2026-10-14T00:15:20.777434+00:00",
    "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
-   "summary_ja": "沖縄の殺害事件を受け、日米が米軍のリバティ制度を見直すと見出しで伝えた。",
-   "angle": "リバティ制度見直し",
+   "summary_ja": "沖縄の殺害事件後、日米が米軍の外出（リバティ）政策を見直すと伝えた。",
+   "angle": "外出政策の見直し",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-10-14T00:19:34.591078+00:00",
@@ -45770,10 +46642,10 @@
    "id": "6bd95eb9-704b-4d84-9304-17aa49d9bfdc",
    "fetched_at": "2026-10-14T00:16:04.106849+00:00",
    "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
-   "summary_ja": "規範見直しに加え、現行方針の内容や米軍の活動停止・夜間外出禁止の措置、抗議の様子も伝えた。",
-   "angle": "規則の現状と背景",
+   "summary_ja": "茂木外相らの説明を軸に見直しを伝え、米兵犯罪が日米関係の悩みの種だったと背景を添えた。",
+   "angle": "見直しと背景",
    "tone": "neu",
-   "evidence": "have long triggered protests on the southern Japanese island",
+   "evidence": "Crimes committed by US personnel have been a thorn in relations",
    "processed_at": "2026-10-14T00:19:34.591078+00:00",
    "relevant": true,
    "basis": "body"
@@ -46089,8 +46961,8 @@
    "id": "0e3e2389-08fb-4f18-84bc-664950de0484",
    "fetched_at": "2026-10-14T00:16:12.305609+00:00",
    "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
-   "summary_ja": "茂木外相が米軍の基地外行動規範を見直していると述べたことを簡潔に伝えた。",
-   "angle": "規範の見直し",
+   "summary_ja": "茂木外相が既存規則が機能しているかを含め巡回や夜間外出管理を協議すると述べたと伝えた。",
+   "angle": "外相の見直し表明",
    "tone": "neu",
    "evidence": "whether the existing rules are effectively functioning",
    "processed_at": "2026-10-14T00:19:34.591078+00:00",
@@ -47366,8 +48238,8 @@
    "id": "5082982e-669f-4a9c-a67b-fe4db388b0fd",
    "fetched_at": "2026-10-14T23:53:46.348727+00:00",
    "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
-   "summary_ja": "高市首相が、米軍の勤務外行動の規則を厳格化する協議を日米で進めていると述べたと伝えた。",
-   "angle": "首相の説明",
+   "summary_ja": "高市首相が米兵の勤務外行動規則の厳格化について日米で協議中だと述べたと報じた。",
+   "angle": "首相の協議説明",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-10-14T23:58:01.979242+00:00",
@@ -51309,10 +52181,10 @@
    "id": "a9a3f78a-b2ad-4ca6-bf9a-eb632522cb6c",
    "fetched_at": "2026-10-17T23:02:38.090580+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "IMF高官が一時的な減税を歓迎しつつ、財政悪化には警告した。",
+   "summary_ja": "IMF高官が一時的な減税を歓迎しつつ、債務水準の高さから財政悪化に警告したと伝える。",
    "angle": "IMFの評価",
-   "tone": "fav",
-   "evidence": "“a very welcome step.”",
+   "tone": "neu",
+   "evidence": "a very welcome step; warned against fiscal deterioration",
    "processed_at": "2026-10-17T23:05:47.175747+00:00",
    "relevant": true,
    "basis": "body"
@@ -55174,8 +56046,8 @@
    "id": "80af0e08-c46f-4e51-b8c0-53e6dd69ec5b",
    "fetched_at": "2026-10-20T23:48:31.730889+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "国会審議が始まり、野党が物価高対策の代替案を示した。",
-   "angle": "審議入りと代替案",
+   "summary_ja": "国会審議が始まり、野党が物価高対策の代替案を示したと伝える。",
+   "angle": "野党の代替案",
    "tone": "neu",
    "evidence": "opposition parties proposed alternative ways",
    "processed_at": "2026-10-20T23:51:46.195341+00:00",
@@ -57239,10 +58111,10 @@
    "id": "7d745041-ba0e-40e3-baed-19d014728dec",
    "fetched_at": "2026-10-22T23:57:50.987724+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "減税の物価効果、10兆円の財源、元に戻せるかに疑問があると指摘する。",
-   "angle": "財源と効果の疑問",
+   "summary_ja": "首相が減税に固執する背景を、物価下落効果や財源、元に戻せるかへの疑問とともに懐疑的に論じる。",
+   "angle": "効果と財源の疑問",
    "tone": "crit",
-   "evidence": "어찌 조달할지, 원상 복구 약속은 지켜질지 등이 논란",
+   "evidence": "실제로 물가 하락 효과가 있을지, 10조엔... 어찌 조달할지",
    "processed_at": "2026-10-23T00:01:38.518893+00:00",
    "relevant": true,
    "basis": "body"
@@ -60670,8 +61542,8 @@
    "id": "80b54634-a73a-4631-a578-f9ccb5e88971",
    "fetched_at": "2026-10-25T23:11:17.891443+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "野党が給付の詳細不足を指摘し、首相自身の説明を求めた。",
-   "angle": "野党の説明要求",
+   "summary_ja": "野党が首相自身の説明を求め、給付の詳細不足と経済効果の不確かさを指摘したと伝える。",
+   "angle": "野党の追及",
    "tone": "neu",
    "evidence": "lack of details about a planned benefit program",
    "processed_at": "2026-10-25T23:14:39.973101+00:00",
@@ -70479,10 +71351,10 @@
    "id": "824d1000-2ce6-4e63-adb5-aeea32527a18",
    "fetched_at": "2026-11-02T00:36:45.737662+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "与党が衆院通過を目指す中、野党は首相の委員会出席を求めている。",
+   "summary_ja": "野党が首相の委員会出席を求める中、与党が衆院通過を目指していると伝える。",
    "angle": "審議日程の攻防",
    "tone": "neu",
-   "evidence": "demanding that Prime Minister Sanae Takaichi attend deliberations",
+   "evidence": "Opposition demands Takaichi’s attendance",
    "processed_at": "2026-11-02T00:38:36.207359+00:00",
    "relevant": true,
    "basis": "body"
@@ -73528,8 +74400,8 @@
    "id": "d41615ed-ef17-438d-882e-dc92d9eb4f58",
    "fetched_at": "2026-11-05T01:26:38.110098+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "調査では減税分の使い道として貯蓄が25.7%で最多だった。",
-   "angle": "減税分の使い道",
+   "summary_ja": "減税で浮いた分の使途は貯蓄が25.7%で最多だったとの調査結果を伝える。",
+   "angle": "使い道の調査",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-11-06T01:33:27.389121+00:00",
@@ -73545,7 +74417,7 @@
    "id": "4a216055-d0d6-4530-a088-4a74d6bbd2f6",
    "fetched_at": "2026-11-05T01:26:38.112003+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "国民民主の玉木代表は現状の法案には賛成できないとし、党内も意見が割れている。",
+   "summary_ja": "国民民主の玉木代表が現状の法案への賛成は不可能と述べ、党内も賛否が割れていると伝える。",
    "angle": "国民民主の対応",
    "tone": "neu",
    "evidence": "impossible in its current form",
@@ -75994,10 +76866,10 @@
    "id": "5296ff65-bacd-45a2-9463-9307ae9ea490",
    "fetched_at": "2026-11-07T00:51:50.610260+00:00",
    "event_id": "1a3c1ff3-de2f-4079-add0-a5c086551b5f",
-   "summary_ja": "日本が入国時に法令順守の意思を問う項目の追加を検討しており、判断基準は未説明と伝えた。",
-   "angle": "入国審査の新項目",
+   "summary_ja": "入国記録に法令順守の意思を問う項目を加える案を紹介し、回答の評価方法が不明な点にも触れている。",
+   "angle": "案の内容と未確定点",
    "tone": "neu",
-   "evidence": "draft documents do not explain how an applicant's answer would be assessed",
+   "evidence": "do not explain how an applicant's answer would be assessed",
    "processed_at": "2026-11-07T00:56:52.181208+00:00",
    "relevant": true,
    "basis": "body"
@@ -76941,10 +77813,10 @@
    "id": "b55e54b9-f611-4c2a-90df-05d1d1dd44bd",
    "fetched_at": "2026-11-07T00:51:55.881060+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "法案が衆院を通過し、物価高対策を進める首相の施策が前進した。",
+   "summary_ja": "減税法案が衆院を通過し、首相の物価対策が前進したと事実中心に伝える。",
    "angle": "衆院通過",
    "tone": "neu",
-   "evidence": "advancing a key measure",
+   "evidence": "advancing a key measure in Prime Minister Sanae Takaichi’s push",
    "processed_at": "2026-11-07T00:53:38.696880+00:00",
    "relevant": true,
    "basis": "body"
@@ -77672,10 +78544,10 @@
    "id": "d60bb464-3f29-4e38-85e7-f814eb61d5a2",
    "fetched_at": "2026-11-08T00:27:11.807173+00:00",
    "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
-   "summary_ja": "日米が合意した再発防止策として、沖縄の米軍向けの教育プログラム強化などを伝えた。",
-   "angle": "再発防止の教育",
+   "summary_ja": "政府が沖縄の米軍向け教育を強化し、県の意見を事前説明資料に反映すると伝えた。",
+   "angle": "教育による再発防止",
    "tone": "neu",
-   "evidence": "recurrence prevention measures, which were agreed upon by both sides",
+   "evidence": "will enhance educational programs for U.S. troops in Okinawa",
    "processed_at": "2026-11-08T00:28:42.803473+00:00",
    "relevant": true,
    "basis": "body"
@@ -78569,10 +79441,10 @@
    "id": "44f00422-fc30-4b9b-9787-b6b81de78af2",
    "fetched_at": "2026-11-09T00:46:33.980567+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "習氏に冷遇されないよう、日本が中国側に他の首脳と同等の扱いを求めている。",
+   "summary_ja": "日本は習主席が高市首相を冷遇しないよう中国に確約を求めており、最低限の握手を期待していると伝える。",
    "angle": "冷遇回避の調整",
    "tone": "neu",
-   "evidence": "Japan is trying to ensure Xi Jinping doesn’t snub",
+   "evidence": "Japan is trying to ensure Xi Jinping doesn’t snub Prime Minister",
    "processed_at": "2026-11-09T00:49:30.383739+00:00",
    "relevant": true,
    "basis": "body"
@@ -79126,8 +79998,8 @@
    "id": "2fc50366-3056-45dc-a15a-54269a79ea64",
    "fetched_at": "2026-11-10T03:27:26.800704+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "日本の懸念をやましさの表れとし、高市政権の政策が原因だと批判する社説。",
-   "angle": "日本への批判",
+   "summary_ja": "日本が冷遇を懸念するのは後ろめたさの表れだと断じ、高市政権の政策を非難する社説。",
+   "angle": "日本の後ろめたさ",
    "tone": "crit",
    "evidence": "textbook case of a government with a guilty conscience",
    "processed_at": "2026-11-10T03:29:14.122208+00:00",
@@ -79226,10 +80098,10 @@
    "id": "f12187da-3cde-4285-8596-2782b7eb2a0c",
    "fetched_at": "2026-11-10T03:27:29.705357+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "対台湾発言後初の対面を前に、日本が冷遇防止に腐心していると伝える。",
-   "angle": "冷遇回避の努力",
+   "summary_ja": "ブルームバーグを引き、日本が冷遇回避に腐心し、正式会談の可能性も低いと伝える。",
+   "angle": "冷遇回避と対中悪化",
    "tone": "neu",
-   "evidence": "seeking assurances ... treated equally with other leaders",
+   "evidence": "일본 정부가 시 주석이 다카이치 총리를 다른 세계 정상들과 동등하게 대우할 것이라는 확약을 중국 측에 요청",
    "processed_at": "2026-11-10T03:29:14.122208+00:00",
    "relevant": true,
    "basis": "body"
@@ -79328,10 +80200,10 @@
    "id": "fac7e2a6-e0e1-457a-b9ea-7e4e0152deaf",
    "fetched_at": "2026-11-10T03:27:30.228189+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "冷遇を避けたい日本の動きと、対台湾発言をめぐる対立の経緯を詳しく伝える。",
-   "angle": "対立の背景",
+   "summary_ja": "冷遇回避に動く日本と、対立の経緯、米中ロ会合で孤立する恐れを幅広く説明する。",
+   "angle": "冷遇リスクと背景",
    "tone": "neu",
-   "evidence": "Japan is trying to ensure Chinese President Xi Jinping does not snub",
+   "evidence": "Takaichi’s visit to China is particularly fraught",
    "processed_at": "2026-11-10T03:29:14.122208+00:00",
    "relevant": true,
    "basis": "body"
@@ -80413,8 +81285,8 @@
    "id": "bcfd8553-5757-401c-8d27-8c661835f15f",
    "fetched_at": "2026-11-11T01:12:34.127789+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "共同通信を引いて正式会談の見送りと、握手など短い接触が現実的との見方を伝える。",
-   "angle": "正式会談の見通し",
+   "summary_ja": "共同通信を引き、正式会談は実現せず握手など短い接触が現実的で、冷遇が予想されると伝える。",
+   "angle": "会談見送りの見通し",
    "tone": "neu",
    "evidence": "악수 등 짧은 만남 모색이 현실적",
    "processed_at": "2026-11-11T01:15:58.181192+00:00",
@@ -81356,10 +82228,10 @@
    "id": "bb42a181-b653-407a-a4cf-2f02ba1a231e",
    "fetched_at": "2026-11-12T02:13:21.993398+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "専門家の談話で、日本は誤りを正さずに厚遇を求めていて不誠実だと批判する。",
+   "summary_ja": "専門家の談話で、日本は誤りを正さず厚遇を望むのは不誠実で傲慢だと批判する。",
    "angle": "日本の不誠実さ",
    "tone": "crit",
-   "evidence": "arrogant and lacking in self-respect",
+   "evidence": "both arrogant and lacking in self-respect",
    "processed_at": "2026-11-12T02:15:19.454866+00:00",
    "relevant": true,
    "basis": "body"
@@ -82148,10 +83020,10 @@
    "id": "51658ec7-97e6-4df3-84ec-e352c9fe3575",
    "fetched_at": "2026-11-12T02:13:30.716602+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "参院で審議が始まり、野党が実際の節約額や給付対象を質した。",
-   "angle": "参院審議入り",
+   "summary_ja": "参院審議が始まり、野党が節約額や給付対象を追及し、詳細は政令に委ねられていると伝える。",
+   "angle": "参院での追及",
    "tone": "neu",
-   "evidence": "pressed Prime Minister Sanae Takaichi on how much shoppers would actually save",
+   "evidence": "opposition lawmakers pressed Prime Minister Sanae Takaichi",
    "processed_at": "2026-11-12T02:15:19.454866+00:00",
    "relevant": true,
    "basis": "body"
@@ -84277,7 +85149,7 @@
    "id": "ac1cc7e8-a21c-4268-b77b-9b0199cf3a33",
    "fetched_at": "2026-11-14T01:25:37.382779+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "参院特別委で審議が始まり、与党は過半数に4議席足りず野党の協力を探る。",
+   "summary_ja": "参院特別委が始まり、与党は過半数に4議席足りず公明や国民民主の支持を探る可能性があると伝える。",
    "angle": "参院の議席状況",
    "tone": "neu",
    "evidence": "four seats short of a majority",
@@ -86548,8 +87420,8 @@
    "id": "f69ae108-7ad3-4374-8bc9-a35bca9dc55d",
    "fetched_at": "2026-11-17T03:43:26.179975+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "日本が議題より誰が話しかけるかを気にしているとし、自らの外交の結果だと論じる。",
-   "angle": "日本外交の自業自得",
+   "summary_ja": "日本がAPECで礼遇ばかり気にするのは自らの外交の帰結だと論じる。",
+   "angle": "日本の外交姿勢",
    "tone": "crit",
    "evidence": "What, then, does Japan bring to APEC besides risk?",
    "processed_at": "2026-11-17T03:45:25.655364+00:00",
@@ -88217,10 +89089,10 @@
    "id": "c311b58e-4c02-46e7-a6db-a39251e9c429",
    "fetched_at": "2026-11-18T02:50:33.111748+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "握手はあっても笑顔はなく、これが高市氏に望める最善かと問う見出し。",
-   "angle": "握手の中身",
-   "tone": "none",
-   "evidence": "",
+   "summary_ja": "握手はあっても笑顔はなく、これが高市氏の望める精一杯かと問う見出し。",
+   "angle": "冷たい握手",
+   "tone": "neu",
+   "evidence": "A handshake but no smile",
    "processed_at": "2026-11-18T02:54:29.548819+00:00",
    "relevant": true,
    "basis": "headline"
@@ -89556,8 +90428,8 @@
    "id": "433931b9-454c-4057-8b3b-0fc83df8d6a6",
    "fetched_at": "2026-11-19T02:29:51.691494+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "対台湾発言への中国の制裁から1年、習氏が高市氏を出迎えたと伝える。",
-   "angle": "1年ぶりの対面",
+   "summary_ja": "習氏が深圳で高市氏を迎えたが、台湾発言への中国の対日制裁から1年たつと伝える。",
+   "angle": "両首脳の対面",
    "tone": "neu",
    "evidence": "Leaders of China and Japan Meet Amid Political Feud",
    "processed_at": "2026-11-19T02:35:46.766237+00:00",
@@ -89689,9 +90561,9 @@
    "fetched_at": "2026-11-19T02:29:56.637579+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
    "summary_ja": "習氏は笑顔で迎えたが言葉はなく、日中の冷え込みは続くと伝える。",
-   "angle": "握手の様子",
+   "angle": "冷え込みの継続",
    "tone": "neu",
-   "evidence": "Xi greets Takaichi with a smile – but no words",
+   "evidence": "freeze lingers",
    "processed_at": "2026-11-19T02:35:46.766237+00:00",
    "relevant": true,
    "basis": "headline"
@@ -89705,10 +90577,10 @@
    "id": "5766e4e8-b19d-46e3-a809-62625651400d",
    "fetched_at": "2026-11-19T02:29:56.637978+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "高市首相の到着は控えめで、韓国大統領への歓迎と対照的だったと伝える。",
+   "summary_ja": "韓国大統領が踊り手に迎えられた一方、高市氏の到着は控えめだったと対比する。",
    "angle": "出迎えの差",
    "tone": "neu",
-   "evidence": "contrasted sharply with the warm welcome",
+   "evidence": "low-key arrival in Shenzhen",
    "processed_at": "2026-11-19T02:34:33.605331+00:00",
    "relevant": true,
    "basis": "headline"
@@ -89869,10 +90741,10 @@
    "id": "40a7861c-7dd4-4768-8551-03806f5590cc",
    "fetched_at": "2026-11-19T02:31:15.257113+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "空港の出迎えが他国より簡素で、日本外務省幹部が「無礼」と怒ったと伝える。",
-   "angle": "空港での冷遇",
+   "summary_ja": "空港の出迎えが他国首脳より簡素で、日本外務省幹部が無礼と怒ったと伝える。",
+   "angle": "簡素な出迎え",
    "tone": "crit",
-   "evidence": "썰렁한 영접, 정말 무례하다",
+   "evidence": "정말 무례하다",
    "processed_at": "2026-11-19T02:35:46.766237+00:00",
    "relevant": true,
    "basis": "body"
@@ -89886,10 +90758,10 @@
    "id": "b1736a77-2536-4749-98af-12bbfb917e4e",
    "fetched_at": "2026-11-19T02:31:15.257739+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "空港から夕食会まで中国の冷遇が続き、握手も無表情だったと詳しく伝える。",
-   "angle": "冷遇の積み重ね",
+   "summary_ja": "空港から晩餐会まで中国の露骨な冷遇があり、表情の硬い握手に終わったと報じる。",
+   "angle": "露骨な冷遇",
    "tone": "crit",
-   "evidence": "노골적 냉대 ... ‘무표정 악수’",
+   "evidence": "노골적인 냉대",
    "processed_at": "2026-11-19T02:35:46.766237+00:00",
    "relevant": true,
    "basis": "body"
@@ -90100,10 +90972,10 @@
    "id": "d2d34de5-9777-4e6c-a632-8889a10a05e0",
    "fetched_at": "2026-11-19T02:31:15.551783+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "習氏が握手し言葉を交わした一方、空港の出迎えは簡素で、外務省は通常の儀礼と説明。",
-   "angle": "握手と出迎え",
+   "summary_ja": "晩餐会で握手し言葉を交わしたが、空港の歓迎は小さく、日本側は通常の儀礼と説明したと伝える。",
+   "angle": "握手と簡素な歓迎",
    "tone": "neu",
-   "evidence": "Kitamura played down ... “normal protocol”",
+   "evidence": "described it as “normal protocol”",
    "processed_at": "2026-11-19T02:35:46.766237+00:00",
    "relevant": true,
    "basis": "body"
@@ -90658,10 +91530,10 @@
    "id": "5c98a6db-0e41-44dc-a6d2-818cb035fd95",
    "fetched_at": "2026-11-19T02:31:18.317735+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "台湾発言後初めて、習氏と高市首相が温かい握手を交わしたと伝える。",
-   "angle": "握手の成果",
+   "summary_ja": "正式会談は実現しなかったが、両首脳は和やかな握手を交わしたと伝える。",
+   "angle": "和やかな握手",
    "tone": "fav",
-   "evidence": "cordial handshake ... rare moment of respite",
+   "evidence": "exchanged a cordial handshake",
    "processed_at": "2026-11-19T02:34:33.605331+00:00",
    "relevant": true,
    "basis": "body"
@@ -90970,10 +91842,10 @@
    "id": "ed77c11f-660a-44f6-9114-1f65bff7e55e",
    "fetched_at": "2026-11-19T02:31:19.032503+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中ロの圧力に対し、日本は同盟・経済・防衛を強化すべきだと論じる。",
+   "summary_ja": "中国の圧力を踏まえ、日本は同盟・経済・防衛を強化すべきだと論じる。",
    "angle": "同盟強化の必要",
    "tone": "crit",
-   "evidence": "Such behavior is extraordinarily discourteous",
+   "evidence": "extraordinarily discourteous and falls far short of the standards",
    "processed_at": "2026-11-19T02:34:33.605331+00:00",
    "relevant": true,
    "basis": "body"
@@ -91070,7 +91942,7 @@
    "id": "a85954d6-e0a4-4504-b949-56c395f2b51f",
    "fetched_at": "2026-11-20T02:14:22.766442+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "歓迎で流れた曲に中国のメッセージがあったのかを探る。",
+   "summary_ja": "歓迎で流れた曲に中国の意図があったのかを問う記事。",
    "angle": "歓迎曲の意味",
    "tone": "none",
    "evidence": "",
@@ -91337,10 +92209,10 @@
    "id": "3d8e6af1-f7b7-4e6d-8454-f75f8299c521",
    "fetched_at": "2026-11-20T02:14:26.728127+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "高市首相が習氏に招待への感謝を伝え、関係改善の糸口を探ったと伝える。",
-   "angle": "対話の糸口",
+   "summary_ja": "高市氏は招待への謝意を習氏に伝え、10秒ほど言葉を交わしたと報じる。",
+   "angle": "関係打開の試み",
    "tone": "neu",
-   "evidence": "tries to break ice with Xi by thanking him",
+   "evidence": "tries to break ice with Xi",
    "processed_at": "2026-11-20T02:18:26.213399+00:00",
    "relevant": true,
    "basis": "headline"
@@ -91435,8 +92307,8 @@
    "id": "8001a7ea-f914-464a-a639-927c73a10e80",
    "fetched_at": "2026-11-20T02:15:10.466244+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国外務省は、礼遇は国際慣行に沿った適切なものだと説明した。",
-   "angle": "中国の説明",
+   "summary_ja": "中国外務省報道官は、各参加者への儀礼は国際慣例に沿った適切なものと述べた。",
+   "angle": "中国側の儀礼説明",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-11-20T02:16:50.359175+00:00",
@@ -91452,8 +92324,8 @@
    "id": "e037036f-2b87-4695-8dec-0cdb6d51bfd4",
    "fetched_at": "2026-11-20T02:15:11.656348+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "高市首相は台湾での有事対応には答えず、台湾への立場は変わらないと述べた。",
-   "angle": "台湾への立場",
+   "summary_ja": "高市首相は台湾への立場は1972年の共同声明どおりで、有事対応には言及しなかったと伝える。",
+   "angle": "台湾の立場",
    "tone": "neu",
    "evidence": "declined to say how Tokyo would respond",
    "processed_at": "2026-11-20T02:18:26.213399+00:00",
@@ -91700,10 +92572,10 @@
    "id": "e1793a0e-39b1-4422-b0c0-7d26880ee46b",
    "fetched_at": "2026-11-20T02:15:13.622031+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "空港から会議の席次まで、高市首相が孤立した様子を他首脳との対比で描く。",
+   "summary_ja": "空港から会議席次まで他の首脳と違い、高市氏は孤立した姿だったとロイターが描く。",
    "angle": "孤立した姿",
    "tone": "crit",
-   "evidence": "cuts a lonely figure",
+   "evidence": "cut an isolated figure",
    "processed_at": "2026-11-20T02:18:26.213399+00:00",
    "relevant": true,
    "basis": "body"
@@ -91717,10 +92589,10 @@
    "id": "3f9aa8dd-a316-4452-a98a-5496d25d386f",
    "fetched_at": "2026-11-20T02:15:13.622672+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "台湾発言から1年の日中対立の経緯を年表で整理し、会議での低調な歓迎にも触れる。",
-   "angle": "対立の年表",
+   "summary_ja": "台湾発言をめぐる1年の対立を年表で整理し、控えめな歓迎と正式会談なしを伝える。",
+   "angle": "対立の経緯",
    "tone": "neu",
-   "evidence": "low-key welcome ... did not hold any bilateral talks",
+   "evidence": "low-key welcome to China",
    "processed_at": "2026-11-20T02:18:26.213399+00:00",
    "relevant": true,
    "basis": "body"
@@ -91734,10 +92606,10 @@
    "id": "7f924fae-d68a-4502-a83e-692bffa8f8b7",
    "fetched_at": "2026-11-20T02:15:13.623327+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "高市首相は台湾への立場は1972年から変わらないと述べ、習氏との会談はなかった。",
-   "angle": "台湾への立場",
+   "summary_ja": "高市首相は台湾への立場は1972年から不変と述べ、習氏との個別会談はなかったと伝える。",
+   "angle": "台湾の立場表明",
    "tone": "neu",
-   "evidence": "“There has been absolutely no change to this position,”",
+   "evidence": "absolutely no change to this position",
    "processed_at": "2026-11-20T02:18:26.213399+00:00",
    "relevant": true,
    "basis": "body"
@@ -91852,7 +92724,7 @@
    "id": "6d1e442d-a889-46af-ab56-ac79f5719a92",
    "fetched_at": "2026-11-20T02:15:13.829864+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "ロイター記事の転載で、空港から席次まで高市首相の孤立を伝える。",
+   "summary_ja": "ロイター配信の同内容で、高市氏の孤立した様子と官房長官の否定を伝える。",
    "angle": "孤立した姿",
    "tone": "crit",
    "evidence": "cut an isolated figure",
@@ -91886,8 +92758,8 @@
    "id": "9ba90264-8045-4771-8bf9-974a672df150",
    "fetched_at": "2026-11-20T02:15:15.847748+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "他の首脳には楽団や花束があったが高市首相だけ例外だったと伝える。",
-   "angle": "空港での冷遇",
+   "summary_ja": "他の首脳が盛大に迎えられる中、高市氏だけが冷たい歓迎を受けたと伝える。",
+   "angle": "出迎えの落差",
    "tone": "crit",
    "evidence": "China gives Japan PM frosty welcome",
    "processed_at": "2026-11-20T02:16:50.359175+00:00",
@@ -92232,10 +93104,10 @@
    "id": "bd4b3396-7aa9-4db4-84a6-3313d0bafd92",
    "fetched_at": "2026-11-20T02:15:17.515951+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "首相は審議に誠意をもって出席し、給付は勤労者の5割以上を検討すると述べた。",
-   "angle": "首相の姿勢",
+   "summary_ja": "首相が誠意をもって審議に出席し早期成立に努めると述べ、給付は5割以上の勤労者を検討と伝える。",
+   "angle": "首相の審議姿勢",
    "tone": "neu",
-   "evidence": "attend parliamentary deliberations on the consumption tax cut bill “in good faith”",
+   "evidence": "attend parliamentary deliberations “in good faith”",
    "processed_at": "2026-11-20T02:18:26.213399+00:00",
    "relevant": true,
    "basis": "body"
@@ -92348,7 +93220,7 @@
    "id": "374df20b-0d7a-4688-9574-c68dff3600c4",
    "fetched_at": "2026-11-20T02:15:17.527627+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "習氏との短い温かな接触の後、高市首相は中国との安定した関係を強調した。",
+   "summary_ja": "短いが温かい接触が二度あり、高市首相は安定した対中関係の必要を強調したと伝える。",
    "angle": "安定した関係",
    "tone": "fav",
    "evidence": "two brief but warm encounters",
@@ -92448,8 +93320,8 @@
    "id": "c8bc222d-7daa-4b86-8313-68ff89c4dc61",
    "fetched_at": "2026-11-20T02:15:17.537574+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "減税は飲食・食品事業者の価格設定を難しくするとみられる。",
-   "angle": "事業者の価格戦略",
+   "summary_ja": "減税で飲食業などが価格設定に悩むと、エコノミストの声を交えて伝える。",
+   "angle": "企業の価格設定",
    "tone": "neu",
    "evidence": "will likely complicate pricing strategies",
    "processed_at": "2026-11-20T02:16:50.359175+00:00",
@@ -92615,10 +93487,10 @@
    "id": "23733d3f-570a-492c-a865-b67dc258678c",
    "fetched_at": "2026-11-20T02:15:18.405447+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "控えめな出迎えと正式会談の見送りを伝え、対話を閉ざすのは中国だとする日本側の声を載せる。",
-   "angle": "中国側の冷遇",
+   "summary_ja": "控えめな歓迎で正式会談は難しく、中国が対話の扉を閉ざしていると日本側は見ると伝える。",
+   "angle": "中国の対話拒否",
    "tone": "crit",
-   "evidence": "It is China that is keeping the door to dialogue closed",
+   "evidence": "Beijing, however, has shown little willingness to reciprocate.",
    "processed_at": "2026-11-20T02:16:50.359175+00:00",
    "relevant": true,
    "basis": "body"
@@ -92829,10 +93701,10 @@
    "id": "c26f56d9-1f34-4601-af1d-f2b6c337bd6c",
    "fetched_at": "2026-11-21T02:07:42.841021+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "高市氏の台湾発言の維持を批判し、撤回なしでは関係改善は難しいとする。",
-   "angle": "発言撤回の要求",
+   "summary_ja": "高市氏は立場不変と述べるだけで発言を撤回せず、実質的な改善にならないと批判する。",
+   "angle": "発言撤回の拒否",
    "tone": "crit",
-   "evidence": "attempt to have it both ways",
+   "evidence": "refusing to clarify or retract her erroneous remarks",
    "processed_at": "2026-11-21T02:09:39.877242+00:00",
    "relevant": true,
    "basis": "body"
@@ -92846,8 +93718,8 @@
    "id": "826d5081-33c8-4513-ac10-37679701fef0",
    "fetched_at": "2026-11-21T02:07:42.841663+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国外務省は、日本はまず台湾での誤った言動を正すべきだと述べた。",
-   "angle": "中国の要求",
+   "summary_ja": "中国外務省報道官は、日本はまず台湾での誤った言動を正すべきだと述べた。",
+   "angle": "中国の対日要求",
    "tone": "crit",
    "evidence": "correct its erroneous words and deeds",
    "processed_at": "2026-11-21T02:09:39.877242+00:00",
@@ -92863,7 +93735,7 @@
    "id": "f16fa161-9ec2-4e68-8fca-9c28104b963f",
    "fetched_at": "2026-11-21T02:07:42.842218+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "発言を撤回しない高市首相を批判し、撤回を求める論説。",
+   "summary_ja": "高市氏の発言を誤りとし、撤回が関係改善の第一歩だと主張する論説。",
    "angle": "発言撤回の要求",
    "tone": "crit",
    "evidence": "Time for Takaichi to retract her erroneous",
@@ -92996,8 +93868,8 @@
    "id": "bbea81c5-674f-4f9d-a851-e5c591021600",
    "fetched_at": "2026-11-21T02:07:45.700578+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "外食大手が値下げに動く一方、零細店は持ち帰り需要への対応が難しいと伝える。",
-   "angle": "外食業界への影響",
+   "summary_ja": "減税で外食需要の減少が見込まれ、大手は値下げに動く一方、小規模店は危機感を強めていると伝える。",
+   "angle": "外食業界への打撃",
    "tone": "crit",
    "evidence": "가장 먼저 사라지는 것은 자본이 부족한 골목 식당들",
    "processed_at": "2026-11-21T02:11:05.512299+00:00",
@@ -93013,10 +93885,10 @@
    "id": "74b73487-125c-4929-9f14-c10a68a7db0e",
    "fetched_at": "2026-11-21T02:07:45.701233+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国の冷遇と米国との接触の乏しさから、日本の外交的孤立を指摘する。",
+   "summary_ja": "中国での冷遇や米中ロ会談からの疎外で、高市外交が孤立したと論じる。",
    "angle": "外交的孤立",
    "tone": "crit",
-   "evidence": "외교적 고립 논란 ... 세계 변두리에서 고립",
+   "evidence": "외교적 고립 논란",
    "processed_at": "2026-11-21T02:12:14.483618+00:00",
    "relevant": true,
    "basis": "body"
@@ -93030,10 +93902,10 @@
    "id": "57b0e50d-9ee7-4ee1-840d-0e2145d767dd",
    "fetched_at": "2026-11-21T02:07:45.701894+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国での冷遇後、高市首相がトランプ氏と電話し日米同盟を保とうとしたと伝える。",
+   "summary_ja": "中国で冷遇された高市氏が、トランプ氏と電話し日米同盟をつなぎ留めようとしたと伝える。",
    "angle": "対米関係の維持",
    "tone": "crit",
-   "evidence": "노골적인 따돌림 ... 안간힘",
+   "evidence": "노골적인 따돌림",
    "processed_at": "2026-11-21T02:09:39.877242+00:00",
    "relevant": true,
    "basis": "body"
@@ -93147,10 +94019,10 @@
    "id": "fdc29103-24d3-442f-b8b4-98cfdf9b7b67",
    "fetched_at": "2026-11-21T02:07:46.752412+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "冷遇はあったが握手とプーチン氏との会話は小さな成果で、突破口ではないとする。",
-   "angle": "小さな成果",
+   "summary_ja": "予想より良い結果で小さな成果はあったが、突破口ではなかったと評価する。",
+   "angle": "小さな成果と限界",
    "tone": "neu",
-   "evidence": "went better than expected ... far from a breakthrough",
+   "evidence": "went better than expected",
    "processed_at": "2026-11-21T02:09:39.877242+00:00",
    "relevant": true,
    "basis": "body"
@@ -93230,10 +94102,10 @@
    "id": "991d5647-3170-48d6-b4f8-f13b9b4c4437",
    "fetched_at": "2026-11-21T02:07:46.758041+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国は日本に台湾での誤りを正すよう求め、習氏は正式会談を拒んだと伝える。",
+   "summary_ja": "習氏が正式会談を拒み、中国は日本に台湾での言動と態度を改めるよう求めたと伝える。",
    "angle": "中国の要求",
-   "tone": "crit",
-   "evidence": "Xi snub of Takaichi",
+   "tone": "neu",
+   "evidence": "Xi having refused a formal meeting",
    "processed_at": "2026-11-21T02:11:05.512299+00:00",
    "relevant": true,
    "basis": "body"
@@ -93298,10 +94170,10 @@
    "id": "46acb6e1-347c-4770-ace2-5fbfe49354e0",
    "fetched_at": "2026-11-21T02:07:48.086612+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国が日本に台湾問題での言動を正すよう求めたと伝える。",
-   "angle": "中国の要求",
+   "summary_ja": "中国が日本に台湾問題での言動を正すよう促したと伝える。",
+   "angle": "中国の対日要求",
    "tone": "crit",
-   "evidence": "China urges Japan to correct its remarks and actions",
+   "evidence": "China urges Japan to correct its remarks",
    "processed_at": "2026-11-21T02:11:05.512299+00:00",
    "relevant": true,
    "basis": "headline"
@@ -93479,10 +94351,10 @@
    "id": "3efc9742-34ed-4228-a4ab-199f778e6895",
    "fetched_at": "2026-11-21T02:07:49.831698+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国のあからさまな冷遇が、高市氏の支持基盤を結束させる可能性があると専門家が見る。",
+   "summary_ja": "中国の露骨な冷遇が、国内で高市氏の支持基盤を結束させ得るとの専門家の見方を伝える。",
    "angle": "国内への影響",
-   "tone": "crit",
-   "evidence": "Beijing's \"blatant\" snub",
+   "tone": "neu",
+   "evidence": "could galvanize her conservative base",
    "processed_at": "2026-11-21T02:12:14.483618+00:00",
    "relevant": true,
    "basis": "body"
@@ -93973,7 +94845,7 @@
    "id": "0725720c-010c-40ad-938c-69322d9d6fdc",
    "fetched_at": "2026-11-21T02:07:50.783122+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "高市首相は会見で中国との対話を強調し、プーチン氏と初の会談を行ったと伝える。",
+   "summary_ja": "高市首相は会見で対話の重要性と台湾の立場不変を述べ、プーチン氏とも初めて会談したと伝える。",
    "angle": "首相会見の要点",
    "tone": "neu",
    "evidence": "Takaichi Stresses Dialogue With China",
@@ -94910,10 +95782,10 @@
    "id": "e966a829-ecdc-4c5a-9c28-7026ab54ab24",
    "fetched_at": "2026-11-24T05:16:50.576755+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "日本が米国の言及に一喜一憂するとし、冷遇は誇張で日本の政策が原因と論じる。",
+   "summary_ja": "日本は米国の言及に一喜一憂し、赤じゅうたんの歓迎もあったと主張して日本の外交姿勢を批判する。",
    "angle": "日本の焦り",
    "tone": "crit",
-   "evidence": "hard not to see as black humor",
+   "evidence": "deepening anxiety inside the Sanae Takaichi administration",
    "processed_at": "2026-11-24T05:18:51.636988+00:00",
    "relevant": true,
    "basis": "body"
@@ -95062,10 +95934,10 @@
    "id": "7b845e79-f0af-4d99-8787-33933093bdb8",
    "fetched_at": "2026-11-24T05:16:53.551137+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "冷遇は日米同盟強化につながり、日本は負けていないとするコラム。",
-   "angle": "日米同盟への影響",
+   "summary_ja": "冷遇を中国の力誇示とみつつ、日米同盟が強まり高市氏は勝ちも負けもしていないと論じる。",
+   "angle": "日米同盟の強化",
    "tone": "fav",
-   "evidence": "‘지고도 이긴다’ 다카이치",
+   "evidence": "시진핑이 괴롭히고 조일수록 미·일 동맹은 한층 더 강해진다",
    "processed_at": "2026-11-24T05:20:25.077392+00:00",
    "relevant": true,
    "basis": "body"
@@ -95431,10 +96303,10 @@
    "id": "80a49383-267b-485a-9d34-7d07795e9e26",
    "fetched_at": "2026-11-24T05:17:01.945880+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "搭乗階段の不具合で段差ができた可能性が高いと関係者が述べた。",
-   "angle": "階段の段差の原因",
+   "summary_ja": "タラップの隙間は昇降機の故障が原因とみられると関係者が述べたと伝える。",
+   "angle": "タラップ故障説",
    "tone": "neu",
-   "evidence": "malfunction in the passenger boarding stairs",
+   "evidence": "A malfunction in the passenger boarding stairs",
    "processed_at": "2026-11-24T05:22:10.257221+00:00",
    "relevant": true,
    "basis": "body"
@@ -96267,8 +97139,8 @@
    "id": "84222db6-60b6-4bcb-ac1a-8806f4c9ad91",
    "fetched_at": "2026-11-25T04:05:47.884744+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "なぜ退職した外交官が高市首相を出迎えたのか、人選の意図を分析する。",
-   "angle": "出迎え役の人選",
+   "summary_ja": "他の首脳は現職高官が迎えたのに、高市氏は退職外交官が出迎えた意図を探る。",
+   "angle": "出迎え人選の意図",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-11-25T04:09:00.571224+00:00",
@@ -96631,8 +97503,8 @@
    "id": "b137a3ce-96c7-4767-ab0b-88851fede2e7",
    "fetched_at": "2026-11-25T04:07:24.016026+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "コスト上昇で便乗値上げが起き、減税の恩恵が薄れる可能性を指摘する。",
-   "angle": "減税効果の目減り",
+   "summary_ja": "原材料費の上昇で減税の恩恵が薄れる恐れがあり、どこまで価格が下がるか不透明と伝える。",
+   "angle": "減税効果の不透明さ",
    "tone": "crit",
    "evidence": "it remains unclear how much food prices will actually come down",
    "processed_at": "2026-11-25T04:10:34.948049+00:00",
@@ -98332,10 +99204,10 @@
    "id": "a205bc92-8111-4021-8b6a-1f254106a2b0",
    "fetched_at": "2026-11-26T03:29:40.525959+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "中国の冷遇は意図的で、撤回しない高市氏の姿勢は強いメッセージだと論じる。",
+   "summary_ja": "中国の冷遇は意図的で、高市氏の毅然とした姿勢が強いメッセージになったと論じる。",
    "angle": "毅然とした姿勢",
    "tone": "fav",
-   "evidence": "Takaichi showed she cannot be bought or intimidated",
+   "evidence": "her quiet resilience and refusal to retract her words",
    "processed_at": "2026-11-26T03:32:46.993392+00:00",
    "relevant": true,
    "basis": "body"
@@ -98399,10 +99271,10 @@
    "id": "8bf046c6-eee6-40d2-acec-26265b685b92",
    "fetched_at": "2026-11-27T03:36:07.961851+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "歓迎の差を写真で示し、冷遇だったのかを検証する。日本の一部当局者は抗議の声を上げている。",
-   "angle": "歓迎の差の検証",
+   "summary_ja": "各国首脳との歓迎の差を画像で示し、日本の一部当局者が不満を述べたと伝える。",
+   "angle": "歓迎の差",
    "tone": "neu",
-   "evidence": "as some officials in Japan cry foul",
+   "evidence": "some officials in Japan cry foul",
    "processed_at": "2026-11-27T03:38:44.470852+00:00",
    "relevant": true,
    "basis": "headline"
@@ -99974,10 +100846,10 @@
    "id": "0ee53293-9ba7-4d2b-81be-0b80388f4215",
    "fetched_at": "2026-11-27T03:37:01.897265+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "外交は儀礼より中身が重要で、日本が周縁化されたとは言えないと論じる。",
-   "angle": "儀礼より中身",
+   "summary_ja": "二流の扱いでも実質が重要で、日本外交は評価されており疎外論は当たらないと論じる。",
+   "angle": "実質重視の評価",
    "tone": "fav",
-   "evidence": "Substance matters more than protocol",
+   "evidence": "Ignore the pictures.",
    "processed_at": "2026-11-27T03:38:44.470852+00:00",
    "relevant": true,
    "basis": "body"
@@ -101434,10 +102306,10 @@
    "id": "8bf49421-552b-479e-a418-b52b2bff74ae",
    "fetched_at": "2026-11-29T01:58:49.439060+00:00",
    "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
-   "summary_ja": "日本が空港の階段問題にこだわり、戦略を見失っていると批判する。",
-   "angle": "日本の優先順位",
+   "summary_ja": "日本はタラップ論争にこだわり、戦略眼を欠いて孤立も自ら招いたと批判する。",
+   "angle": "タラップ論争",
    "tone": "crit",
-   "evidence": "failure of strategic judgment",
+   "evidence": "Japan’s failure of strategic judgment",
    "processed_at": "2026-12-01T09:54:57.040480+00:00",
    "relevant": true,
    "basis": "body"
@@ -102005,10 +102877,10 @@
    "id": "093d7d7d-68eb-45ce-922c-ba37a72d328d",
    "fetched_at": "2026-11-30T02:38:25.901797+00:00",
    "event_id": "4eaa8cf6-5ad3-4d2c-b161-d423fff57aa7",
-   "summary_ja": "植田総裁が追加利上げの用意があると再表明し、12月利上げの可能性を示した。",
-   "angle": "12月利上げ観測",
+   "summary_ja": "植田総裁が追加利上げに備える姿勢を改めて示し、12月利上げの可能性を示唆したと伝える。",
+   "angle": "利上げ姿勢の再表明",
    "tone": "neu",
-   "evidence": "stands ready to raise interest rates further",
+   "evidence": "",
    "processed_at": "2026-12-01T09:59:32.428594+00:00",
    "relevant": true,
    "basis": "headline"
@@ -102022,10 +102894,10 @@
    "id": "5043b3a4-9470-479f-9dd0-dd65246dbf33",
    "fetched_at": "2026-11-30T02:38:26.632998+00:00",
    "event_id": "4eaa8cf6-5ad3-4d2c-b161-d423fff57aa7",
-   "summary_ja": "植田総裁が講演で、12月会合を含め適切に判断すると述べ利上げ観測が強まった。",
+   "summary_ja": "植田総裁がインフレリスクへの警戒を示し、12月中旬の利上げの可能性が固まったと伝える。",
    "angle": "12月利上げ観測",
    "tone": "neu",
-   "evidence": "make \"appropriate\" policy decisions including at next month's meeting",
+   "evidence": "",
    "processed_at": "2026-12-01T09:59:32.428594+00:00",
    "relevant": true,
    "basis": "body"
@@ -103368,10 +104240,10 @@
    "id": "bbb24ecc-623f-43cf-83a5-1320ccdcc548",
    "fetched_at": "2026-12-01T09:52:30.859615+00:00",
    "event_id": "907b1d1a-3cc3-4c80-86a5-878ef6b50d6b",
-   "summary_ja": "日韓の議員連盟が初めて経済協力を求める共同決議を東京で採択した。",
-   "angle": "議員外交と経済協力",
+   "summary_ja": "日韓の議員連盟が、1972年の発足以来初となる経済協力強化の特別決議を採択し、経済界の4提案を支持した。",
+   "angle": "初の経済決議",
    "tone": "fav",
-   "evidence": "calling for closer economic ties",
+   "evidence": "adopted a special resolution Monday calling for closer economic ties",
    "processed_at": "2026-12-01T10:01:11.948646+00:00",
    "relevant": true,
    "basis": "body"
@@ -103701,10 +104573,10 @@
    "id": "1d3d5d4f-e55c-4282-914c-636e92a33cef",
    "fetched_at": "2026-12-01T09:53:13.481984+00:00",
    "event_id": "907b1d1a-3cc3-4c80-86a5-878ef6b50d6b",
-   "summary_ja": "日韓議連の訪日を受け、高市首相が来年1月の首脳会談に向けカラオケ行事を準備していると伝える。",
-   "angle": "日韓協力",
-   "tone": "none",
-   "evidence": "",
+   "summary_ja": "高市首相が李大統領の訪日に向け、カラオケ行事を準備していると伝え、経済界の要望やIT協力への発言も紹介した。",
+   "angle": "首脳会談の準備",
+   "tone": "neu",
+   "evidence": "IT 문제 등의 필요성은 느끼고 있지만",
    "processed_at": "2026-12-01T10:02:44.228773+00:00",
    "relevant": true,
    "basis": "body"
@@ -103750,10 +104622,10 @@
    "id": "536cfc31-2aea-441a-bbf9-6c9e72885a72",
    "fetched_at": "2026-12-01T09:53:13.483717+00:00",
    "event_id": "907b1d1a-3cc3-4c80-86a5-878ef6b50d6b",
-   "summary_ja": "高市首相が日韓議連代表団にIT協力の必要を語り、来年1月の李大統領訪日に向け好みの歌も尋ねた。",
-   "angle": "日韓協力",
-   "tone": "none",
-   "evidence": "",
+   "summary_ja": "高市首相が日韓のIT協力の必要性に言及した。議連会長は経済共同体への期待を示しつつ、実現策は簡単でないと述べた。",
+   "angle": "IT協力と課題",
+   "tone": "neu",
+   "evidence": "간단한 문제가 아닌 것 같다는 취지로 말했다",
    "processed_at": "2026-12-01T10:02:44.228773+00:00",
    "relevant": true,
    "basis": "body"
@@ -103767,10 +104639,10 @@
    "id": "22aac7ce-7306-40b9-9e2b-1a034e463b96",
    "fetched_at": "2026-12-01T09:53:13.484077+00:00",
    "event_id": "907b1d1a-3cc3-4c80-86a5-878ef6b50d6b",
-   "summary_ja": "高市首相が日韓議連の訪問を受け、李大統領の訪日に向けたカラオケ行事を準備していると伝えた。",
-   "angle": "首脳間の親交",
+   "summary_ja": "合同総会の概要と経済界の4提案、共同決議の内容を詳しく伝え、首相との面会でのやり取りも紹介した。",
+   "angle": "総会と4提案",
    "tone": "fav",
-   "evidence": "한일 관계가 그 어느 때보다 좋은 가운데",
+   "evidence": "경제 협력 강화에 관한 공동 결의문’을 채택",
    "processed_at": "2026-12-01T10:01:11.948646+00:00",
    "relevant": true,
    "basis": "body"
@@ -103920,10 +104792,10 @@
    "id": "004335bf-eec8-4d94-a1d6-a4aad35e840d",
    "fetched_at": "2026-12-01T09:53:14.390034+00:00",
    "event_id": "4eaa8cf6-5ad3-4d2c-b161-d423fff57aa7",
-   "summary_ja": "植田総裁が名古屋での講演で12月の利上げの可能性が高いことを示唆した。",
-   "angle": "12月利上げ観測",
+   "summary_ja": "講演で12月の利上げ確度が高まったとし、市場の反応や円安・AIリスクへの言及も詳しく伝える。",
+   "angle": "市場の反応と背景",
    "tone": "neu",
-   "evidence": "make policy decisions as appropriate at each policy meeting, including the next meeting",
+   "evidence": "",
    "processed_at": "2026-12-01T10:01:11.948646+00:00",
    "relevant": true,
    "basis": "body"
@@ -104825,10 +105697,10 @@
    "id": "760975d3-b7ce-4955-9ac6-e9639afa5995",
    "fetched_at": "2026-12-01T09:53:18.449153+00:00",
    "event_id": "4eaa8cf6-5ad3-4d2c-b161-d423fff57aa7",
-   "summary_ja": "植田総裁の講演で12月利上げ観測が強まり、織り込み確率は約86%に。",
-   "angle": "市場の利上げ観測",
+   "summary_ja": "名古屋での講演が12月利上げ観測を強めたと、OIS市場の織り込み確率とともに伝える。",
+   "angle": "市場の織り込み",
    "tone": "neu",
-   "evidence": "effectively reinforcing expectations of another rate hike next month",
+   "evidence": "",
    "processed_at": "2026-12-01T10:01:11.948646+00:00",
    "relevant": true,
    "basis": "body"
@@ -105224,10 +106096,10 @@
    "id": "72d63922-cdbb-4222-bd7a-a1f1d13fbc50",
    "fetched_at": "2026-12-02T16:44:09.286294+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "円が160円を超えて下落したが、日本は介入を急がない可能性があると分析する。",
+   "summary_ja": "円が160円を超えて下落する中、政府はすぐには介入せず来週のFOMC後まで待つ可能性があると分析する。",
    "angle": "介入の時期",
-   "tone": "none",
-   "evidence": "",
+   "tone": "neu",
+   "evidence": "Tokyo is unlikely to intervene immediately",
    "processed_at": "2026-12-02T16:48:06.169950+00:00",
    "relevant": true,
    "basis": "headline"
@@ -105275,10 +106147,10 @@
    "id": "418008c6-73e0-4a9f-b555-6a3ca5a590e5",
    "fetched_at": "2026-12-02T16:44:09.288458+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍が日本の「挑発」への警告として東シナ海で空中パトロールを行ったと発表した。",
+   "summary_ja": "中国軍が東シナ海で空中パトロールを実施し、日本の「挑発」への対応だと発表したと伝えた。",
    "angle": "中国軍の発表",
    "tone": "neu",
-   "evidence": "necessary response to a series of recent infringements and provocations",
+   "evidence": "a necessary response to a series of recent infringements and provocations",
    "processed_at": "2026-12-02T16:49:46.724514+00:00",
    "relevant": true,
    "basis": "headline"
@@ -105374,10 +106246,10 @@
    "id": "28a807be-7ff4-4c64-95f5-10e520632606",
    "fetched_at": "2026-12-02T16:44:46.267667+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍が日本の挑発への対応として東シナ海で即応パトロールを実施と発表。",
-   "angle": "中国軍の対抗措置",
-   "tone": "crit",
-   "evidence": "illegitimate and provocative acts by the Japanese side",
+   "summary_ja": "中国側の主張を軸に、日本の軍拡や原潜検討を挙げてパトロールを正当化する専門家の見方を詳しく紹介した。",
+   "angle": "中国側の正当化",
+   "tone": "none",
+   "evidence": "",
    "processed_at": "2026-12-02T16:46:37.750809+00:00",
    "relevant": true,
    "basis": "body"
@@ -105558,10 +106430,10 @@
    "id": "2a27edf0-9988-4a58-8b45-c046a18759ce",
    "fetched_at": "2026-12-02T16:44:50.682436+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍が日本の「挑発」への対応として東シナ海で戦闘即応パトロールを実施したと発表した。",
-   "angle": "中国軍の発表",
+   "summary_ja": "中国軍の発表に詳細がないことと、日本の防衛省が受け入れられないと反論したことを背景とともに伝えた。",
+   "angle": "日中の応酬",
    "tone": "neu",
-   "evidence": "necessary response to the recent illegitimate and provocative acts",
+   "evidence": "gave no further details",
    "processed_at": "2026-12-02T16:49:46.724514+00:00",
    "relevant": true,
    "basis": "body"
@@ -105795,10 +106667,10 @@
    "id": "39ab8e40-0170-409e-a19f-51fe67328902",
    "fetched_at": "2026-12-02T16:44:51.828340+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍が、東シナ海の空中パトロールは日本の挑発への対応だと説明した。",
+   "summary_ja": "中国軍が東シナ海の空中パトロールを日本の挑発への対応だと述べたと見出しで伝えた。",
    "angle": "中国軍の発表",
-   "tone": "crit",
-   "evidence": "response to Japanese provocations",
+   "tone": "none",
+   "evidence": "",
    "processed_at": "2026-12-02T16:49:46.724514+00:00",
    "relevant": true,
    "basis": "headline"
@@ -105895,8 +106767,8 @@
    "id": "e5f034dc-1b83-47cd-9918-0f7ccf7ffc64",
    "fetched_at": "2026-12-02T16:44:54.573837+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍が日本の挑発的行為への対応として東シナ海で空中パトロールを行ったと発表した。",
-   "angle": "中国軍の発表",
+   "summary_ja": "中国軍は日本のどの活動が理由か示さず、日本の防衛省は主張を受け入れないとしたと伝えた。",
+   "angle": "根拠の不明確さ",
    "tone": "neu",
    "evidence": "didn’t specify which Japanese activities prompted the patrols",
    "processed_at": "2026-12-02T16:49:46.724514+00:00",
@@ -106027,10 +106899,10 @@
    "id": "5a34c105-91b8-4207-b045-735526ec6f74",
    "fetched_at": "2026-12-02T16:44:54.583951+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "円が1ドル160円を割り込み、片山財務相が介入の用意を示す口先介入を行った。",
-   "angle": "円安と介入観測",
+   "summary_ja": "円が160円を割り込み、介入の可能性と12月利上げ論が強まる中、片山財務相が口先で警戒を示した。",
+   "angle": "口先介入と利上げ",
    "tone": "neu",
-   "evidence": "authorities remain firmly committed to stability",
+   "evidence": "authorities stand ready to take action",
    "processed_at": "2026-12-02T16:49:46.724514+00:00",
    "relevant": true,
    "basis": "body"
@@ -106436,10 +107308,10 @@
    "id": "9c4cd04d-08f6-444b-9fa6-89ea042eedda",
    "fetched_at": "2026-12-02T16:44:54.617750+00:00",
    "event_id": "4eaa8cf6-5ad3-4d2c-b161-d423fff57aa7",
-   "summary_ja": "日銀内で12月の利上げの可能性が高いとの見方が出ていると報道。",
-   "angle": "12月利上げ観測",
+   "summary_ja": "関係者の話として、日銀内で12月利上げの可能性が高いとの見方があると伝える。",
+   "angle": "日銀内の見方",
    "tone": "neu",
-   "evidence": "high probability of the board increasing the benchmark rate",
+   "evidence": "",
    "processed_at": "2026-12-02T16:46:37.750809+00:00",
    "relevant": true,
    "basis": "body"
@@ -106599,10 +107471,10 @@
    "id": "d1e0849d-4adb-40c4-8c43-2c9cb18c3ec4",
    "fetched_at": "2026-12-03T20:58:03.233654+00:00",
    "event_id": "feb0596f-d9fa-438c-b567-1b22080a6e8a",
-   "summary_ja": "ベッセント長官と片山財務相が円見通しを協議し、協調介入観測が出ていると伝える。",
-   "angle": "円相場と介入観測",
-   "tone": "none",
-   "evidence": "",
+   "summary_ja": "両氏の協議が、円を支える共同介入への市場の期待を後押しし得ると伝えた。",
+   "angle": "共同介入への期待",
+   "tone": "neu",
+   "evidence": "could support market’s expectations of a joint intervention",
    "processed_at": "2026-12-03T21:03:11.608188+00:00",
    "relevant": true,
    "basis": "headline"
@@ -106632,10 +107504,10 @@
    "id": "56ed1eb3-5083-4273-87d5-f15200f6e7a2",
    "fetched_at": "2026-12-03T20:58:03.560919+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍が日本の挑発への対応として東シナ海で戦闘即応の空中パトロールを実施したと発表。",
-   "angle": "中国軍の発表",
+   "summary_ja": "中国軍の発表内容と、日中関係悪化や尖閣をめぐる背景を事実中心に伝えた。",
+   "angle": "発表と背景",
    "tone": "neu",
-   "evidence": "necessary response to the recent illegitimate and provocative acts",
+   "evidence": "but gave no further details",
    "processed_at": "2026-12-03T21:00:19.158635+00:00",
    "relevant": true,
    "basis": "body"
@@ -106669,8 +107541,8 @@
    "angle": null,
    "tone": null,
    "evidence": null,
-   "processed_at": null,
-   "relevant": null
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
   },
   {
    "outlet_id": "koreaherald",
@@ -106929,8 +107801,8 @@
    "id": "cfb43c7c-bc67-4b6e-b52b-8824a75f58ed",
    "fetched_at": "2026-12-03T20:58:40.517476+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国の爆撃機接近を受け日本が戦闘機を緊急発進させた。",
-   "angle": "領空警戒",
+   "summary_ja": "中国の爆撃機が日本の領空近くを飛行し、日本が戦闘機を緊急発進させたと見出しで伝えた。",
+   "angle": "緊急発進",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-12-03T21:01:47.208211+00:00",
@@ -107144,10 +108016,10 @@
    "id": "3cd889d7-0afe-4ade-83ce-0b539a997786",
    "fetched_at": "2026-12-03T20:58:42.119981+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍の戦闘即応パトロール発表を受け、木原官房長官が警戒を続ける考えを示した。",
-   "angle": "日本政府の反応",
+   "summary_ja": "日本が警戒を続けると表明し、中国の爆撃機への緊急発進や官房長官の発言を伝えた。",
+   "angle": "日本の警戒姿勢",
    "tone": "neu",
-   "evidence": "conduct their activities lawfully and professionally",
+   "evidence": "China has expanded and intensified its military activities around Japan",
    "processed_at": "2026-12-03T21:01:47.208211+00:00",
    "relevant": true,
    "basis": "body"
@@ -107195,10 +108067,10 @@
    "id": "65400dd8-5bdb-4886-8027-33fe609d0677",
    "fetched_at": "2026-12-03T20:58:42.122502+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "官房長官が160円突破後も米財務省と連携し適切に対応すると述べた。",
-   "angle": "日米の為替連携",
+   "summary_ja": "木原官房長官が米国との連携継続を表明し、片山財務相とベッセント長官の協議も報じられた。",
+   "angle": "日米の協調",
    "tone": "neu",
-   "evidence": "continue to cooperate closely with the US Treasury",
+   "evidence": "keep coordinating with the US on currency issues",
    "processed_at": "2026-12-03T21:00:19.158635+00:00",
    "relevant": true,
    "basis": "body"
@@ -107297,8 +108169,8 @@
    "id": "b24ea0ef-7da9-4e73-ad51-5b6b4aa0797b",
    "fetched_at": "2026-12-03T20:58:43.650937+00:00",
    "event_id": "feb0596f-d9fa-438c-b567-1b22080a6e8a",
-   "summary_ja": "米財務省が、ベッセント長官が片山財務相と話し日米同盟への信頼を再確認したと発表した。",
-   "angle": "日米財務相の協議",
+   "summary_ja": "米財務省声明として、日米同盟への強い信頼を再確認したと伝えた。",
+   "angle": "日米同盟の再確認",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-12-03T21:03:11.608188+00:00",
@@ -107314,8 +108186,8 @@
    "id": "48964d35-7add-492a-9cd4-c65573818b3f",
    "fetched_at": "2026-12-03T20:58:43.651546+00:00",
    "event_id": "feb0596f-d9fa-438c-b567-1b22080a6e8a",
-   "summary_ja": "ベッセント長官と片山財務相が円の見通しと為替市場の動向を協議したと伝える。",
-   "angle": "円相場の協議",
+   "summary_ja": "米財務省声明として、円の見通しや為替市場の動向も協議したと伝えた。",
+   "angle": "声明の内容",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-12-03T21:03:11.608188+00:00",
@@ -107331,8 +108203,8 @@
    "id": "4f1763a9-e325-4ad8-8939-81a959050221",
    "fetched_at": "2026-12-03T20:58:44.284577+00:00",
    "event_id": "3f3e7b76-3625-4bf6-a4f9-aa01dae4fabc",
-   "summary_ja": "中国軍機に対し日本が戦闘機を緊急発進させたと伝える。",
-   "angle": "領空警戒",
+   "summary_ja": "中国軍機の飛行を受け、日本が戦闘機を緊急発進させたと見出しで伝えた。",
+   "angle": "緊急発進",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-12-03T21:01:47.208211+00:00",
@@ -107908,6 +108780,918 @@
    "evidence": null,
    "processed_at": "2026-12-03T21:00:19.158635+00:00",
    "relevant": false
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+   "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
+   "published_at": "2026-12-04T05:48:00+00:00",
+   "kind": "news",
+   "id": "8e25a23f-8592-41ef-9268-49df566231b0",
+   "fetched_at": "2026-12-04T10:36:49.401783+00:00",
+   "event_id": "49e0be81-e2ff-4649-a110-dea93768e57b",
+   "summary_ja": "G7で唯一同性婚を認めない日本で、海外の同性婚を有効とした判断を画期的と伝え、最高裁での争いも指摘。",
+   "angle": "法的争いへの影響",
+   "tone": "fav",
+   "evidence": "\"Groundbreaking\" Japan court ruling recognises overseas same-sex marriage",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/east-asia/us-military-new-rules-japan-okinawa-murder-6604201",
+   "title": "US military brings in new off-base rules after Okinawa murder case",
+   "published_at": "2026-12-04T05:02:00+00:00",
+   "kind": "news",
+   "id": "44630671-5713-40fe-b78b-a5a54eb478cc",
+   "fetched_at": "2026-12-04T10:36:49.402369+00:00",
+   "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
+   "summary_ja": "米軍が基地外の飲酒を早く切り上げさせる新規則を導入すると伝え、流れ弾とみられる物体の発見にも触れた。",
+   "angle": "新規則と基地負担",
+   "tone": "neu",
+   "evidence": "reignited controversy over the heavy US military presence",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376",
+   "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+   "published_at": "2026-12-04T05:50:15+00:00",
+   "kind": "news",
+   "id": "97ab2f84-a0d1-4099-9dc0-e25066decfc7",
+   "fetched_at": "2026-12-04T10:36:49.402917+00:00",
+   "event_id": "4eaa8cf6-5ad3-4d2c-b161-d423fff57aa7",
+   "summary_ja": "日銀は来年の物価上振れを警戒するが、賃金と物価の悪循環の可能性は小さいとみていると関係者の話で伝える。",
+   "angle": "物価上振れ警戒",
+   "tone": "neu",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/sport/gymnastics-japans-five-time-olympic-champion-tsukahara-dies-78-6604331",
+   "title": "Gymnastics-Japan's five-time Olympic champion Tsukahara dies at 78",
+   "published_at": "2026-12-04T05:33:15+00:00",
+   "kind": "news",
+   "id": "b6506011-7d7c-49fc-9f13-8c6aed3810b7",
+   "fetched_at": "2026-12-04T10:36:49.403489+00:00",
+   "event_id": "a2c52af4-861f-4380-9b2e-10e85ca55a2b",
+   "summary_ja": "五輪金メダル5個の体操選手、塚原光男氏が78歳で死去した。",
+   "angle": "訃報",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/east-asia/legendary-japanese-gymnast-mitsuo-tsukahara-dies-aged-78-6604121",
+   "title": "Legendary Japanese gymnast Mitsuo Tsukahara dies aged 78",
+   "published_at": "2026-12-04T04:01:52+00:00",
+   "kind": "news",
+   "id": "d8898623-a79d-494d-93b8-fa603ce5ff5a",
+   "fetched_at": "2026-12-04T10:36:49.404024+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "koreaherald",
+   "url": "https://www.koreaherald.com/article/10959145",
+   "title": "Stray Kids’ 4th EP in Japan sells 1m in 1 day",
+   "published_at": "2026-12-04T02:05:48+00:00",
+   "kind": "news",
+   "id": "dad183cd-1b4b-46ae-ba88-31af3557f8be",
+   "fetched_at": "2026-12-04T10:36:51.789111+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/04/7AEYQOES6JHDHJ7IB4EXW2FFBE/",
+   "title": "한일 정상회담, 1월 초 후쿠이현 온천에서 열린다",
+   "published_at": "2026-12-04T01:48:59+00:00",
+   "kind": "news",
+   "id": "e7ca3df2-dbd3-4e91-9f4f-e01af4c33fcf",
+   "fetched_at": "2026-12-04T10:37:31.833522+00:00",
+   "event_id": "28caacb7-9dc8-4e7d-a585-18596146f170",
+   "summary_ja": "日韓首脳会談が1月初めに福井県の温泉地で開かれる見通しと報じる。",
+   "angle": "首脳会談の調整",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/foreigners-entering-japan-to-be-asked-if-they-can-comply-with-nations-laws",
+   "title": "Foreigners entering Japan to be asked if they can comply with nation’s laws",
+   "published_at": "2026-12-04T10:25:00+00:00",
+   "kind": "news",
+   "id": "16bdc8fe-e153-49f3-8914-2b137d7bd8eb",
+   "fetched_at": "2026-12-04T10:37:32.707477+00:00",
+   "event_id": "1a3c1ff3-de2f-4079-add0-a5c086551b5f",
+   "summary_ja": "1月から全ての入国外国人に順守の意思を尋ね、「いいえ」で意思なしと判断されれば入国を拒否する仕組みを説明している。",
+   "angle": "運用の仕組み",
+   "tone": "neu",
+   "evidence": "will decline entry to those who say no",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/us-military-brings-in-new-off-base-rules-after-okinawa-murder-case",
+   "title": "US military sets new off-base rules after Okinawa murder case",
+   "published_at": "2026-12-04T06:05:00+00:00",
+   "kind": "news",
+   "id": "0f088811-aa58-40cc-9254-d80583beaccd",
+   "fetched_at": "2026-12-04T10:37:32.708283+00:00",
+   "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
+   "summary_ja": "米軍の新規則の内容を詳しく伝え、官房長官の実施と再発防止の重要性への発言も載せた。",
+   "angle": "新規則の詳細",
+   "tone": "neu",
+   "evidence": "repeatedly tightened and relaxed rules around off-base conduct",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japan-aims-to-scrap-loss-making-cool-japan-fund-within-2-years",
+   "title": "Japan aims to scrap loss-making Cool Japan Fund within 2 years",
+   "published_at": "2026-12-04T05:37:00+00:00",
+   "kind": "news",
+   "id": "de3bc0e4-b237-4664-8261-f9eca38dfabc",
+   "fetched_at": "2026-12-04T10:37:32.709005+00:00",
+   "event_id": "ff45c67c-12c3-48a3-bfb9-57feac77b7cc",
+   "summary_ja": "赤沢経産相が、累積損失540億円のクールジャパン機構を2年以内に解散する方針を表明した。",
+   "angle": "累積損失と解散",
+   "tone": "neu",
+   "evidence": "accumulated losses of 54 billion yen",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say",
+   "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
+   "published_at": "2026-12-04T04:07:41+00:00",
+   "kind": "news",
+   "id": "da221feb-102a-41db-8965-f3525d9d3994",
+   "fetched_at": "2026-12-04T10:37:32.709718+00:00",
+   "event_id": "49e0be81-e2ff-4649-a110-dea93768e57b",
+   "summary_ja": "弁護団が画期的とする判断を伝え、政府見解や尼崎市の控訴検討、最高裁の見通しも盛り込んだ。",
+   "angle": "政府見解と控訴の可能性",
+   "tone": "fav",
+   "evidence": "offers legal protection to LGBTQ people who have long faced isolation",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japan-court-recognises-same-sex-marriage-of-couple-wed-in-france",
+   "title": "Japan court recognises same-sex marriage of couple wed in France",
+   "published_at": "2026-12-04T02:00:00+00:00",
+   "kind": "news",
+   "id": "2498cde7-98ca-4de5-a094-9d75802f5ef2",
+   "fetched_at": "2026-12-04T10:37:32.710431+00:00",
+   "event_id": "49e0be81-e2ff-4649-a110-dea93768e57b",
+   "summary_ja": "日仏の女性カップルの婚姻を有効とした家裁判断と、市長が受理を拒んだ経緯を淡々と伝えた。",
+   "angle": "訴訟の経緯",
+   "tone": "neu",
+   "evidence": "the mayor refused to accept it",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japans-lawson-tests-robot-cooked-ramen-at-3-convenience-stores",
+   "title": "Japan’s Lawson tests robot-cooked ramen at 3 convenience stores",
+   "published_at": "2026-12-04T01:25:00+00:00",
+   "kind": "news",
+   "id": "2109fe38-b57c-417a-ba6f-2a55ece222a5",
+   "fetched_at": "2026-12-04T10:37:32.711153+00:00",
+   "event_id": "e6874b29-3611-4ced-9983-a1e871e0aab7",
+   "summary_ja": "ローソンがロボット調理のラーメンを都内近郊3店舗で試験販売。",
+   "angle": "省人化の試み",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/opinion/courtship-and-coercion-russias-push-for-bigger-role-in-east-asia",
+   "title": "Courtship and coercion: Russia’s push for bigger role in East Asia",
+   "published_at": "2026-12-03T21:00:00+00:00",
+   "kind": "opinion",
+   "id": "12cc64b9-fd03-466e-801d-651ddfaa9607",
+   "fetched_at": "2026-12-04T10:37:32.713232+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/sport/gymnastics-japans-five-time-olympic-champion-tsukahara-dies-at-78",
+   "title": "Gymnastics-Japan's five-time Olympic champion Tsukahara dies at 78",
+   "published_at": "2026-12-04T05:34:57+00:00",
+   "kind": "news",
+   "id": "e4109f83-4924-455b-82ea-502e01221175",
+   "fetched_at": "2026-12-04T10:37:32.713952+00:00",
+   "event_id": "a2c52af4-861f-4380-9b2e-10e85ca55a2b",
+   "summary_ja": "五輪金メダル5個の体操選手、塚原光男氏が78歳で死去した。",
+   "angle": "訃報",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-04/Japan-s-expanding-missile-deployments-raise-regional-security-concerns-1SAV1v5rSo0/p.html",
+   "title": "Japan's expanding missile deployments raise regional security concerns",
+   "published_at": "2026-12-04T12:43:00+00:00",
+   "kind": "news",
+   "id": "db999c1a-7a8f-4272-a291-74d7bd7a1453",
+   "fetched_at": "2026-12-04T10:37:34.584638+00:00",
+   "event_id": "fa391c7e-7da5-497b-badd-a53f560193a8",
+   "summary_ja": "日本のミサイル配備拡大が地域の安全保障上の懸念を高めていると中国メディアが報じた。",
+   "angle": "地域の安保懸念",
+   "tone": "crit",
+   "evidence": "raise regional security concerns",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-04/news-1SBi5WEfhNm/p.html",
+   "title": "Multiple buildings, including homes, reportedly on fire in Fujiidera, Osaka",
+   "published_at": "2026-12-04T16:14:00+00:00",
+   "kind": "news",
+   "id": "d36a30cf-fde3-4beb-aae4-ab22f297ba03",
+   "fetched_at": "2026-12-04T10:37:34.585227+00:00",
+   "event_id": "dd797a7d-34dc-42a1-aafe-1f961660eb3e",
+   "summary_ja": "大阪府藤井寺市で住宅を含む複数の建物が火災と報じられた。",
+   "angle": "火災",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "sz",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdkV0RW5FOXdSZ1BxaTJveGpaczFhV05jMTZYaDRjS0JnUG1PVzVrempIUUlvRHNkNFFOMkNXRjI0SkxrMjRRenJYN2R0OHF2WVQ1NVRsY0pPWHZjMUNoNUotQ3pFOWo0RFgtMFJoTmhMdUNydlNBT1dUWWRsc1pyN0R5WEs4UVhjdTJYRExNTjhSMXY2M0VEQzV1NUhVTUk2c0h6R1lOc2lNUURqUzVZYTUtMmNGblVXRGw1WkdUZnc1MkxMTXpRd3h5YjhLd3gtdXp0alNtU1A?oc=5",
+   "title": "Turnen - Fünfmaliger Turn-Olympiasieger aus Japan gestorben - Sport - SZ.de",
+   "published_at": "2026-12-04T09:00:22+00:00",
+   "kind": "news",
+   "id": "da0eb138-f711-4279-ac6e-5438455db652",
+   "fetched_at": "2026-12-04T10:37:35.271579+00:00",
+   "event_id": "a2c52af4-861f-4380-9b2e-10e85ca55a2b",
+   "summary_ja": "五輪金メダル5個の体操選手が死去したと伝える。",
+   "angle": "訃報",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/japan-government-pension-investment-fund-foreign-offices/",
+   "title": "Japan’s ¥314 trillion GPIF considering plan to open offices overseas",
+   "published_at": "2026-12-04T09:26:00+00:00",
+   "kind": "news",
+   "id": "3ef8f727-d1df-48f4-9bb5-b0c9c20fb9fa",
+   "fetched_at": "2026-12-04T10:37:37.156174+00:00",
+   "event_id": "c9f774a8-ba11-493a-95f3-776e5068bf76",
+   "summary_ja": "GPIFが海外事務所の設置を検討しており、内部で議論が割れている。",
+   "angle": "海外拠点の是非",
+   "tone": "neu",
+   "evidence": "questions about whether the GPIF's risk-management framework is ready",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/same-sex-marriage-abroad/",
+   "title": "Kobe court finds same-sex marriage from abroad valid",
+   "published_at": "2026-12-04T09:14:00+00:00",
+   "kind": "news",
+   "id": "bd3043ef-31bd-4b78-9580-b6b4682739c5",
+   "fetched_at": "2026-12-04T10:37:37.158072+00:00",
+   "event_id": "49e0be81-e2ff-4649-a110-dea93768e57b",
+   "summary_ja": "神戸家裁尼崎支部が、フランスでの同性婚を有効とし市長に受理を命じたと簡潔に報じた。",
+   "angle": "判断の内容",
+   "tone": "neu",
+   "evidence": "ordered the mayor of the city of Amagasaki to accept",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/uber-eats-japan-antimonopoloy-law/",
+   "title": "Uber Eats Japan under scrutiny over possible violation of antimonopoly law",
+   "published_at": "2026-12-04T09:12:00+00:00",
+   "kind": "news",
+   "id": "9506ad08-67ed-4e15-b172-b35073ba4e05",
+   "fetched_at": "2026-12-04T10:37:37.159924+00:00",
+   "event_id": "be75c235-5269-4408-8a47-933f0313fefc",
+   "summary_ja": "公取委がウーバーイーツジャパンの契約を独禁法違反の疑いで調べている。",
+   "angle": "独禁法の調査",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/life/2026/12/04/digital/japan-games-2026/",
+   "title": "Classics revived, Grand Theft AI: Gaming’s wild 2026",
+   "published_at": "2026-12-04T08:22:00+00:00",
+   "kind": "news",
+   "id": "1d579b4c-1064-48d9-a97d-427d87ce398e",
+   "fetched_at": "2026-12-04T10:37:37.161799+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/osaka-expo-costs/",
+   "title": "Osaka Expo construction costs double the initial estimate, audit says",
+   "published_at": "2026-12-04T08:02:00+00:00",
+   "kind": "news",
+   "id": "5a0df7f7-4132-4b6a-aa94-aad1b52796b6",
+   "fetched_at": "2026-12-04T10:37:37.163644+00:00",
+   "event_id": "dce004ee-a835-4ef6-adb5-cd017d1374b1",
+   "summary_ja": "会計検査院が、大阪万博の建設費が当初見積もりの約2倍の2028億円になったと指摘した。",
+   "angle": "建設費の膨張",
+   "tone": "crit",
+   "evidence": "nearly twice the government's initial estimate",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/04/record-el-nino/",
+   "title": "Record El Nino fuels extremes as global heat rises",
+   "published_at": "2026-12-04T07:54:00+00:00",
+   "kind": "news",
+   "id": "53ba8192-19dc-4bdb-9801-b5f03760696f",
+   "fetched_at": "2026-12-04T10:37:37.165481+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/",
+   "title": "Ukrainian ballerina vows to dance on after Russian attack on venue",
+   "published_at": "2026-12-04T07:50:00+00:00",
+   "kind": "news",
+   "id": "7efc5a3c-9a0d-4e64-834d-5dbf1b3976f1",
+   "fetched_at": "2026-12-04T10:37:37.167342+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/",
+   "title": "Indonesia’s Prabowo seeks to contain deadly unrest in Papua",
+   "published_at": "2026-12-04T07:31:00+00:00",
+   "kind": "news",
+   "id": "afff0cf2-d009-43a9-a745-8d9aaf9bc749",
+   "fetched_at": "2026-12-04T10:37:37.169252+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/",
+   "title": "Japan aims for ‘swift dissolution’ of loss-making Cool Japan Fund",
+   "published_at": "2026-12-04T07:29:00+00:00",
+   "kind": "news",
+   "id": "eeb5d50e-cf74-4026-8150-f3c1c2dc30a9",
+   "fetched_at": "2026-12-04T10:37:37.171279+00:00",
+   "event_id": "ff45c67c-12c3-48a3-bfb9-57feac77b7cc",
+   "summary_ja": "経産省が累積損失540億円のクールジャパン機構を早期に解散する方針で、目標は2028年末とした。",
+   "angle": "累積損失と解散",
+   "tone": "neu",
+   "evidence": "racked up ¥54 billion in cumulative losses",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/us-forces-japan-tighter-rules/",
+   "title": "U.S. forces in Japan to impose stricter rules to tackle growing ‘misbehavior’",
+   "published_at": "2026-12-04T07:13:00+00:00",
+   "kind": "news",
+   "id": "7f4afcc3-e9e0-4ddd-a139-4d3c439e3493",
+   "fetched_at": "2026-12-04T10:37:37.173287+00:00",
+   "event_id": "2b2f0e7e-49c8-4fa8-94ef-87723656d158",
+   "summary_ja": "在日米軍が飲酒の増加を受け、基地外の飲酒時間と若手兵の夜間外出を制限すると伝えた。",
+   "angle": "飲酒の規制強化",
+   "tone": "neu",
+   "evidence": "growing cases of reported alcohol misuse",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/north-korea-nuclear-submarine/",
+   "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
+   "published_at": "2026-12-04T07:13:00+00:00",
+   "kind": "news",
+   "id": "495bda2a-6225-4768-b7c1-65acc978f9d2",
+   "fetched_at": "2026-12-04T10:37:37.175285+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/uforce-drone-japan/",
+   "title": "Ukraine-founded drone maker plans Japan production hub in 2027",
+   "published_at": "2026-12-04T07:05:00+00:00",
+   "kind": "news",
+   "id": "c2d1fbe6-e030-4364-abee-bfa8233f742c",
+   "fetched_at": "2026-12-04T10:37:37.177565+00:00",
+   "event_id": "5f2ddc88-76e9-4c0e-8638-53e3aab22138",
+   "summary_ja": "ウクライナ創業のドローン企業が2027年に日本で生産拠点を設ける計画を明らかにした。",
+   "angle": "日本での生産拠点",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/editorials/2026/12/04/warren-buffett-dies/",
+   "title": "Warren Buffett — oracle, philanthropist and anomaly",
+   "published_at": "2026-12-04T06:33:00+00:00",
+   "kind": "opinion",
+   "id": "bae6b1e1-e3ac-4187-8a0e-d1520352b893",
+   "fetched_at": "2026-12-04T10:37:37.179498+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/society/foreign-professional-visa-tighten/",
+   "title": "Japan set to raise income requirements for ‘Highly Skilled Professional’ visa",
+   "published_at": "2026-12-04T05:59:00+00:00",
+   "kind": "news",
+   "id": "3db0bdaa-1f48-4828-876a-78ca12664382",
+   "fetched_at": "2026-12-04T10:37:37.181538+00:00",
+   "event_id": "dccb6405-134d-4ebd-8497-00de3df00aaf",
+   "summary_ja": "出入国在留管理庁が高度専門職ビザの最低年収要件を引き上げる見通し。",
+   "angle": "移民要件の厳格化",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/jtb-domestic-trips-new-year/",
+   "title": "Japan’s domestic New Year travelers to log first drop in six years",
+   "published_at": "2026-12-04T05:50:00+00:00",
+   "kind": "news",
+   "id": "0c3b9166-19e3-49cb-8179-28eaf791bfbe",
+   "fetched_at": "2026-12-04T10:37:37.183569+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/04/more-sports/chiefs-rams-tnf/",
+   "title": "Kansas City Chiefs stifle Rams for 17-10 victory",
+   "published_at": "2026-12-04T05:18:00+00:00",
+   "kind": "news",
+   "id": "b02840b0-6f7c-4391-809e-38416fa4e1b0",
+   "fetched_at": "2026-12-04T10:37:37.185492+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+   "title": "Bessent and Katayama discuss markets in call after yen decline",
+   "published_at": "2026-12-04T04:58:00+00:00",
+   "kind": "news",
+   "id": "6eed894e-2030-4454-9396-0e00f8443282",
+   "fetched_at": "2026-12-04T10:37:37.187480+00:00",
+   "event_id": "feb0596f-d9fa-438c-b567-1b22080a6e8a",
+   "summary_ja": "円の下落を受けた協議で、緊密な連携と協調介入時の声明の維持で一致したと伝えた。",
+   "angle": "日米の連携確認",
+   "tone": "neu",
+   "evidence": "continue to coordinate closely over developments in various markets",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/04/basketball/nba/thompson-allen-3-pointers/",
+   "title": "Thompson moves third in all-time NBA 3-pointers as Heat top Wizards",
+   "published_at": "2026-12-04T04:28:00+00:00",
+   "kind": "news",
+   "id": "05693520-94e8-4f8b-82c3-4ecaeb669dd4",
+   "fetched_at": "2026-12-04T10:37:37.189483+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/fukuoka-arson-attack-trial/",
+   "title": "Death penalty sought over deadly arson attack in Kitakyushu",
+   "published_at": "2026-12-04T04:06:00+00:00",
+   "kind": "news",
+   "id": "c181b7e5-d7b4-4cf7-bbd0-0192d70030cf",
+   "fetched_at": "2026-12-04T10:37:37.191453+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/society/hokkaido-milk-surplus/",
+   "title": "Dairy farmers in Hokkaido forced to cut production as milk surplus builds",
+   "published_at": "2026-12-04T03:50:00+00:00",
+   "kind": "news",
+   "id": "d408d3de-404f-411e-a1a6-773002793c88",
+   "fetched_at": "2026-12-04T10:37:37.193502+00:00",
+   "event_id": "b91a745c-945b-4aea-94eb-809f5c92ddd1",
+   "summary_ja": "冷夏で生乳が増え、北海道の酪農家が生産抑制を迫られている。",
+   "angle": "生乳の余剰",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/04/music/junko-onishi-jazz-pianist/",
+   "title": "The uncompromising art of Junko Onishi",
+   "published_at": "2026-12-04T03:40:00+00:00",
+   "kind": "news",
+   "id": "9019c572-5bd2-41c8-911d-f3c17e7e8f73",
+   "fetched_at": "2026-12-04T10:37:37.195447+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/drivers-license-personal-information/",
+   "title": "Expired driver’s licenses found to have been improperly shared in 10 more prefectures",
+   "published_at": "2026-12-04T03:35:00+00:00",
+   "kind": "news",
+   "id": "db600bb3-199e-4d4a-aeae-61bde724f873",
+   "fetched_at": "2026-12-04T10:37:37.197533+00:00",
+   "event_id": "4c1bd760-87ea-4e55-9ca2-6793585ef7e9",
+   "summary_ja": "失効免許証の個人情報の不適切な共有が、新たに10県警で判明した。",
+   "angle": "個人情報の扱い",
+   "tone": "crit",
+   "evidence": "improperly shared with other divisions",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/foreign-banks-ease-lending-rules/",
+   "title": "FSA panel endorses draft on easing lending rules for foreign banks and funds",
+   "published_at": "2026-12-04T03:12:00+00:00",
+   "kind": "news",
+   "id": "0d885a00-1df7-4e56-9fd3-0845864d8f29",
+   "fetched_at": "2026-12-04T10:37:37.199599+00:00",
+   "event_id": "652d9bde-759f-48d8-b5e1-20014aa2a8ea",
+   "summary_ja": "金融庁の審議会が、外国銀行やファンドの融資参入を促す規制緩和案を大筋で了承。",
+   "angle": "融資規制の緩和",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
+   "title": "Global investors cool on TSMC shares amid fallout of Nvidia scandal",
+   "published_at": "2026-12-04T02:25:00+00:00",
+   "kind": "news",
+   "id": "619b99c0-10b3-42dc-a5cc-1dd75ce361ca",
+   "fetched_at": "2026-12-04T10:37:37.201697+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crown-prince-visit-thailand/",
+   "title": "Japan’s crown prince and crown princess to attend Thai queen mother’s funeral",
+   "published_at": "2026-12-04T02:08:00+00:00",
+   "kind": "news",
+   "id": "22d1682d-b6a6-4138-b353-79f9ee4b4733",
+   "fetched_at": "2026-12-04T10:37:37.203873+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/04/soccer/mls-format-overhaul/",
+   "title": "Major League Soccer announces format overhaul for 2027-2028",
+   "published_at": "2026-12-04T02:03:00+00:00",
+   "kind": "news",
+   "id": "5b11aa6b-8529-4d48-9700-11e33503cacf",
+   "fetched_at": "2026-12-04T10:37:37.205919+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-starlink-rival/",
+   "title": "Russia expands its rival satellite network to Musk’s Starlink with an eye on Ukraine",
+   "published_at": "2026-12-04T01:51:00+00:00",
+   "kind": "news",
+   "id": "efd183ee-8231-4cc0-9557-3f2a8219e701",
+   "fetched_at": "2026-12-04T10:37:37.208153+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/society/vatican-abuse-commission-report/",
+   "title": "Vatican panel faults Catholic Church for ‘gaslighting’ abuse victims",
+   "published_at": "2026-12-04T01:47:00+00:00",
+   "kind": "news",
+   "id": "df3cd779-d307-4e66-b054-682457bd8f28",
+   "fetched_at": "2026-12-04T10:37:37.210305+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/bombardier-fastest-business-jet/",
+   "title": "Bombardier private jet sets mark for fastest speed since Concorde",
+   "published_at": "2026-12-04T01:41:00+00:00",
+   "kind": "news",
+   "id": "836a14c0-cb2c-41cc-b8e6-622743793147",
+   "fetched_at": "2026-12-04T10:37:37.212416+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/markets/wall-street-market-never-sleeps/",
+   "title": "Wall Street is preparing for a stock market that never sleeps",
+   "published_at": "2026-12-04T01:32:00+00:00",
+   "kind": "news",
+   "id": "0aec594d-2eff-4347-8b87-0add3a8cabc7",
+   "fetched_at": "2026-12-04T10:37:37.214513+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/hulic-cram-schools-acquisitions/",
+   "title": "Japan property developer eyes cram school deals as costs rise",
+   "published_at": "2026-12-04T01:28:00+00:00",
+   "kind": "news",
+   "id": "1a2191d1-0f0d-431c-9fd5-4f661df8d90d",
+   "fetched_at": "2026-12-04T10:37:37.216621+00:00",
+   "event_id": "62f052e8-8640-45ef-beb3-bc981b1eca64",
+   "summary_ja": "ヒューリックが建設費上昇を受け、学習塾など教育分野の買収を狙う。",
+   "angle": "事業多角化",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/households-jgb/",
+   "title": "Japanese households snap up government bonds as yields rise",
+   "published_at": "2026-12-04T01:21:00+00:00",
+   "kind": "news",
+   "id": "6491f57b-fef5-4e3a-9064-22e3c283fa33",
+   "fetched_at": "2026-12-04T10:37:37.218743+00:00",
+   "event_id": "99b6a703-f5e7-4cd0-aad0-6e231a7c4cfd",
+   "summary_ja": "金利上昇で家計の国債購入が増え、11月の個人向け国債が2006年以来の規模に。",
+   "angle": "家計の国債購入",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/04/world/trumps-imaginary-friend-putin/",
+   "title": "Donald Trump’s imaginary friend in the Kremlin",
+   "published_at": "2026-12-04T01:07:00+00:00",
+   "kind": "opinion",
+   "id": "6b189801-7a31-4392-b642-c87df8e10d98",
+   "fetched_at": "2026-12-04T10:37:37.240969+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/04/world/us-college-sports-pro-paradox/",
+   "title": "The university sports pro paradox gets more bizarre",
+   "published_at": "2026-12-04T01:05:00+00:00",
+   "kind": "opinion",
+   "id": "8278032b-346a-4348-8528-7fb0fd821594",
+   "fetched_at": "2026-12-04T10:37:37.243135+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/03/japan/takaichis-steep-shenzhen-descent/",
+   "title": "The petty politics behind Takaichi’s steep descent in Shenzhen",
+   "published_at": "2026-12-03T01:27:00+00:00",
+   "kind": "opinion",
+   "id": "71d322f6-4750-4774-9d96-4ba74f901d8f",
+   "fetched_at": "2026-12-04T10:37:37.249250+00:00",
+   "event_id": "9bab08fb-1084-4218-a468-3d83e33f7f79",
+   "summary_ja": "タラップの隙間は故障でも、交換しなかった対応が外交問題にしたと批判する。",
+   "angle": "タラップ対応",
+   "tone": "crit",
+   "evidence": "insensitive and potentially reckless",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/government-cannot-say-whether-consumption-tax-cut-will-lower-food-prices/",
+   "title": "Government Cannot Say Whether Consumption Tax Cut Will Lower Food Prices",
+   "published_at": "2026-12-04T05:30:00+00:00",
+   "kind": "news",
+   "id": "1eace8ed-3bca-47bb-8a41-4c6ddbf55fd4",
+   "fetched_at": "2026-12-04T10:37:38.127081+00:00",
+   "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
+   "summary_ja": "政府が価格低下を断言できず、小売の負担やメーカーの値上げ前倒しがあると批判的に伝える。",
+   "angle": "価格低下の保証なし",
+   "tone": "crit",
+   "evidence": "extremely poor-value policy",
+   "processed_at": "2026-12-04T10:40:40.212215+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/tokyo-fatal-platform-push-highlights-need-for-safety-doors/",
+   "title": "After Fatal Platform Push, Tokyo Can't Afford to Delay Safety Doors",
+   "published_at": "2026-12-03T23:45:00+00:00",
+   "kind": "news",
+   "id": "98030292-df2c-4ef6-8ce9-0d6bda6a8051",
+   "fetched_at": "2026-12-04T10:37:38.127751+00:00",
+   "event_id": "43adc437-42ca-4656-b18d-7523708decdf",
+   "summary_ja": "駅ホーム突き落とし事件を受け、ホームドア整備と留学生受け入れ体制の見直しを訴える。",
+   "angle": "ホームドア整備",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-04T10:39:17.307411+00:00",
+   "relevant": true,
+   "basis": "body"
   }
  ]
 }
