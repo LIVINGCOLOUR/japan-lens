@@ -7621,25 +7621,25 @@
    "fact_ja": "高市政権は食料品などの消費税率を2027年4月から2年間8%から1%に下げ、2029年4月に8%へ戻す法案を提出した。低中所得の勤労者向けに所得連動型の給付も導入する。野党は給付の詳細不足や効果を追及し、法案は11月6日に衆院を通過して参院で審議が続いている。",
    "category": "経済政策",
    "target": "高市政権の食料品消費税減税法案",
-   "judged_count": 18,
+   "judged_count": 19,
    "first_seen": "2026-10-09T06:29:00+00:00",
-   "updated_at": "2026-12-04T05:30:00+00:00",
+   "updated_at": "2026-12-06T05:35:00+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "高市首相は食料品の消費税減税を看板政策に位置づけ、物価高による家計負担を和らげるものだと説明している。減税分は基本的に価格に反映されるとし、1人あたり約3万6000円の負担軽減になると述べた。給付は勤労者の少なくとも5割への支給を検討するとしている。財源や価格低下の保証には政府として明確に答えられていない面がある。",
+   "japan_position_ja": "高市首相は食料品の消費税減税を看板政策と位置づけ、物価高による家計負担を和らげるとして、1人あたり約3万6千円の負担軽減になり、税率引き下げは基本的に価格に反映されると説明している。給付は勤労者の少なくとも5割を対象に検討するとし、減税は2年後に8%へ戻す方針だ。一方、価格が実際に下がるかは政府も断言できず、財源や給付の詳細をめぐり野党が追及している。",
    "japan_basis": "japanese_media",
    "japan_views": [
     {
      "outlet": "The Japan Times",
-     "view_ja": "国会審議の経過を中心に、野党が給付の詳細や効果を追及する様子を淡々と伝える。企業の価格設定の難しさや、コスト上昇で減税効果が薄れる可能性にも触れている。"
+     "view_ja": "法案提出から衆院通過、参院審議までを、野党の追及や給付の詳細不足を中心に淡々と追っている。IMF高官の歓迎と財政悪化への警告、コスト上昇で値下がり効果が薄れる可能性、駆け込み値上げも伝えている。"
     },
     {
      "outlet": "JAPAN Forward",
-     "view_ja": "政府が価格が下がるかを断言できない点を軸に、小売業者の負担やメーカーの値上げ前倒し、専門家の厳しい評価を紹介し、減税を「社会実験」と位置づけている。"
+     "view_ja": "政府が価格が下がるかを言い切れない点を軸に、小売りへの値下げ圧力への反発や、専門家の「費用対効果が極めて低い」との評価、現場のコスト負担を伝え、懐疑的な書きぶりが目立つ。"
     }
    ],
    "japan_split": false,
-   "overseas_view_ja": "朝鮮日報は、減税で実際に物価が下がるか、年10兆円規模の財源をどう確保するか、2年後に元に戻せるかといった論点を挙げ、懐疑的に伝えている。財政悪化が円安や物価高を招く恐れにも触れている。別の記事では、外食業界、特に小規模店への打撃への懸念を取り上げた。中国の国営メディアCGTNは、閣議決定を見出しで事実として伝えるにとどまる。",
+   "overseas_view_ja": "韓国の朝鮮日報は、高市首相が減税に固執する理由を、支持率の下支えを狙った公約実行と分析している。約10兆円の財源が不明確なこと、価格が本当に下がるか、2年後に元へ戻せるかという疑問を挙げ、国債発行や円安が物価を押し上げる懸念も指摘しており、全体に批判的だ。別の記事では、外食業界が値下げやテイクアウト強化に動き、小規模飲食店が苦境に立たされると伝えている。中国の国営CGTNは閣議決定を見出しで事実として伝えるだけで、評価は示していない。",
    "search_ja": "食料品 消費税 減税法案 参院 高市",
    "japan_main": [
     {
@@ -7650,21 +7650,9 @@
     },
     {
      "outlet": "NHK",
-     "title": "消費税減税法案 立民 “高市首相出席し質疑を”引き続き協議",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CRG9QZlVDQWR1VUVvMEhjeGRGOTh5LVlnQ1Z6dGdqRXpGY1NURWVONGVMMUwyUENlbF9zRnNNY3pub3ZNUFNPdDZxYmdpRTdYdnhiOWg4bV9Ma2Y1T0Vv?oc=5",
-     "published_at": "2026-11-30T16:56:58+00:00"
-    },
-    {
-     "outlet": "NHK",
-     "title": "参院 自民・立民 国対委員長 消費税減税法案 あす質疑で合意",
+     "title": "参院 自民・立民 国対委員長 消費税減税法案 あす質疑で合意 | NHKニュース | 国会、参議院、衆議院",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSThQek1NRDJyVUlwNXBPOVNScmxWNklob0RjMmp6TWxLNjdfZkJYc1lkazkyUHZSMXd1S3pRZ092enB4SVpxUTJ3cTB4aEZfOHNPQjN4OERCbFpZblNn?oc=5",
      "published_at": "2026-12-03T03:44:43+00:00"
-    },
-    {
-     "outlet": "NHK",
-     "title": "自民 消費税減税の財源確保へ 基金残高の原則返納求める提言",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaFpmVFdNaUxGQ09lcUJjX1B5TDM0UmdubDdza0oyX3hGQmNsLWNabXNDQXJ2eHMtcEJxdHpWM25XdzVIWEhNeU55OF8zdS1qTnFkRWRjekEyeFdqWmJV?oc=5",
-     "published_at": "2026-12-03T06:07:00+00:00"
     },
     {
      "outlet": "NHK",
@@ -7673,10 +7661,16 @@
      "published_at": "2026-12-02T07:58:00+00:00"
     },
     {
+     "outlet": "NHK",
+     "title": "消費税減税法案 立民 “高市首相出席し質疑を”引き続き協議",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CRG9QZlVDQWR1VUVvMEhjeGRGOTh5LVlnQ1Z6dGdqRXpGY1NURWVONGVMMUwyUENlbF9zRnNNY3pub3ZNUFNPdDZxYmdpRTdYdnhiOWg4bV9Ma2Y1T0Vv?oc=5",
+     "published_at": "2026-11-30T16:56:58+00:00"
+    },
+    {
      "outlet": "朝日新聞",
-     "title": "（序破急）消費税減税への「小さな声」 経済社説担当・津阪直樹",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vTGxjbXNZZjFOVWkyWlZMLUx6TzZvYjVqdWRqRW84V0x3ZlM3M3JtSE16Z3ItWmNjNXR6YXd2MTl5T0tEaERfS3h4NjVnX1NEWU9tb1p3TzU1Y0lB?oc=5",
-     "published_at": "2026-11-28T20:00:00+00:00"
+     "title": "自民・小林氏、消費減税法案の「会期内成立」強調 野党の賛同は？",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42NU9sRlVld3hNUTJlYW5VT25YUXU3MFh3dlJ4U0JjQUhKcTVLdFpXeUpKbTdtQ1BsWkphZE5tdFAxcDF3YXZZSDFWRHFWcG9HYWZqN0dCOU9UN0hwemdWaXVSUG0xdHc?oc=5",
+     "published_at": "2026-12-06T03:03:41+00:00"
     },
     {
      "outlet": "朝日新聞",
@@ -7692,21 +7686,39 @@
     },
     {
      "outlet": "朝日新聞",
-     "title": "高市首相「悲願」の消費減税法案、自民退席の異常事態「矜持」どこへ",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rZ18wV2NxU05abUZCTGw4dDVhMDNGSy1iX3pEUFBMTng0R2pKYTNDeXFobll1US1JNUhHWUdKNVNHZ2o3Q01Kem5idE4tRVRab2lrWVRWWHVZRnZpcHRLczB3SXFPcDg?oc=5",
-     "published_at": "2026-11-06T08:00:00+00:00"
+     "title": "石破氏らの退席、自民の乱れ突く野党 消費減税法案、参院で審議入り",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92RnZseGhWSzQ3LWo3OWY5blgxa1NUb2oxQk94dFhrZ2REYUVITFFMWGw0eUd6ellCWVN6OGFCOG5WcDUxZUx4S085ZXNpaG8tdXhwalFWZDFCLWlBamJxYy1ndkVvYzA?oc=5",
+     "published_at": "2026-11-11T08:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
-     "title": "高市首相、支援金の対象「就業者の５割以上」に拡大する考え…夫婦と子ども２人世帯で年間最大計６万円",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zSkRyUDBwWGU3cGpIdGlDaTZBaWlKQWdnUWVacnRyVzRvR1dnOEZzNzBuRjUzVVVudFFaRnlFYklEbWFkY3E3RktjVEY4VzdaWDBVdjVTN2daRTBPM1R6clNQN0NKdw?oc=5",
-     "published_at": "2026-11-13T08:00:00+00:00"
+     "title": "社説：就業者支援金 対象拡大で理念と乖離せぬか",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RMWJyajI1dERhdEtjRzRCOXNwS2Z2OE5Fb3FmTU9mQ1dVRlRrMGN6UDBJN1I5ck1kdEkzME1RSVlQbnBNOWZvYlBFbXNTOWZMdnhsMmJTSjZ2NlVNR1ZRTl9ESWNGSVE?oc=5",
+     "published_at": "2026-12-04T20:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
      "title": "消費税減税法案の攻防は最終盤、野党はあすの参院審議再開は拒否…与党内で会期延長論広がる",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bUZVYUVYYkM2cUtYWWMwcV9uWUlWdWFfS1laaWVVR25kUlQycXNzSHRxNzYyZERjUFU0Z0lTd2lRZmJOeW1fSVNPMk1NRkNPM1BvSWhGMmloQzBWN0VRWUszdkNLQQ?oc=5",
      "published_at": "2026-11-28T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "参院で審議入りした消費税減税法案、１３日から首相出席し委員会審議で合意",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HLXFDT1JWeGdZek44N3RIdjd3bFVUa3liSHNfYVltVGhtaUFuRzRrdDlKMmc0WTNrTG1MNlZJTmZid0VXRzRMTWNDcjBDU05sT0dsaXdVQ3NNZTJfUks1Zzk0WWdkZw?oc=5",
+     "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "消費税減税法案が参院本会議で審議入り、高市首相「支援金」丁寧に説明する考え…会期末までの成立目指す",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUNUtlMlZEM2NFV1QtS0pVbWJ0UmRaZ29MN0VhaGpMYzNHNFhYR2tWM0Q4V25DcXB6ZlUxdVk0VDZybzNIcG5jdnlHcGk5eW5VV0xGbFA5eWUtNV85OEdkZE5MTFBMUQ?oc=5",
+     "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "国民民主「現役世代減税法案」、参院に提出…政府の消費税減税法案の対案",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UMTlXdHhLdGVBQWFKVTk5Ql9WS0pZbllfaTZlbW55cDNRUFc3YXcxb2FDVHFpOFBnVXdqNjB1V0RtRnFNY0xjYUxnR2d4NGgzQzQyUldzV3NISW9OWXEySERjSEJndw?oc=5",
+     "published_at": "2026-11-11T08:00:00+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -7728,39 +7740,33 @@
     },
     {
      "outlet": "毎日新聞",
-     "title": "自分の考えで投票できないの？ 消費減税法案採決前に退席で処分",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sMlJsd3VCX29nYU1MYmg4WWdCWW4xQU5rSjlMeHJ1X0ZqTFM2eHQxczY0ZGJOM1liTnhkRWtGRjU3aFB3OVNtVnI2OHIzSlFoaUdNZFk3dHhHS3hDa0tIQi1MYmZQRWV0?oc=5",
-     "published_at": "2026-11-28T00:00:00+00:00"
+     "title": "政治の動きを写真で：政治の動きを写真で「11月11日」 消費税減税法案が参院審議入り [写真特集1/17]",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTA1VU1FV251eTdXZF9kbGZrcHUyTkhPRXlrSlFMYzNzSk1ibTNFNDlyaGVBczNYdUVJa1JGUTZzbkdtNFdJaFdnaTJ3RmdVUW12blNpV2tOUFVIZG5yYnhwTGgxM1hNQlRiMklxRllvdGE3UHlBckJTZGpoRWlpQk04aFVsUGc?oc=5",
+     "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "読む政治：あえて封印してきた？ 高市首相、消費減税「悲願」 久々に言及",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zU1ZjUzBBVG5YbTVXTUU0Sk1adTRvMVRERnAxcUlFS0RibVdXeklNWi1PQlFIZDZFWDBSN0lQemd5TTU3WFJQSmhvOThzbWQtS2s3NkUxa0ZjdmJQbXVzYzRTa3dqZHZE?oc=5",
+     "published_at": "2026-11-13T08:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "消費減税より現金給付が有効 参院特別委、参考人質疑 財源確保「捻出難しい」",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wWTJsRWhhQ1NvajFVOTJINFFQeC1zZUo0aVYyZThnWWdjY0FpZVVfSlN6Y2hOT1I4T0hJYXV0VURaOENhWXVUbVlJUkhSYXFrX2pKY1hhYXpFTXI2S0pxX21aOFRERGY2aGswR1hEaklfV08yZEE?oc=5",
+     "published_at": "2026-12-03T10:23:13+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "所得連動給付、最大10万円 子供1人当たり4万円加算案 年収480万円上限に",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBueXRiVFQzUUFzR2wxbWo4Ty14Y1VIcDdZQzNLMjNSVzdveG1tSDMzQ3dkWUY0S3Y5LVpqa25sTmJhOTBqUF9xeFNFbmtPdGZfYW9HVFRwY1dWaGhXR2l4NGFPSEFKVEs0bkRsajhEanNvellfR0E?oc=5",
+     "published_at": "2026-12-04T11:57:59+00:00"
     },
     {
      "outlet": "産経新聞",
      "title": "公明党の現実認識を疑う 消費減税法案「大胆な修正」要求、何をしたいのか 阿比留瑠比の極言御免",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PQUp2S0tBN3hUcWVVdkZLQ2JYdGIyRmtpM09leGdlNERsbWpTVHgxYUMydEQ5dHByM0o3VHZsb0hOYk4waHpHZ3ZBd0FLTE5JUmFhR2lBRGhRS1RHTTVuUE5Dd1E1Z2R3bENSdWxEUDlZRWgyLWc?oc=5",
-     "published_at": "2026-11-25T16:00:00+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "消費税減税関連法案 首相が秋波送る公明は想像以上にきつい 水内茂幸の縦横無尽",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzMlBockc2UjF5bjZqcS1xRXZ4TWxBSXQ5ODk2NDYyenV2MUtjc0FzZFM1bFRVb1dOV1ZueGplLTRXd3h0N0RNODJsamdRV193S01OV2pBUVJKdWIwMVdVMXZ5a2MtUXZzSzV5U0FtN0JpXy1UZ3c?oc=5",
-     "published_at": "2026-11-20T08:00:00+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "消費減税法案、20日に審議入り、与野党が19日の参院予算委で「前哨戦」を展開",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLbk02Qkg4Q2kyaDdvckRCZEozdEdVWG9VSHp5dXFLelo4SjF4RldZYW01Nk9RdGNvUUFRakJIMTh1cE9Mbm5wdk1yZ2ZoaUQ3Z3d0MzFvSzVjelhhZGctTm5uNm5HYlQ4Q2cweE5rdDB1ckhPVmc?oc=5",
-     "published_at": "2026-10-20T07:00:00+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "中道の「食料品消費税恒久ゼロ」公約どこへ 公明・民主改革は給付優先、各党の主張に違い",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWDlUZVM1d1JwUC1XLUlKN0I4dDR3ajl3SHVYWFE5YkthdFZTVFpQeG9sUmFWdUJHVDk2eFJaTDhJR3lxMHV0cWxRVmNQSHVsUzk1cDBRRW5xUDZQa3AyVXl3ZjItNHRIX3BzVG9seGlIbzdOVUE?oc=5",
-     "published_at": "2026-11-02T08:00:00+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "消費減税法案、11日から参院審議 自民、造反警戒で党内引き締め 野党取り込みにも腐心",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkRvN1BpQWNkX21HaktrYWhxamJYWFB3OW04MHVkTHdFY0x6bFc0aW1rMTR2ZWt1U2JvVjNhcUVDS2F6cjZEaS00VFBtaVBBMWVCbWViSjV4a0luNGllX3N4amJ1dU0zQ2pBYkYybXJmN25EYXltMk9jZ1RPbm5pUDRPZHVhZVR6NFh1Tg?oc=5",
-     "published_at": "2026-11-10T08:00:00+00:00"
+     "published_at": "2026-11-26T08:00:00+00:00"
     },
     {
      "outlet": "日本経済新聞",
@@ -7776,15 +7782,15 @@
     },
     {
      "outlet": "日本経済新聞",
-     "title": "消費税減税の外食支援、商店街のイベント補助 補正に計上へ",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80bzk0QmZvbTRkME01aUxFSWRRYU9oQkxiRVFOZWF4WmdKVFhNQjVOd19VbG1kd3M5NHNWcFZqNWhPRHFyNTRKNUh3amdqRDM5WHdVcENZUnFwM1ptekdxQUx1a3dCZ2FSMzFMZQ?oc=5",
-     "published_at": "2026-12-03T11:39:09+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
      "title": "給付付き税額控除「導入堅持を」 参考人質疑、就労促進に効果",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RX2ZFQmw0WXVscFNjUmJ6WW8zajQ2MWRYT1RTTEx4X3RvUjlfSVM5bUVVb2N2cjFaU1ZNSVVDZVRidXNLdFBkaUZEZC1aYWozMTRVUFNEOGFiaU5nTlZKZFhybElfSF9ZeEhYeA?oc=5",
      "published_at": "2026-12-03T12:30:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "石破前首相 消費税減税に関する法案の採決を棄権で「戒告処分」 衆議院本会議で途中退席したほか3人の議員も処分",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDVPMXhaTTJtS2JQZnE3emVjUU5ULUpUZ3ZKeWFBTlk5ejBZVlh0N0tPMzVCY3JHQlZSNHY2SHh6WXdMd3MxRjFQVTJDV21pb0ZjeHE1X0VubXNBQ2Y3emFjLVVRUjU4clFDUmU4TDkxdHpUamJ1SG9rX05UN3Jpa1MyRGlQYlpn?oc=5",
+     "published_at": "2026-11-09T08:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
@@ -7801,7 +7807,7 @@
     {
      "outlet": "日本テレビ",
      "title": "【臨時国会】最大焦点“消費税減税関連法案”審議始まる…働く中低所得者への｢支援金｣給付あり方や財源巡り野党が追及",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEZhUTVxSjRkcXBuN05tQm1RRUx1c1BmZWNPaFRwaGlRODl6M3R1VjRnQmdsUHVtakJfVGV4WjZ5QkZaYjZubC1ydHhIZEt4dW9ueUduME5zMzJPMTk2ajIwZFMzbXh3Qm5JM2swcFBKQ3FWaWU0Q3BhX0NvdVE0MA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXdmb0tzVkg0azdhclZoU1NXY3QxV1NBOXltUm4wNWZmZVBRaW5EQzJoeUF4VkpuN2hHS3NXcVBjYU9RUnZZUDRjOWdLNnI5bHd1bDZsVjV1Zmt5el90RUk3RmRIVnplRTdFNHN0Smx4bGsyUU1pUWtkOXI1UHJJbEVWek9Rb2Vj?oc=5",
      "published_at": "2026-10-20T07:00:00+00:00"
     },
     {
@@ -7818,39 +7824,9 @@
     },
     {
      "outlet": "TBS",
-     "title": "「すべての法案の会期内成立を」自民・松山参院会長らが野党側に申し入れ 自民・立憲幹部会談",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iT1d3VzBNbWp5NFc0cVVBUnRiYWJZOXVjaXRkMEhKSFoxWm9QRDhHOEZIS2RkSEhCV3FTcnFDWDJYWFh4cjVPOEVIU21ScjhsVkNkd19kRjVaNFRkSDBjbkNnXzJzanpGZVpsRGxNMWI3dHlw?oc=5",
-     "published_at": "2026-12-02T06:51:09+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "消費減税の財源確保へ 基金の残高は「原則として国庫返納を」 自民党が高市総理に提言",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Gcm5vLU1tTUFGSlV5Vl9XbVJEejRjSkVHX2hrN1I0S3V2YnZwRUwwcU1TM2pESUVyejdCVkswdVN5QlJpVk9SNWdJRWlYZ1ExYXpEYm1KNEJaXzBVZno0SnlYb2NnaS03SzdjVlZEaW8tbnhV?oc=5",
-     "published_at": "2026-12-03T08:40:41+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "1人あたり最大10万円程度で調整 食料品の消費税減税に合わせた支援金制度 2029年度以降…年収480万円程度まで 子ども1人4万円程度加算",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHalFGa3V1NjJ5UUxWQXUxODZpT1QxZzYzbkI4ZWw0MHJHdXBMRkg0SUVfU3lGYmtMZ0JfUWZCdzllei1wMENMcno1MzBtdUVhV2hlc0NoNXA4TmxhdzJ3RWEteEM4cXhjSjByYTFOMmNENDlW?oc=5",
-     "published_at": "2026-12-04T07:07:19+00:00"
-    },
-    {
-     "outlet": "テレビ朝日",
-     "title": "一週間ぶりに消費減税法案の審議再開 政府・自民が期待寄せる公明党",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuWUROYTNUU3RtVW5aLVRtRVZUWGpuQUJ2Y1c3UmFwXzlaVXhXRmM3S09qaUR6WkZtYVpwWXhvV3hYYTZ6SFJuVVhJMlZKTU5GVy1DMjU2cllxeGdmd0FFZXZraEplVWUxNzdGV0NydVQ5ekU?oc=5",
-     "published_at": "2026-12-02T09:02:15+00:00"
-    },
-    {
-     "outlet": "テレビ朝日",
-     "title": "消費減税財源 16兆円超の基金返納を 自民提言 高市総理「方向性は全く同じ」",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dDdISG9JdzZTcENUczZuTzR5ekpQdTBYZlU4akJ4VVRRam13ODA3bDBidVFZSXhhXzJGRk8xNnJnRU8waV9FOUgtdWJrbVJDckFWc2xWNjdwYThIQXhFMlpOYTdMdlFRNmRWUWtGQnc0ams?oc=5",
-     "published_at": "2026-12-03T05:54:17+00:00"
-    },
-    {
-     "outlet": "テレビ朝日",
-     "title": "“消費税1％”審議再開 片山財務大臣、効果不十分だった際の追加対策「適切に対応」",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3VnFkLWhMWkwweVkzZDVOUXhFcERobU45cFJjTUFua0lkODVNSUpMT2pIUENYQTFoSzl2aXVoczlLeUluVVRfMWZJRTc4bU9hRjFoTnRiVW40N2lwT0MtZGZtci1hQzZjOUNSa3FJemhiRzA?oc=5",
-     "published_at": "2026-12-03T03:08:00+00:00"
+     "title": "【国会中継・ライブ】参議院・特別委員会 食料品の消費税減税法案などを質疑 高市早苗総理大臣も出席（2026年12月7日午後2時～ LIVE配信）",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03UUNIV1IwNWNReTRDLUxkTjBZMF9SbzU0UWg2dnlBWWxrZ1RES1FfN3g5cmFCRnJNVGt2T0x2MS0xTjlNNnJDMkZqWnRxa0JfYnloV0hyMA?oc=5",
+     "published_at": "2026-12-06T23:00:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
@@ -7865,26 +7841,32 @@
      "published_at": "2026-11-30T10:05:20+00:00"
     },
     {
-     "outlet": "フジテレビ",
-     "title": "木原官房長官「消費税率引き下げは価格に反映」との認識 来年4月までに4144品目の飲食品値上げ予定",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3R1JFSHVDdEVWTlRPVkZJVE5CejFMaWZMbEJVcWhxT3JqZGtVQjhwY0tjeEJJNE5YdVczd1pUeklsU2pMTkFZaGNSSDRYZw?oc=5",
-     "published_at": "2026-11-30T09:06:00+00:00"
-    },
-    {
-     "outlet": "フジテレビ",
-     "title": "消費税減税「賛成」6割 若い世代に期待感も 少数与党の参院で“成立へのカギ”国民民主と公明の支持層は FNN世論調査を分析",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40ZFBZOEt1dVZ6ZVFuak1ReGlEMXZIalFPeUsyTExWWG9nbnpHTnBodEIyNWU3dG13ZnVfdmIzemNKc2VIbVg1ME1TU21idw?oc=5",
-     "published_at": "2026-11-17T08:00:00+00:00"
+     "outlet": "テレビ朝日",
+     "title": "中低所得者向け支援金 1人最大10万円で調整 子ども1人につき4万円加算",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xeWZJY255VlJxSjJTNXIxY3gwRkJZUlF2ZHJMcENvbkc0d0xTalpmdGhpMWZkWWU4RUhSSEdtVDk2SWYwc1JhaEx0aFl4aEFwODVES2lWY3ppeHhXUFZiNm5wcHd0c0FXOHc4d2R5LXhlWDA?oc=5",
+     "published_at": "2026-12-04T05:41:12+00:00"
     },
     {
      "outlet": "フジテレビ",
      "title": "消費減税法案 あす高市総理出席し参院委員会審議 野党「給付金支給対象拡大」に譲歩は 総理の判断に注目",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hc3BHa215YkZJR3JoeVFuZEV6cmEwZzh5cVloYnhJeGV0bjhHd0lFenZ1VmdxZmgydnJZUThjaWxPTG9OS2VzclZzRjNkQQ?oc=5",
      "published_at": "2026-11-12T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "消費減税法案が参院で審議入り 高市総理「価格上昇しても十分に意義」 少数与党で野党の協力得られるか 調整難航も",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHTF9VQlpaTHZrOVdLVldZZFFlREFPOVduUlBEajVldVNWcXA0TXY4elZXWmVxSzZjSnNaRkxMNFJ3NnZrOVdaV1VlcTVMZw?oc=5",
+     "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "消費税減税「賛成」6割 若い世代に期待感も 少数与党の参院で“成立へのカギ”国民民主と公明の支持層は FNN世論調査を分析",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40ZFBZOEt1dVZ6ZVFuak1ReGlEMXZIalFPeUsyTExWWG9nbnpHTnBodEIyNWU3dG13ZnVfdmIzemNKc2VIbVg1ME1TU21idw?oc=5",
+     "published_at": "2026-11-17T08:00:00+00:00"
     }
    ],
-   "japan_main_count": 18,
-   "japan_main_checked_at": "2026-12-05T02:55:43.865190+00:00"
+   "japan_main_count": 19,
+   "japan_main_checked_at": "2026-12-07T02:33:38.203511+00:00"
   },
   {
    "id": "74112f37-f388-4c04-89aa-27dac0ccafa5",
@@ -19346,31 +19328,43 @@
   },
   {
    "id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "title_ja": "防衛費で財務省が5年間50〜60兆円を提案、装備調達削減の可能性",
-   "fact_ja": "財務省が2027年4月からの5年間の防衛費を50〜60兆円とする案を示した。防衛省側が想定した70〜80兆円を下回り、F-35などの調達が最大半減する可能性があり、関係者によると納入業者に発注減が伝えられた。年末の安保関連3文書改定に向け、調整が続いている。",
+   "title_ja": "防衛費、財務省が5年間50〜60兆円を提示 防衛省は70〜80兆円を想定",
+   "fact_ja": "2027年度からの5年間の防衛費をめぐり、財務省が50〜60兆円案を示し、防衛省側が想定した70〜80兆円を下回った。現行計画は43兆円。F-35などの調達が最大半減する可能性があり、納入業者に発注減が伝えられたと関係者は述べている。年末の安保関連3文書改定に向け、高市首相の最終判断を前に調整が続いている。",
    "category": "安全保障",
    "target": "防衛費の規模と装備調達計画",
-   "judged_count": 12,
+   "judged_count": 13,
    "first_seen": "2026-11-13T02:00:00+00:00",
-   "updated_at": "2026-12-04T16:05:00+00:00",
+   "updated_at": "2026-12-06T07:42:00+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "防衛省は5年間で70〜80兆円が必要との見方で、財務省は60兆円未満を主張している。高市首相は増税に慎重とされ、財政と防衛力整備の両立をめぐる調整が年末の安保3文書改定に向けて続いている。小泉防衛相は、関連経費を広げて総額を膨らませれば中核的な経費が圧迫されかねないと警告した。",
+   "japan_position_ja": "防衛省は次の5年間で70〜80兆円が必要と見積もる一方、財務省は50兆円台を主張し、両省の綱引きが強まっている。片山財務相は「コメントする段階にない」とし、防衛省は「何も決まっていない」と説明している。高市首相は増税に慎重とされ、年末の3文書改定に向け中旬にも最終判断する見通し。",
    "japan_basis": "japanese_media",
    "japan_views": [
     {
      "outlet": "The Japan Times",
-     "view_ja": "財務省と防衛省の綱引きが最終局面に近づいていると伝え、財政重視派の50〜60兆円と防衛重視派の70兆円以上の対立を描く。小泉防衛相が関連経費による水増しへの懸念を示したことも報じた。"
+     "view_ja": "財務省の50兆円台と防衛省・防衛強硬派の70兆円以上の対立を軸に、高市首相の板挟みや対米関係への影響を伝えている。小泉防衛相が関連経費で総額を膨らませることに警告したことも報じた。"
     },
     {
      "outlet": "JAPAN Forward",
-     "view_ja": "佐藤正久元参院議員のインタビューを軸に、50兆円台では実質的な削減になり、反撃能力や納入業者に打撃が出ると警告する内容を伝えている。"
+     "view_ja": "佐藤正久元参院議員の発言を中心に、50兆円台では実質的な削減になり、反撃能力や装備の維持、納入業者に深刻な影響が出ると警告する内容を伝えている。"
     }
    ],
    "japan_split": false,
-   "overseas_view_ja": "独立系の海外媒体では、ストレーツ・タイムズ（ロイター配信）が、財政上の制約で高市政権の軍備増強が縮小しかねないと報じ、与党内のタカ派の反発も紹介した。サウスチャイナ・モーニング・ポストは、円安と減税で日本の防衛計画がトランプ米大統領の要求との板挟みになっていると分析した。ストレーツ・タイムズ（共同配信）は、米国防総省当局者が日本に見合った防衛投資を期待すると述べたと伝えた。タイムズ・オブ・インディアは中国との緊張下での増額計画として報じた。中国の国営メディアのグローバル・タイムズは、日本の軍拡が攻撃的能力への転換だとする専門家の警告や中国外務省報道官の批判を載せている。",
-   "search_ja": "防衛費 財務省 60兆円 装備調達",
+   "overseas_view_ja": "ストレーツ・タイムズ（ロイター配信）は、財政制約が対中国の増強を縮小しかねないと伝え、党内の安保強硬派の抵抗や、トランプ政権が求める対GDP比3.5%に届かない可能性にも触れた。サウス・チャイナ・モーニング・ポストは、高市首相が保守派の反発に直面し、ワシントンからの圧力がさらに大きな課題になり得ると分析した。ストレーツ・タイムズは、米国防総省高官が日本の防衛投資の拡大への期待を示したことも伝えた。中国の国営メディア・グローバル・タイムズは、日本が攻撃的な能力への転換と「再軍備」を加速させ、地域の軍拡競争を招くと主張している。CGTNは調達削減の見出しを配信した。",
+   "search_ja": "防衛費 5年間 財務省 50兆円 防衛省",
    "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "防衛費 関連経費あわせて2031年度GDP比3％程度に 調整続く",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKQ0dyVHozUm9NdHdhTjhkclJFczU5eS1VYkZ4bXlrdGs4T1FfVVFFeDBJSkVpZnFjUGNBUDk5RFJndVk5bzVYQTNEX1VicFFQeDhySEYtUHBHR0VPQjJz?oc=5",
+     "published_at": "2026-12-01T20:23:26+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "防衛費5年間で50兆円台前半の案 安保3文書改定の政府内調整",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zNkNLNGFhaFVOSGpmb1U5MnVqS25GcThqdDJaRDA1QnJXZzZacVhtdExWanNKVHRXU0EwQ21mdUNvVGlDRkx5OENvOHVpYmxjRGM1YnlZMEFlSnJ4SWJN?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
+    },
     {
      "outlet": "朝日新聞",
      "title": "【社説】防衛費5年で50兆円台後半で調整 国力を見ぬ無理な拡大 [高市政権の安保見直し][安全保障関連3文書]",
@@ -19378,16 +19372,46 @@
      "published_at": "2026-11-29T10:00:00+00:00"
     },
     {
-     "outlet": "毎日新聞",
-     "title": "政府、防衛費60兆円規模で調整 当初案56兆円から積み増しへ",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Vmp4ZGN3dlFlbE5BNTVXSzNNdDhjeVFBenpqdVdiOFZ2Wk1EY2FiT2Q3S2hYUDJUaWVOV2ZjOTFmc3JQNU9za2NfaEJ5MlRNdVBHS29VUFkweEpOZVh5Vk90LW43bE0x?oc=5",
-     "published_at": "2026-11-27T10:00:00+00:00"
+     "outlet": "朝日新聞",
+     "title": "（社説）防衛費の規模 国力を見ぬ無理な拡大",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLMHZlNUNEOTVsTkdMQy0xaWpjX3FRZ25pSkk0RlFOWUVMMlJLbExpSS1iRDZEd0hxcmNBeWFiMVZka2RFWmZMeUpzdHNHdGoyc1NyVTRZSGp5RFJf?oc=5",
+     "published_at": "2026-11-29T20:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "5年間の防衛費、60兆円前後で調整 防衛省は70兆円台を要求",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wYkx0dnFCZ2NGUEhmR3MxdnpJU25nbTRXRnBjSVc3c09pTVdZSVVnR0VicFgzM0oyNDgwWFptYV9tWlJ1UUNxVmxZR1ktZ3I0d0V0M2NETkU4bkJlcGVCSHJrQWhJam8?oc=5",
+     "published_at": "2026-11-13T08:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "防衛費「60兆円前後」で調整も、与党から「足りない」と批判続出",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVN2NfRU1lTGUwOHE5NEZFN2pqVzkxQ3g3U2YzNTZWSTNDUXZ1RC1fRGFHZ19IaUxybFZSc3QwMTZqUS1EVVJtM3pGaEFmVWNxYllWcGliallZd2xGa3dxcWVWbEZBWVE?oc=5",
+     "published_at": "2026-11-18T08:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "防衛費巡る攻防が最終局面に…防衛省と財務省「６０兆円」で綱引き、首相意向は「増税回避」",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeF8yZEJUVGYzTjBGNGxGeTl1VWpZeTlWeXZSUDlWWDVEc1J3ZklyYmtYdHF4RkZyWS1wZ0h4cE95WjhPT1dCcmFwLS1GZVhuNVNnUjZZRUFlczgzZGJOM09XUjVhdw?oc=5",
+     "published_at": "2026-11-30T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "社説：防衛費の増額 負担増が必要と正面から説け",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnZGFLVXMwM3BXUlhMWnJqQzFCaDViQnQ4aFNKckJvQWZFZWNMcGdncDZCeFcweTlqcnZvb3RpMGR3OE56UWNHSVp6UzZCaHF2TjVFQWRUMHd3YWk0NDR3aDRsdmpXWkE?oc=5",
+     "published_at": "2026-12-06T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "［スキャナー］防衛省譲らぬ構え ５０兆円なら「継戦能力に支障」 財務省「見積もりずさん」 （１面の続き）",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WNFg5LWszRV8zSmJvb3dzLTVYZW9lajZBUkhPMDlHaHl5anFwS1VWT3l4R0RNV2FKWFB5akR0V2RBWndQbG5CT2dZbUI3dldacndPUWNBRDZDMmhGYVlDQWFpZw?oc=5",
+     "published_at": "2026-11-30T20:00:00+00:00"
     },
     {
      "outlet": "毎日新聞",
-     "title": "社説：防衛費の大幅増 借金大国に背負えるのか",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tZjg2aUp5Rlp1d1h1aG9uUjB4WFRIbjlXSW1QV3FCUXdIOHRmZi1RUjd2TkszYmNMWWhBWjBvUXhlWS13LXM3MWFlLTJXNFZKSngtUmZKRnZ3NDFJLTYtSlFSU1BIbEot?oc=5",
-     "published_at": "2026-12-02T17:01:17+00:00"
+     "title": "政府、防衛費60兆円規模で調整 当初案56兆円から積み増しへ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Vmp4ZGN3dlFlbE5BNTVXSzNNdDhjeVFBenpqdVdiOFZ2Wk1EY2FiT2Q3S2hYUDJUaWVOV2ZjOTFmc3JQNU9za2NfaEJ5MlRNdVBHS29VUFkweEpOZVh5Vk90LW43bE0x?oc=5",
+     "published_at": "2026-11-27T08:00:00+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -19396,16 +19420,34 @@
      "published_at": "2026-11-13T08:00:00+00:00"
     },
     {
-     "outlet": "産経新聞",
-     "title": "「防衛費50兆円」話にならぬ、財務省は「有事と大規模震災」同じリスク評価を 高橋洋一 日本の解き方",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOU1hM3BlUXRPbzFtdnk3TDlHQ2ZmZG9aT2xVVEE2VWZlTVhkT2tvVWxwV2ZwMnFFTlN6NTNteFJvb24weVRXczQ3VTlpVmxLODdWNEVjQmp6OGZXMkczQ3FTVHJSdHN3bUhoTVZRTmxiMVVLbnlFc2VjX2ZlXzlGTXpVeHhDNHRjMzBNUmhDd0tXMkFubkozb2c2STc?oc=5",
-     "published_at": "2026-11-28T01:00:00+00:00"
+     "outlet": "毎日新聞",
+     "title": "防衛費財源「国債に頼らず確保を」 財政審が片山財務相に建議",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MdDBzS0dickNtUkFVM2VyYUNZVmJTdVJiOHZmTnBFN3hvSVZoR2NOX2VsbEhEV1FSZkVLaDBuWGpUc0ozRlBTNkZjSmVxclNMdlE0WDNkMW81ZEFqWERVaWtiMGtZQkt2?oc=5",
+     "published_at": "2026-11-20T08:00:00+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "ミサイル、弾薬、施設費…防衛費抑制で隊員の命守る「継戦能力」影響不可避 3文書改定",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yNVpRQ1oybnVsZUJnMmxNOXpSR2VPeldVRm1MSmN1WjlLWmN3U3A1cWdodmVjci1ISFp3REdHSDJTMHFLVUZiMThHOUptbERXZ2hjOXl1dFpmNHBobmJrWjVjZV9HYVFNVzA5bmxaeGVqcFI4NEE?oc=5",
-     "published_at": "2026-11-28T10:32:54+00:00"
+     "title": "高市首相「防衛費精査」急ピッチ「緊縮・財務省」を打破し「70兆円台」確保へ 有元隆志",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1JQLU95UWhrRFpTT3FUbHY1N1M1Zk1WUEgxZWViTi0yMXg5bFlZQzh0YksyOWtMaXZYTERfalFVWkNFdzV5a0dMblBmZHJPam9Xak1nSlNaSU1ldjJORmp1NVc5SF8xTExSNVhrNzdVSnEtZ1RvWlZKNGdrQXpRWWVCcUotdjlyQmF6N2VCUGtrWjhRcWhzZ1pFQ00?oc=5",
+     "published_at": "2026-12-06T06:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "＜独自＞防衛費5年で60兆円以上、当初56兆円案から増額へ さらなる積み増し探る",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblNSaWJTNUt0N1JxYXU5bTFVMmVOTWFnMklaazFUTVNXVkV6OVlXYWY3ODNYNThfZWRmRFBfRERFUVFOemFCempKaEs2dy1DVjlOQVpqWXhiUEpSaV9IQlhValZZX3JqVHRRWndKd2NVMGhVbWlxWGdZLXlnOEZtUTVRODk1QW1RVjFIQw?oc=5",
+     "published_at": "2026-12-03T09:26:54+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「真水」の防衛費を増やせ 財務省路線への傾斜に危惧 櫻井よしこ 美しき勁き国へ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QktocnFUOGY5MkwxYklpZnJDd29GbEZxN2hyZUpyNUdBdzdQaERwYmw1cDU3MHNaaWJpY1ZOSUhmeVNLNnk5d09wWnpkMjA4RU9tOS1VdDBpa1BjSHptRFJfYkRuNzFmamJzUDRTRWFZUldPNHc?oc=5",
+     "published_at": "2026-12-06T16:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "防衛費「5年で60兆円」自衛隊車両が再び高速利用をあきらめるか 水内茂幸の縦横無尽",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkdURYZENRdWk5VFV0bnhZZ0k3Q2IybjZlYl91X1M5cWotSEpIMk9FRHhsS0gxNkpsaFFyV2h3aHFXYkVLMV92YloxRzNrVzVrRndyREhNVmNFakpoY1pSMmhBWFNWbHpEOFlfQThRMm5rRUlvQVE?oc=5",
+     "published_at": "2026-12-04T04:00:00+00:00"
     },
     {
      "outlet": "産経新聞",
@@ -19414,32 +19456,68 @@
      "published_at": "2026-12-02T02:47:59+00:00"
     },
     {
-     "outlet": "産経新聞",
-     "title": "飛ばない戦闘機、動かない戦車が増える 防衛費50兆円台に佐藤正久氏が危機感",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvem1XMzZoM0FKNHBHMHk1aG5jUnBPcEN6UEN2eGZ2YXpXSEZqLUFjUUxKUWdMTjBUQ1AtNTRDYXNGakpkaHVzVHA3UEVaa3JWd0ZOX3huWXEtZVdLbmI5UmdrVDNzcThCVklOV3pUSlp4VHVId1E?oc=5",
-     "published_at": "2026-11-25T08:00:00+00:00"
-    },
-    {
      "outlet": "日本経済新聞",
      "title": "防衛費の決着、消費減税法の成立後に 31年度総額をGDP比3%弱の案",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vT21zX290ZVNQQkRPaUI1NWJtdFVTREQ1ZGxmWm5kTFd4dXlVZEpkcXZBanNPaTIzSC1CLVUtUHloWlR1b0RvSFpQQlMwNkRiMWVVanBGakh3V3EzVFpZdHZoSkNuenJYZVdmOQ?oc=5",
      "published_at": "2026-11-30T10:10:00+00:00"
     },
     {
+     "outlet": "日本経済新聞",
+     "title": "防衛費財源、政権内に明示先送り論 与党は上積みへ確保策議論",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55VXpPanpYeEZIeWFDLUtlY2ZvbGRvMFRIOW9KVFRCTGRVcm9idHNudGtNcjVfSk9Qd3JIN0RPaEdRcEdNOGhsZWUtcEpjcUR4OG5abElkWG9TazQ4UHpEWTN4OXpDS2RpSDNJTQ?oc=5",
+     "published_at": "2026-12-01T03:45:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「無い袖は振れず…」“80兆円”求める防衛省に官邸・財務省は“積み上げ論” 迫られる高市総理の決断【シリーズ：安保3文書の現在地】",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBid3BIc1FUaG9UeVA4bzlPemh5VnE3b19xYjFwUjJGUFdoalQzdm10aWRZYTg1VnNRZ0xWTjFvMVFhN1QyR0pBb1llNUhpcC02V1hxM2NDSmtQX3dyOHUyRU1ZdUM?oc=5",
+     "published_at": "2026-12-05T21:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「無い袖は振れず…」“80兆円”求める防衛省に官邸・財務省は“積み上げ論” 迫られる高市総理の決断【シリーズ：安保3文書の現在地】",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwR2ZsSHo3TjVtUXd1NUg0Z0ZERjhHLVY1ejIwRkpfRzd5YzkxOFpNcndWWV9IVWpuSHh3RnUtbmhxRk80UlE1RmVFUkdVMTRVZ2pvR0w3TWV5TFlNWGo4Wg?oc=5",
+     "published_at": "2026-12-05T21:00:00+00:00"
+    },
+    {
      "outlet": "テレビ朝日",
-     "title": "防衛費「50兆円」か「70～80兆円」か 財源の壁と装備・人手不足をめぐり議論",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2RXZ3Z25zRTFRS1NDN0ZGaHZBbUJrMV8xYmNqNFg2bnRfV01xRVNxRGowS0JSdmVQZmhyXzJUUm12MmIyd1RHd1R0d25lM0hRX2Z5WmlEc1d1VHlDV2hjcW85MlpXVUVxeDI0MjZ3dmNOdw?oc=5",
-     "published_at": "2026-11-26T02:00:00+00:00"
+     "title": "安保3文書見直し 防衛費「70から80兆円必要」予算増額めぐり攻防激化",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMDE0bkR6QUdRd0V4YURNMm1GaUVpU2tzdkdrVDZuZ3B3clJ6RTk2Z0gzWDY1TlpsNFlVY093VnhQWHZfNjN4eUp5QUJGY0tPRnBKa1dCNjM0Zms0Wl9iUnhOdVJLM1NHbWxrLTdONjZpc28?oc=5",
+     "published_at": "2026-12-01T02:59:13+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "防衛省と財務省“20兆円超の差”防衛費増額で対立激化",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xRmoxdWlmZXNhenJVc0liT0doLWZIRnFDNEEwVFM1LTZGeGptMmJveFh4VnJfMHdaTXEtem5RalJsVDYwbnB1YlJFSXpWRDRjY19IVm1qaE9ZR21tSzVFaTJ5X20wdnA4RnVFR3F6TDVJT2c?oc=5",
+     "published_at": "2026-12-01T15:19:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【画像まとめ】防衛省と財務省“20兆円超の差”防衛費増額で対立激化",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PaUtZX0pyNktIV2daQ2xaTk9VbW5mSy1zLTdLM3hWX0k2dU1LeVdIcGVqbFBwT0RjOXl6M0wxMmtRWl9Ba2pCZW4xVFRHTzBiVzF6NnJJdlJOcEg1M3RfeWkyOS1mQm9TcFo4d1VOb0c0ZkVZMnYySEk5ZEk?oc=5",
+     "published_at": "2026-12-01T15:19:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "“防衛費80兆円”財源は？ 与党に増税の議論も浮上",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wY0xJdVRISS1zVmRLLWZ2b090TGQ2ZWlwbHdPTGplMmI3ZjhZOHlzVWw1UUd5LUlxd19VRUt3THJTTUJVMC1zQ2RYbXZJN1E5bTBfcVRzZXVraFV3MzNOZXBTUmtTSkZMUmdSLXhtdDJXejg?oc=5",
+     "published_at": "2026-12-02T03:45:27+00:00"
     },
     {
      "outlet": "フジテレビ",
      "title": "防衛費「70兆～80兆円台必要」との声 自民・維新の実務者協議 小泉防衛大臣「高市総理の判断信じる」",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zNFE1R0lrZGQ1N0R1UVNuRGJOdy14b0Z6NWhxMHhQanI4RGlBcnY4dU1XWVBkQUFjNGl4Q0l6bGRFM09sYTA4bGZNUjdfUQ?oc=5",
      "published_at": "2026-12-01T06:31:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "財務省の防衛費値引き要求に「ニュー安保族」は反撃せよ！ 財源は増税ではなくEUのように防衛国債を",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xclJNQWJMOG05dGtwR09qdk5yMElnSXZyWDZNQ0E4M1Byc1R0RzhmTUdTemNsQjdlMlpCalZZVHFzVkJqdmt6RUU3T29sQQ?oc=5",
+     "published_at": "2026-11-17T08:00:00+00:00"
     }
    ],
-   "japan_main_count": 12,
-   "japan_main_checked_at": "2026-12-05T02:55:55.584182+00:00"
+   "japan_main_count": 13,
+   "japan_main_checked_at": "2026-12-07T02:33:49.183042+00:00"
   },
   {
    "id": "4f902b8e-0edd-4179-9b95-262e3419bacc",
@@ -20405,7 +20483,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-11-17T09:12:00+00:00",
-   "updated_at": "2026-11-17T10:00:00+00:00"
+   "updated_at": "2026-12-06T07:52:00+00:00"
   },
   {
    "id": "6988f6e2-47eb-4063-9cfa-be16bc6e5485",
@@ -23392,7 +23470,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-11-26T17:03:37+00:00",
-   "updated_at": "2026-11-27T22:27:00+00:00"
+   "updated_at": "2026-12-06T17:09:00+00:00"
   },
   {
    "id": "4a06b7de-8ad0-40ea-9ccc-858c2378032a",
@@ -24109,7 +24187,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-11-30T14:23:28+00:00",
-   "updated_at": "2026-12-03T23:45:00+00:00"
+   "updated_at": "2026-12-06T07:00:23+00:00"
   },
   {
    "id": "80ef3a19-80bd-473f-b31d-0dd112ecbbd8",
@@ -24329,7 +24407,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-02T01:44:00+00:00",
-   "updated_at": "2026-12-02T08:07:00+00:00"
+   "updated_at": "2026-12-06T01:21:00+00:00"
   },
   {
    "id": "9257bc67-8f34-4858-b091-fbc40e686b80",
@@ -24484,7 +24562,7 @@
    "target": "原油調達ルート多様化の補助制度",
    "judged_count": 0,
    "first_seen": "2026-12-02T06:57:00+00:00",
-   "updated_at": "2026-12-02T06:57:00+00:00"
+   "updated_at": "2026-12-06T21:07:48+00:00"
   },
   {
    "id": "639ac0b3-3807-4710-8200-28c0892f306f",
@@ -25231,7 +25309,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-04T17:35:10+00:00",
-   "updated_at": "2026-12-05T02:55:00+00:00"
+   "updated_at": "2026-12-06T02:42:00+00:00"
   },
   {
    "id": "0513b937-3afd-4336-8827-3c611f0a67e2",
@@ -25351,7 +25429,7 @@
    "target": "高市首相の政治資金の使途",
    "judged_count": 0,
    "first_seen": "2026-12-05T23:45:00+00:00",
-   "updated_at": "2026-12-05T23:45:00+00:00"
+   "updated_at": "2026-12-06T11:39:00+00:00"
   },
   {
    "id": "149e6f85-628b-4b10-a38b-91e12f8ef7a0",
@@ -25362,6 +25440,381 @@
    "judged_count": 0,
    "first_seen": "2026-12-06T01:16:00+00:00",
    "updated_at": "2026-12-06T01:16:00+00:00"
+  },
+  {
+   "id": "6d7be5a3-525c-407c-929e-309d84fb49fe",
+   "title_ja": "ヘグセス米国防長官が日本に防衛費増額を要求",
+   "fact_ja": "ヘグセス米国防長官は12月5日、カリフォルニアでの会合で、日本は地域防衛でより大きな負担を担い防衛費を増やすべきだと述べた。日本は年末までに安保関連文書を改定する予定。",
+   "category": "安全保障",
+   "target": "米国の日本への防衛費増額要求",
+   "judged_count": 2,
+   "first_seen": "2026-12-05T23:36:17+00:00",
+   "updated_at": "2026-12-06T05:59:00+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "日本政府は年末までに国家安全保障関連文書を改定する方針で、高市首相は今週にも防衛費に関する提案を発表する見通しと伝えられている。報道では、2027年度から5年間で50兆〜60兆円規模を検討しており、現行計画の43兆円を上回る。",
+   "japan_basis": "overseas_reports",
+   "japan_views": [],
+   "japan_split": false,
+   "overseas_view_ja": "シンガポールのストレーツ・タイムズ（ブルームバーグ配信）は、ヘグセス長官の発言と日本の防衛費検討の状況を、評価を交えず淡々と伝えた。長官は日本に「応分の負担」を求め、防衛費をGDP比5％とする目標にも触れたと報じられている。中国の国営・政府系メディアであるグローバル・タイムズは、中国の軍事専門家の話として、米国の圧力が日本の軍拡の口実となり、軍拡競争や地域の緊張を招くと主張している。",
+   "search_ja": "ヘグセス 日本 防衛費 増額",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "米ヘグセス国防長官“日本は当事国として防衛費増額を” | NHKニュース | アメリカ、安全保障、安全保障関連3文書",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ldUN3Z21ES09IanZDczZIQVIwN191bGZiVG8zR2FHN3BzUUEyazdxZFktdXFWWkFqam9HM2ZzUk53VUxTUmZjNVhEMXZPV2ZvSnNjRzZsNm5KOFdpeUJn?oc=5",
+     "published_at": "2026-12-06T04:18:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米国防長官、日本の防衛費「見合う負担を」 3文書改定前に増額要求",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVWmlKZ0xmQ2k0VVBwM3hMZV8wVzZIYTM0aE9JSUF6Zy1qZkV1cjM0UFM3Y0gzSG00TUZfM094dkhISE44VXptclVBT3BsSjI5OTBIQk1mN3NSUWNTVGtyNVVOS2hzLU0?oc=5",
+     "published_at": "2026-12-06T04:09:56+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "ヘグセス米国防長官「日本が責任を果たすこと期待」「それは防衛費の増額」…同盟国にＧＤＰ比３・５％の国防費要求",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUm5ncV8zQVdOZ25lUnUza05ScGFvYkFpUXlDdzB2dE9jWWdPekNWOTJDSUhzOXdFS2djMzh5UjBJbXktSzVtVDdETFFmVmMycXVPcGZpUURYVUpiQ0tsWWt3?oc=5",
+     "published_at": "2026-12-06T09:35:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "ヘグセス米国防長官、日本の防衛費増を期待「自国の利害に見合った責任を」",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQUzU5elJROUxPSUQ4LXlzTE5IVTFzQnprLUZQbnAtTDBwdGxTc3pRRjJLWWlUbXM0YnoxTzV1cWNHRkdNYlFSbTRaajdCVGNTeVJVLWNjV3JZNjlBSWNyNkNB?oc=5",
+     "published_at": "2026-12-06T00:49:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "ヘグセス米国防長官：日本の防衛費増額 米国防長官が期待",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PS2g1TWpWY1pGZHBVZTlqalp3aDRyNXQwZVJZUnp6Vmd0TTVkVGZlMk11dnB3TDVpSzVZVnlhcS1aOE94N2hLaU11cV9DMHpOQ2Nwd0RLY2NnSGZ2VlJIWHczYnpQR05M?oc=5",
+     "published_at": "2026-12-06T17:01:39+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "米国防長官、日本の防衛費増額に期待 米高官が近く来日して協議",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WdUlpc3kxZUJPN2oyNGZMSW0ybWRNLUhVekpLOFcyQnJvRzM1azZ0VzFYN2JiVWJzdnN0dkZQYXVCc1RxTnBUVklDZkktaGdQRWJzQm03c0p2WE84TFl3akoybFQwbGg3?oc=5",
+     "published_at": "2026-12-06T03:29:42+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "米国防総省高官、日本の防衛費協議で訪日へ 長官は増額期待「利害にふさわしい責任を」",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclNNU1dCM3BKb2tyaUtLTHZoMW9kdC16NkJrbjZSTVBPOWI4UWxWa1c3MUpnWldzaHlLREl0ZjVhX0cyaUZTZ3lNeHJyekFscmVsSWkwMzRpdVlaeW90eFhPQUZ0dlVHMEJQRGh0ZFVxdWZ3UEFiT09YV3kxVkRKVk5qaW9ONjJ1eTlFLQ?oc=5",
+     "published_at": "2026-12-05T23:00:10+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "日本の防衛費 米国防長官「自国の利害に見合う責任を果たすよう期待」と増額期待",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MclVNX2NWc1dIdklWd1FnNU81MFpRc2lRVTFDOXFiYkJXY3BrZ0ZWX3JhekZVOWloODV2aDFQT1k4WnFuTTRiWGtRWU1vRlZab05rUl9fS0d3M2llWkhqY2l0dUdxUFdxWjdtb3VENWQxTUc0S1E?oc=5",
+     "published_at": "2026-12-05T22:01:06+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "ヘグセス米国防長官「日本は防衛費増額を」 安保3文書改定前に要求",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZNk5yN05hYUV0bW5qVHVhMGpoUG80cHhrdE1VcnJ0SG81QjV6Y2dlMzlIbk54TG9FRTVwZjhqbFhGb0VsUGd0Ujh4WWtUWTlKMkdTSFpYSi1Xb0FzR2xQbnUyQms4aFFfZzExWQ?oc=5",
+     "published_at": "2026-12-05T22:00:31+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米ヘグセス国防長官“日本に防衛費増額を期待” 国防に関する演説で（2026年12月5日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnkzNUU3eGh3QWtJTE1mSUZYU041cUlYSzNscjNmMHdUWDdHTTFsUFIzcjdQN1VXNjE1bHE1UTNCN2NEZGRYX3N3VXdDV09WRHJlSVNaNVhRMnBjQnJ2eUk2bEJkR2RlYTROanJReEZwLW9HclZEM3JiTFZkeTN0RUR1QWg?oc=5",
+     "published_at": "2026-12-06T02:48:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "ヘグセス米国防長官、日本に防衛費増額を要求－安保戦略改定控え「相応の負担」求める",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mckFrSk9wYnlxSElsSUllVEs2ajRiMmVpMVRwTV90enpJajdVZlJjVDVEa2hCNUlkYW5zZVZlNXBMLXd5Z0VPbmg0SWltOFFYLTVCU1VYY2hGYVpweHJ5TUs1SjJmLTlCWTFjdldlbjBsaFd3?oc=5",
+     "published_at": "2026-12-06T03:41:31+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "ヘグセス国防長官「自国の利害に見合う責任を」日本に防衛費増額を要求",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VWlhBYk12M1RfVXJCNkNzd1dKdEhfeVR0WUZqcS14dXNvXzNkWktkeDVuT1pqaFJiWU15RVNFdTg1S2ZwNlpHemxOQzE4bk1tSG1GNmZyYw?oc=5",
+     "published_at": "2026-12-06T02:31:22+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "ヘグセス国防長官「自国の利害に見合う責任を」日本に防衛費増額を要求",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95LVl4dmJWcFhyMGhnWUxkaU0wekJDYjBENzFoUm4tRzdENExRQ1JtbU9NRGE4eldmanZWaUpFV0ZjSWpEZHpKa1p1MTRISXgydWpUVFBaUlY0RzMtbktuVURFWkVES3NpTEV4SmFmYTNMV3pO?oc=5",
+     "published_at": "2026-12-06T02:31:22+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「自国の利害に見合う責任を」アメリカ･ヘグセス国防長官が名指しで日本に防衛費増額を要求 同盟国に安全保障をめぐる負担求める姿勢を改めて示す",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVDMyMzZYMjR0QnllSWdUOVVKY1R0aElHd0k3MGc2V1hudFJlS0xBVDdzanZrb2lxX2huZmd3RjQ4aVh0NFRzNTNLYVlKSUJQV0pySGdSYkIwX1R2Q0VqdnFNa25TeWgzVW5pU0V2WFpqelpI?oc=5",
+     "published_at": "2026-12-06T08:56:22+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「自国の利害に見合う責任を」アメリカ･ヘグセス国防長官が名指しで日本に防衛費増額を要求 同盟国に安全保障をめぐる負担求める姿勢を改めて示す",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nOTEtbHYwWVBqSk1fenRnaTVUODFjVnVJa2xMaXB6N2JfWUUwN3dDdjFiTFFVcHptcmkxd2hCU2M2Vy1SZVhzbUJzUmJtR21oY1VUT1JCZw?oc=5",
+     "published_at": "2026-12-06T08:56:22+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "米国防長官が防衛費増額に期待感 安保3文書の改定前に日本に「責任を果たすように」",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KX1R0eEhLQmdjLW9OcWZuWHVya1oyVXpZelRxZmN2bHJ1ZjhvbkhuUEkyNmRGSkZHOVNZTDJxeVpnQXRhMDNvb255NEdwY3RwNHpmQ2JSSmdOQjdiejVQSjltdVlGQ3FZLVRYWGdiMlRCUy1rcnVLNFhR?oc=5",
+     "published_at": "2026-12-06T00:42:32+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "アメリカのヘグセス国防長官 日本の防衛費増額に期待",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PX2ZVWUIwVFc3OW1Ka20yMzloZ1BabDFwcTZScWVSeTRyZmh3WFA5dGVrNlRobkpyMDVmSGd0Q284elRGR3dIUkNrcGU5UQ?oc=5",
+     "published_at": "2026-12-06T00:24:00+00:00"
+    }
+   ],
+   "japan_main_count": 2,
+   "japan_main_checked_at": "2026-12-07T02:34:04.221414+00:00"
+  },
+  {
+   "id": "8df28533-e5a3-4d49-a3b6-7b924506a7ea",
+   "title_ja": "中国海警局が尖閣周辺で日本漁船を退去させたと発表",
+   "fact_ja": "中国海警局は12月6日、尖閣諸島周辺の中国が主張する領海に日本漁船が侵入したため退去させたと発表した。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-05T23:38:46+00:00",
+   "updated_at": "2026-12-06T11:27:00+00:00"
+  },
+  {
+   "id": "32ce962b-c637-49be-8db4-0d57fb5d6c04",
+   "title_ja": "八幡市長が首長として国内初の産休を取得、制度整備を訴え",
+   "fact_ja": "京都近郊の八幡市の河田市長（36）は6月に16週間の産休取得を表明し、ネットや一部住民から批判を受けた。復帰後は、首長の産休に明確な制度がないとして、議員らに法整備を働きかけている。",
+   "category": "社会政策",
+   "target": "首長の産休をめぐる制度",
+   "judged_count": 2,
+   "first_seen": "2026-12-06T03:03:00+00:00",
+   "updated_at": "2026-12-06T07:04:20+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "河田市長は、首長の産休や育休が法律に定められておらず、自ら解釈して進めるほかなかったと説明している。リーダーの仕事と出産・育児は両立できると示したいとして、制度の整備を求めている。",
+   "japan_basis": "overseas_reports",
+   "japan_views": [],
+   "japan_split": false,
+   "overseas_view_ja": "SCMPとストレーツ・タイムズは、河田市長への批判を、男性中心の社会が抱える「制度の欠陥」の表れとして伝えている。ストレーツ・タイムズは、日本の女性市長が全体の4%にとどまることや、世界経済フォーラムの男女格差ランキングで117位であることを挙げ、背景に性別役割の固定観念があると書いた。一方で、市役所に寄せられた連絡の多数は支持だったことや、地元の農家が応援していることも紹介している。",
+   "search_ja": "八幡市長 河田 産休",
+   "japan_main": [],
+   "japan_main_count": 2,
+   "japan_main_checked_at": "2026-12-07T02:34:11.583012+00:00"
+  },
+  {
+   "id": "0bc6d3f9-9212-4825-8590-e0a9f68c757b",
+   "title_ja": "観光庁が免税販売データを地方観光戦略に活用へ",
+   "fact_ja": "観光庁は国税庁が集める訪日客の購入記録を分析し、早ければ来春から自治体などに共有する方針。",
+   "category": "経済政策",
+   "target": "観光庁の免税データ活用",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T05:15:00+00:00",
+   "updated_at": "2026-12-06T05:15:00+00:00"
+  },
+  {
+   "id": "a92f0377-8bb9-4438-aa34-67abe4d275f6",
+   "title_ja": "小泉防衛相の妻が駐車場で車を当て2人が負傷",
+   "fact_ja": "12月6日午後、東京都港区のスーパーの駐車場で、タレントの滝川クリステルさんが運転する車が息子と警備員に接触し、2人が病院に搬送された。警視庁が事情を聴いている。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T09:29:00+00:00",
+   "updated_at": "2026-12-07T01:06:54+00:00"
+  },
+  {
+   "id": "d1086c19-768a-4811-8042-0b3f14a72ba6",
+   "title_ja": "シューマー米上院民主党院内総務が2028年に引退と表明",
+   "fact_ja": "シューマー氏はNYTのインタビューで2028年の改選に出馬しないと述べた。",
+   "category": "政治",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T12:26:00+00:00",
+   "updated_at": "2026-12-06T12:26:00+00:00"
+  },
+  {
+   "id": "c0f5885a-9fc8-48d4-8f0d-e701cdf14c95",
+   "title_ja": "西日本で12月としては異例の大雨、土砂崩れや浸水",
+   "fact_ja": "6日、西日本で12月としては異例の大雨となり、熊本・佐賀両県で土砂崩れや浸水が起きた。今後も大気の不安定な状態が続く見通し。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T13:40:00+00:00",
+   "updated_at": "2026-12-06T13:40:00+00:00"
+  },
+  {
+   "id": "6bf2cb4b-ed3c-4eac-8216-abf6f74a8124",
+   "title_ja": "中国のDF-17改良型が在日米軍基地に脅威との分析",
+   "fact_ja": "中国の学術誌に、改良型の東風17極超音速ミサイルが第一列島線の米日ミサイル防衛網を破壊しうるとする分析が載った。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T14:00:10+00:00",
+   "updated_at": "2026-12-06T14:00:10+00:00"
+  },
+  {
+   "id": "b0dcf058-838d-44b7-8d5e-27452de5abf5",
+   "title_ja": "日銀が政府に12月会合での利上げ方針を伝達と報道",
+   "fact_ja": "共同通信によると、日銀は12月17〜18日の会合で政策金利を1.25%から1.5%に引き上げる方針を政府に伝えた。",
+   "category": "経済政策",
+   "target": "日銀の利上げ判断",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T14:20:00+00:00",
+   "updated_at": "2026-12-06T14:20:00+00:00"
+  },
+  {
+   "id": "3b42dcdb-b316-4091-9a46-f420ce4a364a",
+   "title_ja": "訪日韓国人が年1000万人を突破",
+   "fact_ja": "今年の訪日韓国人は10月までで約930万人となり、年間で初めて1000万人を超える見通し。円安や日韓関係の改善が背景とされる。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T15:47:00+00:00",
+   "updated_at": "2026-12-06T15:53:00+00:00"
+  },
+  {
+   "id": "d5e530e6-bd1c-4c6b-b890-0358aa01a814",
+   "title_ja": "真珠湾攻撃から85年",
+   "fact_ja": "日本による米軍基地真珠湾への攻撃から85年を迎えた。",
+   "category": "歴史認識",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T19:14:40+00:00",
+   "updated_at": "2026-12-06T19:14:40+00:00"
+  },
+  {
+   "id": "9178e0cb-4f33-499c-8a12-9ac32cbfa236",
+   "title_ja": "JICAのアフガン人職員が契約打ち切りに、日本への移住支援を要請",
+   "fact_ja": "JICAは9月末で期限を迎えたアフガニスタン人職員6人の契約を更新せず、職員側は雇用継続か日本への移住支援を求めている。",
+   "category": "社会政策",
+   "target": "JICAのアフガン職員の契約不更新",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T22:00:00+00:00",
+   "updated_at": "2026-12-06T22:00:00+00:00"
+  },
+  {
+   "id": "f6ac672f-24a5-4505-a61e-65ad5b4b9740",
+   "title_ja": "イスラエルのアイゼンコット氏が連立確保、ネタニヤフ政権交代へ",
+   "fact_ja": "アイゼンコット氏は4党連立で新政権を組む見通しをヘルツォグ大統領に伝えた。",
+   "category": "政治",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T22:19:00+00:00",
+   "updated_at": "2026-12-06T22:19:00+00:00"
+  },
+  {
+   "id": "381dbe64-c36c-4c81-aefc-d0532ef286fc",
+   "title_ja": "カーニー加首相がトロントのモディ首相集会に出席の見通し",
+   "fact_ja": "モディ印首相は12月11日にトロントを訪れる予定で、カーニー氏が集会に出席する見通し。シク教徒団体は抗議を計画している。",
+   "category": "外交",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T22:24:00+00:00",
+   "updated_at": "2026-12-06T22:24:00+00:00"
+  },
+  {
+   "id": "2785d9a4-a724-4400-93c4-559200d124c2",
+   "title_ja": "米NSAがAI暗号研究の制限を検討",
+   "fact_ja": "米NSAはAI企業による暗号研究への厳しい制限を検討しており、グーグル、オープンAI、アンソロピックは要請を受け研究を一時停止した。",
+   "category": "科学技術政策",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T22:24:00+00:00",
+   "updated_at": "2026-12-06T22:24:00+00:00"
+  },
+  {
+   "id": "c0bb2a0e-b8da-4f45-85e1-3baac958117c",
+   "title_ja": "ホルムズ海峡付近で米F-16が味方機の誤標的選定で撃墜",
+   "fact_ja": "米中央軍は、12月4日のF-16脱出は別の米軍機の誤った標的選定によるとの予備評価を示した。操縦士は救助された。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T22:49:00+00:00",
+   "updated_at": "2026-12-06T22:49:00+00:00"
+  },
+  {
+   "id": "2ec46125-ae55-4eff-8050-ed46aec78018",
+   "title_ja": "クリーンテック投資がAIの影響で低迷",
+   "fact_ja": "今年のクリーンテック関連指数はAI関連投資の再評価などで大きく出遅れている。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T23:38:00+00:00",
+   "updated_at": "2026-12-06T23:38:00+00:00"
+  },
+  {
+   "id": "d5af42a0-8174-44d9-b9b4-c9091cf220b4",
+   "title_ja": "英MI6長官がロシアの欧州向け偽情報拡大を警告",
+   "fact_ja": "MI6のメトレウェリ長官は、ロシアが来年欧州で偽情報工作を拡大すると述べた。",
+   "category": "外交",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-06T23:45:00+00:00",
+   "updated_at": "2026-12-06T23:45:00+00:00"
+  },
+  {
+   "id": "4726d185-0a59-4864-b29c-f9a8f20cf2bf",
+   "title_ja": "ブラジル最高裁、ボルソナロ氏の刑期短縮への道を開く",
+   "fact_ja": "最高裁の多数が、1月の暴動関連の有罪者の刑を短縮できる法律を支持した。",
+   "category": "政治",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-07T00:56:00+00:00",
+   "updated_at": "2026-12-07T00:56:00+00:00"
+  },
+  {
+   "id": "7c427d27-2964-4b26-8c55-749a4f122cae",
+   "title_ja": "日本のクロマグロ大型魚の漁獲枠が25%増",
+   "fact_ja": "WCPFC年次会合で、2027〜28年の日本の大型クロマグロ漁獲枠は10,526トンに増え、小型魚は6%減の4,147トンとなった。",
+   "category": "外交",
+   "target": "日本のクロマグロ漁獲枠交渉",
+   "judged_count": 0,
+   "first_seen": "2026-12-07T01:03:00+00:00",
+   "updated_at": "2026-12-07T01:03:00+00:00"
+  },
+  {
+   "id": "10d34666-4a25-45ba-b0c4-c3224e5b194e",
+   "title_ja": "イスラエル軍がハマス軍事部門トップを空爆で殺害",
+   "fact_ja": "イスラエル軍はガザ市への空爆でハマス軍事部門の指導者サビフ氏を殺害したと発表した。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-07T01:25:00+00:00",
+   "updated_at": "2026-12-07T01:25:00+00:00"
+  },
+  {
+   "id": "09ae92d8-4a0c-4f1b-b653-c60485f989f0",
+   "title_ja": "歌舞伎町で訪日客を狙った詐欺が急増",
+   "fact_ja": "1〜10月の新宿署管内の詐欺は約340件で前年同期を大きく上回り、外国人の客引きが関与する例が多い。警視庁は注意を呼びかけている。",
+   "category": "社会政策",
+   "target": "警視庁の歌舞伎町詐欺対策",
+   "judged_count": 0,
+   "first_seen": "2026-12-07T01:35:00+00:00",
+   "updated_at": "2026-12-07T01:35:00+00:00"
+  },
+  {
+   "id": "48afa191-7201-4041-9cd4-ba520a47fc58",
+   "title_ja": "広島の原爆ドーム世界遺産登録30年",
+   "fact_ja": "広島で原爆ドームの世界遺産登録から30年を迎え、記念の式典が開かれた。",
+   "category": "歴史認識",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-07T01:35:00+00:00",
+   "updated_at": "2026-12-07T01:35:00+00:00"
+  },
+  {
+   "id": "890cef23-a96f-4930-a7a1-a85084668a6e",
+   "title_ja": "米株の23時間・週5日取引が始まる",
+   "fact_ja": "ナスダックやNYSEアーカなどが、株式の23時間取引を開始する。ウォール街には機関投資家の利用に懐疑的な声がある。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-07T01:35:00+00:00",
+   "updated_at": "2026-12-07T01:35:00+00:00"
+  },
+  {
+   "id": "026c9b88-88c1-4ffe-9fee-d47e1d3bec80",
+   "title_ja": "米国が日本のパトリオットミサイル増産要請に難色",
+   "fact_ja": "米国は日本によるパトリオットミサイルの国内増産要請を断っており、日米は複数回協議したが進展していない。",
+   "category": "安全保障",
+   "target": "米国の日本へのパトリオット増産への対応",
+   "judged_count": 0,
+   "first_seen": "2026-12-07T01:37:00+00:00",
+   "updated_at": "2026-12-07T01:37:00+00:00"
   }
  ],
  "articles": [
@@ -43107,7 +43560,7 @@
    "id": "ff193e9e-d0d8-4729-a939-1e5948f5eb57",
    "fetched_at": "2026-10-10T00:43:54.110696+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "食料品の消費税減税法案を日本の閣議が承認したと見出しで伝える。",
+   "summary_ja": "政府が食料品の消費税減税法案を閣議決定したと伝える。",
    "angle": "閣議決定",
    "tone": "none",
    "evidence": "",
@@ -43551,7 +44004,7 @@
    "id": "15298c29-c59f-48f8-99f7-1bb360b13ca5",
    "fetched_at": "2026-10-10T00:43:56.766194+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "政府が減税法案を国会に提出し、来週の審議で経済へのリスクや財源が問われる見通しと伝える。",
+   "summary_ja": "法案が国会に提出され、経済への利点とリスクや代替策をめぐる議論が来週始まる。",
    "angle": "法案提出と論点",
    "tone": "neu",
    "evidence": "merits and risks to the economy",
@@ -44395,10 +44848,10 @@
    "id": "89ab65e7-b8fa-42df-ab95-0bdafb68c332",
    "fetched_at": "2026-10-11T00:12:45.351973+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "首相が減税で1人約3万6000円の負担軽減になると説明したと伝える。",
+   "summary_ja": "高市首相は、減税で1人あたり約3万6千円の負担軽減になり、価格に反映されると述べた。",
    "angle": "首相の説明",
    "tone": "neu",
-   "evidence": "reduce household financial burdens by about ¥36,000",
+   "evidence": "expected to reduce household financial burdens by about ¥36,000",
    "processed_at": "2026-10-11T00:14:12.040365+00:00",
    "relevant": true,
    "basis": "body"
@@ -52357,10 +52810,10 @@
    "id": "a9a3f78a-b2ad-4ca6-bf9a-eb632522cb6c",
    "fetched_at": "2026-10-17T23:02:38.090580+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "IMF高官が一時的な減税を歓迎しつつ、債務水準の高さから財政悪化に警告したと伝える。",
+   "summary_ja": "IMF高官が一時的な減税と給付の組み合わせを歓迎しつつ、財政悪化に警告した。",
    "angle": "IMFの評価",
-   "tone": "neu",
-   "evidence": "a very welcome step; warned against fiscal deterioration",
+   "tone": "fav",
+   "evidence": "“a very welcome step.”",
    "processed_at": "2026-10-17T23:05:47.175747+00:00",
    "relevant": true,
    "basis": "body"
@@ -56222,8 +56675,8 @@
    "id": "80af0e08-c46f-4e51-b8c0-53e6dd69ec5b",
    "fetched_at": "2026-10-20T23:48:31.730889+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "国会審議が始まり、野党が物価高対策の代替案を示したと伝える。",
-   "angle": "野党の代替案",
+   "summary_ja": "国会で審議が始まり、野党が物価高対策の代替案を示した。",
+   "angle": "審議入りと野党案",
    "tone": "neu",
    "evidence": "opposition parties proposed alternative ways",
    "processed_at": "2026-10-20T23:51:46.195341+00:00",
@@ -58287,10 +58740,10 @@
    "id": "7d745041-ba0e-40e3-baed-19d014728dec",
    "fetched_at": "2026-10-22T23:57:50.987724+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "首相が減税に固執する背景を、物価下落効果や財源、元に戻せるかへの疑問とともに懐疑的に論じる。",
-   "angle": "効果と財源の疑問",
+   "summary_ja": "首相が減税に固執する背景と、物価下落効果や10兆円の財源、元に戻せるかへの疑問を論じる。",
+   "angle": "財源と効果への疑問",
    "tone": "crit",
-   "evidence": "실제로 물가 하락 효과가 있을지, 10조엔... 어찌 조달할지",
+   "evidence": "논란이다 / 10조엔 예산을 어찌 조달할지",
    "processed_at": "2026-10-23T00:01:38.518893+00:00",
    "relevant": true,
    "basis": "body"
@@ -61718,10 +62171,10 @@
    "id": "80b54634-a73a-4631-a578-f9ccb5e88971",
    "fetched_at": "2026-10-25T23:11:17.891443+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "野党が首相自身の説明を求め、給付の詳細不足と経済効果の不確かさを指摘したと伝える。",
-   "angle": "野党の追及",
-   "tone": "neu",
-   "evidence": "lack of details about a planned benefit program",
+   "summary_ja": "野党が、給付の詳細不足や経済効果の不透明さを挙げ、首相自身の説明を求めた。",
+   "angle": "野党の説明要求",
+   "tone": "crit",
+   "evidence": "lacks specific figures",
    "processed_at": "2026-10-25T23:14:39.973101+00:00",
    "relevant": true,
    "basis": "body"
@@ -71527,10 +71980,10 @@
    "id": "824d1000-2ce6-4e63-adb5-aeea32527a18",
    "fetched_at": "2026-11-02T00:36:45.737662+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "野党が首相の委員会出席を求める中、与党が衆院通過を目指していると伝える。",
-   "angle": "審議日程の攻防",
+   "summary_ja": "与党が衆院通過を目指す中、野党が首相の委員会出席を求めている。",
+   "angle": "衆院での攻防",
    "tone": "neu",
-   "evidence": "Opposition demands Takaichi’s attendance",
+   "evidence": "Opposition parties are demanding that Prime Minister attend",
    "processed_at": "2026-11-02T00:38:36.207359+00:00",
    "relevant": true,
    "basis": "body"
@@ -74576,7 +75029,7 @@
    "id": "d41615ed-ef17-438d-882e-dc92d9eb4f58",
    "fetched_at": "2026-11-05T01:26:38.110098+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "減税で浮いた分の使途は貯蓄が25.7%で最多だったとの調査結果を伝える。",
+   "summary_ja": "減税で浮いた分の使い道は貯蓄が25.7%で最多だとする調査を伝える。",
    "angle": "使い道の調査",
    "tone": "none",
    "evidence": "",
@@ -74593,10 +75046,10 @@
    "id": "4a216055-d0d6-4530-a088-4a74d6bbd2f6",
    "fetched_at": "2026-11-05T01:26:38.112003+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "国民民主の玉木代表が現状の法案への賛成は不可能と述べ、党内も賛否が割れていると伝える。",
-   "angle": "国民民主の対応",
-   "tone": "neu",
-   "evidence": "impossible in its current form",
+   "summary_ja": "国民民主の玉木代表が現状の法案には賛成できないと述べ、党内も賛否が割れた。",
+   "angle": "国民民主の姿勢",
+   "tone": "crit",
+   "evidence": "“impossible in its current form.”",
    "processed_at": "2026-11-06T01:31:56.722095+00:00",
    "relevant": true,
    "basis": "body"
@@ -77989,7 +78442,7 @@
    "id": "b55e54b9-f611-4c2a-90df-05d1d1dd44bd",
    "fetched_at": "2026-11-07T00:51:55.881060+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "減税法案が衆院を通過し、首相の物価対策が前進したと事実中心に伝える。",
+   "summary_ja": "法案が衆院を通過し、生活費負担軽減を目指す首相の施策が前進した。",
    "angle": "衆院通過",
    "tone": "neu",
    "evidence": "advancing a key measure in Prime Minister Sanae Takaichi’s push",
@@ -83196,10 +83649,10 @@
    "id": "51658ec7-97e6-4df3-84ec-e352c9fe3575",
    "fetched_at": "2026-11-12T02:13:30.716602+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "参院審議が始まり、野党が節約額や給付対象を追及し、詳細は政令に委ねられていると伝える。",
+   "summary_ja": "参院審議が始まり、野党が節約額や給付の対象を追及した。給付の基準は政令に委ねられる。",
    "angle": "参院での追及",
    "tone": "neu",
-   "evidence": "opposition lawmakers pressed Prime Minister Sanae Takaichi",
+   "evidence": "opposition lawmakers pressed Prime Minister",
    "processed_at": "2026-11-12T02:15:19.454866+00:00",
    "relevant": true,
    "basis": "body"
@@ -84008,8 +84461,8 @@
    "id": "d6793e39-4f09-40e4-80c7-cffc97298c81",
    "fetched_at": "2026-11-13T01:47:28.860263+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "日本がF-35を含むミサイルや航空機の調達計画を削減する可能性があると、関係者の話として伝える。",
-   "angle": "調達削減の見通し",
+   "summary_ja": "日本がF-35などのミサイル・航空機の調達計画を削減しうると関係者の話として伝える。",
+   "angle": "調達削減の可能性",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-11-13T01:51:39.415208+00:00",
@@ -84025,7 +84478,7 @@
    "id": "2ae8b7f2-6c5d-48b3-9eaf-2ff0058f96d1",
    "fetched_at": "2026-11-13T01:47:28.860688+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "財務省が5年間で50〜60兆円の防衛費を提案し、求められた80兆円を下回ると伝える。",
+   "summary_ja": "財務省が5年間で50〜60兆円を提案し、求められた80兆円を下回ると伝える。",
    "angle": "財務省の提案額",
    "tone": "none",
    "evidence": "",
@@ -84042,10 +84495,10 @@
    "id": "2251ad27-068f-4e22-ad65-d8ddeafe37d5",
    "fetched_at": "2026-11-13T01:47:28.861495+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "予算の締め付けで軍備増強が打撃を受け、兵器納入業者に大幅な発注減が伝えられたと報じる。",
+   "summary_ja": "予算の締め付けで大幅な発注減を業者に警告したと関係者の話として伝える。",
    "angle": "業者への発注減",
-   "tone": "crit",
-   "evidence": "BUDGET SQUEEZE HITS MILITARY BUILDUP",
+   "tone": "none",
+   "evidence": "",
    "processed_at": "2026-11-13T01:51:39.415208+00:00",
    "relevant": true,
    "basis": "headline"
@@ -84915,8 +85368,8 @@
    "id": "ec1c39a3-2225-429e-89c7-eecf79fb0318",
    "fetched_at": "2026-11-14T01:25:33.886478+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "財政制約で調達が最大半減しうると伝え、与党内の反発や米国の増額圧力、両省のコメントも併記する。",
-   "angle": "財政制約と調達減",
+   "summary_ja": "財政制約で増強が縮小しかねないとし、調達半減の可能性や党内の抵抗、米国の要求水準との差を伝える。",
+   "angle": "財政制約と増強縮小",
    "tone": "neu",
    "evidence": "fiscal constraints threaten to scale back a military build-up",
    "processed_at": "2026-11-14T01:27:20.610027+00:00",
@@ -85325,8 +85778,8 @@
    "id": "ac1cc7e8-a21c-4268-b77b-9b0199cf3a33",
    "fetched_at": "2026-11-14T01:25:37.382779+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "参院特別委が始まり、与党は過半数に4議席足りず公明や国民民主の支持を探る可能性があると伝える。",
-   "angle": "参院の議席状況",
+   "summary_ja": "参院特別委で審議が始まり、与党は過半数に届かず野党の支持を探る。",
+   "angle": "参院の議席事情",
    "tone": "neu",
    "evidence": "four seats short of a majority",
    "processed_at": "2026-11-14T01:28:53.727629+00:00",
@@ -86356,7 +86809,7 @@
    "id": "e370cf9f-1ae2-4afb-a024-fe488f95d09b",
    "fetched_at": "2026-11-15T00:59:20.631828+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "日本が5年間の防衛費を約60兆円とする案を検討し、財務・防衛両省の綱引きが強まっていると伝える。",
+   "summary_ja": "防衛費を60兆円前後とする案を検討中で、防衛省は70〜80兆円を見積もり財務省と綱引きが続くと伝える。",
    "angle": "両省の綱引き",
    "tone": "neu",
    "evidence": "battle between the Finance and Defense ministries",
@@ -93280,10 +93733,10 @@
    "id": "bd4b3396-7aa9-4db4-84a6-3313d0bafd92",
    "fetched_at": "2026-11-20T02:15:17.515951+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "首相が誠意をもって審議に出席し早期成立に努めると述べ、給付は5割以上の勤労者を検討と伝える。",
-   "angle": "首相の審議姿勢",
+   "summary_ja": "首相が誠意をもって審議に出席し早期成立に努めると述べ、給付は5割以上の勤労者を検討とした。",
+   "angle": "首相の意気込み",
    "tone": "neu",
-   "evidence": "attend parliamentary deliberations “in good faith”",
+   "evidence": "“in good faith”",
    "processed_at": "2026-11-20T02:18:26.213399+00:00",
    "relevant": true,
    "basis": "body"
@@ -93496,9 +93949,9 @@
    "id": "c8bc222d-7daa-4b86-8313-68ff89c4dc61",
    "fetched_at": "2026-11-20T02:15:17.537574+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "減税で飲食業などが価格設定に悩むと、エコノミストの声を交えて伝える。",
+   "summary_ja": "減税は飲食関連企業の価格設定を難しくするとの見方を伝える。",
    "angle": "企業の価格設定",
-   "tone": "neu",
+   "tone": "crit",
    "evidence": "will likely complicate pricing strategies",
    "processed_at": "2026-11-20T02:16:50.359175+00:00",
    "relevant": true,
@@ -94044,7 +94497,7 @@
    "id": "bbea81c5-674f-4f9d-a851-e5c591021600",
    "fetched_at": "2026-11-21T02:07:45.700578+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "減税で外食需要の減少が見込まれ、大手は値下げに動く一方、小規模店は危機感を強めていると伝える。",
+   "summary_ja": "外食各社が値下げや持ち帰り強化に動く一方、小規模店は苦境を懸念している。",
    "angle": "外食業界への打撃",
    "tone": "crit",
    "evidence": "가장 먼저 사라지는 것은 자본이 부족한 골목 식당들",
@@ -95087,10 +95540,10 @@
    "id": "15323d78-5511-449a-992b-27f9b13cf33d",
    "fetched_at": "2026-11-22T01:09:17.269950+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "円安と減税が防衛計画に影響し、高市首相が保守派の反発と米国の圧力の板挟みになっていると分析する。",
-   "angle": "米国の圧力",
+   "summary_ja": "円安と減税の中、高市首相が保守派の反発と米国の圧力の板挟みになっていると分析する。",
+   "angle": "米国の圧力と板挟み",
    "tone": "crit",
-   "evidence": "Weak yen, tax cuts put Japan’s defence plans in a Trump bind",
+   "evidence": "growing backlash from fellow conservatives",
    "processed_at": "2026-11-22T01:12:07.191708+00:00",
    "relevant": true,
    "basis": "headline"
@@ -97679,8 +98132,8 @@
    "id": "b137a3ce-96c7-4767-ab0b-88851fede2e7",
    "fetched_at": "2026-11-25T04:07:24.016026+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "原材料費の上昇で減税の恩恵が薄れる恐れがあり、どこまで価格が下がるか不透明と伝える。",
-   "angle": "減税効果の不透明さ",
+   "summary_ja": "コスト上昇で減税の効果が薄れ、値下がりの程度は不透明だと伝える。",
+   "angle": "値下がり効果の不透明さ",
    "tone": "crit",
    "evidence": "it remains unclear how much food prices will actually come down",
    "processed_at": "2026-11-25T04:10:34.948049+00:00",
@@ -99296,10 +99749,10 @@
    "id": "8b7bc297-d164-4bdd-b0b1-a6947176eccb",
    "fetched_at": "2026-11-26T03:29:39.675789+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "財政重視派と防衛重視派の対立が年末の期限を前に最終局面に入り、米国との関係にも影響しうると伝える。",
-   "angle": "最終局面の対立",
+   "summary_ja": "財政重視派の50〜60兆円と防衛強硬派の70兆円以上が年末に向け最終対決に近づき、対米関係にも影響しうると伝える。",
+   "angle": "年末の最終対決",
    "tone": "neu",
-   "evidence": "progress in Japan’s defense buildup could hang in the balance",
+   "evidence": "fiscal sustainability pushing for ¥50 trillion-¥60 trillion",
    "processed_at": "2026-11-26T03:31:14.958061+00:00",
    "relevant": true,
    "basis": "body"
@@ -99397,10 +99850,10 @@
    "id": "45f3b359-225f-4b1d-8a9b-5f5818565bbd",
    "fetched_at": "2026-11-26T03:29:40.526582+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "佐藤正久元参院議員が、50兆円台では実質削減となり反撃能力や業者に打撃が出ると警告したと伝える。",
+   "summary_ja": "佐藤正久元議員が、50兆円台では実質削減で反撃能力や業者に深刻な打撃が出ると警告する。",
    "angle": "実質削減への警告",
    "tone": "crit",
-   "evidence": "effectively amount to a budget cut",
+   "evidence": "would effectively amount to a budget cut",
    "processed_at": "2026-11-26T03:31:14.958061+00:00",
    "relevant": true,
    "basis": "body"
@@ -101383,10 +101836,10 @@
    "id": "3cb5d52a-56a1-4b47-831b-4b6d9ee847f6",
    "fetched_at": "2026-11-28T03:14:08.131434+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "日本の大幅な防衛費増を、攻撃的能力への転換と見る中国の専門家や外務省報道官の警告を中心に伝える。",
-   "angle": "軍拡への警戒",
+   "summary_ja": "56.3兆円案を報じ、中国の専門家が攻撃能力への転換や軍拡競争の危険を警告する。",
+   "angle": "再軍備への警戒",
    "tone": "crit",
-   "evidence": "Japan's reckless remilitarization and repeated breach",
+   "evidence": "reckless remilitarization",
    "processed_at": "2026-11-28T03:15:55.637407+00:00",
    "relevant": true,
    "basis": "body"
@@ -105401,10 +105854,10 @@
    "id": "f2561fb2-ab41-457d-aaaa-1d4c2d7710d7",
    "fetched_at": "2026-12-01T09:53:18.411305+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "小泉防衛相が、関連経費を広げて総額を膨らませることは中核経費を危うくしかねないと警告したと伝える。",
+   "summary_ja": "小泉防衛相が、関連経費を広げて総額を膨らませれば中核経費が危うくなると警告したと伝える。",
    "angle": "総額の水増し懸念",
    "tone": "crit",
-   "evidence": "papering over inadequate defense budget",
+   "evidence": "cautioned against using related funds to inflate the size",
    "processed_at": "2026-12-01T10:04:19.439755+00:00",
    "relevant": true,
    "basis": "body"
@@ -106708,10 +107161,10 @@
    "id": "56d92fc0-63e5-4e8f-bf28-47896b04b290",
    "fetched_at": "2026-12-02T16:44:50.685352+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "米国防総省当局者が日本の防衛費増を期待し、日本は60兆円未満の方向だと伝える。",
+   "summary_ja": "米国防総省高官が日本に防衛費拡大への期待を示し、日本は増税回避のため60兆円未満を計画していると伝える。",
    "angle": "米国の増額期待",
    "tone": "neu",
-   "evidence": "hopes for an increase in Japan’s defence spending",
+   "evidence": "likely to fall short of the level sought by Washington",
    "processed_at": "2026-12-02T16:46:37.750809+00:00",
    "relevant": true,
    "basis": "body"
@@ -109844,8 +110297,8 @@
    "id": "1eace8ed-3bca-47bb-8a41-4c6ddbf55fd4",
    "fetched_at": "2026-12-04T10:37:38.127081+00:00",
    "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
-   "summary_ja": "政府が価格低下を断言できず、小売の負担やメーカーの値上げ前倒しがあると批判的に伝える。",
-   "angle": "価格低下の保証なし",
+   "summary_ja": "政府は価格が下がると言い切れず、小売りの反発や専門家の低評価、駆け込み値上げを伝える。",
+   "angle": "値下がりの不確実性",
    "tone": "crit",
    "evidence": "extremely poor-value policy",
    "processed_at": "2026-12-04T10:40:40.212215+00:00",
@@ -109978,8 +110431,8 @@
    "id": "14a19fb0-5a46-48fb-80f4-bbf1af21b967",
    "fetched_at": "2026-12-05T02:52:08.656359+00:00",
    "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
-   "summary_ja": "中国との緊張の中、日本が今後5年で防衛費を約4390億ドルに増やす計画だと見出しで伝える。",
-   "angle": "増額計画",
+   "summary_ja": "中国との緊張の中、日本が5年間で防衛費を約4390億ドルに増やす計画だと伝える見出し。",
+   "angle": "防衛費の増額計画",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-12-05T02:53:50.604349+00:00",
@@ -111115,6 +111568,1024 @@
    "evidence": null,
    "processed_at": "2026-12-06T02:17:41.894532+00:00",
    "relevant": false
+  },
+  {
+   "outlet_id": "koreaherald",
+   "url": "https://www.koreaherald.com/article/10960511",
+   "title": "Ive's Rei misses China fan event amid strained China-Japan relations",
+   "published_at": "2026-12-06T07:38:21+00:00",
+   "kind": "news",
+   "id": "90dd1d74-4f6b-4d6f-a789-473de38ca954",
+   "fetched_at": "2026-12-07T02:26:46.508353+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "koreaherald",
+   "url": "https://www.koreaherald.com/article/10960419",
+   "title": "SK hynix upgrades Japan operations to advance custom AI memory",
+   "published_at": "2026-12-06T05:34:57+00:00",
+   "kind": "news",
+   "id": "69a9123e-7ff8-4ed0-9057-162240509c2b",
+   "fetched_at": "2026-12-07T02:26:46.509148+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3377011/japanese-mayor-derided-over-maternity-leave-calls-out-male-made-fox-rules",
+   "title": "Japanese mayor derided over maternity leave calls out male-made ‘fox rules’",
+   "published_at": "2026-12-06T07:04:20+00:00",
+   "kind": "news",
+   "id": "3977fe89-5560-4cf2-b18d-d87f783fd5c9",
+   "fetched_at": "2026-12-07T02:26:47.925487+00:00",
+   "event_id": "32ce962b-c637-49be-8db4-0d57fb5d6c04",
+   "summary_ja": "産休で批判された市長が、男性中心の「キツネのルール」と制度の欠陥を訴え、議員に働きかけている。",
+   "angle": "制度の欠陥",
+   "tone": "crit",
+   "evidence": "“system flaw” in a society built around men",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
+   "title": "China’s upgraded DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
+   "published_at": "2026-12-06T14:00:10+00:00",
+   "kind": "news",
+   "id": "138e7836-db98-4333-be6d-51d2bf498851",
+   "fetched_at": "2026-12-07T02:26:47.926865+00:00",
+   "event_id": "6bf2cb4b-ed3c-4eac-8216-abf6f74a8124",
+   "summary_ja": "中国の改良型DF-17が日米のミサイル防衛網を破壊しうるとの分析を紹介。",
+   "angle": "中国のミサイル",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "tagesschau",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zQmJLbGMyTTJCdW8xZzhWRlJLVVZyR01FcDUwRUo2S2p4R1F2SVA3S3gzaS1wbkhxRUZOaWh3UmJiUmhGTllaTjNRUTk0d1Z4WkV5b0NvRllxS2I1N005OW9YX2lrSG50SGJwa3R2cw?oc=5",
+   "title": "85 Jahre nach japanischen Angriff auf US-Stützpunkt Pearl Harbor",
+   "published_at": "2026-12-06T19:14:40+00:00",
+   "kind": "news",
+   "id": "0cd8b65b-d223-45a4-b543-d108ddef8347",
+   "fetched_at": "2026-12-07T02:26:53.240983+00:00",
+   "event_id": "d5e530e6-bd1c-4c6b-b890-0358aa01a814",
+   "summary_ja": "日本による真珠湾攻撃から85年を迎えた。",
+   "angle": "戦争の記憶",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1375704.shtml",
+   "title": "CCG expels intruding Japanese boat from China’s Diaoyu Dao territorial waters in accordance with the law",
+   "published_at": "2026-12-05T23:38:46+00:00",
+   "kind": "news",
+   "id": "53690254-7297-462e-86c0-7429e8e2a202",
+   "fetched_at": "2026-12-07T02:27:21.204287+00:00",
+   "event_id": "8df28533-e5a3-4d49-a3b6-7b924506a7ea",
+   "summary_ja": "中国海警局が尖閣周辺に侵入した日本漁船を退去させたと発表した。",
+   "angle": "中国側の主張",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1375703.shtml",
+   "title": "US pressure on Japan to boost military spending could fuel Tokyo’s military expansion, undermine regional security: expert",
+   "published_at": "2026-12-05T23:36:17+00:00",
+   "kind": "news",
+   "id": "b650728b-78f9-4112-bc94-7eca4f55b7f4",
+   "fetched_at": "2026-12-07T02:27:21.205104+00:00",
+   "event_id": "6d7be5a3-525c-407c-929e-309d84fb49fe",
+   "summary_ja": "米国の圧力は日本の軍拡の口実となり地域の安全を損なうと、中国の軍事専門家の見方を中心に伝える。",
+   "angle": "軍拡と地域不安定化",
+   "tone": "crit",
+   "evidence": "US pressure ... could fuel Tokyo's military expansion, undermine regional security",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "focustaiwan",
+   "url": "https://focustaiwan.tw/society/202612060006",
+   "title": "Body found in New Taipei mountains may be missing Japanese tourist",
+   "published_at": "2026-12-06T08:40:17+00:00",
+   "kind": "news",
+   "id": "87d0c2de-95e1-4c12-832a-18ee431e2cd4",
+   "fetched_at": "2026-12-07T02:27:22.495963+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaXdSM0tsaFpYRHByeGFkYkJhMWtVMVViSGFOYnJEdHVFVVhIX2F0N0duZjV2NHE0QmpNWXVuREJrck1BX3IwX3dNVmZDUlNaU295TVVZSlBLQTZxVFJWbUZZLWM0ajFabG1lemJIQy1Jb21wY0lGRFNLRWxTZ0o5aWROQkdtLWpJcDZxQ0g1NzFEa3lnTWs0dVR3LV9XRnFBaVJEampDXzZUT3V6SW0ySUVLQWFzdVdCbTlUUmZobjdJcENWbmFyUXMybnozUEdYUERCX09HXzVtN09YOUpUY0NKNFp4UnJuTk9nNlU2MlJyS19UQ0dnVFRpeGlkMnQ4QzdJ0gGIAkFVX3lxTE1RUS01OWl5NnZwbEZpaTdmMjdQa0RCal9mSDhac0RBei1BUEZqaXZsdlFydDdzZmRldHNYaUF6VndHVUx1NzQ3c3IzMmUwRUhhRGJ0amJ6ZTVLRUFVVlk2elV1al9uQXA2S1RjVUJuYWhvNUVyM243UmN4cEdVamxqQ1NrQmMzOURUb3dtWGZYTW1qX1N2aWpyQlZjOUNjRmp4YVI4eEdvekZSUERJa3JhLUtFRXdwOXlScV9IWmNuVmFxSnNEUFlJQXhSSUswTGQwWDlpMmJ4RjluQnJnd2xaUkF3TERVcmdJYVJWNGVvdWJhbF9YSDhZVzdzRHp4dUg2dDYzZWs3dg?oc=5",
+   "title": "Kim Jong Un's Underwater Nuclear Threat: The 8,700-Tonne Submarine That Haunts America, Japan, Korea",
+   "published_at": "2026-12-06T14:08:02+00:00",
+   "kind": "news",
+   "id": "519db5f7-a0a5-4978-abef-7472e1659868",
+   "fetched_at": "2026-12-07T02:27:23.320130+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZXRSZ2c1SnFoeFRyLTBSbzRrNGcxakxZN0lILUVraS1pTFFXUHdZSjZZaDRlZllQajE5UHpOa1VIQlR3WlJFRWw0Wnl1Uk9iMXUzNUVzMllqaFU2bTFnak1BaXg4ZDNBZHZNZC10aG5STHN2WTRuWmFkLVA0NVIwNjRpWERBeUtYdTZldWU2TjFSTDJqcjhFSjRNV2M4VmxGX0V4V3pOeW9RcmRNcXQ2NWhOaGdNUzg3Q0hMUmoyUWRkYWt1LVgwOUFvUGtNTnFpdFBLQzZWQQ?oc=5",
+   "title": "Rajinikanth won Japan first, now biryani has entered like a superstar",
+   "published_at": "2026-12-06T10:16:00+00:00",
+   "kind": "news",
+   "id": "e04c5f7e-5e58-4776-b91c-e88fa5d4ebd1",
+   "fetched_at": "2026-12-07T02:27:23.321722+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY2w5MjZuOWtpdXg3TmxIaHd3WHFZTFR0TFJ6ZUpWWXVyREhjTnh3RmJJdkFBUXljVFVSUFA5VWJkSzhSdm5DZHpSN0h6eEMyd25NMEdFSE54QnQ4U3lDbVdyVVVOOGNLZTM1bDBKSndpSUpRV1AtbGNHcFVtMXFReXdpbU9fQl9qVENBZXFjbFpnQW1vMHB5ZUNfRUhiSWIwRFhYYWZUcTh0MjdMZmFTaEJCWW1SeEtiVGNqYk5jLUJFN3UyM0lBMGdSRXZicTdDWEFLQkNNb0dDWWhZQ0NWaU1KdmFRWE5GbVVINtIB8gFBVV95cUxOWDNqY2JuWUFOZ1k2TTQ1SjhvdTFUVkhxb3VMYXlZeFhJTy0yQ1VreXNGZzFaUk45SHhmMTlvbDhoazF5LThGbG9RVW5GbEVmTU9SVjVUcDhpMV95RnBLdUd1dFhmU2lRUFFtWE1JRVRjSkZFdW1BLUgxaHlMajNhekNOSm96czBMdDNBekV6a19jWUtPSWJQVFE5OElxT1NhQkxVdk5VR3NabncwT1F3aS13azZHYW1iQ1RlSm81Q0pYNS02Q25zNTkzQmZfQzhGbTAyeExYVzRZcmp5Q0NCVjBJNThueDE1QmQyclkwUXpHUQ?oc=5",
+   "title": "Tagore’s Japanese connections celebrated through music, poetry and theatre.",
+   "published_at": "2026-12-06T11:59:00+00:00",
+   "kind": "news",
+   "id": "a024fccc-87f0-4a85-b76b-841fe5cff5ba",
+   "fetched_at": "2026-12-07T02:27:23.322370+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1prSmpacmM4SEJkUktNdHlxNDdlTk94N1NNU1daOGRVNjZON3NDa1hjVTB1aURMRE5SQmdtQlhOV29DR2JCUkZERzBRTWlKeFg5NHRZS3ZDT2NOb3hlMHJMVVllRXB5cHEtaVlwMlBNVG50ZnVydzJGQ0pSUkxqY0thUnJ5cVo3MFRkY2VvbnNHOTNnWExUN0VRYzFhc3hVRGFFTVdWWVdMeF9EOXNBMzdOVEo2Z9IBuwFBVV95cUxQdzZucEphdjZzSnc1ZGh6bjF6b2Q3dW5CM3dtZDRTeU9yeURQY0ZSVnY2SXZFcUloZkFDaTlWSWd1ZkVPWUw2dkpiTmpXSlFhWTJXcktadXBEYVVKQnFJTkgtLVJnbjVjTTFkNHB6bW4zNzVZeUdaSVNaZUR0MVN3TE9wb2Y5MVVYTWoyNjlsNV9iMVNKNUNwMlRwXzZTLWdvUFJpM01Rd2h0Y1c3N3NicWZIUTE5NTc2SUdR?oc=5",
+   "title": "6 Japanese habits for skin that glows",
+   "published_at": "2026-12-06T09:05:00+00:00",
+   "kind": "news",
+   "id": "0f44b8dd-ce64-4ea2-8ef2-4e346e5a719a",
+   "fetched_at": "2026-12-07T02:27:23.323008+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNLWg5RXBHVk5adTNYU1hpU2M5SW1WODB3UjUya19zazF6dF9MdHMzQ09abl8zbVJ3OGtyR29OUXVLLXJQQlRUR1hKTTdfbFU2UnppTmktcVJ2Y2FJVDI1cDVWN2ZRNU01cDVPVkFvWVFLdXo0VkpTYkc2MmQ4UVJQMnUzR003MDVmMXRYa3hucGpOWXk2NWNZRUZOaUR4RjNUSkNUdWF0WVZmNVRPVjlUR0cyVUFhel80Y3FDZUFONFpjeDAwc2Z1QUpsXzRCZXJVMC1vbGhTU09odnJGSDNVUUFLLWRtVFBfOFh0SnFiNjQwWW56b080WnZRLW8xd2QxTFFFMno5d1hiSEs3dXJxM21aTjRFd2JPdENEd3k3Vl9NZE50bEVTaUwxUVQwWmlyUjhpZkNOWGxEZmxfUndDRzAxZFloNTg4emR1X1BIXzNvYXExdklZcVlCY9IB4AJBVV95cUxPTW5YTWpaZWZMZlRfUFFIaTRBM0hRaG56SFhfS2Z6eFRLRU9BWTREcDlzdHFCSzBQME9lbUxSdVEtY0phNUF4MXJlM3I1cEl3SUU4WjA0LVhzQ1lWUUJ5RkNUMzVueENXa2p1bUl4VFg1aF80bGcyWmdGbnBPYm05UDI5b09JVkw2eVJ0TmNjMFhqSmw3djVIaXE0ZWdJb2hJam5keHR1ZW11bkduOVNpSlFBOE1rSVB0MmJndkVUQnRtTko0S3FwcW9RaFJSR3lrWFZhblNKckNfTm9TWEE0YUF5MFFXZWFaZUU3MXBHXzdzT1J6R2NscHkycXFzbHpMTTVCWFhYeUR3YjNwSmtzTTJtNHlPczl4eUpJVENHR2t1bmpqd05XVVhsYkVWZTBMRzZONkh5dWpINXVCZS1kS2dFQ1R4eVpvajdwYi1pZXpPbjVvcDBqN2ltR2MwTHNt?oc=5",
+   "title": "Archaeologists excavating beneath the streets of Berlin found a Japanese wakizashi in wartime rubble, and",
+   "published_at": "2026-12-06T18:30:00+00:00",
+   "kind": "news",
+   "id": "51a66974-bfb6-4cd2-9f97-e36e16afc6fa",
+   "fetched_at": "2026-12-07T02:27:23.323662+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/07/UIRXZ2UGRZEDJPQ5TYBNJEI5HM/",
+   "title": "고이즈미 日 방위상 아내 크리스텔, 아들·경비원 치고 “망연자실 울고 있었다”",
+   "published_at": "2026-12-07T01:06:54+00:00",
+   "kind": "news",
+   "id": "1a350dd0-f6bc-4ccd-8239-652792eba308",
+   "fetched_at": "2026-12-07T02:27:23.890118+00:00",
+   "event_id": "a92f0377-8bb9-4438-aa34-67abe4d275f6",
+   "summary_ja": "小泉防衛相が妻の事故を謝罪、現場の目撃証言などを詳しく報じた。",
+   "angle": "事故の経緯",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/07/UUCFZGRNJBDEXG7OOXAJZEWX6Q/",
+   "title": "日 시골 카페의 환호… “손님 70%가 한국인, 마을 먹여 살려요”",
+   "published_at": "2026-12-06T15:47:00+00:00",
+   "kind": "news",
+   "id": "9354dacd-a7fa-465a-97b8-a4bc076f497a",
+   "fetched_at": "2026-12-07T02:27:23.891574+00:00",
+   "event_id": "3b42dcdb-b316-4091-9a46-f420ce4a364a",
+   "summary_ja": "愛媛・松山で韓国人客が地元経済を支えている様子と日本旅行人気を紹介。",
+   "angle": "韓国人観光客",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/08/5BAXAJEIIZC3ZC5CF4BRQWNEZU/",
+   "title": "일본 방문 한국인 年 1000만 시대",
+   "published_at": "2026-12-06T15:53:00+00:00",
+   "kind": "news",
+   "id": "e6b07f5e-0d16-4fb6-b481-eb9305dfe975",
+   "fetched_at": "2026-12-07T02:27:23.892179+00:00",
+   "event_id": "3b42dcdb-b316-4091-9a46-f420ce4a364a",
+   "summary_ja": "訪日韓国人が初めて年1000万人を超える見通しで、円安などが要因と報じた。",
+   "angle": "訪日客の増加",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/06/GI4JTT43CBCCZF4HQELCUI6LNA/",
+   "title": "고이즈미 日 방위상 아내, 주차장서 장남과 경비원 치어",
+   "published_at": "2026-12-06T11:09:53+00:00",
+   "kind": "news",
+   "id": "3a96596e-a278-45d4-8df7-d405529da7db",
+   "fetched_at": "2026-12-07T02:27:23.892800+00:00",
+   "event_id": "a92f0377-8bb9-4438-aa34-67abe4d275f6",
+   "summary_ja": "小泉防衛相の妻の事故で警備員が骨盤骨折の重傷と伝える。",
+   "angle": "人身事故",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/06/GY4GKZBYGRRDINZYGRSGMZRQGM/",
+   "title": "중국인 전철역 살인 사건 이후 SNS서 ‘日 여행 취소’ 게시물 급증",
+   "published_at": "2026-12-06T07:00:23+00:00",
+   "kind": "news",
+   "id": "96e940e8-3aa4-4854-8540-b474982e9ee6",
+   "fetched_at": "2026-12-07T02:27:23.893450+00:00",
+   "event_id": "43adc437-42ca-4656-b18d-7523708decdf",
+   "summary_ja": "駅の殺人事件後、日本旅行の取りやめを装うSNS投稿が急増したとNHKが分析。",
+   "angle": "SNSの偽投稿",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/scams-surge-in-tokyos-kabukicho-district-as-touts-target-foreign-tourists-say-police",
+   "title": "Scams surge in Tokyo’s Kabukicho district as touts target foreign tourists, say police",
+   "published_at": "2026-12-07T01:35:00+00:00",
+   "kind": "news",
+   "id": "3d7fd97a-9774-4be5-bbab-40aebacd3816",
+   "fetched_at": "2026-12-07T02:27:24.723967+00:00",
+   "event_id": "09ae92d8-4a0c-4f1b-b653-c60485f989f0",
+   "summary_ja": "歌舞伎町で訪日客を狙った客引き詐欺が急増し、警視庁が警戒と取り締まりを強化。",
+   "angle": "詐欺の急増",
+   "tone": "neu",
+   "evidence": "tarnish Japan's image as a safe country",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/western-japan-hit-by-unusually-heavy-rain-conditions-to-remain-unstable",
+   "title": "Western Japan hit by unusually heavy rain, conditions likely to remain unstable",
+   "published_at": "2026-12-06T13:40:00+00:00",
+   "kind": "news",
+   "id": "2c9b178c-ccca-4dfa-9ad4-acafa565aae7",
+   "fetched_at": "2026-12-07T02:27:24.725028+00:00",
+   "event_id": "c0f5885a-9fc8-48d4-8f0d-e701cdf14c95",
+   "summary_ja": "西日本で12月として異例の大雨となり、熊本・佐賀で土砂崩れと浸水が起きた。",
+   "angle": "大雨の被害",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japanese-defence-ministers-wife-hits-two-including-son-with-car-at-parking-lot",
+   "title": "Japanese defence minister’s wife hits two, including son, with car at parking lot",
+   "published_at": "2026-12-06T09:29:00+00:00",
+   "kind": "news",
+   "id": "fb5f45dd-5208-4d3a-9140-c96dbf3a877e",
+   "fetched_at": "2026-12-07T02:27:24.725888+00:00",
+   "event_id": "a92f0377-8bb9-4438-aa34-67abe4d275f6",
+   "summary_ja": "小泉防衛相の妻が駐車場で息子と警備員に車を当て負傷させた。",
+   "angle": "人身事故",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/2-injured-near-tokyo-after-attacks-by-bear-spotted-in-underground-waterway",
+   "title": "2 injured near Tokyo after attacks by bear spotted in drainage tunnel",
+   "published_at": "2026-12-06T07:52:00+00:00",
+   "kind": "news",
+   "id": "f5fcd6e2-8dfd-41a3-93ca-665d558cf53e",
+   "fetched_at": "2026-12-07T02:27:24.726722+00:00",
+   "event_id": "7739658d-6903-4bb7-9bcc-1cd53f08dfcc",
+   "summary_ja": "群馬県前橋市で排水トンネルにいたクマが2人を負傷させ、駆除された。",
+   "angle": "クマ被害",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japan-mayors-maternity-leave-exposes-system-flaw-for-women-leaders",
+   "title": "Japan mayor’s maternity leave exposes ‘system flaw’ for women leaders",
+   "published_at": "2026-12-06T03:03:00+00:00",
+   "kind": "news",
+   "id": "58ca92bc-e9f2-4c77-a2ff-8a8860059430",
+   "fetched_at": "2026-12-07T02:27:24.727612+00:00",
+   "event_id": "32ce962b-c637-49be-8db4-0d57fb5d6c04",
+   "summary_ja": "首長の産休に明確な制度がない現状を市長が語り、女性リーダーを取り巻く日本の男女格差も伝えた。",
+   "angle": "女性リーダーと制度",
+   "tone": "crit",
+   "evidence": "exposed a “system flaw” for women leaders",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/world/united-states/us-defence-chief-hegseth-urges-japan-to-ramp-up-defence-spending",
+   "title": "US defence chief Hegseth urges Japan to ramp up defence spending",
+   "published_at": "2026-12-06T05:59:00+00:00",
+   "kind": "news",
+   "id": "98ad0b41-24a5-48e6-ac0b-e1e48f99e444",
+   "fetched_at": "2026-12-07T02:27:24.728450+00:00",
+   "event_id": "6d7be5a3-525c-407c-929e-309d84fb49fe",
+   "summary_ja": "ヘグセス長官が日本に防衛費増を促した発言と、日本の防衛費の検討状況を淡々と伝える。",
+   "angle": "発言と日本の予算案",
+   "tone": "neu",
+   "evidence": "Tokyo to pull its weight commensurate with the level of interest",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-06/news-1SEtL84S0ec/p.html",
+   "title": "BOJ HAS INFORMED GOVERNMENT OF ITS PLAN TO RAISE POLICY INTEREST RATE TO 1.5% FROM CURRENT 1.25% NEXT MONETARY POLICY MEETING ON DEC 17 AND 18, KYODO REPORTS",
+   "published_at": "2026-12-06T14:20:00+00:00",
+   "kind": "news",
+   "id": "295ba45c-152c-47bf-b11b-20f71f92e686",
+   "fetched_at": "2026-12-07T02:27:25.728175+00:00",
+   "event_id": "b0dcf058-838d-44b7-8d5e-27452de5abf5",
+   "summary_ja": "日銀が12月会合で政策金利を1.5%に引き上げる方針を政府に伝えたと報道。",
+   "angle": "利上げ方針",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-06/CCG-expels-Japanese-boat-intruding-into-waters-of-Diaoyu-Dao-1SEDejDV5wA/p.html",
+   "title": "China Coast Guard expels Japanese boat intruding into waters of Diaoyu Dao",
+   "published_at": "2026-12-06T17:09:00+00:00",
+   "kind": "news",
+   "id": "409285c9-32fb-4c0a-9f9b-fe3b60852d49",
+   "fetched_at": "2026-12-07T02:27:25.728897+00:00",
+   "event_id": "1aecd4db-fbab-44b5-9498-f8a6b8b39425",
+   "summary_ja": "中国海警局が尖閣周辺で日本漁船を退去させたと発表。",
+   "angle": "海警局の対応",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-06/Japanese-defense-minister-s-wife-hits-2-with-car-in-parking-lot-1SEX7L1fsR2/p.html",
+   "title": "Japanese defense minister's wife hits 2 with car in parking lot, media says",
+   "published_at": "2026-12-06T21:56:00+00:00",
+   "kind": "news",
+   "id": "1b632ef9-811c-4481-82eb-d52f373f44b5",
+   "fetched_at": "2026-12-07T02:27:25.729593+00:00",
+   "event_id": "a92f0377-8bb9-4438-aa34-67abe4d275f6",
+   "summary_ja": "防衛相の妻が駐車場で車を当て2人が負傷したと報道。",
+   "angle": "事故の概要",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "sz",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2pvdWxxTkFJUEZ6UWxCd0lkLWNFTG02V0tzYXRSc0JRdUVCNUpKM1ZFNk5HdHY2ZHE3cDZmYU4wd2NHcU0tRDQ5TFo3WHF1SE01VGJPWGcwMUV4OXNIQzlzX0Y4aENraUNyTWc1SFhRbkt6VDhmT1dQQnJHVERTdnlGQ0tXOG5pSFlSM3hPNHN5aFR6MDJmNFprclBSU0NIZ01iSXBrMmFhQQ?oc=5",
+   "title": "Japan lässt Ölbranche für neue Lieferwege zahlen (Meldung) | SZ Dossier",
+   "published_at": "2026-12-06T21:07:48+00:00",
+   "kind": "news",
+   "id": "453f5dfe-f32a-4fdd-b30f-e350e02c02de",
+   "fetched_at": "2026-12-07T02:27:26.436737+00:00",
+   "event_id": "64c493b1-ca54-400f-b959-746735aa0f6e",
+   "summary_ja": "日本が新たな供給ルート確保の費用を石油業界に負担させる。",
+   "angle": "費用負担",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/japanese-school-beijing-ceremony/",
+   "title": "Japanese school in Beijing holds ceremony for 50 year anniversary",
+   "published_at": "2026-12-07T02:14:00+00:00",
+   "kind": "news",
+   "id": "2d6a3b91-ea03-45b9-8ac8-d5962a78a443",
+   "fetched_at": "2026-12-07T02:27:27.835687+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:31:00.410773+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/life/2026/12/07/style-design/okinawa-tattoo-hajichi-women/",
+   "title": "The women reclaiming Okinawa’s traditional hand tattoos",
+   "published_at": "2026-12-07T02:06:00+00:00",
+   "kind": "news",
+   "id": "34c98ce0-3240-4b61-b32a-5a58d3d68ead",
+   "fetched_at": "2026-12-07T02:27:27.838165+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:31:00.410773+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/patriot-production-us-japan/",
+   "title": "U.S. frustrates Japanese push to expand Patriot missile production",
+   "published_at": "2026-12-07T01:37:00+00:00",
+   "kind": "news",
+   "id": "d796b0a2-8ab4-42f5-800d-881fc6979f25",
+   "fetched_at": "2026-12-07T02:27:27.840479+00:00",
+   "event_id": "026c9b88-88c1-4ffe-9fee-d47e1d3bec80",
+   "summary_ja": "米国が日本のパトリオットミサイル増産要請を断っていると報じた。",
+   "angle": "米国の増産姿勢",
+   "tone": "crit",
+   "evidence": "U.S. frustrates Japanese push to expand Patriot missile production",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/hiroshima-atomic-bomb-dome-world-heritage-listing-30-years/",
+   "title": "Hiroshima marks 30th anniversary of A-Bomb Dome’s UNESCO listing",
+   "published_at": "2026-12-07T01:35:00+00:00",
+   "kind": "news",
+   "id": "a10cc8fc-adad-4847-aac8-e5fec0f8af4f",
+   "fetched_at": "2026-12-07T02:27:27.842758+00:00",
+   "event_id": "48afa191-7201-4041-9cd4-ba520a47fc58",
+   "summary_ja": "広島で原爆ドームの世界遺産登録30年を迎え、式典が開かれた。",
+   "angle": "記憶の継承",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/round-the-clock-trading/",
+   "title": "Round-the-clock trading looms, bringing headaches and opportunities",
+   "published_at": "2026-12-07T01:35:00+00:00",
+   "kind": "news",
+   "id": "6c24cc36-5d54-4679-b086-241c0a6373e6",
+   "fetched_at": "2026-12-07T02:27:27.845065+00:00",
+   "event_id": "890cef23-a96f-4930-a7a1-a85084668a6e",
+   "summary_ja": "米株の23時間取引が始まるが、機関投資家には懐疑的な見方がある。",
+   "angle": "取引時間の拡大",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/",
+   "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+   "published_at": "2026-12-07T01:25:00+00:00",
+   "kind": "news",
+   "id": "b6a842a1-eb55-4b94-9e1b-6a6d1b4e6564",
+   "fetched_at": "2026-12-07T02:27:27.847446+00:00",
+   "event_id": "10d34666-4a25-45ba-b0c4-c3224e5b194e",
+   "summary_ja": "イスラエル軍がガザ空爆でハマス軍事部門トップを殺害したと発表。",
+   "angle": "空爆と死者",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/bluefin-tuna-quota-hike/",
+   "title": "Japan secures 25% hike in larger Pacific bluefin tuna quota",
+   "published_at": "2026-12-07T01:03:00+00:00",
+   "kind": "news",
+   "id": "c3c7cb4d-4366-412f-9758-37cda101df2f",
+   "fetched_at": "2026-12-07T02:27:27.849730+00:00",
+   "event_id": "7c427d27-2964-4b26-8c55-749a4f122cae",
+   "summary_ja": "日本が大型クロマグロの漁獲枠を25%増で確保した。",
+   "angle": "漁獲枠の増加",
+   "tone": "fav",
+   "evidence": "Japan has secured a 25% hike",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/brazil-court-jair-bolsonaro-sentence/",
+   "title": "Brazil top court clears way to reduce Jair Bolsonaro’s sentence",
+   "published_at": "2026-12-07T00:56:00+00:00",
+   "kind": "news",
+   "id": "5083e48a-4784-42a2-85b9-f4b5e075c46a",
+   "fetched_at": "2026-12-07T02:27:27.852101+00:00",
+   "event_id": "4726d185-0a59-4864-b29c-f9a8f20cf2bf",
+   "summary_ja": "ブラジル最高裁がボルソナロ氏の刑期短縮につながる法律を支持。",
+   "angle": "刑期短縮",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/christel-takigawa-car-accident/",
+   "title": "TV announcer Christel Takigawa, wife of Shinjiro Koizumi, involved in traffic accident",
+   "published_at": "2026-12-07T00:54:00+00:00",
+   "kind": "news",
+   "id": "7623b7b1-953a-4257-b1ea-df32031c226c",
+   "fetched_at": "2026-12-07T02:27:27.854431+00:00",
+   "event_id": "a92f0377-8bb9-4438-aa34-67abe4d275f6",
+   "summary_ja": "小泉防衛相の妻の車が息子と警備員をはねた事故を報じた。",
+   "angle": "事故の概要",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/mi6-russia-disinformation-europe/",
+   "title": "MI6 head warns Russia plans to ramp up disinformation in Europe",
+   "published_at": "2026-12-06T23:45:00+00:00",
+   "kind": "news",
+   "id": "2e3502e1-a019-4bef-be06-9bbd2565f607",
+   "fetched_at": "2026-12-07T02:27:27.856788+00:00",
+   "event_id": "d5af42a0-8174-44d9-b9b4-c9091cf220b4",
+   "summary_ja": "MI6長官がロシアの欧州向け偽情報工作の拡大を警告。",
+   "angle": "偽情報の脅威",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/clean-tech-investors-ai/",
+   "title": "Clean-tech bets backfire as investors navigate AI ‘recalibration’",
+   "published_at": "2026-12-06T23:38:00+00:00",
+   "kind": "news",
+   "id": "bf5dafdd-82fd-4008-85ef-701995090774",
+   "fetched_at": "2026-12-07T02:27:27.859137+00:00",
+   "event_id": "2ec46125-ae55-4eff-8050-ed46aec78018",
+   "summary_ja": "AIの影響でクリーンテック投資が今年大きく出遅れている。",
+   "angle": "投資の低迷",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+   "title": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+   "published_at": "2026-12-06T22:49:00+00:00",
+   "kind": "news",
+   "id": "38d3d2d3-e8fb-49ee-a196-fb3e78a43f52",
+   "fetched_at": "2026-12-07T02:27:27.861575+00:00",
+   "event_id": "c0bb2a0e-b8da-4f45-85e1-3baac958117c",
+   "summary_ja": "ホルムズ海峡付近のF-16撃墜は米軍機の誤標的選定が原因と米軍。",
+   "angle": "誤射の原因",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/carney-modi-rally-toronto/",
+   "title": "Carney plans to attend Modi rally in Toronto, sources say",
+   "published_at": "2026-12-06T22:24:00+00:00",
+   "kind": "news",
+   "id": "2ea044ab-d80b-440b-bda9-ab48ccecad09",
+   "fetched_at": "2026-12-07T02:27:27.863882+00:00",
+   "event_id": "381dbe64-c36c-4c81-aefc-d0532ef286fc",
+   "summary_ja": "カーニー加首相がトロントでのモディ首相集会に出席の見通し。",
+   "angle": "印加関係",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+   "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
+   "published_at": "2026-12-06T22:24:00+00:00",
+   "kind": "news",
+   "id": "e2b03b81-fd7f-4e95-82e9-56af1f6fd7f9",
+   "fetched_at": "2026-12-07T02:27:27.866168+00:00",
+   "event_id": "2785d9a4-a724-4400-93c4-559200d124c2",
+   "summary_ja": "米NSAがAIによる暗号研究への厳しい制限を検討している。",
+   "angle": "AI暗号規制",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israel-eisenkot-coalition-netanyahu/",
+   "title": "Eisenkot says he’s clinched a coalition to topple Netanyahu",
+   "published_at": "2026-12-06T22:19:00+00:00",
+   "kind": "news",
+   "id": "646a7877-0918-4959-87eb-de68aa63cf9a",
+   "fetched_at": "2026-12-07T02:27:27.868500+00:00",
+   "event_id": "f6ac672f-24a5-4505-a61e-65ad5b4b9740",
+   "summary_ja": "アイゼンコット氏がネタニヤフ政権打倒へ連立を確保したと表明。",
+   "angle": "イスラエル政局",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/community/2026/12/07/issues/afghanistan-refugees-japan/",
+   "title": "Japan’s growing ranks of Afghan refugees still seeking stability",
+   "published_at": "2026-12-06T22:00:00+00:00",
+   "kind": "news",
+   "id": "a62c3a07-84b3-4737-b5ba-250e7d34c68c",
+   "fetched_at": "2026-12-07T02:27:27.870906+00:00",
+   "event_id": "9178e0cb-4f33-499c-8a12-9ac32cbfa236",
+   "summary_ja": "JICAが契約を更新しなかったアフガン人職員らが、日本での安定を求めている。",
+   "angle": "難民の不安定",
+   "tone": "crit",
+   "evidence": "face overwhelming economic and security concerns",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
+   "title": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+   "published_at": "2026-12-06T12:26:00+00:00",
+   "kind": "news",
+   "id": "da1cc80a-296f-47c6-aefa-ca0f6bb7f977",
+   "fetched_at": "2026-12-07T02:27:27.873351+00:00",
+   "event_id": "d1086c19-768a-4811-8042-0b3f14a72ba6",
+   "summary_ja": "シューマー上院民主党院内総務が2028年に引退するとNYTに語った。",
+   "angle": "米政界の動き",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:30:53.420289+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/",
+   "title": "Takaichi defends makeup expenses in political funds report",
+   "published_at": "2026-12-06T11:39:00+00:00",
+   "kind": "news",
+   "id": "588cc066-5be3-4015-87cd-0c572dff35cd",
+   "fetched_at": "2026-12-07T02:27:27.875665+00:00",
+   "event_id": "94cd54e3-3b1e-4212-99fc-d034210421a4",
+   "summary_ja": "高市首相が政治資金報告書の化粧・ヘアスタイル費を擁護した。",
+   "angle": "政治資金の使途",
+   "tone": "neu",
+   "evidence": "defended makeup and hairstyling expenses",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/",
+   "title": "China Coast Guard expels Japanese fishing boat from disputed waters",
+   "published_at": "2026-12-06T11:27:00+00:00",
+   "kind": "news",
+   "id": "6030ccf8-61f0-401f-805b-b32cad0bc140",
+   "fetched_at": "2026-12-07T02:27:27.877989+00:00",
+   "event_id": "8df28533-e5a3-4d49-a3b6-7b924506a7ea",
+   "summary_ja": "中国海警局が日本漁船を退去させたと発表、中国公船は領海に入ったとも報じた。",
+   "angle": "尖閣の攻防",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+   "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+   "published_at": "2026-12-06T08:59:00+00:00",
+   "kind": "news",
+   "id": "7f8582aa-fa07-459b-9fae-8684c2b76e5b",
+   "fetched_at": "2026-12-07T02:27:27.880539+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/",
+   "title": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
+   "published_at": "2026-12-06T08:54:00+00:00",
+   "kind": "news",
+   "id": "41e8693a-0598-4173-bdd3-902c3155bc50",
+   "fetched_at": "2026-12-07T02:27:27.883091+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/06/energy/steel-carbon-capture-project/",
+   "title": "In Chiba, world’s first carbon capture for steel faces cost and community challenges",
+   "published_at": "2026-12-06T08:51:00+00:00",
+   "kind": "news",
+   "id": "e613479f-82d5-440a-884a-d4fdb5c62146",
+   "fetched_at": "2026-12-07T02:27:27.885610+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": null,
+   "relevant": null
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
+   "title": "Anthropic and OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+   "published_at": "2026-12-06T08:37:00+00:00",
+   "kind": "news",
+   "id": "4288bee7-daf8-45f3-90c9-b5183b2fd63d",
+   "fetched_at": "2026-12-07T02:27:27.888077+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
+   "title": "Man arrested at Bondi beach as community gathers to remember attack",
+   "published_at": "2026-12-06T08:19:00+00:00",
+   "kind": "news",
+   "id": "a360519c-fedc-408a-b276-11c038a2fc26",
+   "fetched_at": "2026-12-07T02:27:27.890485+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/markets/china-fund-managers-ai-reversal/",
+   "title": "China’s top fund managers pivot beyond AI after painful reversal",
+   "published_at": "2026-12-06T07:55:00+00:00",
+   "kind": "news",
+   "id": "30d9eeb5-ddd3-42df-a89a-abe0cb75fe91",
+   "fetched_at": "2026-12-07T02:27:27.892988+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/japan-takaichi-defense-spending/",
+   "title": "Divide over defense spending hike puts Takaichi in bind",
+   "published_at": "2026-12-06T07:42:00+00:00",
+   "kind": "news",
+   "id": "ee83bd6f-3f8b-4312-9ea3-f9ba2b0a753e",
+   "fetched_at": "2026-12-07T02:27:27.895466+00:00",
+   "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
+   "summary_ja": "防衛費をめぐる亀裂が、高市首相の国内の立場と対外的な信頼を試していると伝える。",
+   "angle": "首相の板挟み",
+   "tone": "crit",
+   "evidence": "puts Takaichi in bind",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/companies/eu-new-climate-rules-cars/",
+   "title": "EU countries move closer to deal on new climate rules for cars",
+   "published_at": "2026-12-06T07:09:00+00:00",
+   "kind": "news",
+   "id": "50006785-9294-423f-9de4-f56c3c5272ec",
+   "fetched_at": "2026-12-07T02:27:27.898006+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/community/2026/12/06/pannacotta-adopt-cat/",
+   "title": "Pannacotta may be a bit cautious, but she’s ready to warm up to the right person",
+   "published_at": "2026-12-06T05:58:00+00:00",
+   "kind": "news",
+   "id": "e8eaac81-0fc9-4189-b185-93ecddb62f0f",
+   "fetched_at": "2026-12-07T02:27:27.900856+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/economy/food-price-hikes-tax-cut/",
+   "title": "LDP official brushes off food price hikes before tax cut",
+   "published_at": "2026-12-06T05:35:00+00:00",
+   "kind": "news",
+   "id": "abc4b876-0415-40a1-a02f-d4ec0012cc7d",
+   "fetched_at": "2026-12-07T02:27:27.903436+00:00",
+   "event_id": "20d386f2-ce3d-43b5-88fc-51e27893533f",
+   "summary_ja": "自民政調会長が減税前の値上げは自然だと述べ、4千超品目の値上げ予定が示された。",
+   "angle": "減税前の値上げ",
+   "tone": "crit",
+   "evidence": "four times more than a year earlier",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/duty-free-sales-data/",
+   "title": "Japan to use duty-free sales data for rural tourism",
+   "published_at": "2026-12-06T05:15:00+00:00",
+   "kind": "news",
+   "id": "3ae3f0ac-9d2e-4ec4-92be-506b00efab91",
+   "fetched_at": "2026-12-07T02:27:27.906038+00:00",
+   "event_id": "0bc6d3f9-9212-4825-8590-e0a9f68c757b",
+   "summary_ja": "観光庁が免税販売データを地方の観光戦略づくりに使う計画。",
+   "angle": "データ活用",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/06/companies/honda-shikama-president/",
+   "title": "Honda to promote 49-year-old Mahito Shikama to president",
+   "published_at": "2026-12-06T02:42:00+00:00",
+   "kind": "news",
+   "id": "82ae0b80-8150-4a0f-8f30-b3a15b0c0bca",
+   "fetched_at": "2026-12-07T02:27:27.908675+00:00",
+   "event_id": "b4476c95-915a-4f6c-b7b5-4442a631bd2a",
+   "summary_ja": "ホンダが四竈真人氏を社長に昇格させる方向で、来年4月就任の見通し。",
+   "angle": "社長交代",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/06/world/spains-right-turn-economics/",
+   "title": "The economic causes of Spain’s right turn",
+   "published_at": "2026-12-06T01:44:00+00:00",
+   "kind": "opinion",
+   "id": "c32c5a18-a7a9-41de-b440-45c755674cda",
+   "fetched_at": "2026-12-07T02:27:27.936256+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/06/japan/buffett-changed-mind-japan/",
+   "title": "Why Buffett changed his mind on Japan, his last big bet",
+   "published_at": "2026-12-06T01:21:00+00:00",
+   "kind": "opinion",
+   "id": "3853d110-57bb-403e-b740-0153ee84c01a",
+   "fetched_at": "2026-12-07T02:27:27.938937+00:00",
+   "event_id": "3bc3f0a1-1012-4d27-8595-986ec801c915",
+   "summary_ja": "バフェット氏が1998年の見方を改め、日本への賭けに転じた経緯を論じる。",
+   "angle": "対日投資の転換",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-07T02:29:20.998411+00:00",
+   "relevant": true,
+   "basis": "body"
   }
  ]
 }
