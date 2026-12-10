@@ -6876,31 +6876,73 @@
   },
   {
    "id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "title_ja": "日本企業で相次ぐ情報流出、政府が緊急対策を取りまとめへ",
-   "fact_ja": "9月下旬以降、パーク24、大和証券、ローソン、JR東日本、ヤマト、ニトリ、ムジなど多数の日本企業が不正アクセスやランサムウェア攻撃による情報流出を公表した。ソフトバンク子会社IDCフロンティアへの攻撃は顧客企業・自治体に波及し、委託先経由の流出も増えた。GMO系のセキュリティ会社は中国系AIツールArtexの使用を指摘し、GMOやパーク24は利用者への補償を決めた。高市首相は緊急対策のとりまとめを表明し、政府は11月に対策案を作成した。",
+   "title_ja": "日本企業で相次ぐ情報流出、政府が緊急対策を取りまとめ",
+   "fact_ja": "9月下旬以降、パーク24、大和証券、ローソン、JR東日本、ヤマト、GMO、ニトリ、ムジなど多数の日本企業が不正アクセスやランサムウェア攻撃による情報流出を公表した。ソフトバンク子会社IDCフロンティアへの攻撃は顧客企業・自治体に波及し、委託先経由の流出も広がった。GMO系のセキュリティ会社は中国系AIツールArtexの使用を指摘し、GMOやパーク24は利用者への補償を決めた。高市首相は緊急対策のとりまとめを表明し、政府は11月6日に緊急パッケージを決定した。",
    "category": "企業・産業",
    "target": "日本企業の情報管理",
-   "judged_count": 42,
+   "judged_count": 43,
    "first_seen": "2026-10-07T04:13:00+00:00",
-   "updated_at": "2026-12-09T02:52:00+00:00",
+   "updated_at": "2026-12-10T06:15:00+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "政府は関係省庁会議を開いて企業に脆弱性対策や情報の悪用防止を促し、AIを使った攻撃の悪用状況を分析している。高市首相は緊急のサイバー対策パッケージを取りまとめる方針を示し、AIで疑似攻撃を行い弱点を探るチームも設ける。与党のサイバー担当幹部は「サイバー空間の緊急事態」と表現した。",
+   "japan_position_ja": "政府は関係省庁の会議を開き、企業にシステムの脆弱性対応や流出情報の悪用防止を促した。高市首相は緊急対策のとりまとめを表明し、11月6日に予備費100億円を裏付けとする緊急パッケージを決定した。10月に一部施行された能動的サイバー防御法の見直しも指示し、与党自民党の担当者は事態を「サイバー空間の緊急事態」と表現した。",
    "japan_basis": "japanese_media",
    "japan_views": [
     {
      "outlet": "The Japan Times",
-     "view_ja": "各社の流出の規模と件数を継続的に伝え、委託先経由の被害、AIの関与、サイバー保険やセキュリティ需要の拡大まで幅広く扱う。「氷山の一角」との専門家の見方も紹介している。"
+     "view_ja": "各社の流出公表を連日伝え、委託先経由の被害拡大、企業の補償、サイバー保険や対策需要の増加など影響を幅広く報じている。AIより被害の規模を重く見る論考や、企業の被害率を示す調査も載せた。"
     },
     {
      "outlet": "JAPAN Forward",
-     "view_ja": "AIによる言語の壁の消失、中国系AIツール、委託先管理の甘さ、GMOの政府への支援要請を取り上げ、日本企業の対策の遅れを指摘する専門家の声を載せている。"
+     "view_ja": "AIによる言語の壁の低下や委託先管理の甘さ、企業の投資不足を要因に挙げる。高市政権の対応を評価しつつ、重要インフラ以外への対策の遅れや人材不足を指摘し、官民一体の取り組みを促している。"
     }
    ],
    "japan_split": false,
-   "overseas_view_ja": "独立系の海外媒体は、日本と韓国で続くサイバー攻撃の波をAIが攻撃のハードルを下げた結果として描く。SCMPは「AIで武装したハッカーが日本企業の放置された防御を突破」と、防御の弱さを強調した。ストレーツ・タイムズは委託先やクラウドへの依存という構造的弱点、補償負担や保険請求の急増を伝えた。ロイターの配信記事は、企業が補償に動き経済の安定への懸念が出ていると報じた。中国国営のグローバル・タイムズは、中国の国家安全部が日本企業の大規模流出を外国の諜報機関に悪用されうる国家安全上のリスクだと警告したと伝えた。",
-   "search_ja": "情報漏えい 不正アクセス 高市 緊急対策 サイバー",
+   "overseas_view_ja": "海外の独立系媒体は、AIが攻撃の敷居を下げ、日本と韓国が集中的に狙われていると伝える。シンガポールのStraits Timesは委託先やクラウドへの依存という構造的な弱点と、膨大な流出件数を詳しく報じた。SCMPは「AIで武装したハッカーが日本企業の無防備な守りを突破した」と書き、企業側の備えの甘さを強調している。補償負担や保険請求の急増、対策費用の増加など経済への影響も伝えている。中国の国営系Global Timesは、中国国家安全部が大規模流出は外国の情報機関に悪用され国家安全を脅かし得ると警告し、日本企業のデータ管理の弱さを指摘したと伝えた。",
+   "search_ja": "情報流出 相次ぐ 高市首相 サイバー 緊急対策",
    "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "高市首相 不正アクセスで\"来週中メドに対策パッケージを\"",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGUGhla3RTcXZuOWJ0aURMRWdjMThrU1NVOXktN2EzNnZKTUd3N1ZqLU9ZM0hYX0dIV0dubHp0YXZKdnBpUmJZdEs1eUt4OE5QelNLd0RsVU5nZFBoSnBJ?oc=5",
+     "published_at": "2026-10-26T07:00:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "高市首相 サイバー攻撃対処\"官邸主導で体制整備”自民提言受け",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fck1LUFJTU2dXZ1RaNjJMdXF3VzBhaUh0Q3JBbzlzN01TZDR2eTVNMkFlUGJtRGxjazVWbUVUdk1ZSUhNTFQxeTA3cE96SHJYNER5T2I0WHgtZDJwN1U0?oc=5",
+     "published_at": "2026-10-23T07:00:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "すき家 JR 証券会社も “PHP”対応でサービス一時停止相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95WWcyYXdtUm5tU3hyeVpsQ2hlSjlwcHp2bXNjWk1zcFV5N09uYno3akJseENBR2FmelF1YVRfSVpMa1dhRlFNckpLcmpxN2ZvbnVBc3JmNk9kTmQwVnQ4?oc=5",
+     "published_at": "2026-10-22T07:00:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "相次ぐ不正アクセス対策で予備費支出へ 政府",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXTFZRX0tmejlVNWxHWXdpYzRVc1pJdnlPbkI1V0s4VVdIbjNHMjlHSGRhVUVMZmsxTl9qVFZHcEVKTzBGM0VhN1Z3SWZSQ1VlRUNpeW1ZQ1JwUE85MHBZ?oc=5",
+     "published_at": "2026-11-05T08:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "サイバー攻撃に揺れる日本企業 ネット時代の広報対応に王道はあるか",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOHlQcjVrWUpzWEU1ZUtlaUIwN1RpNnVJTGEtY0NaRUZLUVRibEZud0hTSWFJUmN6WHYwelIxM0hNS3dEVVlKSTB2YmVkMFNxOGVlR0hEYnBReU81bGhaQThOb25nb1hZbjVEdmRkY0JnNlBZNkRHNXdWOWZLMFVZY1R2Ul9nb3ZBV2drN2xfRTRseXdPdlVsbWtR?oc=5",
+     "published_at": "2026-12-04T03:48:03+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "サイバー防御へ体制強化 緊急対策 政府、１００億円支出決定",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVmN1clE5TlVYTEc1MVVocVR6bmtOdDBJSW9uTXo1UjVYcVc3dGw2OE00MkZ3bWUyMGhDRlB5ZTVTWnRuTHhvYmNFQlJhOTAwNHlITFhiUERDaUpXVFBDSlk2U0oxSVVTRmtHQTJB?oc=5",
+     "published_at": "2026-12-04T05:43:54+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "サイバー保険の問い合わせが急増 不正アクセス受け「ニーズ高まる」 [情報漏洩・個人情報流出の最新ニュース]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mQk01MkJ5LUI2d3pxTUZlMVBDNGZUMGs5X2NuekdfSHZFaXVROVZTV3hZb1JiWmRsc1lHbV9sWHZ3RlF6eWR2NnZ3SVE0NEtjMUxyZGdVUncycmV4bXJXTFRNaGZlNDg?oc=5",
+     "published_at": "2026-12-09T21:00:00+00:00"
+    },
     {
      "outlet": "朝日新聞",
      "title": "政府のサイバー攻撃「緊急対策」、6日に公表へ 企業の対策を後押し",
@@ -6915,9 +6957,9 @@
     },
     {
      "outlet": "読売新聞",
-     "title": "サイバー攻撃で個人情報などの流出が判明した企業・団体の一覧",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KbV80VkdHNVhFRlFkT1ljclpGbnhseGYzUXZQRXJ4a1JpVjVldC1pcjVQTkZpdnRjZlZaSk5RUUtpMWZ6X01wNFU0UXNKbm1PVTFKNE55bUVtR1QxaUJubFk3Njd2Zw?oc=5",
-     "published_at": "2026-10-09T07:00:00+00:00"
+     "title": "相次ぐ個人情報漏えい、高市首相が対策強化を表明…プログラム更新など対策徹底を呼びかけ",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RbHM3anFOQkZnS2kyY3RMWFhBdVRIelN5eXdXeEk0NGZNck8wS3h6cUxyN2xaUTNEWGh6dzVvaExGRW9pOWpRUEtQUWZQN0xtQkFLdm1tQzVjNk5GNS1xU2dtdFBIZw?oc=5",
+     "published_at": "2026-10-08T07:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
@@ -6933,8 +6975,8 @@
     },
     {
      "outlet": "毎日新聞",
-     "title": "サイバー防御強化へ 人員増強や設備拡充など緊急対策まとめる",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nTDZJTGJiN2tXY3lHNUtIVHNKS2xWRk5wZ1htRjd0TWtfblQ1QlVIaVRtQ1oxZm9USlhnWDUtelB5OFk1dW1nUTN5XzcxZjRXMmhHWjEyNldyQ3k2VmtJWHJrZ0N0U1NI?oc=5",
+     "title": "「官民救援隊」「トップガン人材」 政府、サイバー緊急対策公表",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWXhjcDFYVnREbWNwMXMya2tiQnRtM1RVNkJNQUowUDBkSVV2dlZBTEFMdnRGR2s3LWx0VXNHVnBqX3o4ODY2bHktZVdTWV9VQWRHSXFhbGN2U0FKbFZCRnhudzRjOV9l?oc=5",
      "published_at": "2026-11-06T08:00:00+00:00"
     },
     {
@@ -6944,10 +6986,70 @@
      "published_at": "2026-11-06T08:00:00+00:00"
     },
     {
+     "outlet": "毎日新聞",
+     "title": "AI新世紀：能動的サイバー防御、GMO要請は「想定外」 対応手探りの政府",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scUFOakljVlB3MXo5MlBwMjN3emF6Q3EwT1U0ZDNvc1BETk5LRlNlRFl2TFQ1bjFSWHVaZzg0eVpxMnJxWklveHNGX0Z1U3BKN3M3SkN2dDcyZHZ1VHVNR2tLY1B2aFRR?oc=5",
+     "published_at": "2026-11-06T08:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "警視庁、重要インフラ59社集め緊急会議 サイバー攻撃の手口共有",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DRERWRTV4TXdCX2xJQkZwa3VsYWkyQmZGeWMza0dNOWViTTIybU9XdVJjWm41WmUwY21KSVgtT3R5SDJ0YlZIdlM4eExTb253WkM2WnRuRWFYMzVrcExYSE1oYkF1SDFi?oc=5",
+     "published_at": "2026-10-22T07:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「サイバー有事前夜」と自民提言、近い将来に飽和攻撃リスク 高市首相が官邸主導で対策へ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTnZrRE03MUkwUldrV1NCOXRzdzNsY0daQXZ6cXRkLUdKUVBYTnluNktTSEVLTWEzeVY4Y2hYRTVzYzJFUHprb1M0end3cWpWQlVRcnhFSF9rNXExOC1hcGlvTHdURUxpUjlmU1JWMDdTOXdxWnc?oc=5",
+     "published_at": "2026-10-23T07:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "諦観すら漂う情報流出 「まさか自分は…」通用せぬ時代 守る側に「不断の努力」はあるか",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80QXdaZE8xS0RHbEU5U0tNbWt0LWs1dFZfSlhaZ0hWUi0zbWVGMlVVYTk4ZDFJbEJNWjRCWlB3TE5QbjBkSEJneTNKMzRQQTRoNXBkWE1hRHZTMzdpTGh3ekhWZmVjNHdYVDRxb0E5MlJhOUdUaWc?oc=5",
+     "published_at": "2026-11-26T08:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "流出被害近く「第2波」懸念 個人情報流出では済まない被害も サイバー攻撃、収束見えず",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16WEZUV0lUTlVUVnNhMENCN0wxLVRkcHAyS0NiODdzeVYwQ1NkemF0Q25rRUhkLWUzYVh4VmdjSktqc3dFdllBRFk5amZtM041RERnOE9iUVFRbFNjOFc4ejRzR2dObkV4UlFFUGh5OU5JMmd6emc?oc=5",
+     "published_at": "2026-11-17T08:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "政府、サイバー対策に100億円 機材整備、点検にAI活用 予備費から支出決定",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2bTNieWhEamhqb2ljMDlnZXRPZWpmaEFNaGdsaVdxaXRiWW1ja2U2azZkcUFUcFVDN1ByMTFPWHlMRXNiajRKZEtQUnRjSFpraTJRRFlYeHVEbGpOOC1zZ2wtTTRmdWwwV3FkNUszRzAzNVBXd3c?oc=5",
+     "published_at": "2026-11-06T08:00:00+00:00"
+    },
+    {
      "outlet": "日本経済新聞",
      "title": "赤沢経産相「高性能AI、先手で防御に活用」 相次ぐ情報漏洩で",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2MkU1ZTRXUEJ5alRCaTg3YjA3VjBxengxa211YkNoaWF5OGRraHQtNHRGdWZGX1AtdUpMVUl4Zk9KUDlhUmZDRktxcjJHV0tGRXB0bE8yTVhxT21oQno3anZfdHVTYzhjQktaOA?oc=5",
      "published_at": "2026-12-03T02:05:22+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "政府、サイバー攻撃対応で26日夕に閣僚会議 首相が緊急対策指示へ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfS2V0QllxN0hGQnQ5OHhJXzgySk9YSVlTem5HWkpqU1R2MGs4WVJHV2NxV2VHTWVKUzdoVmphcmk4VGFnY2hxVUJEWFJRemxmaHpVbUNyeC0xblRqR3VnbExQZW1GV05TbVBudA?oc=5",
+     "published_at": "2026-10-26T07:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "未知のサイバー脆弱性、米テックに共有要請へ 重要インフラ巡り政府",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45dnBMa0locGFIWU5VM0pzVW12X0pVX2ZjbzA4dFA5blhOVWpxdGNEcWV2S0pScGZDVTRCZ0hIWWhSOTRzZEx1TFJIUm5JVUhkZHEyQWtGenlDbVMtdlRoVmpxWjhIYjctQV9jbA?oc=5",
+     "published_at": "2026-11-04T08:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "サイバー攻撃急増、高市首相「企業に注意喚起」 被害情報分析へ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TRnpDWV9LVGg0U3JXS1h6MHJ0akRFMlJ4RjRaOVRKVnRYMDdEZXBFVXdjQXRSUVV0R2NWdWZrMVdnejhWXzhDb1NaSTc3Yi11YnpiNTNaTmx0Z3dXbTR1M0c4dWtqcGxkOGlIYg?oc=5",
+     "published_at": "2026-10-08T07:00:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "サイバー攻撃による被害相次ぐ 高市首相、来週中めどに緊急対策パッケージ取りまとめ指示（2026年10月26日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51OHNvUEZ2YmZLVWpoVDF6eWo1eS1QalF0UktwbkdRa2xtd0JNOG1GWmJWZzh1eEczZXFUUXEydzVmZ1NpWWprbWpHNWhpVXVIWnV5TUw4Z3NwU3JGYy11WWdYNDloaXQ5ejM5bHdLWGZHdnFnaUJ3dGR5WGdJZw?oc=5",
+     "published_at": "2026-10-26T07:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
@@ -6957,15 +7059,9 @@
     },
     {
      "outlet": "日本テレビ",
-     "title": "無料の「サイバーセキュリティ特別相談窓口」設置へ 相次ぐ不正アクセス受け…中小企業など対象 経産省",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nRVlMVC1xVGJPRklQN1E2Z01uTktNRlhTNzVYSVFwUFpVV2gySnR5dmp3eHJRYW8yZk1ESWppUWV2Y2pvSjNYRFp1X1VwakpEaTBGM0dzUDlBR0Mtd0tlVWJtbHNaeEpSbzNmT0pZUUFYV3BKVlFEM0xYUFc?oc=5",
-     "published_at": "2026-10-26T07:00:00+00:00"
-    },
-    {
-     "outlet": "日本テレビ",
-     "title": "片山金融相、GMOへのサイバー攻撃めぐり「FX業者5社から顧客被害報告」（2026年10月26日掲載）",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pbm82QjNFRmczS3JSd0ZENWh6RUxWc2NwRlJGMjNIUFI2UjVFWmc0SE1aMjBjanlZVEVhYk42bE41MWhOMUx1WkdPQXBGdHUwQkpDOUhwMW5fNXNPY21ta3k2NV9keThkTGFTc3hwU2xTZk8wdUtXajZCbHo?oc=5",
-     "published_at": "2026-10-26T07:00:00+00:00"
+     "title": "自民・国家サイバーセキュリティ戦略本部 情報漏えい相次ぎ高市首相に提言「“サイバー有事前夜”の危機」",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwV0hsOTY4WldCVjhXbGVYaW1iRjFFWlA3dXUzRDVfaHVqblE4aGs2Szd3dkMyNGstY1pFUnVaOU45STd4MWFYYzNXRnhMc2l6NVNRMEtuS0lOTlVDVy1sMjJGM3F5UUREeVNaRkdQVlVOeGhzcEIyTzFVS2RQZw?oc=5",
+     "published_at": "2026-10-23T07:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
@@ -6974,15 +7070,9 @@
      "published_at": "2026-10-27T07:00:00+00:00"
     },
     {
-     "outlet": "TBS",
-     "title": "【GMO不正アクセス】熊谷社長が初の会見で“涙の謝罪”…2年前に“システム脆弱性”指摘も防げなかった背景は？被害者からは「誠実に見えない」【news23】",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTktGNzdXZ0RUMWJ4XzdMQzcydzAtUEhMYUFUSDNvVE03TmxsdUZab05aQU1sVzNLV1doX084N2xQeUF1Znh0VkJSWGppcHZEWmN3RGlBU2wwQzB2MlZ1Tg?oc=5",
-     "published_at": "2026-11-03T08:00:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "【速報】高市総理「来週中を目途に緊急対策パッケージを取りまとめ」 政府がサイバーセキュリティ関係閣僚会議を開催",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5za2V1dUR2ckViVlFvRVBoSnNUX04tZkt2TFNZdV9VblpuMWJ4UEYxQnA0X2VUdVBxMklubnltV0hYZDlaelVHWmptVExQM2xJd1V6bnpvUEduQm1VNno4elFVRnpxeVBXNWotc0d3OVhCOHdO?oc=5",
+     "outlet": "日本テレビ",
+     "title": "片山金融相、GMOへのサイバー攻撃めぐり「FX業者5社から顧客被害報告」（2026年10月26日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pbm82QjNFRmczS3JSd0ZENWh6RUxWc2NwRlJGMjNIUFI2UjVFWmc0SE1aMjBjanlZVEVhYk42bE41MWhOMUx1WkdPQXBGdHUwQkpDOUhwMW5fNXNPY21ta3k2NV9keThkTGFTc3hwU2xTZk8wdUtXajZCbHo?oc=5",
      "published_at": "2026-10-26T07:00:00+00:00"
     },
     {
@@ -6993,43 +7083,55 @@
     },
     {
      "outlet": "TBS",
-     "title": "「総力を挙げて対処能力を高める」相次ぐ不正アクセスに政府が“緊急対策パッケージ” 防御策などへ予備費から約100億円支出",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KTkRmekNxMDlLWm50T2NsTlBiQUhhSmVNYlA5UzJlMjhXaThoQjQ0SlVlc0FKeldoX1pPa2djNmU4NVJxeGpkQ3Q1R29xM3dTaE04M3ZZZw?oc=5",
+     "title": "不正アクセスによる相次ぐ情報漏えいを受け「サイバーセキュリティ戦略本部会議」開催＝静岡県",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hSG85OVhYNkluUndxLUpoQkhVLWZUSE5INEhkdFlveGtNSWR4NFBpWkRTN0t4V3N5ay1zWVNscEpEeHBJYU5oOERMdmxmZUZvQmJDU01aQkpIR0lDTVptRXkwSDAtOUk?oc=5",
+     "published_at": "2026-10-16T07:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "政府がサイバー対策の緊急対応に約100億円「緊急対策パッケージ」とりまとめへ AI活用した対策の徹底など“概要案” 判明",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43QzM1SUpKUTdFY3EyN3JSV3BoU2NoaWlCbGNlZ0ZEaXVoeEVqVU03ZWFBQW5zT3RZUVFMTTNXUWVqWW05UFZ1cXhEODBsYjlZSll1aUJqbHBLOGVVcFlzc3kyS2Z1clk?oc=5",
      "published_at": "2026-11-06T08:00:00+00:00"
     },
     {
-     "outlet": "フジテレビ",
-     "title": "不正アクセスに「緊急対策パッケージ」 政府「アウトリーチ チーム」設置も",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SaEozZmJsVXVpTGthQnIyay0yOG4xSjFfaGNPdUhyY0lHekZsZFNuc08yYngwOUl6SEhQdmdGYTA0NE9IeU5tcVF6UXFJZw?oc=5",
-     "published_at": "2026-11-06T08:00:00+00:00"
+     "outlet": "TBS",
+     "title": "【記者解説】相次ぐ不正アクセスによる情報漏洩…その背景と私たちがとるべき対策とは？",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qazlaRjUwQVBacmZseERtNExEODJRZzFmVUJ4bXo1WlVGdlRnYWRzYjNfdEdTQ3JWckJKOGkzQW4wOVJtWGlMNU03dHM5UmtPSmlFY2RkQnFpUF9ZWENzanRwOWg2eVd4?oc=5",
+     "published_at": "2026-10-16T07:00:00+00:00"
     },
     {
-     "outlet": "フジテレビ",
-     "title": "不正アクセス対策で自民党が緊急提言 官邸主導の司令塔「サイバー対処本部（仮称）」の設置を要請 PHP問題、情報漏洩など相次ぐ中",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsbG1HXzA0LTF1RVNxZWJTd21mdzNVLWE4TWNWSnV5TmhkOEdHR0dUNkgzQ1lmaVB1OVRCV3VIYXVoWHQzRE0zVlc3ZHR0UQ?oc=5",
-     "published_at": "2026-10-22T07:00:00+00:00"
-    },
-    {
-     "outlet": "フジテレビ",
-     "title": "【解説】「脅迫しているサーバーはアメリカにある」GMOに“身代金”要求の攻撃者が利用者とみられる情報公開か 専門家「AIによる攻撃で日本企業の被害が突出」",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MXzZabWtRQlZYT3NZS2xPbGhpMWRFc1VjclZMSHpPa281MHpOQmRrUFg0ZEpUV2JYVm9PNlJJM0VtNmdyOXI2NlAwSWxKSTFheVZES1RWUGtKQ1MydjBB?oc=5",
-     "published_at": "2026-10-27T07:00:00+00:00"
-    },
-    {
-     "outlet": "フジテレビ",
-     "title": "「サイバー救援隊」を政府が新設へ 官民の専門人材で構成 サイバー攻撃に対応 企業や組織への派遣も",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94X3Vma1VJRlI0TlgwQzRuanFKS3dubWFBVC1DTTZKUkplbDdHZVViWHZDVXdlaGxRNDBQNlZQVk9hbV9mcnpmUGJjYVlJdw?oc=5",
+     "outlet": "TBS",
+     "title": "「個人情報の流出」前年の10倍に急増…背景にAI悪用の影 専門家が警鐘「漏れている前提で対策を」 私たちができる自衛策とは",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KdERFQ3hPNzdUY0FSSGhTbklOTXdsMkVWZDFmZGtOQ0gxcGs3WmlJTVFoRHFDb3FuenVsQzhabzFCQXlsdmhta0VyUkQzbTRXSHJrZWt0U0hMdw?oc=5",
      "published_at": "2026-11-05T08:00:00+00:00"
     },
     {
-     "outlet": "フジテレビ",
-     "title": "サイバー攻撃を受ける恐れの企業などに助言 政府が「アウトリーチチーム」を設置 国内外の攻撃情報を分析",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByX0VOTHF6TFVSTXBTWk5NWkMxeHNnNlJqdkhSenIyTHNGSmJVem95bVFibXBoQ2JWd1RGNk5UVWU4TEx4RE5WQnN1ZFdueDZwVk84TVVRZmM0Q242VmJr?oc=5",
-     "published_at": "2026-11-27T08:00:00+00:00"
+     "outlet": "テレビ朝日",
+     "title": "高市総理「国民の不安これまでと格段に違う」 相次ぐ不正アクセス受け自民が提言",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xcTk3T1NCWjJRSjFLNUVac0hSVXJqNVZsMGJXa25paEoyZG5Yem9td1QyUnpyZms2Z2xZTHNnMTdmMmltUkUzSnFSVVVWSm10c0trYTFkWlFfVkVVUmFqQ0IyQ2RBNWJRWUxmQ3NvdDZRUjQ?oc=5",
+     "published_at": "2026-10-23T07:00:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "相次ぐ不正アクセス 政府が対策会議 サイバー安全保障担当大臣「大変危急の状況」",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mU0plZTh0LTF0TVk4b2N0VERpMWp0WE9TZG12OXYzckpERjFqUjNsVFVPUE5UQ2dfWkpOUklqQVRGdUJONTcxZEo5Y3JOTF9XWFZ6STRnNDF3eTVuejFZeE9IWUx3R0pvOFAtdGdhdGx6QQ?oc=5",
+     "published_at": "2026-10-08T07:00:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "相次ぐサイバー攻撃に対応 政府が「救援組織」設置へ",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBralp6NkFYcjFBZzNMamVEeWNUX0RweW81ZXl1d1RZWFZmdjg4S3VLVzlWV1dfV1RqQlE4aDJFMzZtYldDbG9CLW90U1g0THc1ZGZOUGotWnpLcEZRbzJqNkcwUEl3bkFQLWx1M3I4VmtnSEE?oc=5",
+     "published_at": "2026-11-05T08:00:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "「実態解明を進める必要」警察庁長官 相次ぐサイバー攻撃に注意喚起",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBdDhvanZlMkkzSzl5Z080U2VJR3g2bzV1cEctU21NYXhsNC1QY2tranB6VjlLNmw5YVlvTkJyc1A0LTQzdXVXV2lHVmlsd2pISHpzR2p1bXdYLUl1VmFvQ1A4QXlZa19PRm9qZTl6aThndw?oc=5",
+     "published_at": "2026-10-08T07:00:00+00:00"
     }
    ],
-   "japan_main_count": 42,
-   "japan_main_checked_at": "2026-12-09T05:45:16.581939+00:00"
+   "japan_main_count": 43,
+   "japan_main_checked_at": "2026-12-10T09:35:51.535002+00:00"
   },
   {
    "id": "0aa07668-fed8-4cfe-9544-f7e40414c676",
@@ -8683,7 +8785,7 @@
    "target": "ロシアによる日本人記者の拘束",
    "judged_count": 50,
    "first_seen": "2026-10-13T15:50:28+00:00",
-   "updated_at": "2026-12-09T04:49:00+00:00",
+   "updated_at": "2026-12-10T06:08:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "日本政府は駐日ロシア大使に抗議し、人道的配慮と公正な扱い、領事面会、即時釈放を求めている。高市首相は「そのような事実はない」とスパイ活動を否定した。木原官房長官は、領事面会が所定の期間内に実現しなかったことや、異議申し立てが退けられたことを「極めて遺憾」とした。北海道新聞は政府の指示で取材したことはないとし、早期釈放に全力を尽くすとしている。",
@@ -11035,7 +11137,7 @@
    "target": "日本の戦争加害への向き合い方",
    "judged_count": 0,
    "first_seen": "2026-10-18T16:38:00+00:00",
-   "updated_at": "2026-11-30T11:38:00+00:00"
+   "updated_at": "2026-12-10T16:47:00+00:00"
   },
   {
    "id": "321242f8-0052-4920-b0be-e3f232a20388",
@@ -18535,7 +18637,7 @@
    "target": "安保3文書改定をめぐる与党協議",
    "judged_count": 9,
    "first_seen": "2026-11-10T04:51:00+00:00",
-   "updated_at": "2026-12-07T04:48:52+00:00",
+   "updated_at": "2026-12-10T16:40:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "与党は年内の安保3文書改定に向け実務者協議を始め、維新は非核三原則と原潜の両方を改定で扱うよう求め、自民は6月の提言では触れていなかった。政府は原潜について「検討を始め結論を得る」と文書に書く方向と報じられている。",
@@ -18558,14 +18660,14 @@
     },
     {
      "outlet": "朝日新聞",
-     "title": "安全保障3文書改定へ与党協議始まる 「非核三原則」など焦点",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qSFd6YS1OSTlQVkgwbTZzVnQzNWdZdHF1X1pVZmp4NS05X21MOVZjeTN6LTlBYmZ2eG16cmJYTUdxbFMxVm5jZnd6SnNrYVBjNE9wQ0F1clkzbF9lc3IxdXVHcWs2Vlk?oc=5",
-     "published_at": "2026-11-10T08:00:00+00:00"
+     "title": "（安保３文書）年内改定向け、自維隔たりなお 非核三原則・原潜・防衛費…",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vZkxaSE5uU29qZ0RxanpGQWg5Rm1hcF8yVlBHdEc5MS1aS1VPRko0c1FvOEZzNjdTV3VPdUR1Q09vcVpHQ3ZUZXFtYm8wbzY0LURHQUdlYThRbkxa?oc=5",
+     "published_at": "2026-11-11T08:00:00+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "（安保３文書）年内改定向け、自維隔たりなお 非核三原則・原潜・防衛費…",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vZkxaSE5uU29qZ0RxanpGQWg5Rm1hcF8yVlBHdEc5MS1aS1VPRko0c1FvOEZzNjdTV3VPdUR1Q09vcVpHQ3ZUZXFtYm8wbzY0LURHQUdlYThRbkxa?oc=5",
+     "title": "原潜、導入視野に検討へ 与党協議開始 安保３文書改定",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WWXFDRzhoQlN0VkxhT0JEejNwVmlGTzAwb3JNbUtRb1JNdmVBY2hvT0lTbDNMVnFJaDZXZ01ZU25seVF4REdQTWZnVFl5b1hFRGp5UFVqbVl5a3E3?oc=5",
      "published_at": "2026-11-11T08:00:00+00:00"
     },
     {
@@ -18573,12 +18675,6 @@
      "title": "「大胆な政策転換」掲げる維新、「ブレーキ役」は自民…安保３文書改定へ論点は「原潜」「非核三原則」",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjUWVVVU8tOGgtdG9ZWE9LSzhzcEJiVi1xbjY1ZjJNLTFXb0M2MkdEWjNwamhhcnJ0S2FpWjRzX0FVbUs2SzBlakF2NjJZRzBTRWtaX3hPNDM0b0VoQnJNV01XbWVpdw?oc=5",
      "published_at": "2026-11-11T08:00:00+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "「押し切られてはならない」 非核三原則見直し、自維で温度差",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCWlpXOEdDS1JuUUc1T1NyeUJWUnFwQnVpUUl5aGJZei12VnZCb0RTZWc4aWM0UGkxSFVia1dTeHhrdVdXRHNHZW5yMEFJUVg1R2IwRFJZazd5WkN4TFZwZ21TTHNHOEVo?oc=5",
-     "published_at": "2026-11-10T08:00:00+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -18631,12 +18727,12 @@
     {
      "outlet": "フジテレビ",
      "title": "「原潜」保有是非や「非核三原則」見直し焦点 安保3文書改定へ 与党PTが議論開始",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRV0stbkhSZ3NkTnNUYnFkOW5mX2J1a3BiTVhRREN5b1FIS3NaaDgtUmtZT0lpN09Oa0RfZlVnLTFlaWRBbjVZY3NmS08zMHRDY1pKUnp4YXJhSmZLdGJJ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zSE1ybVluSkpVV3RWbEtEbDZvS3J6WXZTN3dzVXF3MEMwOVV0MkoteVFDclFlU1hxeWJnamItU0xfUHdLYmVWdW1UamJJQQ?oc=5",
      "published_at": "2026-11-10T08:00:00+00:00"
     }
    ],
-   "japan_main_count": 9,
-   "japan_main_checked_at": "2026-12-08T07:13:57.461207+00:00"
+   "japan_main_count": 10,
+   "japan_main_checked_at": "2026-12-10T09:36:13.843264+00:00"
   },
   {
    "id": "738d1c33-e08a-453b-8a01-38d98deaf555",
@@ -22248,7 +22344,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-11-23T01:10:00+00:00",
-   "updated_at": "2026-11-23T01:10:00+00:00"
+   "updated_at": "2026-12-09T22:00:07+00:00"
   },
   {
    "id": "535db1c3-545d-4f1d-8e0f-d52ebc8ccf9b",
@@ -22319,7 +22415,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-11-23T06:21:21.182000+00:00",
-   "updated_at": "2026-12-07T10:36:31+00:00"
+   "updated_at": "2026-12-09T21:05:47+00:00"
   },
   {
    "id": "a148eb1c-71bc-40b2-8b32-a73a85c6dc31",
@@ -23095,7 +23191,7 @@
    "target": "北海道への長射程ミサイル配備",
    "judged_count": 2,
    "first_seen": "2026-11-26T01:46:10+00:00",
-   "updated_at": "2026-12-09T08:26:00+00:00",
+   "updated_at": "2026-12-09T22:31:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "防衛省は、反撃能力を備えた長射程ミサイルを北海道の陸上自衛隊上富良野駐屯地に配備すると発表した。防衛力の強化の一環で、島嶼防衛用の高速滑空弾と位置づけている。",
@@ -23105,6 +23201,12 @@
    "overseas_view_ja": "独立した媒体の南華早報は、迎撃されにくいミサイルで日本が反撃能力を高めると、配備を防衛力強化の動きとして伝えた。平和憲法の範囲内での大きな転換とも書いている。中国の国営系の環球時報は、高市政権が軍国主義を復活させ、攻撃力を拡大していると強く批判した。北海道住民の反対の声やロシアの報復示唆にも触れ、日本自身が代償を負うと主張している。",
    "search_ja": "北海道 上富良野 高速滑空弾 配備",
    "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "北海道へのミサイル配備にロシア外務省「断じて容認できない」 | NHKニュース | 防衛省・自衛隊、ロシア、北海道",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CMHk1UHo5QjlyeDctQW1MQ0hidFN4ZWJIdkJBc3l3ZnpFVng3UnZid2VOM053M3RBQS13U2V6UDhIZjFWTDBVQlFUUThkUGZhSTJwX1pBZTQ2N2NTdjhR?oc=5",
+     "published_at": "2026-12-09T02:57:00+00:00"
+    },
     {
      "outlet": "NHK",
      "title": "【詳しく】長射程ミサイルの装置 上富良野駐屯地に搬入 背景は",
@@ -23124,10 +23226,46 @@
      "published_at": "2026-12-02T21:22:00+00:00"
     },
     {
+     "outlet": "NHK",
+     "title": "ミサイル配備反対の団体 説明会開催など防衛局に申し入れ 札幌",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JWkkyTGJkZUF5NW1uZmJ5YXdGNUJ0UmZiUXZSc2E1WnlWV1RoUmxma0lERWdlckNwbGstd3QwQVQxNnRWV3lQVEF2QUNfaXllTm1zbnlDcGRrQ0R4cE9B?oc=5",
+     "published_at": "2026-12-08T07:39:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "ミサイル配備中止を求めて街頭活動 市民グループ「住民に説明を」 [北海道]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12bklSSXNWRHNNOGpvUkZ6OHpicHNVYUh6MDJ5djNYbFhHSDdnWTJvX21uY3hFU2wxSk13RDY0a0FsWVJSYWdtalFrUWluT1JmUWNnekNROEU2VlVvUDJQMDcwb21fR0U?oc=5",
+     "published_at": "2026-12-06T01:00:00+00:00"
+    },
+    {
      "outlet": "朝日新聞",
      "title": "反撃能力持つミサイル 上富良野町への配備今月中に 陸自 [北海道]",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82czJSMkg3UUxUQkFUMnJZTm5saTJMTk53Q2RzNEtTaEFYLTVXb0k4alJYNFltTWotNUpaMVdYcDB4ckw3Y1VPOWZCYTViYXdta21LSUNBekJQWHdlaHdOYWF1Y3gwUGM?oc=5",
      "published_at": "2026-12-02T01:00:01+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "ロシア、陸自上富良野駐屯地へのミサイル配備計画は「容認できない」…実行なら「対抗措置」警告も",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSOHNWX1NybEJrZUp1VDd2d1VRTVlOdXk0emFObGo2NDFBWTVJdTdYSFBxMHdPcVBxT1RCaTNOVjR2eFNUcDJzSkpXVUItZ2V3NklzNHNab2s3dUFqXzhvT19B?oc=5",
+     "published_at": "2026-12-09T07:10:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "長射程弾の配備「十分な説明を」 道防衛局に市民団体 ／北海道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xS1d5cTZWSFJadGhZc25ZZU12d3lnejlXRGRxS01IWEthR3paVWxUWE9QX1dQWEZ0cTVXcGJKQlNaYUloUUVNaUM5UzZRVDBjWGNNMi1qZDBxTWdOT2dUWWtsX3BmM1ln?oc=5",
+     "published_at": "2026-12-08T20:00:17+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "長射程弾の配備中止を 上富良野で抗議 ／北海道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hanp0Y0s1ZHAwa1F2TV96QzA3M2J3WWljZ0QxMzhNMHp0a1NpLTJJWU9uNThyLWlVbk1pS3cxejZsbWl4NlZQWERlRHViTF9sSU01UDR1UFNWaGxPempsVWVKSDlfQXFs?oc=5",
+     "published_at": "2026-12-05T20:00:21+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "長射程弾の配備 国に中止要請を 上富良野町に住民ら ／北海道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxY195eFU1dVViMnBzal81aDBLd0EtbzNUNk5ENElicTVjbm9wcnNJanJ6cktIdG00S1drSW5YMktKM0pzcEQzQ3Q5U2dVMHNIQTV0c0xYdTdzYTdxM3ZFcXEwTDFmSnBX?oc=5",
+     "published_at": "2026-12-04T20:00:25+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -23142,12 +23280,6 @@
      "published_at": "2026-12-01T13:17:37+00:00"
     },
     {
-     "outlet": "毎日新聞",
-     "title": "陸自長射程ミサイル 上富良野に来月配備 防衛省 ／北海道",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwZVMwNzE2dHZWX2xaR0RNaUpKb05mV0F1ekxGbVVtRkF5Z0hia3VGbVM2cHZ3bXBqUG5Jelp1X1I4ZUlxdTFEa0pDT3BPWnQ1VGpzQlFpSUhBemFFSDdTR1VrdEl2c2o2?oc=5",
-     "published_at": "2026-11-26T20:00:15+00:00"
-    },
-    {
      "outlet": "日本経済新聞",
      "title": "陸自、12月に北海道へ長射程ミサイル配備 離島防衛の抑止力に",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHZlllYWtvcUtiMl9IY0IzUzJ3al8tbzZlVV92RGVObk44MEFyRTl4VHJ2aUpxNW5tai15c2RCcU5wWHpGZDlpUTQ2VVpQZUI5MERSSmI3aERteHU4RmdpOEdHSnR5NmlmWUFrTA?oc=5",
@@ -23160,6 +23292,24 @@
      "published_at": "2026-12-03T09:47:00+00:00"
     },
     {
+     "outlet": "日本テレビ",
+     "title": "長射程ミサイルを初配備へ 敵の射程圏外から攻撃可能 上富良野駐屯地に12月 陸上自衛隊 北海道",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSW53NFFSQkNibThGaGdXN01fUmQ2QWtWWkQxNnJSYVFDYUk2bGJhYU5YMmwtdmQ1U1BGdjhQSlVwcDZnUHVIOHJlWXdCYkotTlFUMXhDWmdrWFM1ckZUS2U3RGRnYnltbVJ4ZTZGU3d6YTlLLXp0WjFGZUdhSGM?oc=5",
+     "published_at": "2026-11-26T08:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "長射程ミサイル配備に市民団体が抗議 25式高速滑空弾の搬入を受け配備中止や住民説明会の開催を申し入れる 陸自上富良野駐屯地",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kOHlpbUZleE5DZkRqQldfXzFuU2ZteURXOXpadDNVT3VnN1NGOHRpRTBhNG93NFZTbXItNlEweEhfLTMzREJRdTFnWlAzZllFU1RXUGI5cVNrMUVIai1n?oc=5",
+     "published_at": "2026-12-05T09:51:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "長射程ミサイル配備に市民団体が抗議 25式高速滑空弾の搬入を受け配備中止や住民説明会の開催を申し入れる 陸自上富良野駐屯地",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jYlM1NHo5aWVGdEZ5R2lZRkZ0aHk2enctSUxjdy01V3liRUp0OThFTFVya1RGMWdCVk9vTG8tZjJuWmVEekhSMjB4ckc5UGNkRGNPa2JCVlAwdw?oc=5",
+     "published_at": "2026-12-05T09:51:00+00:00"
+    },
+    {
      "outlet": "TBS",
      "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に早朝搬入 11日の部隊配備へ 周辺では市民団体が「十分な説明がない」と抗議 北海道",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zNFpXR01XM011VWdkbExsanlBVDVoMFp2dXpXbGNpQ202UWhmRDdOanlJX3ZWT0dtaXRNN1MwNkFtMUotOWNSV05EbnBJR1JxeE40ejdZb1R5dw?oc=5",
@@ -23169,31 +23319,37 @@
      "outlet": "TBS",
      "title": "長射程ミサイル「25式高速滑空弾」が上富良野駐屯地に、防衛能力強化に地域理解進むか 町民「怖いなとは思った。なんだかんだ狙われるかもと」 | 北海道のニュース｜HBC北海道放送 (1ページ)",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53YmNOLWIzNmxybnc3UXFOQ0N5ZGdpc0h3ZlpYdk56VFpSR19qcE8wa0RMNnNWYlJPNzdjaU1kc3UtZFE0SWFXYUpDU2JiNXV4NHJfS0pHUjczX3VPaC1idFdfZy1BTGM?oc=5",
-     "published_at": "2026-12-03T10:00:00+00:00"
+     "published_at": "2026-12-03T11:00:00+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に早朝搬入 11日の部隊配備へ 周辺では市民団体が「十分な説明がない」と抗議 北海道",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZ251YUtMc1Awc19VZ3lNZTNmcVl0VDZ0eXFQVGtxbFowekFuZDZNM3ZSeDVqOGpIVTBRb0k4Sjc3RnNtNzVfc3pUcW90djJxR1JGV3dRV1VrX3Y4dDVYYmJIa1dtSmtvVEUtX0xJNnBfVXY0YktyUUxPM3ZHQWd3SHFpOXVCTW5PMTRZbUh5RGxFWGhBRUxzYjRvNjVJUlZHWE0zand5TU1ZU0tZR2FuZ1dJLVJxSkhoZ1VROF9wZkhqamFnUGRWR1dPZlowR2xmaXRvdkFJR1JMTENPa1p3OU5jdUJzdE9aMkFTQ2s4S0lyYjF5SGc?oc=5",
-     "published_at": "2026-12-03T02:00:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に12月配備へ 住民への説明会は現時点で未開催",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zcXZRUnRFaGlnX2ZiSHR1QUp5QW1lVWZXRjBhSEdUYXh1T2Y5OURrQThBbWg5NUhrZHZBbVV3bEViRDJ2X3Z0dGdKVWU2TVNfekVSOUxYTQ?oc=5",
-     "published_at": "2026-12-02T08:44:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "陸自の長射程ミサイル「25式高速滑空弾」上富良野駐屯地に12月配備へ 住民への説明会は現時点で未開催",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZWpuTkhFNHBxXzJjYVd6VkN5T01GRzRGZzR2SGVOeTFQMjlzMHZJbWt2RkQwdzNjTUdHTDdSLUNhbVc5TlhiOXQxUUJxaGp5Zkp5R2phTDlhcEtzeng4?oc=5",
-     "published_at": "2026-12-02T08:44:00+00:00"
+     "title": "長射程ミサイル「25式高速滑空弾」が上富良野駐屯地に、防衛能力強化に地域理解進むか 町民「怖いなとは思った。なんだかんだ狙われるかもと」",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3VHJVUTVjb3h6WFBqcEFTOEhRVFdoZmtjMFdVV1Z1OXdvVjZCYjVla1BJb2I3Uy1ZSVZobjlqSFMzOHBCelZBQW5wVk5QUzZTYjhGbWc4cHFuYW5KSEJF?oc=5",
+     "published_at": "2026-12-03T11:00:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
      "title": "陸自 長射程ミサイル発射装置 北海道の駐屯地に搬入",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MeXpTXzgwdUgzb2hpOVg4ZU5DNWJBV2h4eTRuTmNmMG4xSVpVZU04U2YtTjltNU1VcDQ4bENwTFhBSGVXVEdORnE4c25QRmd1OHE1ZzczTkhyODJ2LWdYUE5VSk5EazZxNDVoRXQxdTJGZw?oc=5",
      "published_at": "2026-12-03T03:32:12+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "陸上自衛隊の長射程ミサイル発射装置 12月にも北海道に搬入",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ycXFfOWh0d2d2TkVseUptSHg0WDlMcFB5ME1tZVMxTVlVVExXUk1hV0ZNWW8wNkszb1FaWF9jV3RUOHZYZzFicmJHN3dYbzdzM1EtcjZmYkgxLWYtam1ZdEhRcklPUkNoblpRN0hIQnJabWs?oc=5",
+     "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "長射程ミサイル「全く容認できない」北方領土まで200キロの距離でロシア外務省が警告「対抗措置を取らざるを得ない」上富良野駐屯地への『25式高速滑空弾』配備に”直接的な脅威”と主張",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0teW9wMUVKZDNXTUlWNmJHaVB2UGV5WE5VR1dkcURaUldRa2wxamstMVNYVmphX21YbWZ1NWYzRlJ0czBDc0tVamtIM09NUQ?oc=5",
+     "published_at": "2026-12-09T00:06:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "【北海道初配備】長射程ミサイル「25式高速滑空弾」”市民団体”が配備中止と住民向け説明会の開催を求める...ミサイルは相手を攻撃する「反撃能力」を担う＜北海道",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZVEZjMVQyZmdwMWVFdWZUYi1XeGVNQXpKV0JQSkx6Z0s4cm1kODhtWVp4Um1TRFVjS2FmcnlYZmxZaVh6azhKQ1I2MWZpUQ?oc=5",
+     "published_at": "2026-12-08T10:00:00+00:00"
     },
     {
      "outlet": "フジテレビ",
@@ -23203,25 +23359,19 @@
     },
     {
      "outlet": "フジテレビ",
-     "title": "【北海道内では初配備】陸自の長射程ミサイル「25式高速滑空弾」発射装置など上富良野駐屯地に搬入_射程“数百キロ”…相手の射程圏外から攻撃する「反撃能力」新たな運用部隊も配備へ〈北海道〉",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jeS11cW50azlHdnF6SkVfbDRlVGlrRWMzczRkaUEzWlZRa24wLTFCdmZxVWhOcTRXd2RBcGMwMnJKOVpxbUtvYzk4RTRrZw?oc=5",
-     "published_at": "2026-12-03T02:55:00+00:00"
+     "title": "陸上自衛隊「長射程ミサイル」北海道配備をめぐりロシアが抗議 「対抗措置とらざるを得ない」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXcC1YYXpmUkdQekI4ZG1pbmt1N1g5QmR3bkpZcTFkbUpNQjYxWTQ0NGZpWnI5aHBpWmNOZ19LSUExRFc5QTBKY2RGTWxLZw?oc=5",
+     "published_at": "2026-12-09T03:39:00+00:00"
     },
     {
      "outlet": "フジテレビ",
      "title": "【北海道に初配備】長射程ミサイル「25式高速滑空弾」12月3日に陸上自衛隊上富良野駐屯地へ搬入～2日に苫小牧港に陸揚げ『敵基地攻撃能力』有し射程は数百キロ〈北海道〉",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hV0NRMXZmeVRFUjRpaU5oNXJRQUlpekdrSmlGMklkLXFPeXJnYUJXLUJhd0JlMXNzYmZPa3hpcmI0X1dUUi1mVDVaU2I0dw?oc=5",
-     "published_at": "2026-12-02T02:55:00+00:00"
-    },
-    {
-     "outlet": "フジテレビ",
-     "title": "【北海道内に初の長射程ミサイルー来月配備】射程数百キロの「25式高速滑空弾」12月に「訓練環境などの観点から」上富良野駐屯地に配備…有事の際に相手基地など攻撃する反撃能力として使用〈北海道上富良野町〉",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uQUcxU3hpUnZhLWVaNmY2ZlhtOWJqR2Jlb1pPbThZNVRhSmlRUGFQMFZCendOeGUzMFhKMWhScXZOR0NBdzFvVThtQ3ZNUQ?oc=5",
-     "published_at": "2026-11-26T20:30:00+00:00"
+     "published_at": "2026-12-02T08:00:00+00:00"
     }
    ],
-   "japan_main_count": 2,
-   "japan_main_checked_at": "2026-12-04T10:47:28.564225+00:00"
+   "japan_main_count": 8,
+   "japan_main_checked_at": "2026-12-10T09:36:26.059275+00:00"
   },
   {
    "id": "5d2c8c80-4377-4847-8be2-dc750260ace4",
@@ -23521,7 +23671,7 @@
    "target": "自民党の人口戦略提言",
    "judged_count": 0,
    "first_seen": "2026-11-27T23:39:00+00:00",
-   "updated_at": "2026-12-01T09:18:00+00:00"
+   "updated_at": "2026-12-10T07:28:00+00:00"
   },
   {
    "id": "6a680902-0fe3-4e88-a349-f747c285901a",
@@ -24158,7 +24308,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-11-30T14:23:28+00:00",
-   "updated_at": "2026-12-06T07:00:23+00:00"
+   "updated_at": "2026-12-09T15:44:00+00:00"
   },
   {
    "id": "80ef3a19-80bd-473f-b31d-0dd112ecbbd8",
@@ -24543,7 +24693,7 @@
    "target": "政府の為替介入判断",
    "judged_count": 4,
    "first_seen": "2026-12-02T07:08:26+00:00",
-   "updated_at": "2026-12-09T01:29:00+00:00",
+   "updated_at": "2026-12-10T03:50:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "片山財務相は市場に対し、当局が行動に踏み切る用意があると口先で警戒を示した。木原官房長官は、米財務省と緊密に協力し適切に対応する考えを示す一方、為替の動きへの具体的なコメントは控えた。",
@@ -24560,6 +24710,18 @@
    "japan_main": [
     {
      "outlet": "NHK",
+     "title": "円相場 小幅な値動き「政府・日銀の介入警戒 売り買い交錯」",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rMnFEdExGZjZYb1dVS0E5QkhpYXdMUjNxREl5WmE0NTZOTUt5TndCX2Jza1ExTHp2bFVaT090MnZta3lPdWx2aVBnZlc0aVdRRlRLVXViLVJhOEtjYUZj?oc=5",
+     "published_at": "2026-12-07T09:21:19+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "円相場 日米の財務相会談あるも円買いの材料にならず",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcGJfMVlJbGhQUGdPdTFoLWo1MjZpWGJJWG9zYXNGMzc4aDdxY3lJSmFfUmlvTW5kMDhySURTT3Bzdng3bmlIOXRoRjFwRk5JVlk1NjBYOThsUUVhZFNn?oc=5",
+     "published_at": "2026-12-04T09:56:07+00:00"
+    },
+    {
+     "outlet": "NHK",
      "title": "円相場 一時161円台 日米財務相会談に注目集まる",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WFdjcE1tcUowd1YyT0oxSnRkaEZ1WVZfTWJ6ejhkeDFrOURDZlp0Nml1OVh4UGFFc2dQUzRrZk9FVkZNWnJPVEhiTVFrSGdia1h3UU5ESFc2bXVsTHZj?oc=5",
      "published_at": "2026-12-02T20:23:00+00:00"
@@ -24571,12 +24733,6 @@
      "published_at": "2026-12-02T01:35:55+00:00"
     },
     {
-     "outlet": "NHK",
-     "title": "円相場 日米の財務相会談あるも円買いの材料にならず",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcGJfMVlJbGhQUGdPdTFoLWo1MjZpWGJJWG9zYXNGMzc4aDdxY3lJSmFfUmlvTW5kMDhySURTT3Bzdng3bmlIOXRoRjFwRk5JVlk1NjBYOThsUUVhZFNn?oc=5",
-     "published_at": "2026-12-04T09:56:07+00:00"
-    },
-    {
      "outlet": "朝日新聞",
      "title": "日米財務相がオンライン会談、片山氏「一方的な動きには果断な措置」",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yaGpfdmFLaXFDU2VOMHNrNlRJbTNjZDlrcXgyX09kVDBBNFVtMElFeEtDU0N1c2ZYRUtnZXNKX29EdzZwdzdpTmY4YWJ3MzB5dXZzVjFhSHJ0UkZQMFdKOXRZVUhLTDg?oc=5",
@@ -24585,8 +24741,26 @@
     {
      "outlet": "朝日新聞",
      "title": "日米財務相、3日夜にオンライン会談へ 為替相場めぐり意見交換か",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WZ1lnN3V3OHJWZk01N3dzQmZzOHZLdXdRSmhoY3JGbWUwTWlDYW9iZkppU0pwOFBHdFRvZC10bFBKa0ZzNzA5NjhQeldJU3oyVnBLZXlDTElOUUdFMHl4ZjFZLXRzaVk?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lbkpTWXhUWHlLTWNFa0JqTkJyZXFXaVB5aVhZaThtczRYeDQ1dlFOcVZKNWx4cjd3M0ZqaW1jQlVvWTNpb3BzTTJBU0FuRlloTDdldm54RnJ0aHh6U18tbXVuak9wcTVncmc?oc=5",
      "published_at": "2026-12-03T01:16:01+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "日米財務相、3日夜にオンライン会談へ 為替相場めぐり意見交換か",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QYWE5X3dpaUltTHBlbDl0U05ZTjlYdjlld1k0S1VKdV9mSzZEbkpmSEpTWVA5LWo4anpTbkFtekpVVHJIWFd5ajZrSEIxV0ZTLUVvMVZIU3o2dHlfR2gwTFQtc00zS29pekE?oc=5",
+     "published_at": "2026-12-03T01:16:01+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "日米財務相がオンライン会談、円安に片山氏「一方的な変動に断固とした措置」…緊密連携を再確認",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqLVAwbUszdFU5U2tMUXIyVGdrS2RQMnpUUlo0T0lWdkRpUExneUE4ZDFRTzRXZmYtMm1jem5LcG55VVRwNDNBSGZjU0RwdlFDOFF0Q1R4ZU9aNklBcUtFTVN5WlE?oc=5",
+     "published_at": "2026-12-03T15:27:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "ＮＹ円、米利上げ決定受け一時１６１円６０銭台まで下落…東京市場では１６０円台後半で取引",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwUXJCS0dUZzNIWVVUVWxkWnFncDdHdjF5UktBRml3OFdlVU5nUWZnWWdqNDlud1RwOHlKLXA5d3FLNTNVZlo3T3hpb2tNU2FZME83ZzlCOWVzQzN6T3FHT05qUlo?oc=5",
+     "published_at": "2026-12-10T02:20:00+00:00"
     },
     {
      "outlet": "読売新聞",
@@ -24596,21 +24770,15 @@
     },
     {
      "outlet": "読売新聞",
-     "title": "円安、１ドル＝１６０円台後半…「日米協調介入」以来４か月ぶりの水準に",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GYVh4bWgyZVlvMFNzZVh3RGhGZUhZZndPeHJTejg0RDlGV09tRkNtVVpURHZYMnMwdWhaMjU4cG15STdzV2V4NEl1by1DcV9SbFc2bFNRVkNPdkx0ZTFKSndMclQ?oc=5",
-     "published_at": "2026-12-02T02:10:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
      "title": "円売り加速１６１円台、「日米の経済の強さの差を反映」…米利上げ観測広がる",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Yclg2QklldFFLS0VoZHo1RUJWYl9qTEh0V2tnTHkzTkFnVWlEdHBLRUNyZmJ4V0hjRXNaX0RQSnVMYXkxdTFTNU1aSmxjYVl2MkhWYVh2VFJFX1ZNTi1DVmJ4T0k?oc=5",
      "published_at": "2026-12-02T20:00:00+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "東京円、160円台後半 政府・日銀による円安是正に向けた為替介入への警戒感高まる",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03NWlXZFM0ZTFlcDFteVFiZmFLOHVEZHBoV1dzR1l4MjRLUHdoSFJuazhHY1pwZFV4RTBYMkJfRHhkSUJrRHJET3RfUjhQcFJKdWxqUFZObnpSQUxLa3hTN1pmTEY1ZnJ5V0NmQmJrVmFuSkMxMlE?oc=5",
-     "published_at": "2026-12-03T00:57:55+00:00"
+     "title": "円安に「断固たる措置」 介入示唆で市場牽制 日米財務相会談 円買いの動きは広がらず",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWlSR1B6S2NacE85bzd3RGNMb29SRjRxcUEzeFF5WFctZEI4LVc4X0Y3SFBOTjBBa3YtaFVOTW5uQkNQNWhhaGQ4X0wzR0IwcVJ4RlVjYmQwbDJWNTVvLWxyNVJpYUJWVElBaHQyc1NETXA5QjM2Z1k5RUZ6d0g5TTZJM1gxZU1qUF9HYw?oc=5",
+     "published_at": "2026-12-04T11:38:39+00:00"
     },
     {
      "outlet": "産経新聞",
@@ -24620,51 +24788,51 @@
     },
     {
      "outlet": "産経新聞",
-     "title": "円下落、一時161円台 介入時以来4カ月ぶり 米利上げ観測で 財務相は市場を牽制",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYajFaVmRnTVlicC1YZGFNNFg3RFJNYjRqRE84N2pFQjVtR3VFR09NWGpLTW9xXzQ5OC1ITVJULXRYTm5wSC1VLU9PT3gtbFJUNjVDWEFPNWVQRWU1U0pCbnFINU9vQ09RTjdSMk9uMElyLVdkS0E?oc=5",
-     "published_at": "2026-12-02T11:58:04+00:00"
-    },
-    {
-     "outlet": "産経新聞",
      "title": "東京円、161円近辺 為替介入を警戒した円買い「力強さを欠いている」と外為ブローカー",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVnJ2VDllbXl2Y19kWW1jQWpRTjBoMmtsZlZ1NjNZZmhDMmxQVU1lekd5ek1WbzRqT2JITktCbG4tVGcxVWM5UEhnLUJfQ3F0R05ILVp0b1lRcDd0VE5wUnU3VHpBTnpBSV9JenliVHJ3MjNiRFE?oc=5",
      "published_at": "2026-12-04T01:35:35+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "東京円、160円台後半 政府・日銀による円安是正に向けた為替介入への警戒感高まる（写真・画像 1/1）",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmVZTGpWU3lkVmxMODh6T0I0cjJ3Rl81SXY4RFZLZXc2LU1PQVljS1FJQkh5TElkUmpPTnB0N1FlbVI3UzdrbTRjNFhNejlrOGFoRWRkN1ZLcVoteTJWUXJibm9xT3VLcHh3WGx4RUE4TTJoWFA2RkdSQXQ4TTNwR3dXUjl2RWxWczhGaDdkV1pTUmQ2RktUYXhqZjZTVXZzbnc?oc=5",
+     "title": "東京円、160円台後半 政府・日銀による円安是正に向けた為替介入への警戒感高まる",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03NWlXZFM0ZTFlcDFteVFiZmFLOHVEZHBoV1dzR1l4MjRLUHdoSFJuazhHY1pwZFV4RTBYMkJfRHhkSUJrRHJET3RfUjhQcFJKdWxqUFZObnpSQUxLa3hTN1pmTEY1ZnJ5V0NmQmJrVmFuSkMxMlE?oc=5",
      "published_at": "2026-12-03T00:57:55+00:00"
     },
     {
-     "outlet": "日本経済新聞",
-     "title": "片山財務相とベッセント米財務長官、3日夜にオンライン会談へ",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aEJnUV8xNnkzcUVNQWh2dEU4QVU1R2VLRUlDYS1FV2dSQktFbGhCVEc4YWJWeDZOU0FzbjJEM2JTQl9RRkQ0bXM1SWVob1JtNmNFQ2xQLUJuOEkzU09PV2RuNkpnaHBFYUJwYw?oc=5",
-     "published_at": "2026-12-02T14:31:03+00:00"
+     "outlet": "産経新聞",
+     "title": "円下落、一時161円台 介入時以来4カ月ぶり 米利上げ観測で 財務相は市場を牽制",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYajFaVmRnTVlicC1YZGFNNFg3RFJNYjRqRE84N2pFQjVtR3VFR09NWGpLTW9xXzQ5OC1ITVJULXRYTm5wSC1VLU9PT3gtbFJUNjVDWEFPNWVQRWU1U0pCbnFINU9vQ09RTjdSMk9uMElyLVdkS0E?oc=5",
+     "published_at": "2026-12-02T11:58:04+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "円下落、4カ月ぶり161円台 協調介入前以来の安値水準に",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jTDJqQjcwcjlaV1N6ekhpUTdBaFAyazBDVi1ERGFiUjgtVlNtNl9sMklONGpUS0pTV3VNMkRuTjZCVHdlS0FYOFlnUkZVZmVhTHNDLWprRXFuVl9aV2V6ZGVmelRWOGdoYzU0cw?oc=5",
-     "published_at": "2026-12-02T08:50:11+00:00"
+     "title": "片山財務相、為替動向「高い警戒感で日米連携」 ベッセント氏と協議",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pdDVGelI0WDhtOXp2U1k4bm9LLXdJZG0zUWNRTll2cGFSVmF3TmQ0VDRLdklfM3ZpdHJWSnU4RDVWbUdRWVVVSWZRNTQ0RW9jY0F1a1NxQThlYkVZZXJXRFZ4dS1NcXhkUW5BNQ?oc=5",
+     "published_at": "2026-12-03T15:25:19+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "日米財務相会談で試される「通貨同盟」 協調介入に新たなハードル",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ub0oxZVoxNTI3MWdUMi16R0htTlBodmFINDRjUXY4UUg4dm8tdHNnbU11NHpweDU0blROYU5mUGZyMExNYkU5cTFEM0VRRXVPbGkwb3IyRXdFd2FiTzVGanY2OV9LaWlvU0pmYg?oc=5",
-     "published_at": "2026-12-03T05:38:48+00:00"
+     "title": "NY円相場、続落 1ドル=160円85〜95銭 介入警戒は支え",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzN2NIaDUtaHgxSTkxem5VSlFzVXJsU0tXUzhvdHNSX0NrbUlZa25aS3hkREVlNjNZM3hQZWZPdDlTWmI5YjBRX3Byc0l0bkNEdnNEY1JEZERwbmRfOVo3U244emZFa3VzY1BoNQ?oc=5",
+     "published_at": "2026-12-03T22:55:14+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "円一時161円、3度目の円買い介入あるか 相場環境は変化も侮れぬ理由",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xY2RFb3F1SDdfOXlDMjdTanFVVU1DeTQzOEFCam1pcFd4OUROQlVKTktUMnVKTlVXUEtYSkd2ZE1KS2VTVjR2ekkxcEhRd2E3MTBCRXRabHU3ZVl2ZWNCNGU3TUh5dE51cUE3OA?oc=5",
-     "published_at": "2026-12-02T20:28:00+00:00"
+     "title": "円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUnp6Y2ZNSWZxOXVvUk5ORTdWSTA1NVpKUUtMeFpaTzJ2RktZQlh6aWt6NWlKRWRkYVU2cUs0UHc0RGZ3aGhYWEtvUnNleFRSenVTRGpSaTYybzdfQi14QWxIRTBhcTdqTDFEUw?oc=5",
+     "published_at": "2026-12-06T20:00:00+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "片山財務相「断固たる措置変わらない」 円相場一時160円台後半",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jem14cDN2dXdVdGExNTFMUEU3S0FBUFZXZ1VoSzhHVktKMFE1WHdyTG5ra3Y4ejc0dUgwN2dBQVJyNjRBRlpWS3lvMTM3M21YcWk5WkRUclBQZWFkbHRyRmlVMl96S1lCVDJEOQ?oc=5",
-     "published_at": "2026-12-02T00:51:44+00:00"
+     "title": "外為12時 円相場、小幅上昇し160円台後半 介入警戒感が支え",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OdGVNTTcySVpaY2piLXVRcHJubzBXWkRYeVh3VG5CSkc1UXk2TFlsWm0wcVdpZ1RMQkI0dm1GTHRNLU9JeUp2c21vZXUtRmtPYnRrYkROUU1qYzhvLVQ0TGRESjlZRXdMSGp0RQ?oc=5",
+     "published_at": "2026-12-04T03:37:27+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "外為17時 円相場、反落 160円90銭台 米連続利上げ観測で",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNVURHTE1zc2FiNXVsWEVabUVmejRBNk94eWhPRWV1aWtiQkVqSzFhdV9tT1hUMGlrQ2xDMG9KNEhVaW1MM1RHV0Z1V1dhUW1LdTE1emdJdG5PUmNOX0NFZU5rXzV5bGtoTmZ6Tw?oc=5",
+     "published_at": "2026-12-04T08:26:06+00:00"
     },
     {
      "outlet": "日本テレビ",
@@ -24674,43 +24842,49 @@
     },
     {
      "outlet": "TBS",
-     "title": "円安進行 1ドル＝161円 日米協調介入以来4か月ぶり水準 「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNTNZd1hEeTczTmhlU3pSa1EtQ2JQZkNaR3J4N3dDN0otQnBIVHhJYnJJc3JsbUUxUmQ4UlNfWVkwQmVCc3ZDaExQLVpQaDJWdGV0TXh4bWdnQmZjWFdvbGRPTG5WcVA1cnhGVld4Rk1QN21j?oc=5",
-     "published_at": "2026-12-02T08:58:21+00:00"
-    },
-    {
-     "outlet": "TBS",
      "title": "日米財務相オンライン会談終了 片山大臣「断固とした措置、緊密な連携を確認」 円安けん制",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZEV1UUk4VHpMVXIzTFNvZVdwMHBZRUVYc1htdzVhb0ZweEtIbVBielBLVndGanJRaG5pMGdZQlRjaHJ2T0FYMjVFMkIwOHh4Ukd1dWdiRWZsSnhDX3pnOEJ3eHIyenk0UHBESmhZbFBPUjN3?oc=5",
      "published_at": "2026-12-03T19:07:20+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "円安進行 1ドル＝161円 日米協調介入以来4か月ぶり水準 「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5N0tHdDlYMmxFOFZXcUpLLUVhekQ1bVBfYzRuUS1pTVN6MXNrQVVua3pNWXA0ODNhOC1leWpsLU5XUmd5elNRNWVOOWxPaUVjV3JxRHZJdkl3NDNJRW10OWpxRk1Ld0k?oc=5",
-     "published_at": "2026-12-02T08:58:21+00:00"
+     "title": "【速報】片山財務大臣「急激で一方的な動きは断固として阻止」 米・ベッセント財務長官との会談後に円安けん制",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Sdnk2dmFTb05VRjk4QXI3d2pDb0k1dk5RUmt3RFRlVE5WT3AtdTFyZEt1V25DRGlxbU5WTGtxYkMxdm5CNXd1MWE2OXlGMFZFZjNySW5ISFU2RTFWNnpWdXFhb2RYTDFqcjFiY0RIVzRqaDdC?oc=5",
+     "published_at": "2026-12-03T15:00:44+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "1ドル160円台まで円安進行「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PcjJKdS0td241YVJrN3p1WUllbjkzWGswRF8wVi02eW1ER2hIMUxEQ2xHcWdZSVlmcUM2MWxhMHp4ajQ1VkhKOVdmTGJBVTVCbTQ4dnVtRjZWaWprTC02XzB4VGVybjkzN1p3VHJ6cnJnZ0cy?oc=5",
-     "published_at": "2026-12-02T04:13:22+00:00"
+     "title": "「タカ派日銀」に委ねられた円相場の行方、一段安なら介入警戒再燃も",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vZVNXeDhZZTM1cGxNRmtuT1dmVkNTcUp0NER2Zmc5NnJWWmg1N1RMUzFqdVd5TXdRc3dwbS1GdEtjS2l3RWpsbUR0Q2ozcnNEbjJaX1g2SGg0ZFdxdUxJQVl2LXBFeTBEWGdYUXl0WGNnSFQ0?oc=5",
+     "published_at": "2026-12-10T08:57:00+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "1ドル160円台まで円安進行「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kcjZlUktPNUlkSm1wVmFvMVdkTEticVdVZFBDQ3ZYd19tNlFZY0VYY3pqWFhwLVZ2SEVCRERzbXJ4RTdyRXpWZjFmZHFUT1RKTFp6dGtpSQ?oc=5",
-     "published_at": "2026-12-02T04:13:22+00:00"
+     "title": "円が対ドル161円台後半に下げ拡大、FOMC利上げ後－介入リスク高まる",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTFR4OWJnY0FSSUt6Mk9SaGk0YU1kOHIxYmlXN1I2NVJjVnB3Z1hwajJrNkIzRHF0Szl0ZVdZcVVHTGhWYlVSbHRLd2hINEt6TkRmLWJsNUZfX3VEVThhSUU5LXUyTjIwZHM5eGY2VUU0SXht?oc=5",
+     "published_at": "2026-12-09T22:01:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
      "title": "【独自】片山財務大臣と米ベッセント財務長官が3日に会談へ 円相場についても意見交換",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vb24xNEdXWUJvXzROS2xjM0YzZzRfbzVGMTlsbGRvdllwSFAyRWFQSTBxR0RxY2d3ZVlYX29IcXJfU2RJeVdoZnJ3T1RRVWcycUFEV3U1bHlTc0Q1X0owZzVmQWk0aDRkX0tKVmYwRVg2QQ?oc=5",
      "published_at": "2026-12-02T13:05:30+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【速報】外国為替市場で円相場一時1ドル＝161円台に下落 約4カ月ぶり円安水準",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KN053VFBob1dfSWJlZmJyTTdudHU4ZW82Y1M2ZjVySU5OVkZSTUNxWDlRcm9mbmlWWWV5Zmx2RWx6Tmp1Sks3djdBMTNvV29DZ3lRdHl4MjBSd2p0bjFsaUJLQXFhd0Q0LXNUWUdsS2R5dw?oc=5",
+     "published_at": "2026-12-02T08:54:59+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "師走の円安どう動く 今年最後の日米金融政策会合 “利上げ”で注目される「金利差」",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNZkVEYWJ2dE51RExKaFd2Qk1YeXFOUVdsLTVBTU5OWDdWV2pTUEh4ZGN4c2plUVQyb05ISW9xT2JrMUxaeXl0SV9SUVRsLUMxcWhBdjhSWXFIRTMyTHM0?oc=5",
+     "published_at": "2026-12-06T08:00:00+00:00"
     }
    ],
-   "japan_main_count": 3,
-   "japan_main_checked_at": "2026-12-04T10:48:44.773741+00:00"
+   "japan_main_count": 7,
+   "japan_main_checked_at": "2026-12-10T09:36:37.162783+00:00"
   },
   {
    "id": "ca6ece53-9f1b-4edd-b125-f51b2242e976",
@@ -25280,7 +25454,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-04T17:35:10+00:00",
-   "updated_at": "2026-12-06T02:42:00+00:00"
+   "updated_at": "2026-12-10T05:25:22+00:00"
   },
   {
    "id": "0513b937-3afd-4336-8827-3c611f0a67e2",
@@ -25300,7 +25474,7 @@
    "target": "東電の資本提携・再建策",
    "judged_count": 0,
    "first_seen": "2026-12-05T00:24:00+00:00",
-   "updated_at": "2026-12-05T00:24:00+00:00"
+   "updated_at": "2026-12-09T05:59:00+00:00"
   },
   {
    "id": "521daf1e-aee1-40a4-94ad-3dd65da148c5",
@@ -25378,6 +25552,12 @@
      "published_at": "2026-12-07T07:55:25+00:00"
     },
     {
+     "outlet": "産経新聞",
+     "title": "東京都・小池知事発言に日中友好協会が抗議声明 「差別的で言語道断」 中国人逮捕巡り",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PM0VoLUNxNTA3bThweTJDdVdCOEx4NlNfdXR4Q1hhcVR0X2pVcjJIOU55VVMtWXdDeU15NHFCbm4yektlLTgweFl2ZGlXQlVBUktiV19fc1JtSkp5ZmJkQmlLcFhzX0stNzAyR0V5a004a0V6Qmc?oc=5",
+     "published_at": "2026-12-07T12:06:44+00:00"
+    },
+    {
      "outlet": "日本経済新聞",
      "title": "中国、馬喰町駅ホーム突き落としに遺憾表明 「反日教育」論に反論",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12MDN5cmZnTzJ1SlFwWjUyMGRwbGRIQWtOQlBQcW0wYzhJd0h5R29yRldVNXNhX24zMjJTOHhONDRyaUdfdnE2MnhPN3d5c1p3dG1ycFNZbnBpX2JtY29hZnh6SmR1XzNUVkljUQ?oc=5",
@@ -25385,7 +25565,7 @@
     },
     {
      "outlet": "日本テレビ",
-     "title": "小池都知事「かの国では朝から晩まで抗日映画」などの発言に中国が反論「反日教育はない」",
+     "title": "小池都知事「かの国では朝から晩まで抗日映画」などの発言に中国が反論「反日教育はない」（2026年12月7日掲載）",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlROMHNaT3pFd0RRcmtib05TQ2N3TnAzcWFhQXFYVHotQXVpTENMeE9wVjdlVkdVUzRkY01wMzF1UFU5b1BLWWxtRTJRazNoUVhfczBOdGR0OWxSa0pybXpqTkFoeWkwVDFxMlNTNVZWNHkyRFdLbElXRlpfMjNJa19ldWc?oc=5",
      "published_at": "2026-12-07T10:03:00+00:00"
     },
@@ -25415,19 +25595,31 @@
     },
     {
      "outlet": "テレビ朝日",
-     "title": "中国外務省 馬喰町事件に「遺憾の意」 一方で「中国には『反日教育』ない」と反論も",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Bd0RYZFZFSlZVek50LVFuZUtuRE8tZHFWTVVGSWJKNzhvc3dHeTdvZnRMWGl2UEx5RjNRRm92eDV4YTZiWkJycUJ0RXBQY2dGMGpSbHNYc1luZXNoYkNrT3RycW55bHFVVXJhQnZNWl9jYzVQakE1bVpn?oc=5",
-     "published_at": "2026-12-07T11:54:53+00:00"
+     "title": "【情報まとめ】≪馬喰町駅突き落とし≫中国報道官が「遺憾の意」、『反日教育』は否定 逮捕の男、来日前には「母親に暴力」 「父親を鉄アレイで殴った」",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZLURzVXBNYWZFeVhpV0xPay1TTll0UU5lREk1MUZIQjQ1ZVlVS09FdkI5VDBpR1QzSDBhdnZMbkd4ZmFWZUJwd3VoQkRnNmhhaUw5WWxpUUY2WHNEdmpDN2U5V0NkVXNTc3d4VHFJYUdnSkZralRZWWRyMA?oc=5",
+     "published_at": "2026-12-08T21:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "「朝から晩まで抗日映画やっている」小池都知事の発言めぐり中国が反発「“反日教育”は存在しない」 馬喰町駅“突き落とし”事件",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GUy1rVVl1el80S2d5SG1aQjhUSklHbnhlT0dtWldVa3Bad0hEbkdoc20zb0U3NU9BV0d0VU5seGdXX0pybkpZa2Nfc2Jzdw?oc=5",
+     "published_at": "2026-12-08T09:00:00+00:00"
     },
     {
      "outlet": "フジテレビ",
      "title": "中国外務省、JR馬喰町駅突き落とし事件で「遺憾の意」 小池都知事発言に「反日教育など存在しない」と反発も",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ER1pWalJ6cFRFVV9rTEZIUHNLdzZWWmkxMmhhSktGYVZWSnZGaDBLLWZ5SHZsLVpWSzlJd3hDTncyMW1OMTFfTU9jekZvZw?oc=5",
      "published_at": "2026-12-07T09:31:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "小池都知事の「抗日映画」発言に中国外務省が反論 「日本の一部が憎悪をあおっている」 馬喰町駅突き落とし事件",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZVzB1clpTX3UwYzZDQjdTaUJRZUxCY3dJYTBwRzNRQ2VqR09HYm1BYW9fVE05dTVqamRKX0VzcTduaEJMcDM4S1Qyc2hEenZTUTgyZWZQZnpFdFdTX2ZZ?oc=5",
+     "published_at": "2026-12-08T11:00:00+00:00"
     }
    ],
-   "japan_main_count": 4,
-   "japan_main_checked_at": "2026-12-08T07:14:17.722412+00:00"
+   "japan_main_count": 6,
+   "japan_main_checked_at": "2026-12-10T09:36:49.205303+00:00"
   },
   {
    "id": "fbd119a6-9ec7-4ee8-be73-eb0943beb4a9",
@@ -25477,7 +25669,7 @@
    "target": "高市首相の政治資金の使途",
    "judged_count": 0,
    "first_seen": "2026-12-05T23:45:00+00:00",
-   "updated_at": "2026-12-08T09:36:00+00:00"
+   "updated_at": "2026-12-09T07:45:00+00:00"
   },
   {
    "id": "149e6f85-628b-4b10-a38b-91e12f8ef7a0",
@@ -25715,7 +25907,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-06T19:14:40+00:00",
-   "updated_at": "2026-12-08T02:47:37+00:00"
+   "updated_at": "2026-12-09T01:44:00+00:00"
   },
   {
    "id": "9178e0cb-4f33-499c-8a12-9ac32cbfa236",
@@ -25885,7 +26077,7 @@
    "target": "ソフトバンクのAI投資",
    "judged_count": 0,
    "first_seen": "2026-12-07T03:16:00+00:00",
-   "updated_at": "2026-12-07T03:16:00+00:00"
+   "updated_at": "2026-12-09T08:41:00+00:00"
   },
   {
    "id": "c4d7c6db-4ad1-42fc-ab0a-d5b042b0fe03",
@@ -26130,7 +26322,7 @@
    "target": "陸自の私的訓練での死亡事案への対応",
    "judged_count": 2,
    "first_seen": "2026-12-08T06:08:19+00:00",
-   "updated_at": "2026-12-08T10:17:00+00:00",
+   "updated_at": "2026-12-10T04:42:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "小泉防衛相は閣議後の記者会見で、捜査中を理由に事案の詳細への回答を控えた。そのうえで確認された事実に基づいて適切に対応すると述べ、隊員の冥福を祈り遺族に哀悼の意を示した。陸自松本駐屯地は警察の捜査に全面的に協力するとしている。",
@@ -26142,33 +26334,69 @@
    "japan_main": [
     {
      "outlet": "NHK",
-     "title": "弘前 陸自隊員「私的な訓練」参加後に死亡 長野県警が捜査",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIYlZfdkYtTXRWU1hqWWhNU0RrOXU0N1A3MTNTOHMzZktGamZTS3BjYnZWNFBpZzJsZGdzVzNtaVJab2JENGIyakZuZFQxNXJCSmJpeTdxLUlNMUlTS05B?oc=5",
-     "published_at": "2026-12-07T21:37:22+00:00"
+     "title": "陸自隊員「私的訓練」後に死亡 “精神力を鍛えるため”説明",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wY0tWN3VHbkcySVU1VWVJZHlQcmdDNWpKZ2ZpQjdKU3lyNktvc3Y0aG5pLUlhajdwaWpWUlg5dDNLYUxaak42dXZMcGs2Y3J4Y2xURGtza3dXNXVKRHlV?oc=5",
+     "published_at": "2026-12-09T10:09:00+00:00"
     },
     {
      "outlet": "NHK",
-     "title": "陸自隊員「私的な訓練」参加後に死亡 体に多数の傷 警察が捜査",
+     "title": "陸自隊員「私的な訓練」後に死亡 “血圧安定で病院搬送せず”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZ05BY2lVVHNlUFV5VmdlRFlQZjY4UEdveE9sS29ENlBmdmp4ZXFrXzN6YjRsS2dkOGVxOVJPTWRvM1d6UTlxeWdMd2ZTNTZZSndyb2MwaVZrUHprZjdN?oc=5",
+     "published_at": "2026-12-09T03:09:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "陸自隊員死亡 「私的な訓練」後に自分で立つのが難しい状態に | NHKニュース | 防衛省・自衛隊、事件・事故、防衛",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05VFhSZnRzdU5NME5nOUozbVMzcDVaTzZLREZxbFNpZHYtTFhDdUJzVlRkRmVzUnpZdllUZGdXS0FvRnpTbkdnN2w4dzV0ZkMzS21mbENrNzNzWWFoMlhR?oc=5",
+     "published_at": "2026-12-08T20:50:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "“私的訓練”自衛官死亡 各地の駐屯地から隊員参加 実態を捜査 | NHKニュース | 防衛省・自衛隊、青森県、長野県",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBETi1mbWpRLTlfT19XMUhESnJfcFp4aEZPXzFnSkxJRFNYYTloWnJrNGItTmYxeXFSX2ttMFp4alRrbEhCZVFPcUJVYnVFMUxFZ0pONE9UbER6TVVDY3VF?oc=5",
+     "published_at": "2026-12-09T20:06:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "自衛隊 20代3等陸尉「私的な訓練」参加後に死亡 体に多数の傷",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5RHJLRlhLU01yTC1jU0gyLV9DMXE1WjV6OXl1V3dGREExYjNRXzNyU0hUR0x5SUZNXzd5TkZ0aGNDLTMtY3NlRElIR3VpNnFOR2dXcHJ0RFVoaUI5Q1Jr?oc=5",
      "published_at": "2026-12-07T19:20:49+00:00"
     },
     {
-     "outlet": "NHK",
-     "title": "陸自隊員「私的な訓練」参加後に死亡 長野県警が捜査",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TFpXMU9mVFdHazVONDFKZDlDaTF4WU9NcUJUUGFnLURJU1NtWlpQcjZ0dUY2Mlp0RVRnUDU4SHk1UkVZREdkb2U4RWpjaXc4NkZRdGRVWk1uc29JQ2tF?oc=5",
-     "published_at": "2026-12-08T01:00:55+00:00"
+     "outlet": "朝日新聞",
+     "title": "恨まれること「あり得ない」 私的訓練で死亡の3尉、遺族語った素顔",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PbzJSMGU0MUp3Z2tYUDNpWUJkWm5ULTYwZWNObGNBZXhsSVZENHZCd3hEdEFaUWtsMGRxX3hWa19QaEhQbE9uVHhHRWhxSVpuNTJCME9lSmtCQ2cycUFtaHZtWjFTdzQ?oc=5",
+     "published_at": "2026-12-10T08:14:38+00:00"
     },
     {
-     "outlet": "NHK",
-     "title": "陸自弘前駐屯地所属隊員「私的な訓練」参加後に死亡",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwc2F5OU1HUTZLaDF5dWNYd01ub3ZwZzY4TkxGQ0xRRkgyLVZTdzJNa013NU04QlhVWDVBeVBIRVFpaWpTckxJYlJlVkd4WGNqYmplR2JaVGFQWUZCWTE0?oc=5",
-     "published_at": "2026-12-08T03:40:32+00:00"
+     "outlet": "朝日新聞",
+     "title": "陸自3尉の遺族会見「笑顔見られず毎日つらい」 私的「訓練」で死亡",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNRWItcjBCQWdVY29tVlUyZ2NaY1ZLMWdpWjYwY2JMQUJZaHY2VGd0emVON2lERjlHdzdHQVBrekViTzRPWW1WRE90TVlhYzZKOTBTcnViQ3ZDV19KLVpRdmQzZVlDNDA?oc=5",
+     "published_at": "2026-12-09T11:11:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "「私的」訓練で死亡した陸自3尉の遺族が9日夜に会見 代理人明かす",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rUnhIUWFGUkw2THF5bU9KUlZsRUpFUVJid0V0STdrT0pjVF8ybjJ3SVNMMHg1bkF1U29peDAtN25idmdLeG5xWnJkVjNlazZYQlZITVNpc19xWFp1Z2QyYTZ5LV9nRUU?oc=5",
+     "published_at": "2026-12-09T02:33:10+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "陸自3尉、外傷性ショック死か 「むちで暴行」証言も 私的「訓練」",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWEZpY3g1TFVFVDZmb3o0M2IxbGF5SVcyaTFCdzd1S2h5YTN5RmpGREc3UE40OUplZlFvOHhtaVVKemM0a3MtaXBjc0I2d2dFdFVPYnZ4UW50b0tpS0huQ1RDU25EQUU?oc=5",
+     "published_at": "2026-12-08T20:00:00+00:00"
     },
     {
      "outlet": "朝日新聞",
      "title": "私的「訓練」参加の3等陸尉が死亡 暴行受けた可能性、長野県警捜査",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qdzlBR1FJbUVNTEk0bHlXQXd1RXBwdlpTYUN2SHpTSFJtZTFGVFB1MEprM1h6NWFXRU40SUpEQjBlU1dwOGhBc0NqLWV4QTROalNQOFZSSEFmcEl1WTRhWUNoY1ZxalE?oc=5",
      "published_at": "2026-12-08T04:58:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "死亡の２０代自衛官「私的訓練」後に自力で歩けず…発覚逃れか、他の隊員ら「血圧安定」と病院搬送せず",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJTWxlV1NHZTZvemRLMmZJVzBEV2FTUGNOb3RfbkdoWkpWSjhZYWJTOWlPbWdTV2s1Ujd6WDRQOGdmdzVoVzJXUkI2ZHI1UmQyNVJwUGFULXJfdW43bTE0WTJhaGU2LXRGSm5ZZzRuUXNoZw?oc=5",
+     "published_at": "2026-12-09T20:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
@@ -26184,21 +26412,15 @@
     },
     {
      "outlet": "読売新聞",
-     "title": "私的な「訓練」で陸自隊員死亡、小泉防衛相「ご冥福を心よりお祈り申し上げる」",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0V2xvUDdvMXVDdWZXR0pUd3didWhWcHZOaENUczViT1loeERWdnliU2dYN0hid3VndXNyYTBnNmRydGtKX2ptOGQ1SUo1dkNPaVdUNkh6dTZKVEMwSzIyQ0xieFByQQ?oc=5",
-     "published_at": "2026-12-08T01:35:00+00:00"
+     "title": "自衛隊員「私的訓練」で死亡、陸自トップ「鞭や竹刀使う訓練考えにくい」…事件内容は「答え控える」繰り返す",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZVRhSWNCLVdtaDVDQVBxdUxsWU9YWjdHSDZJUmN5OGRHMkJRUVE0MmQ3R0s1QmQ0ZzBGcjZxMXhudjVQVnctYmJKUGU5a3Qta0dEeWo5VWowbEY1VXJ2NE5ocVF6RExiaTllbVBiY2JoUQ?oc=5",
+     "published_at": "2026-12-08T12:20:00+00:00"
     },
     {
      "outlet": "読売新聞",
-     "title": "３等陸尉の遺体は全身傷だらけ、「訓練」後に体調不良訴えるも病院には行けず…「訓練とは呼べない」",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80N1g2dzJaR0QyVWtjcW44cGx1TE9VTkZzZWNmc2xNdHBWMDhvOXJXTTB0YktNbThHSU40Zi1wLXFQaWI2ZnV3bnQtZDZDWXBnbm9td0R4R2tleHo1UUtlbTVjWVpJMnBKR1RMMWcwMDlKQQ?oc=5",
-     "published_at": "2026-12-07T20:00:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "「私的訓練」陸尉死亡 長野県警捜査 陸自隊員ら暴行か 松本の山中",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5TlFocUZZc1MtNXhNRW9aN3BhdlZMb3pkM2JkckxvRGdsS1FJcGxfUmR4c3BxbzRId1c1YVJmNzg4djNmRW42WFN3SFBMbDc0TzRzS1h0cEFMNjBtTDhWUFNCWQ?oc=5",
-     "published_at": "2026-12-07T20:00:00+00:00"
+     "title": "「私的訓練」で死亡の２０代自衛隊員、指導役に「やめたい」と伝える…遺族証言・過去に参加し骨折も",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFbzFsTUlBZ3RvblBkZFBuYmNQdllFWXFFZERacHFLUHNUM1h3RTNxVV9YaFo4VDN2RHA3VWJPdmxvb3pmZFM5cDZfbmNyVnpjS2s1VGhUTzV2Z3RCV3hOejJkTU4zM0kxczFHM3VZNkJDUQ?oc=5",
+     "published_at": "2026-12-08T20:00:00+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -26208,9 +26430,33 @@
     },
     {
      "outlet": "毎日新聞",
+     "title": "私的「訓練」、参加やめるはずが 死亡した陸自隊員の遺族が会見",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zTThsbXF6Um9DYlU3UkpqMW5tUjVhZmxYSFpacldDSGdzWFpRaUNRdTJwQjhYOVBsRFVycUE5NGZCWFR3NncyamxwbmNZZFJVTFMzLWFGMGhSWHBESTZmckxBZVBjVDlN?oc=5",
+     "published_at": "2026-12-09T12:08:10+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "「ムチ使用聞いたことない」と関係者 「私的訓練」で隊員死亡",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqc1Z6RTY1N2s5SEJTWFVOS0VQNTdpbng3RDRiM2FqOE9OM0NLLW9EQzNSM24tbk8teWtQRzNqNDNjS1RNZVJjaWJTbk41a3BJMkpHdVNPNmp0b2hJZXBjVEFRT21HVkV1?oc=5",
+     "published_at": "2026-12-08T12:10:28+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
      "title": "私的「訓練」20代陸尉死亡 集団暴行か、県警捜査 長野の山中",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5THdwOG91MWlERlZ6V29oeko5Q3V6Nk5jWmF5OUhEOXNESllZLUVNSWF3bTlaNkRZdHQ1U2lISkpvWTkweDk0bHFDa19xaGVjZmVrcUpjMDJqMGR6MVJNQXN5Q2V4TFBx?oc=5",
      "published_at": "2026-12-08T04:07:45+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "長野の陸自私的訓練：陸尉「私的訓練やめたい」 昨秋参加し骨折 遺族会見",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TVlCaHROdlZQNnF1QmJYenhjNDk0X2RtQjVIWXc1ME92QkhiNURhZUUxTTd4QUdncFpDZk9GVUFqajg3QXcwY0hoOE1aWFJ2NDRhM3l4Zk9ISU5RcGFVYVpGaWJyVmJD?oc=5",
+     "published_at": "2026-12-09T17:00:52+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "【動画】私的訓練で死亡陸自3尉…「めちゃくちゃ大事にされてきた」記者会見で兄を誇った妹の無念",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05N0xhZUhJZFltY0JiUjEzQmFlNUNlWV80b3YzVXR6YXlXSWlna2pFbkpuLXlZN2E5VmR4U0oyT21WUUNCcjBFY2gxNVg0WmRvQTlWSlZvN043WnZHaXZUNmIxQjBGaFJfbHBMVlJzaUV0SG9WRlE?oc=5",
+     "published_at": "2026-12-10T03:29:27+00:00"
     },
     {
      "outlet": "産経新聞",
@@ -26219,16 +26465,76 @@
      "published_at": "2026-12-08T03:04:15+00:00"
     },
     {
+     "outlet": "産経新聞",
+     "title": "＜主張＞陸自3等陸尉死亡 私的訓練の一線越えたか 社説",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KeEdaQ0ZDYXM0ZnFRR241Tjc3Wm1CdktsS2ppV1h1OUE4ZGVFOWVvc2FhUXVMb05FLTVOaTI5Z2dqUUh5LTRrT09EdXZLUVpxM3I0VnJyOVpXVmJkZ3k5M2E4STFiYVp5N2FuQlUtNFFseGNQbVE?oc=5",
+     "published_at": "2026-12-09T20:00:00+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "入隊間もなく私的訓練参加も昨秋家族に「やめたい」 死亡の陸自3尉、考え方のずれや骨折",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wZlRjMnNMTHItM1RyZ2ZwRnY1dTlQM0s0VHRKaU5TcUlMWFk2ZjVMRlY0NFJ0QkpOY3R4bVdiUEpEbWo3cTdIRXk2aC1nMFlNSzRETkxaN0N5ZHZYMjFUMlozamNZbVM3bUpZZTBzeTZsakp0WHc?oc=5",
+     "published_at": "2026-12-09T22:49:02+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「私的訓練」20代3等陸尉死亡で遺族会見へ 通常使われないむちや竹刀で集団暴行か",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5INzFqQ3N2MC1PSlQzUXlFNlU3di1TSDhiWHBsN2FfRi1CbVVEY1ZVVHNKaTdWZU1VejNrWjRKeUVYYkNVWWJHbTNYUXdNakxIaWlrU0QtbFF1b2FyQjdDNU9LWncxa2xoQ2NlZ0JnenVBOXhId2c?oc=5",
+     "published_at": "2026-12-09T01:59:44+00:00"
+    },
+    {
      "outlet": "日本経済新聞",
      "title": "「私的訓練」後に陸上自衛隊員が死亡、むちや竹刀で集団暴行か 長野県警が捜査",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSVlRMUmpCX3JWMW9jYmxCMjNhSmpDQ0pDTlpSYk9ldFlwTzF4aTJzYnA1U1V3dXlLYXl4LXpva3oteWVZUTZ5ZVNrYU4zSGZfVzRyWncwZzNreGVzNVdLOHFkZmtBclJxUS1ndw?oc=5",
      "published_at": "2026-12-08T03:45:00+00:00"
     },
     {
+     "outlet": "日本経済新聞",
+     "title": "死亡の陸自隊員、過去に私的訓練で骨折 家族に「やめたい」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zZ2JtRXVyUkE3bExELUpwdS1kLUFGOGVaWk1iX29IaFliTExrZ0ZHR05MZGRVN2VKWVhadXc1UHh5QVJsS0xJa0FreUh3em1rNDlnRks1RHJNTmQyeDRtSnl2cFNhWUZyaVV0Rg?oc=5",
+     "published_at": "2026-12-09T12:51:58+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "陸自隊員死亡、長野県警がむちや竹刀押収 私的訓練で使用疑い",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbzEtOHRQTDZoQnVGV24xWHRtYnk4QkxFbVNnMkd4TkhLeGpacWdXS0RPU2d3MWtxZUlxbk1YbGFtb2hwdzBwejBFdVlMWUlxUXB6cjNLcjktdTJEVXBmSFNROW5tYWdpcnJXUQ?oc=5",
+     "published_at": "2026-12-09T09:40:30+00:00"
+    },
+    {
      "outlet": "日本テレビ",
-     "title": "「私的な訓練」20代の陸自隊員が死亡 山中で集団暴行受けたか “傷害致死”視野に捜査",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NSTFueExvME5iejlFMjNLbi1RUWRoUkJ3N3J4SXFhV01uekg1dzRsZmNQR2NDV0c3VElSRDdrZGtOXzd2SnpFXzZUZ0ZwQnd5YzFtZHotOVpocFFlTVhSbER2UDkxRlBtNk5QajdDNUN6RXV3S00yQ0lsMHQ?oc=5",
-     "published_at": "2026-12-08T05:35:00+00:00"
+     "title": "陸自隊員死亡「私的な訓練」とは 元隊員「強制力はない」 10年間所属で「聞いたことない…ほとんどの隊員は『私的訓練』って言葉使わないと思う」との声も（2026年12月8日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CMGZnRTF2RF9Qc2k2LXMySlVGaERna1V2OWF5Nk5VQ1o0MGtZZlZPUzhBWjg1dC01S0Z1eFVzZ1NqOTF3aV9Yb0Z6T2JsbmdVcmp0VnpPNUdESkF0LTJzZlZBUlFRWnVjajVVTklhemJWZG5rdXQ3c1p6Ul8?oc=5",
+     "published_at": "2026-12-08T21:11:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "陸自隊員死亡「私的な訓練」自衛隊OBらが企画 指導役の自宅などからムチ押収 指導役は5人…ミリタリーショップ会社代表も",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OWERyRVlfb1c4QXJaY05kSG5vNlBaYUhqanc4OTZuNnhUTWF4UkJISVZ5dHRYaEM5OGtjdWo3RFpCdHdoaUpVVERxSWZ4Tm5YRWNJSzMyeXIydWtOeVJOMXdYcjhSYl9XRnRaMDV6eFJRcmNFVTRCWnRVcEg?oc=5",
+     "published_at": "2026-12-09T08:55:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "“私的訓練”のあと…陸自20代隊員死亡 ムチや竹刀で集団暴行か 元陸将「外傷が残っているとか、それは訓練じゃなくて犯罪」傷害致死の疑いを視野に捜査（2026年12月8日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15dlR6V1hUMFV4cWtnRHNGbXdVcFlHdW5pMTJFOG0za3h3clRjRVEwcXl6Rmk3Si1Rd1Z6YUl1NlZydlMyNUFfQ04yZjhDVGZTekM4QjBSdm8tZEd2dEhaWnY1N00zaWlxVVJoQmE0Q1llb1NEelhvSTNaQjc?oc=5",
+     "published_at": "2026-12-08T10:55:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "ムチや竹刀で“暴行”20代の陸自隊員死亡 指導役の1人「忍耐力や精神力を鍛えるためだった」（2026年12月8日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LWUZQbW03RHUtUEU2Sks1TkxUR0l1YjhpWDIyZVFYZGF1Ulh2c3hfbnZQMzlQb3JfLThZdXVGblpJRjhZQjdObTB2X1NzT2VaZ0F6dm1vUEFDZ2JTRU9uZGN3b0RaYWJMeWFmczUzM0VuMkxFc2RSX1drMzk?oc=5",
+     "published_at": "2026-12-09T07:29:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "「私的な訓練」で陸自隊員死亡 20代陸尉の遺族が今夜会見へ（2026年12月8日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLNGNhcklLd1ZLTWZ1OTBvSUdxdkhKbmxlWlNoMGhEcHBlWVM0X2xpT29vbWwtNnhxc01yQW05cWRzOFNvSVRsQjVZS2VvaDlOUTg5SmtZUTQ3Y0h1OFEwczNPSGNReGtfMEwtTXl2eWUxZkVKOXM3R2hOV3k?oc=5",
+     "published_at": "2026-12-09T02:48:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「若い隊員たちを一体誰が守ってくれるのか」遺族が会見 長野県の山中で“私的訓練”に参加の陸自隊員死亡 「隊員が必要だと感じるものは自衛隊内で補ってほしい」",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pVlBZQXNBQXoyOFB3dWszM1Z2U1FDVFoyMFR1anV6aVpfWGcyVVMwaDJobmM0Y2lvWl9Kb1NXeEdydWRLa0hkWmtsNGJGa004MHllWlNlbw?oc=5",
+     "published_at": "2026-12-09T19:00:43+00:00"
     },
     {
      "outlet": "TBS",
@@ -26238,33 +26544,51 @@
     },
     {
      "outlet": "TBS",
+     "title": "山中で「私的な訓練」参加の20代男性隊員が死亡 全身に傷…竹刀などで暴行受けた可能性 陸自トップ「事実関係に基づき適切に対応」 長野",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10eWpQZW5nQWtIYTA0OE5YQ3FGUjd6dnVVZGI5UW5PM2I4V1lzeEx6Q0lHakZEYWl4YW9QR2FrZ2wyS2dneDAtMVBWaXJKeWV3Z3FKNGUwYw?oc=5",
+     "published_at": "2026-12-08T09:25:33+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "20代男性3等陸尉が”私的な訓練”参加後に死亡 全身に傷 警察が傷害致死容疑など視野に捜査 荒井陸幕長「所属部隊で必要に応じて確認している」長野・松本市の山中",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGdzh3NjN3RVp0MTZsV1hXdng2eUllTFlwOFVERFQ2Y3Z3T2swWUpKNnNRU3VMWENqUm5tSUVHLXJZeC1Gby1DR0JUZGxjLTJIbHk4cVlvRQ?oc=5",
+     "published_at": "2026-12-08T07:16:45+00:00"
+    },
+    {
+     "outlet": "TBS",
      "title": "20代男性隊員が“私的な訓練”に参加後に死亡 全身に傷 暴行受けた可能性 警察が傷害致死容疑などを視野に捜査 長野・松本市の山中",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41ODZLTjlfX2tLQ0xRa05MS3RRNFhWeFJ3cDRhYXcxUU94MFNJdndqaXBNVnRFWUxuQzl6OEFZWndLVVFsVDBKRVJ4ZEt5clBqTXE0dVhVV081WG5ZakZseEF3M2RtNTlIMVRjVi1haUpIMXdw?oc=5",
      "published_at": "2026-12-08T02:41:30+00:00"
     },
     {
-     "outlet": "TBS",
-     "title": "【ライブ】荒井正芳・陸上幕僚長会見 20代男性隊員が“私的な訓練”参加後に死亡 全身に傷 暴行受けた可能性 （2026年12月8日午後）",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85c2JxdHZIM040SUFpbk45ejlCUVFkekJ3VTJjaEljcGpsSjhkWFF6OTZ0Umh4a3d0T01CVWlsUFRZY1E3cC1oYnlaWWVoSWl6R2VWb2Uzcw?oc=5",
-     "published_at": "2026-12-08T06:45:00+00:00"
+     "outlet": "テレビ朝日",
+     "title": "自衛隊員死亡「私的な訓練」OBが企画 ムチや竹刀使用は「ただのいたぶり」と元幹部",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DWU9FOUFhYW56WWswR3ZhWHQ5RW5LQjNIYmw5dUZsS1VYc3hLWEdYWmd5amF6RGZQdGRoZjlUU2M4WjJFdGE4ZlJ4WGRCQXRDdDZCMU91QnBPVHFlTG1UNEV1dDNaYjhxVDM4WndJUWN3UQ?oc=5",
+     "published_at": "2026-12-09T02:00:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "【更新中】「私的な訓練」参加後に陸自の20代男性隊員死亡 遺体の全身に傷 むちや竹刀で集団暴行を受けた可能性 小泉防衛大臣「判明した事実関係に基づいて適切に対応」",
+     "title": "【更新中】4日間の「私的な訓練」後に陸自隊員死亡 遺体の全身に傷、駐屯地からムチと竹刀押収 遺族「毎日とてもつらい」",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00M3Vmdl95dTJJRE1vcDJrVldhUEVub0tmcUhlUlNKV1pqUEo3Y25GQjNsMVVGQ2JMMWYxRFc1OWw5SG9vNHVuQXl1X0djdVZTb1NlT0xZdk82elRpLXM0czlSVWRwWThuN3pTODlIVDc1Zw?oc=5",
-     "published_at": "2026-12-08T03:21:00+00:00"
+     "published_at": "2026-12-10T03:45:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "「私的訓練」陸自隊員死亡 小泉大臣「適切に対応する」",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85cUpQT3dxRjF6c253cWYzbEdhYXNXeXFLdnpvUFRNLWNPM3M5ZHZDWjRwYXU2S1F3eU9fZFlJeUt2aTBMMGdkVGRtSlZoVGdiQjBwaUJWdVltaGY4MjhEQmJqUVJQM01UeDZjU1hMSTA1UUE?oc=5",
-     "published_at": "2026-12-08T02:59:30+00:00"
+     "title": "指導役「忍耐力や精神力を鍛えるため」「私的訓練」で陸自隊員が死亡",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PX0xWT0ZaU01BSThBbzRtdGN3LVE3bEVJSDZOQlUzZlJBS0dPOHNNYjVvdTljaHFUb3VVR3F6UHFOQzhGYUNrYVloQjlwQTlmRklFV1gwWWcxMWVkRWpqZG1MdkVOQ0tCaVpNZ2FOdURTZw?oc=5",
+     "published_at": "2026-12-09T09:03:23+00:00"
     },
     {
      "outlet": "テレビ朝日",
      "title": "20代男性陸上自衛隊員が「私的な訓練」参加後に死亡 遺体の全身に傷",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SS2VCMkRHMEd4U0VaMXM1cGpVZkJFM1p1N3c0ajJ5OF9OcHJISGdYdFh6ZHVCVGs0dUl6dFNWUkxZWjNZa1EzS0xpRXJDNmQ1ZUROcUN6Ymh1WTRvVUNpRUtuOHFHNXlpUGlBMEZMRENNdw?oc=5",
      "published_at": "2026-12-08T02:56:31+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "「私的訓練」で陸自隊員死亡 家宅捜索でムチと竹刀押収",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsOWpyNDBmcWJlaFM5Vlp5SHQzVU1vQ2g3Qm5RenYtZVNoNzZTR0NidExsQl8zUm5WYkNkenZsQUJlNUhrRkJrTzM2REJoVklhcjI0UngzM1pnVlEtY3ZKQTctZjB4eWdMUDFTNnpfVmdjUQ?oc=5",
+     "published_at": "2026-12-09T02:59:53+00:00"
     },
     {
      "outlet": "フジテレビ",
@@ -26274,19 +26598,31 @@
     },
     {
      "outlet": "フジテレビ",
-     "title": "小泉防衛大臣「ご冥福を心よりお祈りする」 陸自隊員が私的訓練で死亡との報道に 「個別事案」として詳細は明かさず",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SXzZrVklkcEk1MU5pNllCOFNyZi1BWWswc3h2T3p2MzFFM3pxRGZWVl9TOU1hWUNwODBSREhrVDlzcWVlaVRPTFZTWDQ5Zw?oc=5",
-     "published_at": "2026-12-08T02:13:00+00:00"
+     "title": "「私的訓練」で死亡の陸自隊員の遺族ら午後7時から記者会見へ 20代男性隊員の体に多数の傷 警察は傷害致死容疑も視野",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZS3ExM0FDdWZlSk41UjdiRVIwWTBraWMtRktTX193NXFoNmVUaDVCSlZoTEF6aUxPaEZmWVdCM3J4Zm9SSk5OdFB3RElMUQ?oc=5",
+     "published_at": "2026-12-09T08:43:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "荒井陸幕長「ご冥福お祈り申し上げる」 20代の自衛隊員が「私的な訓練」で死亡「捜査中かどうかも含め答え差し控えたい」",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OTERkM2JqeExsdFdHQkJ4eURJaDNjODc0VFBPTEZpZXZxeU1wVlNNZks4NWUwZ05iaUR5VGlidnQxZFZOX0ZlUXhrRHJIdw?oc=5",
-     "published_at": "2026-12-08T06:57:00+00:00"
+     "title": "20代陸自隊員が私的訓練で死亡 「心よりご冥福」小泉大臣 防衛省が訓練参加を事前把握か詳細確認する考え",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95Z2xiNjJwcGtmM3EwY3BOVnRaOElIYnQyZnpwUWw2czgwcXFQdVl0R0djcEdWR3VpSEptQktvaVBzTWhiOFFraTNOUm8wQQ?oc=5",
+     "published_at": "2026-12-08T09:08:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "「私的訓練」で陸自隊員死亡 具体的な内容は事前に伝えられず 参加隊員「通常訓練でできない内容補うため」と説明",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zSHZZbjhvSzJfVU9kekxKRzZETERQcVloZzZHSVNNVmRfVmd3NzAzalAwcGdfbWJxd1hjcXRhSGMyZmxqcTF5YUhKWGkwQQ?oc=5",
+     "published_at": "2026-12-09T03:18:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "「私的な訓練」で暴行を受けたか 陸上自衛隊の20代の男性隊員が死亡 長野県松本市の山中で陸上自衛隊の複数の隊員が参加 死亡した男性隊員は青森県の陸上自衛隊弘前駐屯地に所属",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qR0ExclpyN2F6YVROcW5OOGdmQ01OdEZWWGxXeVpHUGM4NFgtNWo1U2tFWHZ1cUptVEMxeUdoZmJmVzRBaVdCQWl3VUhJQQ?oc=5",
+     "published_at": "2026-12-08T04:13:00+00:00"
     }
    ],
-   "japan_main_count": 2,
-   "japan_main_checked_at": "2026-12-08T07:14:51.143470+00:00"
+   "japan_main_count": 3,
+   "japan_main_checked_at": "2026-12-10T09:37:00.152709+00:00"
   },
   {
    "id": "88e5a7e0-5ea6-4516-986d-a3755635b1a0",
@@ -26296,7 +26632,7 @@
    "target": "潜水艦・原潜をめぐる防衛力整備方針",
    "judged_count": 0,
    "first_seen": "2026-12-07T17:23:22+00:00",
-   "updated_at": "2026-12-09T01:56:00+00:00"
+   "updated_at": "2026-12-09T14:29:00+00:00"
   },
   {
    "id": "fcbbb886-8d74-4543-b7fa-b69eb3538b78",
@@ -26455,8 +26791,8 @@
    "category": "その他",
    "target": "",
    "judged_count": 0,
-   "first_seen": "2026-12-09T04:47:00+00:00",
-   "updated_at": "2026-12-09T09:47:00+00:00"
+   "first_seen": "2026-12-08T18:30:59+00:00",
+   "updated_at": "2026-12-10T06:50:00+00:00"
   },
   {
    "id": "3359b877-fbdd-4e90-af5f-74cfb5b2be2b",
@@ -26466,7 +26802,7 @@
    "target": "日本政府の対米投資資金要求への抗議",
    "judged_count": 0,
    "first_seen": "2026-12-09T05:23:19+00:00",
-   "updated_at": "2026-12-09T05:23:19+00:00"
+   "updated_at": "2026-12-09T13:04:00+00:00"
   },
   {
    "id": "e54b5f55-1027-40a7-8c62-3e2f59627431",
@@ -26485,8 +26821,318 @@
    "category": "その他",
    "target": "",
    "judged_count": 0,
-   "first_seen": "2026-12-09T12:51:00+00:00",
-   "updated_at": "2026-12-09T12:51:00+00:00"
+   "first_seen": "2026-12-09T06:21:58+00:00",
+   "updated_at": "2026-12-09T14:14:29+00:00"
+  },
+  {
+   "id": "0ea4507b-dc94-4e34-aace-7d21e23eb5db",
+   "title_ja": "中露モンゴルが北京で安保協議、日本の動きに警戒",
+   "fact_ja": "中国・ロシア・モンゴルが北京で安全保障担当高官の3者会合を開き、中露は第21回戦略安保協議も実施した。日本の再軍備への警戒を示したとされ、日本政府は平和国家の路線は不変と応じた。",
+   "category": "安全保障",
+   "target": "日本の軍備増強の動き",
+   "judged_count": 0,
+   "first_seen": "2026-12-08T18:41:23+00:00",
+   "updated_at": "2026-12-08T18:41:23+00:00"
+  },
+  {
+   "id": "6ea4a3b2-3aab-4254-91a6-d45057980208",
+   "title_ja": "資生堂が上海工場の生産を12月末で停止",
+   "fact_ja": "資生堂は上海の工場の生産を12月末までに停止すると発表し、中国は重要市場であり続けると表明した。",
+   "category": "企業・産業",
+   "target": "資生堂の中国生産再編",
+   "judged_count": 0,
+   "first_seen": "2026-12-08T19:37:43+00:00",
+   "updated_at": "2026-12-10T09:00:15+00:00"
+  },
+  {
+   "id": "d6514eed-23a0-4786-9f9f-730e7565c0b9",
+   "title_ja": "マニラでCSCAP会議、海洋での威圧が議題に",
+   "fact_ja": "アジア太平洋安全保障協力会議（CSCAP）の総会がマニラで開かれ、南シナ海での威圧などが議論された。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T01:30:00+00:00",
+   "updated_at": "2026-12-09T01:30:00+00:00"
+  },
+  {
+   "id": "3a89d755-55a4-489b-8cff-b75198b10708",
+   "title_ja": "珠海航空ショーのヒト型ロボット兵に日本で反応",
+   "fact_ja": "中国・珠海で開催中の航空ショーで、ヒト型ロボット兵などが公開され、日本のメディアやネット上で反応があった。",
+   "category": "安全保障",
+   "target": "日本の軍備増強の動き",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T04:04:37+00:00",
+   "updated_at": "2026-12-09T04:04:37+00:00"
+  },
+  {
+   "id": "53500179-a066-4678-8fca-1add197cd7b3",
+   "title_ja": "JR東日本が2035年ごろ山手線と上越新幹線で自動運転導入へ",
+   "fact_ja": "JR東日本は2035年ごろまでに山手線と上越新幹線で自動運転列車を導入する計画を発表した。係員1人が乗務する。",
+   "category": "企業・産業",
+   "target": "JR東日本の自動運転導入",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T07:03:00+00:00",
+   "updated_at": "2026-12-09T07:03:00+00:00"
+  },
+  {
+   "id": "4a9062a2-30b5-45de-9e33-f05015ecf35b",
+   "title_ja": "ラピダスが千歳工場のデジタルツインを開発",
+   "fact_ja": "ラピダスは北海道千歳市の半導体工場IIM-1のデジタルツインをエヌビディアの技術で開発している。",
+   "category": "企業・産業",
+   "target": "ラピダスのデジタルツイン開発",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T08:15:00+00:00",
+   "updated_at": "2026-12-09T08:15:00+00:00"
+  },
+  {
+   "id": "4e302bf1-4ecb-4b93-9442-b7c13b46cfda",
+   "title_ja": "2027年の台湾有事リスクをめぐる米当局者の見方",
+   "fact_ja": "米インド太平洋軍司令官らが、2027年に向けた中国の台湾侵攻能力や準備状況について発言した。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T10:45:00+00:00",
+   "updated_at": "2026-12-09T10:45:00+00:00"
+  },
+  {
+   "id": "817d0d01-80b8-49ed-884c-5c79b4b48818",
+   "title_ja": "あおぞら銀行トップが日本のM&A拡大は続くと発言",
+   "fact_ja": "あおぞら銀行の大海CEOは、日本のM&Aブームは2027年も続くが、金利上昇で融資は選別的になると述べた。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T11:46:00+00:00",
+   "updated_at": "2026-12-09T11:46:00+00:00"
+  },
+  {
+   "id": "40533b15-1f65-4f1f-8f7b-176be2d1c0e9",
+   "title_ja": "自民党本部・首相官邸への攻撃事件で東京地裁が懲役15年",
+   "fact_ja": "自民党本部と首相官邸への攻撃をめぐる事件で、東京地裁が被告に懲役15年の判決を言い渡した。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T13:10:00+00:00",
+   "updated_at": "2026-12-09T13:10:00+00:00"
+  },
+  {
+   "id": "841d004a-ee4e-4040-b704-2d5c282ea92f",
+   "title_ja": "阪神ジュベナイルフィリーズに女性調教師と女性騎手2人が出走",
+   "fact_ja": "阪神ジュベナイルフィリーズ（12月13日）に18頭が出走予定で、女性調教師1人と女性騎手2人が参加する。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T13:45:56+00:00",
+   "updated_at": "2026-12-09T13:45:56+00:00"
+  },
+  {
+   "id": "5fa916a8-9307-479b-a76c-53370f155fb5",
+   "title_ja": "北朝鮮が弾道ミサイルとみられる飛翔体を発射",
+   "fact_ja": "北朝鮮が弾道ミサイルの可能性がある飛翔体を発射し、日本政府と海上保安庁が発表した。飛翔体は日本の排他的経済水域外に落下したとみられる。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T14:08:01+00:00",
+   "updated_at": "2026-12-10T08:46:14+00:00"
+  },
+  {
+   "id": "db7358ff-08d5-43dc-a747-ef92e3aebc59",
+   "title_ja": "畑岡奈紗選手の国際ゴルフ選手生活と家族の支え",
+   "fact_ja": "ゴルフのハタオカ・ナサ選手の国際的なキャリアと家族の支えが紹介された。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T19:00:00+00:00",
+   "updated_at": "2026-12-09T19:00:00+00:00"
+  },
+  {
+   "id": "1af8b697-e241-4bb2-b49d-3f3b7a73802d",
+   "title_ja": "インド・アッサム州首相が日本で半導体投資を呼びかけ",
+   "fact_ja": "インドのヒマンタ氏が日本で投資家に対し、半導体分野への投資を売り込んだ。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-09T23:17:00+00:00",
+   "updated_at": "2026-12-09T23:17:00+00:00"
+  },
+  {
+   "id": "98a0b3cf-42ec-4917-b7a2-1900bf2e1d0f",
+   "title_ja": "茂木外相の太平洋歴訪でフィジーとトンガへの軍事支援を表明",
+   "fact_ja": "茂木外相が先週の太平洋島嶼国歴訪で、フィジーとトンガへの新たな軍事支援を約束した。",
+   "category": "安全保障",
+   "target": "日本の太平洋島嶼国への安保支援",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T00:00:16+00:00",
+   "updated_at": "2026-12-10T00:00:16+00:00"
+  },
+  {
+   "id": "b607ea41-502a-42e8-adff-df385fe4c0c4",
+   "title_ja": "11月の企業物価が前年比7.7%上昇",
+   "fact_ja": "11月の企業物価指数は前年比7.7%上昇し、市場予想の7.2%を上回った。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T00:05:41+00:00",
+   "updated_at": "2026-12-10T00:05:41+00:00"
+  },
+  {
+   "id": "3fffc995-b264-4e16-8b03-fa5f2ca2e950",
+   "title_ja": "村上隆氏の大規模個展がシドニーで開催",
+   "fact_ja": "日本人アーティストの村上隆氏の約150点を展示する大規模個展が、シドニーのニューサウスウェールズ州立美術館で開かれている。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T00:31:37+00:00",
+   "updated_at": "2026-12-10T00:31:37+00:00"
+  },
+  {
+   "id": "95ad09c4-6ab0-46ef-b560-db27badbbcb6",
+   "title_ja": "高市首相の外遊が国際会議のみで短期との指摘",
+   "fact_ja": "日経新聞によると、高市首相は来週のG20サミット出席後、他国を訪問せずに帰国する予定で、短期の外遊が多いと指摘されている。",
+   "category": "外交",
+   "target": "高市首相の外遊日程と首脳外交",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T01:35:12+00:00",
+   "updated_at": "2026-12-10T01:35:12+00:00"
+  },
+  {
+   "id": "e12d68bd-b194-4b88-9679-7e82145fe420",
+   "title_ja": "白馬への宿泊施設投資が拡大",
+   "fact_ja": "白馬では訪日客の増加や地価上昇を背景に、国内外の開発業者による宿泊施設の開発が進んでいる。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T01:56:20+00:00",
+   "updated_at": "2026-12-10T01:56:20+00:00"
+  },
+  {
+   "id": "554dd7ae-963b-4f7f-8730-dec75a81ab59",
+   "title_ja": "日本ラグビー協会、ジョーンズ監督の続投を確認",
+   "fact_ja": "日本ラグビー協会は理事会で、エディ・ジョーンズ監督が2027年W杯まで続投することを確認した。11月のテストマッチでは4連敗していた。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T02:24:52+00:00",
+   "updated_at": "2026-12-10T02:27:51+00:00"
+  },
+  {
+   "id": "e06cb3ec-ea08-4243-b6e7-42edffb52f07",
+   "title_ja": "父島にレーダー配備を検討、住民に懸念",
+   "fact_ja": "防衛省は小笠原諸島の父島に中国軍の動きを監視するレーダー施設の設置を検討しているが、環境規制や住民の不安のため時間がかかる見通し。",
+   "category": "安全保障",
+   "target": "父島へのレーダー配備を含む防衛力増強",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T02:33:26+00:00",
+   "updated_at": "2026-12-10T02:33:26+00:00"
+  },
+  {
+   "id": "9d1696ed-7007-401a-b648-b39646966143",
+   "title_ja": "日韓のLNG共同調達で費用削減との試算",
+   "fact_ja": "大韓商工会議所は、日本とLNGを共同購入すれば韓国は年間約1614億ウォンの費用を削減できるとする報告書を発表した。",
+   "category": "エネルギー・資源",
+   "target": "日韓LNG共同調達構想",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T03:00:00+00:00",
+   "updated_at": "2026-12-10T03:00:00+00:00"
+  },
+  {
+   "id": "1b5dff80-4554-451a-9fa4-09431569dde0",
+   "title_ja": "最高裁大法廷、同性婚訴訟の弁論を2027年3月に設定",
+   "fact_ja": "最高裁大法廷は同性婚を認めない民法・戸籍法の規定をめぐる6件の訴訟について、2027年3月24日に弁論を開くと決めた。",
+   "category": "社会政策",
+   "target": "同性婚を認めない民法・戸籍法の規定",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T03:35:00+00:00",
+   "updated_at": "2026-12-10T09:14:55+00:00"
+  },
+  {
+   "id": "eb96bc03-41e6-499e-a058-8e178c505eba",
+   "title_ja": "労政審が「つながらない権利」の明文化で合意",
+   "fact_ja": "厚労省の労働政策審議会が、勤務時間外の業務連絡を制限する「つながらない権利」の定義などを法や指針に明記することで合意した。連続勤務を最長13日に制限する方向でも意見が一致した。",
+   "category": "社会政策",
+   "target": "勤務時間外連絡を拒否する権利の法制化",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T06:13:54+00:00",
+   "updated_at": "2026-12-10T06:13:54+00:00"
+  },
+  {
+   "id": "f415e4ec-fd15-4395-9240-9b4d34517dc8",
+   "title_ja": "長崎の小学生が教諭の「ゴキブリ」発言で市を提訴",
+   "fact_ja": "長崎地裁に、公立小の教諭に繰り返し「ゴキブリ」と呼ばれた児童が、市に500万円の賠償を求める訴訟を起こしたと共同通信が報じた。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T06:17:04+00:00",
+   "updated_at": "2026-12-10T06:17:04+00:00"
+  },
+  {
+   "id": "870bd979-f0a4-4919-8bac-a3013e41ba5b",
+   "title_ja": "土地調査法改正案が参院内閣委を通過",
+   "fact_ja": "防衛・海保の重要施設の周辺約1キロなどに新たな規制区域を設ける土地調査法改正案が参院内閣委員会を通過し、参院本会議で成立する見通し。",
+   "category": "安全保障",
+   "target": "土地調査法改正案による土地取得規制",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T07:50:00+00:00",
+   "updated_at": "2026-12-10T07:50:00+00:00"
+  },
+  {
+   "id": "4fdb73bb-eac8-44e8-94b7-6222f20a1a95",
+   "title_ja": "探査機「みお」が日欧の水星探査の機体から分離",
+   "fact_ja": "日欧共同の水星探査ミッションで、日本の探査機「みお」が分離したとCGTNが報じた。",
+   "category": "科学技術政策",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T08:01:00+00:00",
+   "updated_at": "2026-12-10T08:01:00+00:00"
+  },
+  {
+   "id": "5c299a17-666a-4694-914a-dd2afa3b9bd6",
+   "title_ja": "観光地で二重価格の導入が広がる",
+   "fact_ja": "北海道美瑛町の駐車料金や小田原城の入場料など、オーバーツーリズム対策や維持費確保のため、観光地で外来訪問者向けの高い料金設定が広がっている。",
+   "category": "社会政策",
+   "target": "観光地での二重価格の導入",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T08:15:00+00:00",
+   "updated_at": "2026-12-10T08:15:00+00:00"
+  },
+  {
+   "id": "41eae9bd-d43a-4c6a-afe8-403ca517a6df",
+   "title_ja": "在日外国人のひとり親が日本の社会保障を利用",
+   "fact_ja": "日本在住のフィリピン出身のひとり親の女性が、公的給付や支援制度を使いながら子育てをしている。国内のひとり親世帯は約120万で、外国人の人数は公式統計にない。",
+   "category": "社会政策",
+   "target": "外国人ひとり親への社会保障制度",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T09:00:00+00:00",
+   "updated_at": "2026-12-10T09:00:00+00:00"
+  },
+  {
+   "id": "7a042569-90ef-4a33-8300-20a045fd98e0",
+   "title_ja": "日航機が仙台空港に緊急着陸",
+   "fact_ja": "女満別発羽田行きの日航機が、機内に煙の疑いがあるとして仙台空港に緊急着陸した。けが人は出ていない。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T11:02:00+00:00",
+   "updated_at": "2026-12-10T11:02:00+00:00"
+  },
+  {
+   "id": "0856af26-05a5-4520-9cc2-ea7d1b133f43",
+   "title_ja": "気象庁がエルニーニョ現象の春までの継続を発表",
+   "fact_ja": "気象庁は、エルニーニョ現象が春にかけて続き、徐々に弱まるとの見通しを示した。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T13:01:00+00:00",
+   "updated_at": "2026-12-10T13:01:00+00:00"
+  },
+  {
+   "id": "f4fb64b1-6dc1-48ec-89ec-a6b6d15db9ba",
+   "title_ja": "中国東北部に残る植民地期の遺構を中国メディアが報道",
+   "fact_ja": "中国国営系メディアが、中国東北部に残る日本の植民地支配期の遺構を取り上げた。",
+   "category": "歴史認識",
+   "target": "日本の植民地支配への向き合い方",
+   "judged_count": 0,
+   "first_seen": "2026-12-10T15:26:00+00:00",
+   "updated_at": "2026-12-10T15:26:00+00:00"
   }
  ],
  "articles": [
@@ -42334,10 +42980,10 @@
    "id": "8e46cd05-b325-4c51-8337-f780f0d94417",
    "fetched_at": "2026-10-08T00:56:30.233405+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "大和証券や日経など各社が不正アクセスを公表し、数百万人に被害の恐れがあると伝える。",
-   "angle": "被害の広がり",
-   "tone": "neu",
-   "evidence": "put millions at risk of identity theft",
+   "summary_ja": "大和証券など多くの企業が流出を公表し、数百万人が被害を受けるおそれがあると伝える。",
+   "angle": "被害の拡大",
+   "tone": "crit",
+   "evidence": "putting millions at risk of identity theft",
    "processed_at": "2026-10-08T00:58:10.695996+00:00",
    "relevant": true,
    "basis": "body"
@@ -42834,8 +43480,8 @@
    "id": "02932896-46bf-4286-993d-721ee65081f4",
    "fetched_at": "2026-10-09T01:10:39.626371+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "警察庁がランサムウェア集団Qilinの被害を日本で53社と発表し、各社の流出も伝える。",
-   "angle": "ランサム被害件数",
+   "summary_ja": "警察庁によると、ランサムウェア集団Qilinに日本の53社が狙われた。ローソンなどの流出も伝える。",
+   "angle": "Qilinの被害",
    "tone": "neu",
    "evidence": "53 companies in Japan have been targeted",
    "processed_at": "2026-10-09T01:13:35.254167+00:00",
@@ -43362,10 +44008,10 @@
    "id": "5d67708d-f021-4f73-9f47-03e3bf3fb99e",
    "fetched_at": "2026-10-09T01:10:48.983885+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "企業の情報流出が異例の多さになりそうで、新法で足りるのかを問う解説。",
-   "angle": "対策の十分さ",
+   "summary_ja": "流出急増の背景と対策を解説し、新法で足りるのかを問う。専門家は氷山の一角と見る。",
+   "angle": "背景と対策",
    "tone": "crit",
-   "evidence": "will they be enough?",
+   "evidence": "may be just the tip of the iceberg",
    "processed_at": "2026-10-09T01:13:35.254167+00:00",
    "relevant": true,
    "basis": "body"
@@ -43760,10 +44406,10 @@
    "id": "4e2eb8d6-9e1c-4347-8fcc-8d16a3b8806b",
    "fetched_at": "2026-10-10T00:43:06.622927+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "AIが攻撃の敷居を下げ、日韓の企業が防御強化を急ぐと専門家の声を交え伝える。",
-   "angle": "AIと攻撃",
-   "tone": "neu",
-   "evidence": "AI may be lowering the bar for criminals",
+   "summary_ja": "AIが攻撃の敷居を下げ、日韓企業が防御強化を急ぐと伝える。日本は「絨毯爆撃」状態との専門家の声を載せる。",
+   "angle": "AIによる攻撃",
+   "tone": "crit",
+   "evidence": "Japan is essentially being subjected to carpet bombing",
    "processed_at": "2026-10-10T00:47:01.628419+00:00",
    "relevant": true,
    "basis": "body"
@@ -44065,10 +44711,10 @@
    "id": "3bd708ac-1bb2-42ed-9b9a-86b4328075a7",
    "fetched_at": "2026-10-10T00:43:50.719953+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "日韓でAIが攻撃を容易にしていると、事案数の増加や政府の対応とともに伝える。",
-   "angle": "AIと攻撃",
-   "tone": "neu",
-   "evidence": "Japan is essentially being subjected to carpet-bombing",
+   "summary_ja": "AIが攻撃を容易にしているとして日韓の被害を伝え、日本の件数が2025年全体を超えたとする。",
+   "angle": "AIによる攻撃",
+   "tone": "crit",
+   "evidence": "more cybersecurity incidents in the first nine months than whole of 2025",
    "processed_at": "2026-10-10T00:45:31.053510+00:00",
    "relevant": true,
    "basis": "body"
@@ -44529,10 +45175,10 @@
    "id": "c1bea88a-55f9-462b-8825-998e02aad867",
    "fetched_at": "2026-10-10T00:43:56.755083+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "旅行会社で最大1464万件の顧客情報流出の恐れが出たと伝える。",
-   "angle": "旅行業の被害",
-   "tone": "neu",
-   "evidence": "up to 14.64 million customer records may be at risk",
+   "summary_ja": "旅行会社で流出が相次ぎ、スカイチケットでは最大1464万件の記録が危険にさらされた。",
+   "angle": "旅行業界の被害",
+   "tone": "crit",
+   "evidence": "raising concerns that customers' personal information might have been compromised",
    "processed_at": "2026-10-10T00:47:01.628419+00:00",
    "relevant": true,
    "basis": "body"
@@ -45503,10 +46149,10 @@
    "id": "4cf9b7a3-97d6-4c7d-b55d-9c3e21d1d8e7",
    "fetched_at": "2026-10-11T00:12:45.351100+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "JR東日本やブックオフなどで大規模な顧客情報流出が判明したと伝える。",
-   "angle": "被害の広がり",
+   "summary_ja": "JR東日本やJR九州、ブックオフで大規模流出が判明したと伝える。",
+   "angle": "被害の拡大",
    "tone": "neu",
-   "evidence": "More Japanese companies have revealed",
+   "evidence": "More Japanese companies have revealed major customer data breaches",
    "processed_at": "2026-10-11T00:14:12.040365+00:00",
    "relevant": true,
    "basis": "body"
@@ -46116,10 +46762,10 @@
    "id": "faeca6c6-b84b-4545-b80d-4940c727a908",
    "fetched_at": "2026-10-12T00:28:57.144717+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "流出の増加で、電機大手にサイバー防御の相談が殺到している。",
-   "angle": "防御需要の増加",
-   "tone": "neu",
-   "evidence": "flurry of inquiries about their cyberdefense services",
+   "summary_ja": "流出の増加を受け、電機大手にサイバー防御サービスの問い合わせが殺到している。",
+   "angle": "対策需要",
+   "tone": "none",
+   "evidence": "",
    "processed_at": "2026-10-12T00:31:24.600012+00:00",
    "relevant": true,
    "basis": "body"
@@ -47542,8 +48188,8 @@
    "id": "912bc5f4-3a2f-41ce-b2db-0809df7b01e2",
    "fetched_at": "2026-10-14T00:15:15.870116+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ランサムウェア攻撃が日本に広がり、AIが攻撃を容易にしている可能性を指摘する。",
-   "angle": "AIと攻撃",
+   "summary_ja": "日本を襲ったランサムウェア攻撃をAIが容易にした可能性があると見出しで伝える。",
+   "angle": "AIの関与",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-10-14T00:20:12.527685+00:00",
@@ -49890,8 +50536,8 @@
    "id": "5d99c265-1fdc-45ff-94a9-3608c2bf693b",
    "fetched_at": "2026-10-14T23:53:48.914394+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "情報流出後に何が起きるのか、専門家の話で利用者向けに解説する。",
-   "angle": "利用者の備え",
+   "summary_ja": "流出後に情報がどう扱われ、利用者がどう身を守れるかを専門家の話で解説する。",
+   "angle": "利用者の対処",
    "tone": "neu",
    "evidence": "some are left wondering what happens after a theft",
    "processed_at": "2026-10-14T23:56:50.150038+00:00",
@@ -50432,10 +51078,10 @@
    "id": "2427d023-e9fc-4fb3-897f-5a861c4402e7",
    "fetched_at": "2026-10-15T23:39:37.075284+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "AIを使うハッカーが日本企業の放置された防御を突破していると伝える。",
-   "angle": "防御の弱さ",
+   "summary_ja": "AIで武装したハッカーが日本企業の手薄な守りを突破していると見出しで伝える。",
+   "angle": "企業の備え不足",
    "tone": "crit",
-   "evidence": "tear through corporate Japan’s neglected defences",
+   "evidence": "AI-armed hackers tear through corporate Japan's neglected defences",
    "processed_at": "2026-10-15T23:42:18.143115+00:00",
    "relevant": true,
    "basis": "headline"
@@ -52096,10 +52742,10 @@
    "id": "efda1f78-a3b5-49c8-891e-89fbb836ae47",
    "fetched_at": "2026-10-16T23:29:56.147661+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "日韓で数千万件が流出し、新法も不十分で、委託先依存が弱点と指摘する。",
-   "angle": "対策の限界",
+   "summary_ja": "日韓でAI攻撃が続き、数千万件が流出。委託先依存の弱点と現行法の不十分さを指摘する。",
+   "angle": "委託先への依存",
    "tone": "crit",
-   "evidence": "appear to be inadequate to counter growing threats",
+   "evidence": "relentless wave of cyberattacks is smothering Japan and South Korea",
    "processed_at": "2026-10-16T23:33:26.840654+00:00",
    "relevant": true,
    "basis": "body"
@@ -52249,7 +52895,7 @@
    "id": "0a4ce801-6f50-4503-bedf-149091b0289e",
    "fetched_at": "2026-10-16T23:30:03.053760+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ジャパンタイムズ自身のサーバーへの不正アクセスと情報流出の可能性の続報。",
+   "summary_ja": "ジャパンタイムズ自社のサーバーへの不正アクセスと情報流出の可能性について経過を報告する。",
    "angle": "自社の被害報告",
    "tone": "none",
    "evidence": "",
@@ -53617,9 +54263,9 @@
    "id": "1da9da42-0836-44c5-94bd-96de3b9c8a87",
    "fetched_at": "2026-10-17T23:02:38.102058+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ヤマトの531万件など、各社が顧客情報の流出を新たに公表したと伝える。",
-   "angle": "被害の広がり",
-   "tone": "neu",
+   "summary_ja": "ヤマト運輸の後払いサービスで531万件が流出したと、さらに多くの企業が公表したと伝える。",
+   "angle": "被害の拡大",
+   "tone": "crit",
    "evidence": "Cyberattacks continue to menace Japan",
    "processed_at": "2026-10-17T23:04:11.003463+00:00",
    "relevant": true,
@@ -54565,10 +55211,10 @@
    "id": "16d64839-2438-4c91-996d-9b540a207b43",
    "fetched_at": "2026-10-18T23:02:36.421395+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "問題は新手のAI手法より規模の大きさで、サイバー犯罪が日常化したと論じる。",
-   "angle": "規模と日常化",
+   "summary_ja": "問題はAIの新手法より規模の大きさだと論じ、日本のランサムウェア被害は67%増と指摘する。",
+   "angle": "規模の大きさ",
    "tone": "crit",
-   "evidence": "alarming not because of some novel artificial intelligence hacking methods, but the sheer scale",
+   "evidence": "likely only the tip of the iceberg",
    "processed_at": "2026-10-18T23:04:07.564251+00:00",
    "relevant": true,
    "basis": "body"
@@ -55819,8 +56465,8 @@
    "id": "be7a4dce-61b7-4515-bffd-d94deeb398f5",
    "fetched_at": "2026-10-20T00:15:58.611471+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "帝国データバンク調査で、日本企業の16.2%が情報流出を経験したと伝える。",
-   "angle": "調査結果",
+   "summary_ja": "帝国データバンクの調査で、日本企業の16.2%が流出を経験し、大企業では3割に上った。",
+   "angle": "企業の被害率",
    "tone": "neu",
    "evidence": "16.2% of companies in Japan have experienced data breaches",
    "processed_at": "2026-10-20T00:19:30.498210+00:00",
@@ -56916,10 +57562,10 @@
    "id": "63a0e5e3-66a7-48d3-9ccd-8d2892ff4a75",
    "fetched_at": "2026-10-20T23:48:27.419133+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "GMO系の調査で、中国系AIのArtexが日本企業への攻撃に使われたと伝える。",
+   "summary_ja": "GMO系の調査で中国系AIエージェントArtexの使用が判明した。古川担当相は悪用の有無を分析中と述べた。",
    "angle": "中国系AIの関与",
    "tone": "neu",
-   "evidence": "China-linked artificial intelligence agent was identified",
+   "evidence": "China-linked AI penetration tool",
    "processed_at": "2026-10-20T23:50:12.041230+00:00",
    "relevant": true,
    "basis": "body"
@@ -57380,8 +58026,8 @@
    "id": "1e7a9f7e-4e66-417c-8dca-4406ebb696d2",
    "fetched_at": "2026-10-20T23:48:31.733502+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "中国製AIツールが攻撃に使われたとGMO系が発表し、韓国の事案との類似を指摘。",
-   "angle": "中国系AIの関与",
+   "summary_ja": "GMO系の調査で、日本企業への攻撃に中国製AIツールArtexが使われたと伝える。",
+   "angle": "中国製AIの使用",
    "tone": "neu",
    "evidence": "Chinese-developed artificial intelligence tool was used",
    "processed_at": "2026-10-20T23:51:46.195341+00:00",
@@ -58698,10 +59344,10 @@
    "id": "bd4428e2-34bc-469c-9fb6-c3cf012f901e",
    "fetched_at": "2026-10-21T23:59:50.006066+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "流出を受け、大手銀行がICチップによる本人確認への移行を加速している。",
-   "angle": "本人確認の転換",
+   "summary_ja": "流出を受け、大手銀行がICチップによる本人確認へ移行を加速している。",
+   "angle": "本人確認の変化",
    "tone": "neu",
-   "evidence": "their moves accelerated further",
+   "evidence": "moves accelerated further",
    "processed_at": "2026-10-22T00:03:25.962697+00:00",
    "relevant": true,
    "basis": "body"
@@ -60983,7 +61629,7 @@
    "id": "537c204a-127f-4e1a-9b44-aec6cd2a7ecc",
    "fetched_at": "2026-10-23T23:50:59.863954+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ジャパンタイムズのグループサーバーへの不正アクセスに関する取引先向けの続報。",
+   "summary_ja": "ジャパンタイムズ自社サーバーへの不正アクセスについて、取引先と元従業員向けに続報を出した。",
    "angle": "自社の被害報告",
    "tone": "none",
    "evidence": "",
@@ -61668,10 +62314,10 @@
    "id": "3d8dc0fa-b478-47f7-a082-fa7e3b5efdd6",
    "fetched_at": "2026-10-24T23:07:06.769616+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "スマホアプリの脆弱性が攻撃の背景にある可能性を研究機関が指摘したと伝える。",
+   "summary_ja": "NICTの分析では、スマホアプリの脆弱性が攻撃の一因の可能性があり、AIで自動化された疑いもある。",
    "angle": "アプリの脆弱性",
    "tone": "neu",
-   "evidence": "Vulnerabilities found in smartphone apps may be behind",
+   "evidence": "possibility that AI is being used to automate them",
    "processed_at": "2026-10-24T23:08:41.345201+00:00",
    "relevant": true,
    "basis": "body"
@@ -61817,10 +62463,10 @@
    "id": "82995abf-a11d-4b9e-a6d8-810130203a7d",
    "fetched_at": "2026-10-24T23:07:10.638680+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "GMOが不正アクセスを受け、政府に積極的サイバー防御を要請し補償を表明した。",
+   "summary_ja": "GMOが外為取引サーバーへの不正アクセスを受け、政府に能動的サイバー防御を要請し、損失を補償する。",
    "angle": "GMOの要請",
-   "tone": "neu",
-   "evidence": "urgent request for the Japanese government",
+   "tone": "crit",
+   "evidence": "urgent request for the Japanese government to implement active cyberdefense",
    "processed_at": "2026-10-24T23:08:41.345201+00:00",
    "relevant": true,
    "basis": "body"
@@ -63231,8 +63877,8 @@
    "id": "4164f73a-eeb6-4cab-8f65-50464f19ed7f",
    "fetched_at": "2026-10-27T00:21:37.776512+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "企業が補償に動くなか攻撃が経済への懸念を招き、防御費用の増加も見込まれると伝える。",
-   "angle": "補償と費用負担",
+   "summary_ja": "GMOやパーク24が補償に動く。対策費の負担増や経済への懸念も伝える。",
+   "angle": "補償と経済影響",
    "tone": "crit",
    "evidence": "exposed weaknesses in Japanese companies' ability to protect",
    "processed_at": "2026-10-27T00:25:18.018432+00:00",
@@ -63346,7 +63992,7 @@
    "id": "8bfcae4e-7f67-4473-8277-6813257ac6c2",
    "fetched_at": "2026-10-27T00:21:41.245361+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "大規模攻撃を受け、日本企業が顧客への補償に動くと伝える。",
+   "summary_ja": "大規模サイバー攻撃を受け、日本企業が顧客に補償すると見出しで伝える。",
    "angle": "企業の補償",
    "tone": "none",
    "evidence": "",
@@ -63613,8 +64259,8 @@
    "id": "e1e65cff-18a6-49e3-8a03-c672518ae6f9",
    "fetched_at": "2026-10-27T00:23:30.731115+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ハッキングが事業と経済の安定に及ぼす影響で、企業が補償に動くと伝える。",
-   "angle": "補償と経済安定",
+   "summary_ja": "ハッキングが事業と経済の安定に影響し、日本企業が利用者に補償すると見出しで伝える。",
+   "angle": "補償と経済影響",
    "tone": "none",
    "evidence": "",
    "processed_at": "2026-10-27T00:28:26.642566+00:00",
@@ -63865,10 +64511,10 @@
    "id": "eb52c879-bf50-4c38-801a-786365000ee8",
    "fetched_at": "2026-10-27T00:23:34.268539+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "GMOの補償や株価急落、首相の緊急対策表明など、攻撃が経済を揺らすと伝える。",
-   "angle": "補償と市場影響",
+   "summary_ja": "GMOの補償と高市首相の緊急対策表明を伝える。株価は約16%下落し、PHP脆弱性も取り上げる。",
+   "angle": "補償と株価",
    "tone": "crit",
-   "evidence": "Japanese companies are being roiled by attacks",
+   "evidence": "The internet itself is now starting to break down",
    "processed_at": "2026-10-27T00:25:18.018432+00:00",
    "relevant": true,
    "basis": "body"
@@ -64726,10 +65372,10 @@
    "id": "7c4662e0-d236-44bb-a85d-714aae6d594a",
    "fetched_at": "2026-10-27T00:23:39.292704+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "AIが言語の壁を下げ、企業の組織的な対策の遅れも被害を広げたと専門家が語る。",
-   "angle": "言語の壁と対策遅れ",
+   "summary_ja": "AIが言語の壁を下げ、日本が標的に。企業の対策投資の遅れも要因だと専門家は指摘する。",
+   "angle": "AIと企業の備え",
    "tone": "crit",
-   "evidence": "Japanese companies are lagging behind",
+   "evidence": "Japanese companies are lagging behind in their organizational approach",
    "processed_at": "2026-10-27T00:26:46.674240+00:00",
    "relevant": true,
    "basis": "body"
@@ -64777,10 +65423,10 @@
    "id": "a08ff4d4-b9da-4ebc-ba2d-15ebd65cfee7",
    "fetched_at": "2026-10-27T00:23:39.293838+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "GMOのFX向けクラウドが攻撃され、補償と政府への支援要請を伝える。",
-   "angle": "GMOの被害と対応",
+   "summary_ja": "GMOが全利用者に5,000円を支払い、政府に能動的サイバー防御の発動を求めた経緯を伝える。",
+   "angle": "GMOの対応",
    "tone": "neu",
-   "evidence": "asked the Japanese government to invoke its new Active Cyber Defense",
+   "evidence": "had no intention of complying and would handle the matter with police",
    "processed_at": "2026-10-27T00:25:18.018432+00:00",
    "relevant": true,
    "basis": "body"
@@ -67409,9 +68055,9 @@
    "id": "879882be-df7c-446e-8d76-1278a0efed1c",
    "fetched_at": "2026-10-29T00:49:07.593311+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "公開サイトやアプリを狙う攻撃が昨年の2.6倍で、AIが脆弱性発見を容易にしたとみられる。",
-   "angle": "AIと攻撃増",
-   "tone": "neu",
+   "summary_ja": "Webサイトやアプリを狙う攻撃が前年比2.6倍で、AIが弱点探しを容易にしたとみられる。",
+   "angle": "AIと攻撃の急増",
+   "tone": "crit",
    "evidence": "2.6 times the total for all of last year",
    "processed_at": "2026-10-29T00:55:42.102491+00:00",
    "relevant": true,
@@ -67657,8 +68303,8 @@
    "id": "b2331143-a3c9-4310-bd92-22d3fab4c6f2",
    "fetched_at": "2026-10-29T00:49:08.219106+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "委託先を信頼しすぎる体質が流出の背景にあると専門家が指摘し、AIの影響には慎重。",
-   "angle": "委託先管理",
+   "summary_ja": "専門家は、委託先の管理を過信する体質が流出の背景だと指摘する。AIを断定的な原因とはしない。",
+   "angle": "委託先の管理",
    "tone": "crit",
    "evidence": "companies too often assume their contractors have security under control",
    "processed_at": "2026-10-29T00:57:03.817165+00:00",
@@ -73513,10 +74159,10 @@
    "id": "6f0ef989-3383-42b3-adc2-2b01f27f556a",
    "fetched_at": "2026-11-03T02:53:42.633624+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "相次ぐ流出を受け、サイバー保険に加入する企業が増えていると伝える。",
+   "summary_ja": "流出を受けてサイバー保険に加入する企業が増え、ハッキングの財務リスクの大きさが示された。",
    "angle": "保険の需要",
    "tone": "neu",
-   "evidence": "how big a financial risk such hacks pose",
+   "evidence": "highlighting just how big a financial risk such hacks pose",
    "processed_at": "2026-11-03T02:56:53.847324+00:00",
    "relevant": true,
    "basis": "body"
@@ -75306,9 +75952,9 @@
    "id": "8cfde899-3982-4924-b6ae-46a80f74b104",
    "fetched_at": "2026-11-05T01:26:31.795562+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ムジでクレジットカード番号を含む情報が流出した恐れがあり、委託先経由の被害も続く。",
-   "angle": "被害の広がり",
-   "tone": "neu",
+   "summary_ja": "ムジでクレジット番号を含む約109万件が流出した可能性があり、ビックカメラなどにも波及した。",
+   "angle": "被害の拡大",
+   "tone": "crit",
    "evidence": "may have been leaked following unauthorised access",
    "processed_at": "2026-11-06T01:33:27.389121+00:00",
    "relevant": true,
@@ -75323,8 +75969,8 @@
    "id": "a9f06aaf-b903-4c82-85a8-effdc7afc32e",
    "fetched_at": "2026-11-05T01:26:31.796217+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ランサムウェア被害が1〜10月で239件と過去最多で、身代金支払いの実態も伝える。",
-   "angle": "ランサム急増",
+   "summary_ja": "1〜10月のランサムウェア被害は239件と過去最多になった。身代金支払い率や回復失敗も伝える。",
+   "angle": "ランサムウェア増加",
    "tone": "crit",
    "evidence": "setting a new annual record",
    "processed_at": "2026-11-06T01:33:27.389121+00:00",
@@ -80357,10 +81003,10 @@
    "id": "e60ad364-a7a7-44cf-9016-14226c0a27eb",
    "fetched_at": "2026-11-09T00:46:23.618354+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "中国の国家安全部が、日本企業の流出を外国諜報機関に悪用されうる安全保障上の危険と警告。",
-   "angle": "国家安全上の警告",
+   "summary_ja": "中国国家安全部が、日本の大規模流出は外国の情報機関に悪用され国家安全を脅かし得ると警告したと伝える。",
+   "angle": "国家安全の脅威",
    "tone": "crit",
-   "evidence": "exploited by foreign spy and intelligence agencies",
+   "evidence": "large-scale data leaks reflect underlying security weaknesses",
    "processed_at": "2026-11-09T00:48:12.300753+00:00",
    "relevant": true,
    "basis": "body"
@@ -81433,10 +82079,10 @@
    "id": "748f2a54-4f0a-48c7-9b06-678d04aa7f3b",
    "fetched_at": "2026-11-10T03:27:30.225387+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ニトリで最大3762万件の顧客情報が流出した恐れがあると伝える。",
+   "summary_ja": "ニトリで最大3762万件の顧客情報が流出した可能性があり、セガも委託先経由で被害を受けた。",
    "angle": "被害の規模",
    "tone": "neu",
-   "evidence": "up to 37.62 million of its customer records may have been leaked",
+   "evidence": "making it the latest Japanese company to announce a possible data breach",
    "processed_at": "2026-11-10T03:30:34.106977+00:00",
    "relevant": true,
    "basis": "body"
@@ -83031,7 +83677,7 @@
    "id": "b88d515e-b8f2-418e-9ee0-7a063e4ec2cf",
    "fetched_at": "2026-11-11T01:12:38.601257+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "流出が相次ぐなか、マイナンバー制度の安全性を問い、デジタル庁の説明を伝える。",
+   "summary_ja": "マイナンバー制度の安全性を問い直す。デジタル庁は分散管理で安全と説明している。",
    "angle": "マイナンバーの安全",
    "tone": "neu",
    "evidence": "Digital Agency maintains that the system is secure",
@@ -83348,8 +83994,8 @@
    "id": "22dd9839-82c4-4da4-b3b4-7aa3a45c8237",
    "fetched_at": "2026-11-12T02:12:38.456635+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "ロイター調査で日本企業の3分の1が攻撃を受け、対策費を増やす企業が多いと伝える。",
-   "angle": "企業調査",
+   "summary_ja": "ロイター調査で、日本企業の3分の1が今年攻撃を受けた。企業は対策費を増やす見通しだ。",
+   "angle": "企業の被害率",
    "tone": "neu",
    "evidence": "One-third of Japanese firms have been hit by cyberattacks",
    "processed_at": "2026-11-12T02:17:59.372943+00:00",
@@ -86612,9 +87258,9 @@
    "id": "3364bcef-4748-4305-91ec-f4e590de586c",
    "fetched_at": "2026-11-14T01:25:37.398810+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "攻撃の増加でセキュリティ企業への需要が急増し、特需が起きている。",
-   "angle": "セキュリティ特需",
-   "tone": "fav",
+   "summary_ja": "攻撃増加を受け、国内のセキュリティ企業に需要が急増していると伝える。",
+   "angle": "対策需要",
+   "tone": "neu",
    "evidence": "rapid increase in demand for a wide range of security services",
    "processed_at": "2026-11-14T01:27:20.610027+00:00",
    "relevant": true,
@@ -95370,10 +96016,10 @@
    "id": "a59f3e4c-0575-4f32-aeee-cef8d142163d",
    "fetched_at": "2026-11-21T02:07:46.756118+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "AI攻撃で日本の損保のサイバー保険請求が急増し、支払い増のリスクが高まる。",
+   "summary_ja": "AI攻撃で損保大手のサイバー保険請求が急増したが、業績への影響は限定的と伝える。",
    "angle": "保険請求の急増",
-   "tone": "crit",
-   "evidence": "raises the risk of costly payouts",
+   "tone": "neu",
+   "evidence": "has yet to translate into a significant earnings hit",
    "processed_at": "2026-11-21T02:11:05.512299+00:00",
    "relevant": true,
    "basis": "body"
@@ -98077,10 +98723,10 @@
    "id": "05806bca-6636-4860-bfb3-10c9d69cfc78",
    "fetched_at": "2026-11-24T05:17:01.976770+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "タワーレコードで約1020万件のログイン情報が流出し、ゾゾの事案にも続く。",
-   "angle": "被害の広がり",
-   "tone": "neu",
-   "evidence": "making it the nation’s latest retailer to disclose a data breach",
+   "summary_ja": "タワーレコードで約1020万件のログイン情報が流出し、ZOZOも1520万件に及んだ。",
+   "angle": "小売の被害",
+   "tone": "crit",
+   "evidence": "latest retailer to disclose a data breach",
    "processed_at": "2026-11-24T05:18:51.636988+00:00",
    "relevant": true,
    "basis": "body"
@@ -111894,8 +112540,8 @@
    "id": "6dc1f43a-f64c-4d3f-80ce-7212edc25592",
    "fetched_at": "2026-12-06T02:16:13.918794+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "メール配信など外部委託サービス経由の流出が急増していると調査が示した。",
-   "angle": "委託先経由の流出",
+   "summary_ja": "メール配信など委託サービス経由の流出が急増していると調査が示した。",
+   "angle": "委託サービス経由",
    "tone": "crit",
    "evidence": "Data breaches via outsourced third-party services surge",
    "processed_at": "2026-12-06T02:18:20.274912+00:00",
@@ -115921,7 +116567,7 @@
    "id": "79b15b9b-d861-4910-8c5d-5001b65e5c1a",
    "fetched_at": "2026-12-09T05:35:24.304123+00:00",
    "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
-   "summary_ja": "1〜11月の流出は6.66億件に上り、前年の13.4倍に急増したと調査が示した。",
+   "summary_ja": "1〜11月の流出は前年全体の13.4倍の6.66億件になった。Araraで8100万件が流出した。",
    "angle": "流出件数の急増",
    "tone": "crit",
    "evidence": "rocketed 70-fold from a year earlier",
@@ -116303,8 +116949,8 @@
    "angle": null,
    "tone": null,
    "evidence": null,
-   "processed_at": null,
-   "relevant": null
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
   },
   {
    "outlet_id": "japanforward",
@@ -116338,6 +116984,2065 @@
    "processed_at": "2026-12-09T05:37:24.423369+00:00",
    "relevant": true,
    "basis": "body"
+  },
+  {
+   "outlet_id": "nyt",
+   "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
+   "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
+   "published_at": "2026-12-10T05:25:22+00:00",
+   "kind": "news",
+   "id": "91652e63-1094-4436-893d-da6b59bde4e2",
+   "fetched_at": "2026-12-10T09:24:50.357925+00:00",
+   "event_id": "b4476c95-915a-4f6c-b7b5-4442a631bd2a",
+   "summary_ja": "ホンダがEV戦略の失敗を受けCEOを交代し、若い技術者を起用する。",
+   "angle": "EV失敗後の交代",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "nyt",
+   "url": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
+   "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
+   "published_at": "2026-12-10T05:45:50+00:00",
+   "kind": "news",
+   "id": "f8f34268-887e-4502-ae95-cf9698227d1f",
+   "fetched_at": "2026-12-10T09:24:50.359040+00:00",
+   "event_id": "f0b5ca21-3861-4a3a-810d-2f20112cf14c",
+   "summary_ja": "ロシアの裁判所が北海道新聞記者の拘束を3カ月延長した。",
+   "angle": "拘束延長",
+   "tone": "neu",
+   "evidence": "accused of espionage, which he denies",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "nyt",
+   "url": "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html",
+   "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
+   "published_at": "2026-12-09T22:00:07+00:00",
+   "kind": "news",
+   "id": "71426a4b-503e-42e6-9bc8-db1838e00793",
+   "fetched_at": "2026-12-10T09:24:50.360012+00:00",
+   "event_id": "14fb7acc-f380-4169-8c2a-4faa96cce76b",
+   "summary_ja": "物価高でケーキや旅行、サンタの赤い衣装にまで影響し、低予算のクリスマスになっていると伝える。",
+   "angle": "物価高の影響",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "wsj",
+   "url": "https://www.wsj.com/business/airlines/japan-airlines-cancels-more-than-100-domestic-flights-on-equipment-issues-fe85ba62?mod=rss_worldnews",
+   "title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues",
+   "published_at": "2026-12-09T09:45:00+00:00",
+   "kind": "news",
+   "id": "aabd3420-38ed-4369-8a46-93e85f1d2eb5",
+   "fetched_at": "2026-12-10T09:24:50.727414+00:00",
+   "event_id": "dc388753-815d-4a4d-8b92-a0759cb0aabc",
+   "summary_ja": "JALが国内線100便超を欠航、燃料高に続く打撃と伝える。",
+   "angle": "欠航と業績",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "published_at": "2026-12-09T14:14:29+00:00",
+   "kind": "news",
+   "id": "b033089f-8417-40d2-8ba6-b08abed134c1",
+   "fetched_at": "2026-12-10T09:24:51.177385+00:00",
+   "event_id": "dc388753-815d-4a4d-8b92-a0759cb0aabc",
+   "summary_ja": "アマデウス社の障害で日本各地の空港で欠航が出て、約1万4千人が影響を受けた。",
+   "angle": "旅客への影響",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/asia/japan-hong-kong-airports-flights-delay-cancellations-system-malfunction-6649331",
+   "title": "Airline system problems disrupt flights and check-ins at Japan, Hong Kong airports",
+   "published_at": "2026-12-09T08:46:00+00:00",
+   "kind": "news",
+   "id": "944001ac-a0cd-4630-896b-11644d7943d5",
+   "fetched_at": "2026-12-10T09:24:51.577677+00:00",
+   "event_id": "dc388753-815d-4a4d-8b92-a0759cb0aabc",
+   "summary_ja": "JALで110便超が欠航し、香港でも搭乗手続きに遅れが出た。",
+   "angle": "欠航と遅れ",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/lifestyle/dining/im-donut-singapore-ion-orchard-nama-doughnuts-6682371",
+   "title": "I'm Donut Singapore: Famous Japanese nama doughnuts arrive at Ion Orchard with pandan and kaya flavours",
+   "published_at": "2026-12-10T08:53:00+00:00",
+   "kind": "news",
+   "id": "fadfb8c3-1e94-4927-a76d-0831c121cb70",
+   "fetched_at": "2026-12-10T09:24:51.578505+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-6667511",
+   "title": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+   "published_at": "2026-12-10T03:01:24+00:00",
+   "kind": "news",
+   "id": "16642a39-586b-4dc7-aaca-ca61ec3b7c2a",
+   "fetched_at": "2026-12-10T09:24:51.579262+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/sport/jones-stay-japan-coach-through-2027-world-cup-6664576",
+   "title": "Jones to stay on as Japan coach through 2027 World Cup",
+   "published_at": "2026-12-10T02:24:52+00:00",
+   "kind": "news",
+   "id": "89253275-5506-47b1-ad82-aff0984f7502",
+   "fetched_at": "2026-12-10T09:24:51.580004+00:00",
+   "event_id": "554dd7ae-963b-4f7f-8730-dec75a81ab59",
+   "summary_ja": "日本代表がジョーンズ監督を2027年W杯まで続投させると報じられた。",
+   "angle": "監督続投",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/advertorial/beyond-ski-slopes-why-japans-hakuba-attracting-fresh-investment-6568846",
+   "title": "Beyond the ski slopes: Why Japan’s Hakuba is attracting fresh investment",
+   "published_at": "2026-12-10T01:56:20+00:00",
+   "kind": "news",
+   "id": "81b6deb3-58f3-421c-a802-e9b4d822cbbb",
+   "fetched_at": "2026-12-10T09:24:51.580769+00:00",
+   "event_id": "e12d68bd-b194-4b88-9679-7e82145fe420",
+   "summary_ja": "白馬が外国人スキー客に人気で、ホテル開発や地価上昇など投資が集まっている。",
+   "angle": "投資の拡大",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/hondas-new-boss-wants-restore-youthfulness-struggling-automaker-6660371",
+   "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
+   "published_at": "2026-12-10T00:18:00+00:00",
+   "kind": "news",
+   "id": "37501d80-e3bf-4e4f-878b-2ff4ef2641d4",
+   "fetched_at": "2026-12-10T09:24:51.581514+00:00",
+   "event_id": "b4476c95-915a-4f6c-b7b5-4442a631bd2a",
+   "summary_ja": "ホンダが49歳の四竈氏を社長にすると発表し、若々しさの回復を目指すと伝える。",
+   "angle": "社長交代",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/japan-wholesale-inflation-accelerates-bolstering-case-boj-rate-hikes-6660356",
+   "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
+   "published_at": "2026-12-10T00:05:41+00:00",
+   "kind": "news",
+   "id": "91539a96-b5db-474f-824d-c8531d3d6fbb",
+   "fetched_at": "2026-12-10T09:24:51.582268+00:00",
+   "event_id": "b607ea41-502a-42e8-adff-df385fe4c0c4",
+   "summary_ja": "11月の企業物価が予想を上回り、日銀の追加利上げ観測を後押ししていると報じた。",
+   "angle": "物価と利上げ",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "koreaherald",
+   "url": "https://www.koreaherald.com/article/10965628",
+   "title": "Japanese dominates foreign language choices on Korea's Suneung",
+   "published_at": "2026-12-10T05:00:28+00:00",
+   "kind": "news",
+   "id": "182a3909-4f4f-4377-96d9-8873741a3207",
+   "fetched_at": "2026-12-10T09:24:53.890702+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "koreaherald",
+   "url": "https://www.koreaherald.com/article/10965609",
+   "title": "An Se-young rallies past Miyazaki at BWF World Tour Finals, eyes record 12th title",
+   "published_at": "2026-12-10T04:51:46+00:00",
+   "kind": "news",
+   "id": "d93b0840-864b-4c12-8fa7-d9e8fa15a2c7",
+   "fetched_at": "2026-12-10T09:24:53.891405+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "koreaherald",
+   "url": "https://www.koreaherald.com/article/10965561",
+   "title": "US-NK dialogue only way to resolve NK nuclear issue: FM nominee Lim",
+   "published_at": "2026-12-10T04:32:35+00:00",
+   "kind": "news",
+   "id": "69bbd627-d3ea-417a-9ef5-cb317b762fba",
+   "fetched_at": "2026-12-10T09:24:53.892076+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "koreaherald",
+   "url": "https://www.koreaherald.com/article/10965330",
+   "title": "TWS goes double platinum in Japan with 2nd single",
+   "published_at": "2026-12-10T02:18:08+00:00",
+   "kind": "news",
+   "id": "fa60f973-085a-4b6c-9e1d-725dbcc4c8d5",
+   "fetched_at": "2026-12-10T09:24:53.892744+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/week-asia/people/article/3377551/japan-city-hit-us31000-lawsuit-over-teachers-cockroach-jibe-pupil",
+   "title": "Japan city hit with US$31,000 lawsuit over teacher’s ‘cockroach’ jibe at pupil",
+   "published_at": "2026-12-10T06:17:04+00:00",
+   "kind": "news",
+   "id": "3fa7b279-3a1d-4023-a511-cfad2700ef69",
+   "fetched_at": "2026-12-10T09:24:54.952683+00:00",
+   "event_id": "f415e4ec-fd15-4395-9240-9b4d34517dc8",
+   "summary_ja": "教諭に「ゴキブリ」と呼ばれた児童が長崎の市に賠償を求め提訴した。",
+   "angle": "教諭の発言",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/week-asia/politics/article/3377462/no-bases-no-pacts-japans-quiet-pacific-defence-bid",
+   "title": "No bases, no pacts? Japan’s quiet Pacific defence bid",
+   "published_at": "2026-12-10T00:00:16+00:00",
+   "kind": "news",
+   "id": "e04143c5-4122-4220-9d0e-c21c350f9e9c",
+   "fetched_at": "2026-12-10T09:24:54.953388+00:00",
+   "event_id": "98a0b3cf-42ec-4917-b7a2-1900bf2e1d0f",
+   "summary_ja": "茂木外相の歴訪で、日本がフィジーとトンガへ軍事支援を約束し、太平洋での安保の役割を広げていると分析。",
+   "angle": "太平洋の安保",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects",
+   "title": "Japan resists ‘unreasonable’ US demands to fund nuclear reactors, mineral projects",
+   "published_at": "2026-12-09T07:41:50+00:00",
+   "kind": "news",
+   "id": "5fe5bc95-3cb8-4634-a455-de993056df19",
+   "fetched_at": "2026-12-10T09:24:54.954096+00:00",
+   "event_id": "3359b877-fbdd-4e90-af5f-74cfb5b2be2b",
+   "summary_ja": "日本が米国の原発・鉱物事業への資金要求に抗議していると伝える。",
+   "angle": "対米投資要求",
+   "tone": "neu",
+   "evidence": "protested against US demands to fund small modular nuclear reactors",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/business/companies/article/3377579/major-makeover-shiseido-shut-last-self-owned-china-plant-amid-local-beauty-competition",
+   "title": "Major makeover: Shiseido to shut last self-owned China plant amid local beauty competition",
+   "published_at": "2026-12-10T09:00:15+00:00",
+   "kind": "news",
+   "id": "55add929-41d4-432c-ba89-7c81e19d5bfe",
+   "fetched_at": "2026-12-10T09:24:54.955425+00:00",
+   "event_id": "6ea4a3b2-3aab-4254-91a6-d45057980208",
+   "summary_ja": "資生堂が中国で唯一の自社工場の生産を年末で終えると伝える。",
+   "angle": "中国生産の撤収",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/hong-kong/article/3377273/battle-hong-kong-how-18-days-fighting-japan-unfolded-1941-scmp-archive",
+   "title": "Battle of Hong Kong: how 18 days of fighting with Japan unfolded in 1941 – SCMP archive",
+   "published_at": "2026-12-10T05:45:06+00:00",
+   "kind": "news",
+   "id": "e041e13f-f3f9-4d65-8bf5-7981660daac6",
+   "fetched_at": "2026-12-10T09:24:54.956143+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "welt",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkR4RTVROEZwYUM3UWVPLTduVThUbWUzMFRaMTltRDZ1dEhPa3kyZWs3d193c2xXcE5zTUtLRnlCa1RBcXF6Qk8yWHJrRDBPRWNwVWRtQmxXTXN0TFR4UHhYZFNMcFhTTnM3MjVkSjlWNHh6OFhma3czVko1Y0pBOHZzSkxDVVJuaXYzRHhoWnl6V0JrRkRaenZEcVhjMWhTcG9QeFA4QUlsOUtfVUNtVXo5MjNwMXdtdVFZNVpZYzE?oc=5",
+   "title": "Japan: Vom teuren Reiseland zum Lieblingsziel für Backpacker",
+   "published_at": "2026-12-09T21:05:47+00:00",
+   "kind": "news",
+   "id": "94730ed0-6582-429a-a79d-8b29cb5779f1",
+   "fetched_at": "2026-12-10T09:24:56.971916+00:00",
+   "event_id": "90587344-a370-43c2-a773-9e38ad0001ea",
+   "summary_ja": "日本が高額な旅行先からバックパッカーにも人気の旅行先に変わったと伝える。",
+   "angle": "旅行の割安感",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1375966.shtml",
+   "title": "Japanese cosmetics brand Shiseido says China one of its core markets, after announcing plans to shut down Shanghai plant",
+   "published_at": "2026-12-08T19:37:43+00:00",
+   "kind": "news",
+   "id": "a0cdcd45-5624-43c6-9168-e0b039caaca1",
+   "fetched_at": "2026-12-10T09:25:39.758172+00:00",
+   "event_id": "6ea4a3b2-3aab-4254-91a6-d45057980208",
+   "summary_ja": "資生堂が上海工場閉鎖後も中国は重要市場と表明したと伝える。",
+   "angle": "中国事業の再編",
+   "tone": "neu",
+   "evidence": "China remains one of Shiseido's most important strategic markets",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1375957.shtml",
+   "title": "China, Russia and Mongolia make rare public statement, Japan is feeling uneasy: Global Times editorial",
+   "published_at": "2026-12-08T18:41:23+00:00",
+   "kind": "news",
+   "id": "36d9a8cc-55b6-4312-92cb-dea1844a7679",
+   "fetched_at": "2026-12-10T09:25:39.758941+00:00",
+   "event_id": "0ea4507b-dc94-4e34-aace-7d21e23eb5db",
+   "summary_ja": "中露モンゴルの会合が日本に警告を発し、日本が動揺していると主張する社説。",
+   "angle": "日本への警告",
+   "tone": "crit",
+   "evidence": "Japan's rearmament ambitions; destroyer of the postwar order",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1375954.shtml",
+   "title": "Deadly shooting in Hiroshima",
+   "published_at": "2026-12-08T18:30:59+00:00",
+   "kind": "news",
+   "id": "5f6c7d6f-a999-49dd-abc4-d17d8eeae3c2",
+   "fetched_at": "2026-12-10T09:25:39.759632+00:00",
+   "event_id": "4d215664-c2bc-4f41-bf19-606b14686bef",
+   "summary_ja": "広島市の歯科医院で男性2人が銃で死亡しているのが見つかった。",
+   "angle": "事件の現場",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1375935.shtml",
+   "title": "China’s humanoid robots don’t threaten peace, Japan’s military buildup does",
+   "published_at": "2026-12-09T04:04:37+00:00",
+   "kind": "news",
+   "id": "59588924-c96e-409f-95ec-d5376d124a4a",
+   "fetched_at": "2026-12-10T09:25:39.761007+00:00",
+   "event_id": "3a89d755-55a4-489b-8cff-b75198b10708",
+   "summary_ja": "中国のロボット兵ではなく日本の軍備増強こそ平和の脅威だと主張する。",
+   "angle": "日本の軍拡批判",
+   "tone": "crit",
+   "evidence": "Japan's military expansion; counterstrike capability; break through its own defense restrictions",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "focustaiwan",
+   "url": "https://focustaiwan.tw/culture/202612100008",
+   "title": "24 deity statues depart Taiwan for Japan in cross-border temple exchange",
+   "published_at": "2026-12-10T05:50:49+00:00",
+   "kind": "news",
+   "id": "0456ba31-6132-4287-a29d-e1f27f5c1db2",
+   "fetched_at": "2026-12-10T09:25:40.554392+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-launches-fresh-ballistic-missile-as-japan-sounds-alarm-over-second-straight-day-of-tests/articleshow/136616263.cms",
+   "title": "North Korea fires ballistic missile for second day, Japan sounds alert",
+   "published_at": "2026-12-10T08:46:14+00:00",
+   "kind": "news",
+   "id": "f3ab71cd-43b9-40a7-91b9-f44c165b1b7c",
+   "fetched_at": "2026-12-10T09:25:41.696921+00:00",
+   "event_id": "5fa916a8-9307-479b-a76c-53370f155fb5",
+   "summary_ja": "北朝鮮が2日連続で弾道ミサイルとみられるものを発射し、日本政府が警戒情報を出した。",
+   "angle": "連続発射",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYnpINEtjcmc3QV9ldW51ZWF0dG1XWk1kZjlrNDVpLXJEU3BTOXFGbEZZQW5jTWZKWklmMEl5T3NtYm1QYVVUZk1iVHVUOXFUT2REVzhILWxOZ2JrSk9aUmdHa28wcVdFeHZPc2tDanBiY1N6czQ1dFFDaThBLVdXT0trWk51Yk9KdDhJY1dQV1RveU4xR2NBSjRxUHIzd2J3MEpwdk5HYVZ0a2pTQ2RmaG1JcU56a2hGdVFCcWJJSjJjVFltTWhoQi1pOTgyc2FFZ25UeGNsQ215Y08wMWd6MS1HWnl6aUMzUUh5RHhtRkk0RTZQYW9GR25WbzA0bXpMY0w5SnRZUGtnSTBmWU1F0gGUAkFVX3lxTFB2Q3IzREFCc210dHVSTm82WkEzcDM0OEd3d3czLVRrd2ZOaF9tRlZqLTFGN3ZlWng2XzFkYi1XNGZyQlowdDhXTmtaSy1QV0hJSUZSUGdlQjR1VUZLV0p4d1cyY0x1M0ZWTm9sRU1fRlJ1UTlzbmc2VGZmUkg5TGlWT242WlBRU0RlR0xyUF9Qdk9vUXlpc1RWR0w4dHZDNUkyYkV2dzZ0dE45VTFFUWdFemNVbjFzOXRacXlsZDJ0QnB2V2FQUTBWT3pHbmFRbUNnYk1SRElxZEg5UlhFZVQ0TzlULXNQYldYYUZmcGdsYXBGN21QRmFqWkxwb3VYZ25nV2hCQVRtWmJ5YjZ3MlZSand0SQ?oc=5",
+   "title": "North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests",
+   "published_at": "2026-12-10T08:46:00+00:00",
+   "kind": "news",
+   "id": "b66b85f2-54d9-4961-a1ed-db1faf307285",
+   "fetched_at": "2026-12-10T09:25:41.697724+00:00",
+   "event_id": "5fa916a8-9307-479b-a76c-53370f155fb5",
+   "summary_ja": "北朝鮮が2日連続で弾道ミサイルを発射し、日本が警戒を強めている。",
+   "angle": "連日のミサイル",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM2QyLWpWMGVLZG1leElPOFJqRURuN1BpTUFpdmY1QmNFODhLNndLMVo4TFhWaHdlTlhjNE83bmdqYjQtS2R1dGw0ZllZMFhaQmFJT3otelF3VGdhQU5LZ2FaTHA0dC1VckM5RGgzc0VaelFzU0pNb1dSTjdSbldnVUZWY1dMeWhqQTlrU19ybUlXWVdCNlVERXZmc3RKVlNuZFRhZzVTSm9fQk1VaXNPQ29mb3NNYVI3SE02bWZXUENrV1c4U1BSTnhXMHhYQ3JkR0Q3Z0RPeWdUS2YtdE96NUZlS0xMS0xJcGhnSUNhNHUtNGhQMzQ2bG1EcFN0Tlo4MmfSAYcCQVVfeXFMTzNKV0lpRVhMdTNZbloxb3dJQjF5cDg1ZG9CV0p5bW5KX2ZGVnhDSEFjMTRfWTVHSldsYll3MnFUZFluUlRaSkhaNlBSQWw4WEZGVU52V3JXMUZES0I2WDJMelBaWi1JajM2c19qcEV0bjIxYTRKWWJtZWVwYTczdG5fSFlvMS11SE81OEpBVkdqWVpRNXhEXzdQQl9OLTZiQWFtNnU2d3gwRUxac3lvQlJFbTJHVnIwMGFCYkdrMTN4NXYtZVdja1JNTDRyamRCZ01pR2Z6YlNfOUZDMFcwUkwwNHJBYmdISDBiT3dsN2ZoOXNGUnZUbGt3M2RvQWJ2dG5HNG42dE0?oc=5",
+   "title": "Japan flight disruption: Amadeus software outage hits JAL, ANA; over 9,000 passengers affected",
+   "published_at": "2026-12-09T09:49:00+00:00",
+   "kind": "news",
+   "id": "452a3c06-9452-4587-aac8-be822408e6e7",
+   "fetched_at": "2026-12-10T09:25:41.698504+00:00",
+   "event_id": "dc388753-815d-4a4d-8b92-a0759cb0aabc",
+   "summary_ja": "アマデウスのソフト障害でJALとANAに影響が出た。",
+   "angle": "障害の原因",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTzFFWXdUMUJ1SWViTE5rN3FqV2ZuWWxXWW5Oakd6cGpRTjhmdjdCV3NxMVA2czFvQjRVWGh1MlZwc2xvMnp3eklHQ2hMeFpQdkpmcGxNRWZCRHJoZ2J6N3ZFU3pGRHFrT3NSMWFPNWJsMlkyRHg1em43YmlhSGFxQVBWRUxESzE0OTlWaDVHaUZER3VyN28zVjVTbUVxQm5ieUZ1N0FidkhDbDc5YmNXc05pNlVGRHJreGl0VEpVMEN2ZjdQbWdObWZPQ0JZaTBMM2U3bnF1SmV2aFNpNTlKV1N3ZXZDSjJvWjQw0gHwAUFVX3lxTFAwck5qVjVMVldDR01uUm9NaElwcUY4Z1NqMzJTanFtd0tKT2R5aTlFdVVRV3RqYlBZakNpVG5XMi1iSkY5LXVHNnNBNTZhM2VDdmI3TFhvcjUzdGlTdjhVR0E3VEJ0cEZ2STFfR2EyVDVLckZIOEJ6dEJLOXJkV2xBVC1XUWYxdXVYbnNVQWdncXlWUnBqSVg3M0N0eDNhLXJGeG9ZUWh0UGZwQk5DX1NKcFZLMkJvWWxoMzhGWHZhNHppbnUycTNwZTBzMDJrMDBISERkZVhVZW92SmlNNzUwUVBjTHFnTEFKd1RZWmNUSw?oc=5",
+   "title": "Japan pushes back against US funding demands for nuclear, mineral projects",
+   "published_at": "2026-12-09T09:37:00+00:00",
+   "kind": "news",
+   "id": "8f7b775e-1338-4f20-8966-273843454e0b",
+   "fetched_at": "2026-12-10T09:25:41.699299+00:00",
+   "event_id": "3359b877-fbdd-4e90-af5f-74cfb5b2be2b",
+   "summary_ja": "日本が米国の資金拠出要求に反発していると伝える。",
+   "angle": "対米投資要求",
+   "tone": "neu",
+   "evidence": "Japan pushes back against US funding demands",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVEM5UWFaeGt6OHZ3TWVHb2M0dTdQekdTUlA1a1UyVHgyQUVnTXJXRVQ0RU1rUjRZWndvbDZyX0Z2dk0wc3FfdHFvRl9iMjl3SWVIS0EzN2N5WWVaTHo2ck1JSzl4Y2xJbmQwV1BZREtYa1E1YjZwTk8wVk90d2dmMHVfRWk3LUM3dmRSTlFtazlpZ0xZV0l6bHhqLTViNHhwc1hvdWdJak9nNHRyUk11aGx6RzlTZkVBR0FLenp0eXJDTUlwX3VHMjhLcXlEclIxdkVQOW5UNzZETE84ZUNmNTdKVzlhQdIB6wFBVV95cUxPMVNfMm5NUWQ4eUlTeVlCQm5xUjRISDVNVS1scEFQSFdKZ1NvNmZKRVJUaXJPbDE3UGRZaFZaa1dNQU5kOVY3cU91OE1veDBaaTFyR3RFUVVKRERjWm9oUEhGcnNPeDZnZ2JPRS1RN25wNTlGYWR1MjcxOW1ncG5KX2lRY0tQZW1OcFVsd2NseDJBOEF6V3pLSV9VYlZvMlBVNXp5Ykp5RmFwY1dHUzVBbzVuX1NfTDZqYzRzOVBZNFdacEtuNHBfbnpjUDRscnZZTUJrMnlsMkhmWERkNTdCelFIQUVIVHEtR1Zz?oc=5",
+   "title": "North Korea fires several ballistic missiles, lands outside Japan's EEZ; South Korea calls emergency meet",
+   "published_at": "2026-12-09T08:09:00+00:00",
+   "kind": "news",
+   "id": "aab78f2e-c685-46c7-a613-6d492a01c98a",
+   "fetched_at": "2026-12-10T09:25:41.700094+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcGtIT2o5c1FIYnJZSnJueGlCa1I3aldIakp6RWhLTThqWFNJalhSazVUTmlXa0FIYVQ2czZ3TDlYRlk0bkVLZDIzaE9iWHFKSVdLcGRTQ2phLTkxX3ZGeXh5QTNSSE5sbVZqc0daWWgxLUdNNXRjemwwcTNTNUlqVExaUU9rbEtDVWlzc01FZUZ2cHI0TXJrWFcwa1BIQmtqR3luZDMtMzRRRTNLRFhXUlV4eWRaX2w0QlgyRUdkQl9uclNEWVlkVVpOWWxNQWNBZDk5MnJBdUVGb2VyY3NLYmJtTEM4a2xHWVR3Z3FmTdIB9AFBVV95cUxNZEozREt1OGJ4SnBSUVR1d3JNUHRRN3lxbFVHZWZfdHdzNGg1NTVEQUxvZGR1V3dhaXFJOUVHSjJFb1dnUk0wZVIzRDZUbS12WW96NUFhcjlldlNybmlfemVSQ1VQaG0wLU82WGhpT2VIV3lfQXFWWlg3QktmaUU2MHZTM1F4U2RSSDVEX3Fxa3cwTmFiR25ZUGd5bHhOdDZKVzhZcjNpSlhZY0JRbTdxajgwSU9aWEtTdFNTQmwzVFZ3YWotUnVDSjk1QTlSbkF1SThGRlRBa1FacUowdWpnb1NvSFFISkFKclVPOVctd2o5T3Rn?oc=5",
+   "title": "Rare shooting in Japan: Two men dead after gunfire at Hiroshima dental clinic",
+   "published_at": "2026-12-09T06:05:00+00:00",
+   "kind": "news",
+   "id": "59dfcebe-ad59-4f50-aba9-2568f5b03c93",
+   "fetched_at": "2026-12-10T09:25:41.700883+00:00",
+   "event_id": "4d215664-c2bc-4f41-bf19-606b14686bef",
+   "summary_ja": "広島の歯科医院で銃撃があり男性2人が死亡したと伝える。",
+   "angle": "まれな銃撃",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX3Iwd2R3T2p2OFVkanNYbVVIX3MwaEVMY19Yb0pzUmZZQmF5dUpYUTZYdkZyc19pVnFXRklQTXRYMS0wazlEUWpwenAwSFBkQ0dBUlY4Z09ZNzRsVjNsU0hPYjFHZTFYYkFWVjdWQXZmR3VpcWNnWk9ZZHVUYmQtZnB5cUotQzNjdXNHQXhfMW9McF93ZVFuRS1INVB1OEEtbldVM3NXVHVvUEUzZlpieG1LWnliT0pfczhjeGRqTEVPcXNabHFvU2dBQ01KSnpOaUxlYjZTSkU2WGJRV1RQTXBIbTVSSnAyaU1yTUxn0gHzAUFVX3lxTFBLM0Fjd1NYNHVyeTl6VGU2MVdQQnpscnBQTk0zVE9CZHhmUlFSM0tIelh2a1BadklCcHV6ZUs4c3ROVWVzMVJMeFFNNHhTdkxIOXFjS2pBY3Zmckk0emtKQnN2M2QwY2JWOERQMGRHeTNQV3lHdTlVYW9JaEZ5MlN0VWVETlZMTmJ0Wld6clQxV2NYYlBubU1kVnA4VUxmRkNKTjNTYnZzUHVkczR1SDIyR2dLcFJXcllVU2J5WGJqMnY2QkxSSEE0WUZwNExqbGRvY3d4YnBCUHNCR2tTQWxiNkdUSmlpeW1NN2pFV3Z1UEk2NA?oc=5",
+   "title": "After Month-Long Pause, North Korea Unleashes Multiple Short-Range Missiles Near Japan",
+   "published_at": "2026-12-09T14:08:01+00:00",
+   "kind": "news",
+   "id": "738d1c8a-8072-4966-abb9-7cc906c41608",
+   "fetched_at": "2026-12-10T09:25:41.701663+00:00",
+   "event_id": "5fa916a8-9307-479b-a76c-53370f155fb5",
+   "summary_ja": "北朝鮮が約1カ月の中断後、日本近海に向け短距離ミサイルを複数発射したと報道。",
+   "angle": "北朝鮮の発射",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPYV81S1hSNzFtZUtqRHZBeGNiMTVsc1FNZkFUejlzSlNiMVRRb3F1YWp0V29IVTRFR3dIZ0ZDcDVlOEdscG04U1dndmQtN1Rzallvdm1WUktxeEI4UlZFcmhmei14QW04T1NHZHRNcDVCS3NSWmh0cWVvQXFuTERyeUxrem1FWWxqTkkyUDRFbTZXY3dDQzZGYzJHOEV0NFFISW5SNGkyY3BjYjhZd2ZjMGdvM1k1QzIwRlRFOFZDd3dPN2lSb3NuN0NsWnc0ZXZoakppeW0tcWZLdWFld3hQYXBMWkVXQllubF9pdjV4WmstZnAxdjhJbno2aEZ5NFUxaVVtcWNMLXZmbjU4QnVheDJCLW9tNWY0aEoyVWZUTmIxQUdZaVp4U1ZRaGkwVnl0blZ3QTYwTkN5bGxpM2ctVk91bmMzZEpiVFJOdFE1R2Z6bTdQb1M1X2NkRzBQZ9IB4wJBVV95cUxNb1UwX3Zvc0h1TEN6NFp0SWNZSjZSN1QyNlhMbU1kTVBtX0Fxd3ZSS1RLRV9Edzd6SV85MGNSb2dnUzhjUjVqT0x5RUNOQlJuRjFsaEdmaWpGZ2JfbnFpSl9pZ0ZnOHJmeWJUYy1QYjdzQXZtcEt5cFJRb3BrbmFlNG9GQmZIYVJHVFJkbnVoN3U2TlM2MjM5NU0xbk5ja1R2c3p3Tzd2M19GeFV5R0dXRlhZYTdPalhSajcyTUdvYkh6dVBqc0l4TWsya2NGQ3pWVWFpVXlzS2xxUVNwemd5Um1HZm1SWk96ZF8tY3JaMXVDYV92QWpsUnBmbVMtU3h5SmhZS012aXJYb1ppYTl2cU1mQlMxYl91Z0pTNURualhzRkhFMDVYbF9qcDdPR0ExTkNlOThrSXVSZlBkQmNRNjEwdDNwSzFlbjZvcUNSU2NVaEN3bUdMXzZMTmo2Wl92WFVV?oc=5",
+   "title": "Softbank’s credit risk hits 17-year high, and reason is the company for whose funding Japan’s richest man",
+   "published_at": "2026-12-09T08:41:00+00:00",
+   "kind": "news",
+   "id": "21441cb2-06a9-46bb-831d-330e20941dc4",
+   "fetched_at": "2026-12-10T09:25:41.703942+00:00",
+   "event_id": "fbf1627a-fe6f-4e65-a698-dc6928403222",
+   "summary_ja": "ソフトバンクの信用リスクが17年ぶり高水準になったと伝える。",
+   "angle": "信用リスク上昇",
+   "tone": "crit",
+   "evidence": "credit risk hits 17-year high",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM0lpM1dTOVotd2ROM0Q0NUJzNXhPa1ZZVEU5dHV1Z3h3dEl2M01GM0EtYkViUUhQUy01RjNlc3d6bFlnOFMxZDNmbG1CcjRqWXh0NXROcGdRc2VabFhGZE9pNWF1LXRXR012MHk3VDFXX3IzMVFYalZYV0VicUV2RkRtVTVRbWVDUzdGMzQ0VFZaa0FHajVjbGVUZEpNSDlsdlVsN0tyUWJicVlZLXFwVkxLekI0a0lDYk5nNFdmVmpnZXVaTUJsUndwdC1kQnc0TWpwUTYzRXNjQWtlX0tFV1NFQjB1dllUYXlBLXNuQmtSX0NJODhKOWhGWEvSAYICQVVfeXFMUHZDdnFLVTZMdmdFYkdTcjk5WGpZamxVcjZiZnRZSWowRTFZZE1fTHJOVC1KY3J4ZXdCbWdVMkhqUVhQWUVFUkR6SEpKVFJ6TXgwYU1VNmpwUmdVb2ttdUNZTHlUQ2hjZGpmZFpXTkNiZlY5UllNWDV2eVQweWtoSlg1X2lURFJqajNEWExFSy1yN0FJYkZfcldwUXU1WDJ1OGxPQzdKUm5oRVQ5ZVBwLXUyNHNydmJoMTBoS2FueFhIRFNnR2Z5ZC05SzVySGpQQ3Y4VnNZZWhPTlotT3liSFZEajRpY3BETXluczJmZXZ2S01RN0p5LWp0TzZ1MVp5amtB?oc=5",
+   "title": "India's first bullet train goes viral: Red Japanese Shinkansen spotted ahead of 2027 arrival",
+   "published_at": "2026-12-10T07:29:00+00:00",
+   "kind": "news",
+   "id": "2fc331dd-d58a-4f36-895e-d1840009dd18",
+   "fetched_at": "2026-12-10T09:25:41.704728+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOU3dwUUVJRVlCRUZXQUJvdnJQTmFjRG9FNWFmS2tNRDZsbUF3YldRamtIN3l4SzdCbUR6WWhWdG1BQWZiUWhjeHl1ekRzQngzemV1Q25XX2ZZY25JdkNTU0JidVk2OFlmT0lQSEl4YjdPOEg4di0wQmJDeDBkMGtEU1Y5ZlQzR05YVnpVdERVdEdGOTFOUDRGcEN5bU1yM0ljVTBtUU9RTjY1SzhjX2ZCZE11eGEyVnltV2pISVBNS1E3Qm82RWEtVVdkUXlFaGZhanFFTXhSaEd0dkVFdlZDc20xeU5kazFZYl9mcWJJV2xGYzJOMjB0ZThOZjNRLThwZ1Fsanp0Zms4NkZkSmJBSXNLelRPcHl2ZFNheUc3VzBjbzZUdkVERV9CNzNYM0ZkYWJtYV9oMXNYSTVZajFj0gG_AkFVX3lxTE5Td3BRRUlFWUJFRldBQm92clBOYWNEb0U1YWZLa01ENmxtQXdiV1Fqa0g3eXhLN0JtRHpZaFZ0bUFBZmJRaGN4eXV6RHNCeDN6ZXVDbldfZlljbkl2Q1NTQmJ1WTY4WWZPSVBISXhiN084SDh2LTBCYkN4MGQwa0RTVjlmVDNHTlhWelV0RFV0R0Y5MU5QNEZwQ3ltTXIzSWNVMG1RT1FONjVLOGNfZkJkTXV4YTJWeW1XakhJUE1LUTdCbzZFYS1VV2RReUVoZmFqcUVNeFJoR3R2RUV2VkNzbTF5TmRrMVliX2ZxYklXbEZjMk4yMHRlOE5mM1EtOHBnUWxqenRmazg2RmRKYkFJc0t6VE9weXZkU2F5RzdXMGNvNlR2RURFX0I3M1gzRmRhYm1hX2gxc1hJNVlqMWM?oc=5",
+   "title": "Nasa Hataoka's family support behind her international golf career: How her Japanese roots shaped her jou",
+   "published_at": "2026-12-09T19:00:00+00:00",
+   "kind": "news",
+   "id": "48674403-a1aa-459f-bdb0-a8773e66c741",
+   "fetched_at": "2026-12-10T09:25:41.706952+00:00",
+   "event_id": "db7358ff-08d5-43dc-a747-ef92e3aebc59",
+   "summary_ja": "ハタオカ・ナサ選手の国際的なゴルフ人生と、日本人としてのルーツや家族の支えを紹介。",
+   "angle": "選手の背景",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTVhlanlFU0xJazVYa29mRE1sS1pwanc0aGVEOUQtT1YxRmd6TU1xelZoWThWMENfTm41aTV6SmkxNUdNMV9FbnRJdFFQNXNxeUVZbEpSTG41Mjk5Qk5mVTF0N0lacG9BRS04WXNzQmdHVnhldktUd2pOWVVacXkwYndDemZlOUdFYk1kTERiM2wwTDlHeTdkOGVvYkVMSVBiZXpVWUU2UlQ4c1RHbUtmYXFJMk1kVTVkN1lMRmx2S24tanJ2b1hxQmt6eUlTUkXSAdQBQVVfeXFMTmRuUG1lWkczemVSaFVJUFBqcnVHbW9NdnVFZk9EQWRzaVd5RXpTU0d5NUk4Q3VNMTVmcVVETnVOR21ZTVF0TFFBVkg1ZEJHSmVtSllhalhyeFBNNlVpMXYxLWZxYkJ4QzFkdDkyRV95RXlsVmZQMGZhcDNIQ2JBeE5ZVE1RUnU0NkFkaXo2cWw1YUVqNTVDenEyNnZiN0tIajV2Ym9saDduNDVoMzZRRmpVWjJnandHLVJzTTJzTkExV1MzandMYXU2YWNTalRZdGk4M0o?oc=5",
+   "title": "Himanta courts investors in Japan with semiconductor pitch",
+   "published_at": "2026-12-09T23:17:00+00:00",
+   "kind": "news",
+   "id": "4ba0ddeb-477e-400d-9811-a25a599aab34",
+   "fetched_at": "2026-12-10T09:25:41.707726+00:00",
+   "event_id": "1af8b697-e241-4bb2-b49d-3f3b7a73802d",
+   "summary_ja": "ヒマンタ氏が日本で半導体分野を軸に投資家を誘致した。",
+   "angle": "投資誘致",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU3dzdlFaLVpqbXppUjBvNHd3VUthNW5UbmJmR1FwNXpCWEFMc1ZDTFhvX0JKVS04NmtHZkhfbXNoeDJOdmxwMU1fOU9mcmhNUUdEMlR2OWNhMWZrRjNtRDlfQnpicjJ2cnNYVlJZem1sQjM4RzYwZS1qWGVYYkJKMkwtcTZUWExsbHRhODB1ZTh3d1BIYjFPb1ZYMzUwOURCVk1fd2FYS1NyZmpXbkVmdDdQRXFaUEpZdWt3bktsaEI0Sl9famJqdXNOY1A1ZDlreWs2NGRWTnY3SkRCTEx1RFhsVzNhRHBNY2RvaHlGaUYyekpucDFvZWo2c2ZFTlhRazdLWk130gGLAkFVX3lxTE5PSE1UdHczRklKSDdzY2FkbWFsVWtoYUM2SVEyU0xjbzhhbnpvWjF0c19NeDZZMEpUOVJBM3Z5Y2RXM1pWVUV6WHV6eXlhdWZOUm81RlBPSTlIdGRTb0djODNrbVh1X3BnaFBDdE5EeldWd3V2djNCaGdwY0w3VmFTVkJWcFBHbjhCamJIck4zSENXZDBDYVhLUkZfTlRid0xtMXdYZUJtUjFtbnN6cGR3YlQ4YU10NnExalR5eVcwYTlMblNqNnZwOWtqU3NVel9RQ0dGajk0RTJrSXl0cHA5VEhNQVAwWHgyRmpzV3IxemFXZ1l5TTVoUDY3dnJvWmYxcDk3MlpqNm9SQQ?oc=5",
+   "title": "10 Old Japanese daily habits that quietly melt stubborn fat and weight without any strict dieting",
+   "published_at": "2026-12-09T06:40:00+00:00",
+   "kind": "news",
+   "id": "2c3ebbc9-160a-42fe-8a89-bbd0052ce7a2",
+   "fetched_at": "2026-12-10T09:25:41.710566+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQQm9zZ0pTS182MC02SVBWUENZUnNKNVIyWGptLThMN2xvb21fRVRyQjRvaXdVUzhlZXhBRHNmVHFDTDNFNVZpZC1lSGVla05kTlMzUHNOdUp1SVgxZFRNZXBQZDdnYWR1QXdyaWRLYnlXa1VkbmhZM0ZLb3RpU1ZyVUNDUzl4dkxTeFlTN1VtS0hBalJsdGNfOTdSNnVpUU5Xb0xPLWFIcmkyQk9ocy1tMEFRVUh1RHgtWXlDRU52bXU2ZUdMaEhVOWRSaUJ3a3AtT2pTcHExcjFxWkxJS3EwcVRVS3hVbkZwemRuc2xhQnNFQWNaR3REM0EtSGwwVlRwOUczMVlia0NMcEJhMDFVRGhpeXFDejVocUdjdmJHV2V6eWVTTTUzdjRCS1dsRVc10gG2AkFVX3lxTE95M09qdUNJMC0wSzMwajBYZklwa1BuTjlOYXpyaFB5Z1d5V3A3YzdvRXpSb1RvY0J5SWpvTkVtTFRJU0RPeHBoWm1mcktwQ3dSc3pQQVk5VGpkeWZKaWQtYmsxTUJPZy1Bc0ZMZ3E1LXVDamNpVXdCRTBrLWphaktHeXVBVjUwcnRXNDl2eWluNGFJSHE2SEl4MWFjYXhvRWZOcW9Dd2l1UnFYRy1MYVBEaXVZS1UxTlUtZjNqTGdrcnVDajZ1UjdoY2MzYm5BY19kOFlRa1RXakhYd3NpRnM5VjFnUDZXV2dsazJydkVTdWRiWnpKSGRlMm9XV2I1aXJQd1gweGl2NV9Lb2NrdXhjUFlmdktvR095Q2hvZ09MX1BXT3ViQ09QT3RXNTcwV2NremZqR3c?oc=5",
+   "title": "Dengue vaccine developed by Japanese pharmaceutical company expected in January; Tamil Nadu launches week",
+   "published_at": "2026-12-09T11:56:00+00:00",
+   "kind": "news",
+   "id": "c1a2909b-eb42-4926-ac13-01c1d02762ce",
+   "fetched_at": "2026-12-10T09:25:41.711397+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/japan/2026/12/10/UU36F6EZFNHDJM4QONN7UHQK6Q/",
+   "title": "중국인 범행뒤 “나도 떠밀릴라”... 승강장 벽에 붙은 도쿄 시민들",
+   "published_at": "2026-12-09T15:44:00+00:00",
+   "kind": "news",
+   "id": "3188522e-5fb7-4e52-9e59-0f7c8da9dd1b",
+   "fetched_at": "2026-12-10T09:25:42.435156+00:00",
+   "event_id": "43adc437-42ca-4656-b18d-7523708decdf",
+   "summary_ja": "駅の転落死事件を受け、追悼に訪れる東京市民や中国人の反応を伝えた。",
+   "angle": "市民の反応",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/10/MQ4DMMLCMZSDKZRQGQZTSZRZGM/",
+   "title": "퇴근 후 업무 연락 제한되나… 日 정부, ‘연결되지 않을 권리’ 법제화 검토",
+   "published_at": "2026-12-10T06:13:54+00:00",
+   "kind": "news",
+   "id": "9ed9ccaa-b7b6-40ab-b11c-216b5b7fa4ee",
+   "fetched_at": "2026-12-10T09:25:42.436512+00:00",
+   "event_id": "eb96bc03-41e6-499e-a058-8e178c505eba",
+   "summary_ja": "日本政府が「つながらない権利」の法制化を検討し、労政審が明文化で合意した。",
+   "angle": "休息権の法制化",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/10/LHMS5BD4WJD3VK2VHOI7BY7MBQ/",
+   "title": "안세영 57연승 질주 ... 日 세계 8위 꺾고 사실상 4강 行 확정",
+   "published_at": "2026-12-10T03:09:01+00:00",
+   "kind": "news",
+   "id": "6a18bf1f-fb3f-4d00-84e3-68a2bf2f9de8",
+   "fetched_at": "2026-12-10T09:25:42.437635+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/10/G44GIMJQG5STKMRQMI2DSYZRMY/",
+   "title": "국제회의만 출석하고 곧장 귀국하는 日 다카이치…“정상외교 부족” 비판",
+   "published_at": "2026-12-10T01:35:12+00:00",
+   "kind": "news",
+   "id": "438acee5-7198-4145-b716-eec742946e0c",
+   "fetched_at": "2026-12-10T09:25:42.438423+00:00",
+   "event_id": "95ad09c4-6ab0-46ef-b560-db27badbbcb6",
+   "summary_ja": "高市首相が国際会議出席後すぐ帰国する外交方式で首脳外交が不足しているとの指摘を伝える。",
+   "angle": "首脳外交の不足",
+   "tone": "crit",
+   "evidence": "“정상외교 부족” 비판",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/10/GQ4DIOBSGQ4DKMLEGU2DQNBVME/",
+   "title": "대통령의 버블붕괴론이 진짜 무서운 이유..\"주식 반토막, 다음은 부동산 대폭락\"",
+   "published_at": "2026-12-10T08:07:39+00:00",
+   "kind": "news",
+   "id": "bbd307dc-ae13-4f54-9af9-abf162a1f544",
+   "fetched_at": "2026-12-10T09:25:42.444197+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/economy/industry-company/2026/12/10/NSNCG6B2UFDSLO35XF5GMT2DAU/",
+   "title": "대한상의 “일본과 LNG 공동 구매하면 연 1614억원 절감”",
+   "published_at": "2026-12-10T03:00:00+00:00",
+   "kind": "news",
+   "id": "9756a783-8da0-4cd2-946b-24040be7200d",
+   "fetched_at": "2026-12-10T09:25:42.444976+00:00",
+   "event_id": "9d1696ed-7007-401a-b648-b39646966143",
+   "summary_ja": "日本とのLNG共同購入で韓国は年1614億ウォンを節約できるとの試算が出た。",
+   "angle": "調達コスト削減",
+   "tone": "fav",
+   "evidence": "연평균 1614억원의 비용을 절감",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/japanese-same-sex-couples-vow-to-fight-for-marriage-equality-as-supreme-court-sets-march-hearings",
+   "title": "Japanese same-sex couples vow to fight for marriage equality as Supreme Court sets March hearings",
+   "published_at": "2026-12-10T09:14:55+00:00",
+   "kind": "news",
+   "id": "bb500edb-fe5f-40d0-9840-a637ee23678c",
+   "fetched_at": "2026-12-10T09:25:43.062976+00:00",
+   "event_id": "1b5dff80-4554-451a-9fa4-09431569dde0",
+   "summary_ja": "最高裁が3月に同性婚訴訟の弁論を開くのを受け、原告らが違憲判断を求める。",
+   "angle": "同性婚訴訟",
+   "tone": "crit",
+   "evidence": "only Group of Seven nation that does not legally recognise same-sex marriage",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japanese-police-believe-an-85-year-old-man-killed-a-dentist-then-himself-with-a-revolver",
+   "title": "Japanese police believe an 85-year-old man killed a dentist and then himself with a revolver",
+   "published_at": "2026-12-10T06:50:00+00:00",
+   "kind": "news",
+   "id": "9b3c159b-bfe1-4427-88d2-3f7617fbc57b",
+   "fetched_at": "2026-12-10T09:25:43.064111+00:00",
+   "event_id": "4d215664-c2bc-4f41-bf19-606b14686bef",
+   "summary_ja": "広島の歯科医射殺事件で、警察は85歳の男が歯科医と自殺したとみている。",
+   "angle": "事件の経緯",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/japans-rearmament-reaches-an-island-paradise-where-war-ghosts-linger",
+   "title": "Japan's rearmament reaches an island paradise where war ghosts linger",
+   "published_at": "2026-12-10T02:33:26+00:00",
+   "kind": "news",
+   "id": "ab1574c9-dbc8-4839-918b-0cc32f693802",
+   "fetched_at": "2026-12-10T09:25:43.065072+00:00",
+   "event_id": "e06cb3ec-ea08-4243-b6e7-42edffb52f07",
+   "summary_ja": "日本の再軍備が父島に及び、レーダー配備は環境規制や住民の不安で遅れる可能性がある。",
+   "angle": "離島の防衛強化",
+   "tone": "neu",
+   "evidence": "moving slower than the threat it is meant to counter",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says",
+   "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
+   "published_at": "2026-12-09T08:37:11+00:00",
+   "kind": "news",
+   "id": "c949d315-b544-49c6-b47e-ce2c4f500f1c",
+   "fetched_at": "2026-12-10T09:25:43.066044+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japan-pm-sanae-takaichis-9700-make-up-spending-stirs-questions-about-political-funds-use",
+   "title": "Japan PM Sanae Takaichi’s $9,700 make-up spending stirs questions about political funds use",
+   "published_at": "2026-12-09T07:45:00+00:00",
+   "kind": "news",
+   "id": "18e2d482-694f-4eab-8ca3-212a266222a4",
+   "fetched_at": "2026-12-10T09:25:43.068027+00:00",
+   "event_id": "94cd54e3-3b1e-4212-99fc-d034210421a4",
+   "summary_ja": "高市首相の化粧費など政治資金の使途に疑問が出ていると伝える。",
+   "angle": "政治資金の使途",
+   "tone": "crit",
+   "evidence": "raised questions; drawn criticism; far beyond what ordinary people would consider reasonable",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/check-in-other-system-disruptions-reported-at-haneda-other-airports-in-japan",
+   "title": "System outage cancels over 100 flights in Japan, disrupts Hong Kong check-ins",
+   "published_at": "2026-12-09T06:21:58+00:00",
+   "kind": "news",
+   "id": "e8c1c0a0-ae85-435a-b64a-dab71753e358",
+   "fetched_at": "2026-12-10T09:25:43.069017+00:00",
+   "event_id": "dc388753-815d-4a4d-8b92-a0759cb0aabc",
+   "summary_ja": "システム障害でJALとANAの100便超が欠航した。",
+   "angle": "欠航の規模",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/opinion/what-will-be-japans-next-breakout-food",
+   "title": "What will be Japan’s next breakout food?",
+   "published_at": "2026-12-10T09:00:00+00:00",
+   "kind": "opinion",
+   "id": "ddce898f-e35a-4ecc-80f6-91af2d6d57a6",
+   "fetched_at": "2026-12-10T09:25:43.069958+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/business/hondas-new-boss-mahito-shikama-wants-to-restore-youthfulness-at-struggling-automaker",
+   "title": "Honda’s new boss Mahito Shikama wants to restore ‘youthfulness’ at struggling automaker",
+   "published_at": "2026-12-10T05:10:00+00:00",
+   "kind": "news",
+   "id": "c32d5048-8fe5-4504-a051-a2b144f87731",
+   "fetched_at": "2026-12-10T09:25:43.070957+00:00",
+   "event_id": "b4476c95-915a-4f6c-b7b5-4442a631bd2a",
+   "summary_ja": "ホンダが四竈真人氏の社長就任を発表し、若さと機動力の回復を掲げた。",
+   "angle": "新社長の方針",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/business/bank-of-japan-risks-fuelling-yen-weakness-as-intervention-worries-grow",
+   "title": "Bank of Japan risks fuelling yen weakness as intervention worries grow",
+   "published_at": "2026-12-10T03:49:00+00:00",
+   "kind": "news",
+   "id": "2993ca81-8566-4de0-91da-b0d773495c04",
+   "fetched_at": "2026-12-10T09:25:43.071931+00:00",
+   "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
+   "summary_ja": "FRB利上げで円が161円台に下落し、日銀の姿勢次第で介入懸念が強まると伝える。",
+   "angle": "円安と介入観測",
+   "tone": "neu",
+   "evidence": "risks weakening further against the greenback",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/sport/jones-to-stay-on-as-japan-coach-through-2027-world-cup",
+   "title": "Eddie Jones to stay on as Japan coach through 2027 Rugby World Cup",
+   "published_at": "2026-12-10T02:27:51+00:00",
+   "kind": "news",
+   "id": "39f3bc76-6fbc-41bc-8cbd-5fdc9cedac6f",
+   "fetched_at": "2026-12-10T09:25:43.072919+00:00",
+   "event_id": "554dd7ae-963b-4f7f-8730-dec75a81ab59",
+   "summary_ja": "4連敗にもかかわらず、ジョーンズ監督が2027年W杯まで続投する。",
+   "angle": "監督続投",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/world/europe/russian-court-extends-detention-of-japanese-journalist-accused-of-spying-until-march-13",
+   "title": "Russian court extends detention of Japanese journalist, accused of spying, until March 13",
+   "published_at": "2026-12-09T15:30:00+00:00",
+   "kind": "news",
+   "id": "b1b90a4f-1141-4f35-9158-da0bf05be382",
+   "fetched_at": "2026-12-10T09:25:43.073938+00:00",
+   "event_id": "f0b5ca21-3861-4a3a-810d-2f20112cf14c",
+   "summary_ja": "ロシアの裁判所がスパイ容疑の日本人記者の勾留を3月13日まで延長した。",
+   "angle": "記者の勾留延長",
+   "tone": "neu",
+   "evidence": "I pray every day for his release",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/sport/racing/girl-power-to-the-fore-in-japan",
+   "title": "Girl power to the fore in Japan",
+   "published_at": "2026-12-09T13:45:56+00:00",
+   "kind": "news",
+   "id": "244440f4-7d19-4d10-ba0d-9077e003bc86",
+   "fetched_at": "2026-12-10T09:25:43.074928+00:00",
+   "event_id": "841d004a-ee4e-4040-b704-2d5c282ea92f",
+   "summary_ja": "阪神ジュベナイルフィリーズに女性調教師と女性騎手2人が出走する見通しを紹介。",
+   "angle": "女性の活躍",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJn0WmvRTO/p.html",
+   "title": "JAPAN HAS LODGED A FORMAL PROTEST AGAINST AMERICAN DEMANDS FOR FUNDING FOR NUCLEAR SMALL MODULAR REACTORS AND CRITICAL MINERAL PROJECTS- REPORTS",
+   "published_at": "2026-12-09T13:04:00+00:00",
+   "kind": "news",
+   "id": "b916115d-f772-43c5-8556-1c0e5b3b1f20",
+   "fetched_at": "2026-12-10T09:25:45.390156+00:00",
+   "event_id": "3359b877-fbdd-4e90-af5f-74cfb5b2be2b",
+   "summary_ja": "日本が米国の原発・重要鉱物事業への資金拠出要求に正式に抗議したと報道。",
+   "angle": "対米投資の抗議",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJn4pxSss8/p.html",
+   "title": "JAPANESE TRADE MINISTER RYOSEI AKAZAWA HAS SENT US COMMERCE SECRETARY HOWARD LUTNICK TWO LETTERS DEMANDING THE US WITHDRAW ITS FUNDING REQUEST - REPORTS",
+   "published_at": "2026-12-09T13:04:00+00:00",
+   "kind": "news",
+   "id": "baed247f-f58f-495a-a4c2-02d603bc5051",
+   "fetched_at": "2026-12-10T09:25:45.391087+00:00",
+   "event_id": "3359b877-fbdd-4e90-af5f-74cfb5b2be2b",
+   "summary_ja": "赤沢経産相がラトニック米商務長官に、資金要請の撤回を求める書簡を2通送ったと報道。",
+   "angle": "対米投資の抗議",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJnvI6xTBm/p.html",
+   "title": "In the case involving attacks on LDP headquarters and the Prime Minister’s Office, the Tokyo District Court sentenced the defendant to 15 years in prison",
+   "published_at": "2026-12-09T13:10:00+00:00",
+   "kind": "news",
+   "id": "e24f4447-b00c-44a0-9fbe-e21eb9e55b42",
+   "fetched_at": "2026-12-10T09:25:45.392039+00:00",
+   "event_id": "40533b15-1f65-4f1f-8f7b-176be2d1c0e9",
+   "summary_ja": "自民党本部と首相官邸への攻撃事件で、東京地裁が被告に懲役15年を言い渡した。",
+   "angle": "判決",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJovm95xgQ/p.html",
+   "title": "Japanese media: System trouble at multiple airports including Haneda",
+   "published_at": "2026-12-09T13:24:00+00:00",
+   "kind": "news",
+   "id": "50b1ecac-2b0f-4f73-9bf7-d66aba5679f3",
+   "fetched_at": "2026-12-10T09:25:45.392903+00:00",
+   "event_id": "dc388753-815d-4a4d-8b92-a0759cb0aabc",
+   "summary_ja": "羽田空港など複数の空港でシステム障害が起きたと日本メディアを引用して報道。",
+   "angle": "空港の障害",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJpDTVA3mg/p.html",
+   "title": "Road Traffic Accident involving a Trip Trans Bus and a Toyota Mark X at the 93 kilometre peg along Harare - Bulawayo Road. Six people are confirmed dead. - reports",
+   "published_at": "2026-12-09T13:40:00+00:00",
+   "kind": "news",
+   "id": "a4bbfd11-9abc-43aa-b122-a9ea293c806b",
+   "fetched_at": "2026-12-10T09:25:45.393856+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJrJyuQ9qg/p.html",
+   "title": "System outages at Japan Airlines and All Nippon Airways affecting check-in and other services",
+   "published_at": "2026-12-09T14:10:00+00:00",
+   "kind": "news",
+   "id": "ce7e907d-3436-4912-b8fc-dbb235637f21",
+   "fetched_at": "2026-12-10T09:25:45.394772+00:00",
+   "event_id": "dc388753-815d-4a4d-8b92-a0759cb0aabc",
+   "summary_ja": "日航と全日空でシステム障害が起き、搭乗手続きなどに影響が出た。",
+   "angle": "空港の障害",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJt5NJ5Oc8/p.html",
+   "title": "Japanese media: Government indicates that acquisition of nuclear-powered submarines would not occur before fiscal 2031",
+   "published_at": "2026-12-09T14:29:00+00:00",
+   "kind": "news",
+   "id": "1ac6bf3e-a5e8-44ad-b559-15a041370b30",
+   "fetched_at": "2026-12-10T09:25:45.395684+00:00",
+   "event_id": "88e5a7e0-5ea6-4516-986d-a3755635b1a0",
+   "summary_ja": "政府が原子力潜水艦の取得は2031年度より前にはないとの見方を示したと報道。",
+   "angle": "原潜の時期",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJxE50yLyU/p.html",
+   "title": "DPRK FIRED WHAT COULD BE A BALLISTIC MISSILE – JAPAN GOVT",
+   "published_at": "2026-12-09T15:32:00+00:00",
+   "kind": "news",
+   "id": "ad6f4137-f9a6-49ff-a711-1eba37f0d4ca",
+   "fetched_at": "2026-12-10T09:25:45.396589+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": null,
+   "relevant": null
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJxTTMlX9K/p.html",
+   "title": "PROJECTILE BELIEVED TO BE DPRK-FIRED BALLISTIC MISSILE HAS ALREADY FALLEN -JAPAN COAST GUARD",
+   "published_at": "2026-12-09T15:36:00+00:00",
+   "kind": "news",
+   "id": "90063e6e-8874-4012-8f91-91c1d85125ce",
+   "fetched_at": "2026-12-10T09:25:45.397510+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": null,
+   "relevant": null
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SJyqkJhm2A/p.html",
+   "title": "DPRK'S MISSILE APPEARS TO HAVE LANDED OUTSIDE JAPAN'S EEZ - NIPPON TV",
+   "published_at": "2026-12-09T15:43:00+00:00",
+   "kind": "news",
+   "id": "50f42195-6717-4e05-b4e0-6dc135fd7e0d",
+   "fetched_at": "2026-12-10T09:25:45.398450+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": null,
+   "relevant": null
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-09/news-1SK1zq9Rela/p.html",
+   "title": "Russia views Japan's plans to deploy intermediate-range missiles on Hokkaido as a deliberately hostile move, said Maria Zakharova. - Russian media",
+   "published_at": "2026-12-09T22:31:00+00:00",
+   "kind": "news",
+   "id": "bdc2994c-b784-4e3c-af61-ad314bcd88da",
+   "fetched_at": "2026-12-10T09:25:45.399434+00:00",
+   "event_id": "70e8ade5-2d79-4a9b-974b-bf9cc58c47dd",
+   "summary_ja": "ロシア外務省のザハロワ報道官が、北海道への中距離ミサイル配備計画を敵対的と述べた。",
+   "angle": "ロシアの反発",
+   "tone": "crit",
+   "evidence": "deliberately hostile move",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-10/news-1SKGhtNKiA0/p.html",
+   "title": "Japan's Mio probe separates from the Japan-Europe joint Mercury exploration mission",
+   "published_at": "2026-12-10T08:01:00+00:00",
+   "kind": "news",
+   "id": "a0a15431-e176-4f93-ba93-10e7f5d16df2",
+   "fetched_at": "2026-12-10T09:25:45.400382+00:00",
+   "event_id": "4fdb73bb-eac8-44e8-94b7-6222f20a1a95",
+   "summary_ja": "日本の探査機「みお」が日欧の水星探査機から分離した。",
+   "angle": "水星探査",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-10/news-1SKTcSUhtxm/p.html",
+   "title": "Japan Airlines passenger plane makes emergency landing at Sendai Airport. Smoke suspected in cabin on Memanbetsu–Haneda flight. No injuries.",
+   "published_at": "2026-12-10T11:02:00+00:00",
+   "kind": "news",
+   "id": "0891e948-b6e9-447a-9e88-1ba6ec515ccf",
+   "fetched_at": "2026-12-10T09:25:45.401403+00:00",
+   "event_id": "7a042569-90ef-4a33-8300-20a045fd98e0",
+   "summary_ja": "日航機が機内の煙の疑いで仙台空港に緊急着陸したが、けが人はいない。",
+   "angle": "緊急着陸",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-10/news-1SL1IriiXGU/p.html",
+   "title": "JAPAN WEATHER BUREAU SAYS 100% CHANCE EL NIÑO PHENOMENON WILL CONTINUE INTO SPRING WHILE WEAKENING GRADUALLY",
+   "published_at": "2026-12-10T13:01:00+00:00",
+   "kind": "news",
+   "id": "30763d49-747b-4c5c-885c-147f9cbb0461",
+   "fetched_at": "2026-12-10T09:25:45.402380+00:00",
+   "event_id": "0856af26-05a5-4520-9cc2-ea7d1b133f43",
+   "summary_ja": "気象庁が、エルニーニョ現象が春まで続くとの見通しを示した。",
+   "angle": "気象見通し",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-10/Colonial-relics-in-northeast-China-expose-Tokyo-s-legacy-1SKRxHMtpmg/p.html",
+   "title": "Colonial relics in northeast China expose Tokyo’s legacy",
+   "published_at": "2026-12-10T15:26:00+00:00",
+   "kind": "news",
+   "id": "3b718bb3-4482-4cf9-b988-0575f774445b",
+   "fetched_at": "2026-12-10T09:25:45.404185+00:00",
+   "event_id": "f4fb64b1-6dc1-48ec-89ec-a6b6d15db9ba",
+   "summary_ja": "中国東北部に残る植民地期の遺構が日本の過去を示すと中国メディアが報じる。",
+   "angle": "植民地支配の遺構",
+   "tone": "crit",
+   "evidence": "Colonial relics in northeast China expose Tokyo’s legacy",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-10/Japan-s-nuclear-policy-shift-sparks-concern-over-security-overhaul-1SL839os0nK/p.html",
+   "title": "Japan's nuclear policy shift sparks concern over security overhaul",
+   "published_at": "2026-12-10T16:40:00+00:00",
+   "kind": "news",
+   "id": "8c2aa42a-fa95-46c7-84a7-1e938da0164b",
+   "fetched_at": "2026-12-10T09:25:45.406015+00:00",
+   "event_id": "23618522-33bd-453a-ba21-a72e041638e1",
+   "summary_ja": "日本の核政策の転換が安保政策見直しへの懸念を呼んでいると中国メディアが伝える。",
+   "angle": "核政策への懸念",
+   "tone": "crit",
+   "evidence": "nuclear policy shift sparks concern over security overhaul",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-10/Fifteen-documents-reveal-Japanese-company-s-role-in-supplying-Unit-731-1SLe8jZuO76/p.html",
+   "title": "Fifteen documents reveal Japanese company's role in supplying Unit 731",
+   "published_at": "2026-12-10T16:47:00+00:00",
+   "kind": "news",
+   "id": "1d78c4d6-6feb-4217-ae58-4d0f78936979",
+   "fetched_at": "2026-12-10T09:25:45.406966+00:00",
+   "event_id": "9e90941c-513b-4721-a029-390b562ac13a",
+   "summary_ja": "731部隊への物資供給に日本企業が関与したことを示す文書15点が見つかったと中国メディアが報じる。",
+   "angle": "731部隊と企業",
+   "tone": "crit",
+   "evidence": "Japanese company's role in supplying Unit 731",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "guardian",
+   "url": "https://www.theguardian.com/artanddesign/video/2026/dec/10/takashi-murakami-reveals-the-tiny-details-in-his-newest-painting-hidden-gems-video",
+   "title": "Takashi Murakami reveals the tiny details in his newest painting | Hidden Gems – video",
+   "published_at": "2026-12-10T00:31:37+00:00",
+   "kind": "news",
+   "id": "22c96412-c0af-4f84-bc9d-dbfbc70480de",
+   "fetched_at": "2026-12-10T09:25:45.626976+00:00",
+   "event_id": "3fffc995-b264-4e16-8b03-fa5f2ca2e950",
+   "summary_ja": "村上隆氏がシドニーの個展で最新作の細部を語る動画。",
+   "angle": "美術展",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "sz",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQk02WEtldEhqUjN4UUM2Wk9PME51Wm9PUG1YanAzTUhPQ1lHSWFwOTl2NHBxZjRaT2dsSUJ4NDV6WFRWOWxLaDNLbWpjeFdTQWEyazlZWDZMZ2I5eHU0YVR0OFF2cXplM2tTQVFFVmZtLUwxeXY0UEN4Mm9tSm5lNWFaTHNqUzQ?oc=5",
+   "title": "Japan – das bessere Deutschland? - Gesellschaft - SZ.de",
+   "published_at": "2026-12-10T08:14:04+00:00",
+   "kind": "news",
+   "id": "6b9aa419-b07e-4fa1-87f9-ffd60b57b49a",
+   "fetched_at": "2026-12-10T09:25:45.855382+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "sz",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb09ySnB1ZU5POWFXWWIzUWZsLTlGZGdFTk90UDc0ZVdqN2llZHJEQlczSFVsNEVIVjRTVzJVM2tQbVBKelRWTlBtQnZpMms3NWVhZFBFR013MWFZVnR4TjRRZEUxSUdkeGtIQ0tXQkk3eGhMMEg4c3dOMnVPRVBwd3pkb3lyc0pSanVlQjlZZ0NZRUF1SFhINGRKZjhvdw?oc=5",
+   "title": "Zwei Tote nach mutmaßlicher Schießerei in Japan - Panorama - SZ.de",
+   "published_at": "2026-12-09T07:16:09+00:00",
+   "kind": "news",
+   "id": "11dc24aa-4890-41c8-bbdf-d8800e884b3f",
+   "fetched_at": "2026-12-10T09:25:45.856052+00:00",
+   "event_id": "4d215664-c2bc-4f41-bf19-606b14686bef",
+   "summary_ja": "日本で銃撃の疑いがあり2人が死亡したと伝える。",
+   "angle": "事件の発生",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/community/2026/12/10/our-lives/foreign-single-parents-support-systems/",
+   "title": "Why a Filipino single mother bet her future on Japan’s safety net",
+   "published_at": "2026-12-10T09:00:00+00:00",
+   "kind": "news",
+   "id": "19d3327a-4579-4e40-87b5-40b2f35251d4",
+   "fetched_at": "2026-12-10T09:25:47.013302+00:00",
+   "event_id": "41eae9bd-d43a-4c6a-afe8-403ca517a6df",
+   "summary_ja": "フィリピン出身のひとり親が、日本の社会保障に頼って子育てする姿を紹介する。",
+   "angle": "外国人ひとり親",
+   "tone": "neu",
+   "evidence": "robust, albeit convoluted, social safety net",
+   "processed_at": "2026-12-10T09:31:54.772268+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/",
+   "title": "North Korea fires multiple ballistic missiles, Seoul military says",
+   "published_at": "2026-12-10T08:30:00+00:00",
+   "kind": "news",
+   "id": "c4581cdd-0881-420f-ab70-04746c4d486c",
+   "fetched_at": "2026-12-10T09:25:47.015959+00:00",
+   "event_id": "5fa916a8-9307-479b-a76c-53370f155fb5",
+   "summary_ja": "北朝鮮が前日に続き短距離弾道ミサイルを複数発射したと韓国軍が発表。",
+   "angle": "連日のミサイル",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/companies/australia-corporate-hacker-targets/",
+   "title": "Why Australia’s corporate giants make juicy targets for hackers",
+   "published_at": "2026-12-10T08:05:00+00:00",
+   "kind": "news",
+   "id": "5e405df8-6995-4397-8446-e5a17c923a34",
+   "fetched_at": "2026-12-10T09:25:47.018491+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/land-acquisition-bill-explainer/",
+   "title": "What you need to know about the new land acquisitions bill",
+   "published_at": "2026-12-10T07:50:00+00:00",
+   "kind": "news",
+   "id": "198745df-f19f-44b5-85a8-87e1775fbcb6",
+   "fetched_at": "2026-12-10T09:25:47.020967+00:00",
+   "event_id": "870bd979-f0a4-4919-8bac-a3013e41ba5b",
+   "summary_ja": "重要施設周辺の土地取得を制限する法案は、一般の不動産取引にも影響し得る。",
+   "angle": "取引への影響",
+   "tone": "neu",
+   "evidence": "potentially complicating real estate transactions for ordinary buyers",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
+   "title": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
+   "published_at": "2026-12-10T07:30:00+00:00",
+   "kind": "news",
+   "id": "83539de2-ab2a-4864-b552-43bda6b2b9c7",
+   "fetched_at": "2026-12-10T09:25:47.023469+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/third-child-payment-policy/",
+   "title": "Will larger cash payments really encourage couples to have a third child?",
+   "published_at": "2026-12-10T07:28:00+00:00",
+   "kind": "news",
+   "id": "9d111762-f67d-4b92-85e3-1a442521fd56",
+   "fetched_at": "2026-12-10T09:25:47.025960+00:00",
+   "event_id": "19e78309-77df-4197-b868-08e91e5a5414",
+   "summary_ja": "第3子への1000万円給付案に、親や研究者が効果を疑問視している。",
+   "angle": "給付の実効性",
+   "tone": "crit",
+   "evidence": "raised eyebrows; wouldn’t change her family’s decision",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/uae-nusseibeh-un-chief-sudan/",
+   "title": "UAE’s Nusseibeh gains ground in race to become U.N. chief despite Sudan concerns",
+   "published_at": "2026-12-10T07:21:00+00:00",
+   "kind": "news",
+   "id": "cec3c414-1f0e-471c-b4f2-133436cbecfc",
+   "fetched_at": "2026-12-10T09:25:47.028533+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/science-health/vietnam-defense-arms-supply-chains/",
+   "title": "Vietnam opens its biggest defense fair to seek bigger role in arms supply chains",
+   "published_at": "2026-12-10T07:15:00+00:00",
+   "kind": "news",
+   "id": "a56e5edf-d060-4fd7-a1ac-7eb0c1ffe8ba",
+   "fetched_at": "2026-12-10T09:25:47.031051+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
+   "title": "Nvidia warns of ‘material’ fines tied to Taiwan chip flows",
+   "published_at": "2026-12-10T07:12:00+00:00",
+   "kind": "news",
+   "id": "011631ca-385d-4d70-a3d7-28f77edf62e7",
+   "fetched_at": "2026-12-10T09:25:47.033620+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/imai-detention-russia/",
+   "title": "Russia extends Hokkaido Shimbun journalist’s detention",
+   "published_at": "2026-12-10T06:08:00+00:00",
+   "kind": "news",
+   "id": "9ac417c3-f306-4f5d-82c4-4e89dfe08ead",
+   "fetched_at": "2026-12-10T09:25:47.036172+00:00",
+   "event_id": "f0b5ca21-3861-4a3a-810d-2f20112cf14c",
+   "summary_ja": "ロシアが今井記者の拘束を3月13日まで延長し、早期釈放の望みが絶たれた。",
+   "angle": "拘束延長",
+   "tone": "crit",
+   "evidence": "ending hopes he would be released soon",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/10/world/china-healthcare-weapon/",
+   "title": "When China turns healthcare into a weapon",
+   "published_at": "2026-12-10T05:13:00+00:00",
+   "kind": "opinion",
+   "id": "314ebee0-fc7e-449e-9eb5-d1131c0956be",
+   "fetched_at": "2026-12-10T09:25:47.038649+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/sdf-officer-death/",
+   "title": "Fatal GSDF private training exercise believed to have lasted four days",
+   "published_at": "2026-12-10T04:42:00+00:00",
+   "kind": "news",
+   "id": "234c147c-1872-4664-b1f8-2722c44e6101",
+   "fetched_at": "2026-12-10T09:25:47.041177+00:00",
+   "event_id": "faf817a8-d203-4231-9868-fe2efa947775",
+   "summary_ja": "死亡した陸自隊員の私的訓練は4日間続いたとみられ、警察が暴行の可能性を調べている。",
+   "angle": "訓練の経緯",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/",
+   "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+   "published_at": "2026-12-10T04:41:00+00:00",
+   "kind": "news",
+   "id": "243817bb-70ea-4814-8658-fed5591a1a63",
+   "fetched_at": "2026-12-10T09:25:47.043750+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/",
+   "title": "FIFPRO highlights glaring disparities in women’s soccer ahead of 2027 World Cup",
+   "published_at": "2026-12-10T04:18:00+00:00",
+   "kind": "news",
+   "id": "f5e284d2-e89a-4ecf-92fc-d152c3ac9844",
+   "fetched_at": "2026-12-10T09:25:47.046358+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/eddie-jones-brave-blossoms/",
+   "title": "Japan to stick with Eddie Jones as coach through 2027 Rugby World Cup",
+   "published_at": "2026-12-10T04:07:00+00:00",
+   "kind": "news",
+   "id": "9c7318d4-c9f2-4e13-947d-ca4f772e4d90",
+   "fetched_at": "2026-12-10T09:25:47.048953+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/",
+   "title": "Yen reaches weakest level since July as Fed hikes interest rates",
+   "published_at": "2026-12-10T03:50:00+00:00",
+   "kind": "news",
+   "id": "98257d7e-b404-4917-8e97-0874cefa3366",
+   "fetched_at": "2026-12-10T09:25:47.051511+00:00",
+   "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
+   "summary_ja": "FRBの利上げで円が7月以来の安値の161円台をつけた。",
+   "angle": "円安の進行",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/top-court-same-sex-ruling-spring/",
+   "title": "Supreme Court could hand down its unified same-sex marriage ruling in spring",
+   "published_at": "2026-12-10T03:35:00+00:00",
+   "kind": "news",
+   "id": "0bc5d920-16c8-4c25-aab0-4d3729a7d441",
+   "fetched_at": "2026-12-10T09:25:47.054094+00:00",
+   "event_id": "1b5dff80-4554-451a-9fa4-09431569dde0",
+   "summary_ja": "最高裁が同性婚訴訟の弁論を2027年3月に開き、春にも統一判断が出る見通し。",
+   "angle": "同性婚の司法判断",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/australia-china-missile-weapon-destruction/",
+   "title": "Australia fears China tested missile for WMD, government documents show",
+   "published_at": "2026-12-10T03:30:00+00:00",
+   "kind": "news",
+   "id": "345ecca2-98ee-4c93-9f96-13240b7552e1",
+   "fetched_at": "2026-12-10T09:25:47.056703+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/",
+   "title": "Australia’s social media ban turns one, but most teens are still online",
+   "published_at": "2026-12-10T02:50:00+00:00",
+   "kind": "news",
+   "id": "21b37232-fc30-4fb6-acb4-ad62dd359559",
+   "fetched_at": "2026-12-10T09:25:47.059395+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/2026-music-review-idol-culture/",
+   "title": "J-pop’s idol renaissance reached a peak in 2026",
+   "published_at": "2026-12-10T02:30:00+00:00",
+   "kind": "news",
+   "id": "194f0169-6e92-4176-926d-d7e0f9c4c6dc",
+   "fetched_at": "2026-12-10T09:25:47.062117+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/10/music/howie-b-qxqx-ai/",
+   "title": "Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene",
+   "published_at": "2026-12-10T02:25:00+00:00",
+   "kind": "news",
+   "id": "3d692bd5-e63e-4370-afce-e9e05fd6b611",
+   "fetched_at": "2026-12-10T09:25:47.065006+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/hiroshima-dental-clinic-shooting-men-identified/",
+   "title": "Suspect and victim in Hiroshima dental clinic shooting identified",
+   "published_at": "2026-12-10T02:25:00+00:00",
+   "kind": "news",
+   "id": "08b881a2-2dea-4309-be31-13b37adcea9a",
+   "fetched_at": "2026-12-10T09:25:47.067639+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/joshua-fury-news-conference-barbs/",
+   "title": "Tyson Fury and Anthony Joshua trade insults ahead of ‘Battle of Britain’",
+   "published_at": "2026-12-10T02:07:00+00:00",
+   "kind": "news",
+   "id": "8e190041-9d6e-4cc9-90ee-8ee047c21986",
+   "fetched_at": "2026-12-10T09:25:47.070387+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/",
+   "title": "U.S. Congress backs more money for military, drops plan on Israel ties",
+   "published_at": "2026-12-10T02:06:00+00:00",
+   "kind": "news",
+   "id": "f60388ba-3135-4ed4-9520-9d633755a401",
+   "fetched_at": "2026-12-10T09:25:47.073114+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/",
+   "title": "U.S. House passes ban on Chinese cars in move to shield U.S. industry",
+   "published_at": "2026-12-10T02:06:00+00:00",
+   "kind": "news",
+   "id": "d349e372-4876-4ad9-875b-67c172a20efc",
+   "fetched_at": "2026-12-10T09:25:47.075851+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/",
+   "title": "Flight disruptions affecting thousands ease as check-in systems restored",
+   "published_at": "2026-12-10T01:59:00+00:00",
+   "kind": "news",
+   "id": "22ec6eb3-c90f-4a5b-9b90-21e8646aa8c7",
+   "fetched_at": "2026-12-10T09:25:47.078508+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/",
+   "title": "EU targets China and U.S. with robust new trade defense powers",
+   "published_at": "2026-12-10T01:51:00+00:00",
+   "kind": "news",
+   "id": "1594fc7e-264e-445e-bbad-25c5dea917b5",
+   "fetched_at": "2026-12-10T09:25:47.081222+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/companies/honda-ceo-replace/",
+   "title": "Honda replaces CEO following $2.6 billion loss on electric cars",
+   "published_at": "2026-12-10T01:48:00+00:00",
+   "kind": "news",
+   "id": "8d5afbad-8c21-4d3c-a4ce-d4b76c4a6734",
+   "fetched_at": "2026-12-10T09:25:47.083954+00:00",
+   "event_id": "b4476c95-915a-4f6c-b7b5-4442a631bd2a",
+   "summary_ja": "EV投資の失敗による巨額損失を受け、ホンダが社長を交代し四竈氏を昇格させる。",
+   "angle": "EV失敗と交代",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/10/basketball/fiba-praises-nba-interest-europe/",
+   "title": "FIBA praises NBA for driving new basketball investment in Europe",
+   "published_at": "2026-12-10T01:48:00+00:00",
+   "kind": "news",
+   "id": "0f74cc72-1109-4dd7-a490-101c08ad864a",
+   "fetched_at": "2026-12-10T09:25:47.086652+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/greenland-leader-us-base-trust/",
+   "title": "Greenland leader says U.S. must rebuild trust as base talks begin",
+   "published_at": "2026-12-10T01:37:00+00:00",
+   "kind": "news",
+   "id": "873ec78b-1041-44f6-94b0-c970d1554a7e",
+   "fetched_at": "2026-12-10T09:25:47.089386+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/",
+   "title": "Fed raises rates and sees more hikes coming; Warsh says inflation too high",
+   "published_at": "2026-12-10T00:52:00+00:00",
+   "kind": "news",
+   "id": "521953a6-cd5c-497d-9acd-23e76c310d9b",
+   "fetched_at": "2026-12-10T09:25:47.092215+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:28:34.553108+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/mergers-acquisitions-boom-aozora/",
+   "title": "Japan’s M&A boom has further to run, Aozora Bank CEO says",
+   "published_at": "2026-12-09T11:46:00+00:00",
+   "kind": "news",
+   "id": "9434ec6e-841b-41e8-a39d-cf46dec8fb82",
+   "fetched_at": "2026-12-10T09:25:47.095132+00:00",
+   "event_id": "817d0d01-80b8-49ed-884c-5c79b4b48818",
+   "summary_ja": "あおぞら銀行CEOが、日本のM&Aブームは来年も続くと述べた。",
+   "angle": "M&A好調",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/koike-rapidus-semicon/",
+   "title": "Rapidus developing digital twin for Chitose semiconductor plant",
+   "published_at": "2026-12-09T08:15:00+00:00",
+   "kind": "news",
+   "id": "e2188b04-26a2-4620-9452-4a3748a0162a",
+   "fetched_at": "2026-12-10T09:25:47.097979+00:00",
+   "event_id": "4a9062a2-30b5-45de-9e33-f05015ecf35b",
+   "summary_ja": "ラピダスが千歳工場のデジタルツインをAIで開発している。",
+   "angle": "工場のAI活用",
+   "tone": "neu",
+   "evidence": "Our dream is to be the fastest in the world",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/jr-east-driverless-trains/",
+   "title": "JR East to introduce self-driving trains by 2035",
+   "published_at": "2026-12-09T07:03:00+00:00",
+   "kind": "news",
+   "id": "d5e18ffa-73c5-442b-99c9-c1b623bf4edc",
+   "fetched_at": "2026-12-10T09:25:47.100899+00:00",
+   "event_id": "53500179-a066-4678-8fca-1add197cd7b3",
+   "summary_ja": "JR東日本が2035年ごろまでに山手線と上越新幹線で自動運転を導入する。",
+   "angle": "自動運転の導入",
+   "tone": "neu",
+   "evidence": "global first for high-speed rail",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/tech/australia-social-media-firms/",
+   "title": "Australia says strong-arming social media firms is starting to work",
+   "published_at": "2026-12-09T06:23:00+00:00",
+   "kind": "news",
+   "id": "277aed66-7b29-4c1c-8204-c7aac774554f",
+   "fetched_at": "2026-12-10T09:25:47.103852+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/tepco-foreign-ownership-deal/",
+   "title": "KKR and Blackstone lead race for Tepco assets in landmark deal, sources say",
+   "published_at": "2026-12-09T05:59:00+00:00",
+   "kind": "news",
+   "id": "77d3a64a-f41c-49c9-83b6-b825a976831e",
+   "fetched_at": "2026-12-10T09:25:47.106900+00:00",
+   "event_id": "df02cb98-8d8e-4f17-a7ee-a1200150e02e",
+   "summary_ja": "KKRとブラックストーンが東電の戦略パートナー候補に浮上と報じる。",
+   "angle": "外資の出資",
+   "tone": "neu",
+   "evidence": "golden share, veto rights over important decisions",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/09/japan/defending-arab-states-iran/",
+   "title": "Who will defend the Arab Gulf states against Iran — and how?",
+   "published_at": "2026-12-09T05:25:00+00:00",
+   "kind": "opinion",
+   "id": "2b4b7742-c828-4539-a45b-512122b26c5f",
+   "fetched_at": "2026-12-10T09:25:47.131204+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/09/world/americans-wwii-lessons/",
+   "title": "Americans are forgetting the lessons of WWII",
+   "published_at": "2026-12-09T01:44:00+00:00",
+   "kind": "opinion",
+   "id": "32ef20e4-568e-4543-9003-b81417b48692",
+   "fetched_at": "2026-12-10T09:25:47.134170+00:00",
+   "event_id": "d5e530e6-bd1c-4c6b-b890-0358aa01a814",
+   "summary_ja": "真珠湾攻撃85年に際し、米国が第二次大戦の教訓を忘れつつあると論じる。",
+   "angle": "米国の教訓忘却",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/09/world/spacex-tesla-merger/",
+   "title": "Tesla’s SpaceX ‘escape pod’ fails to launch",
+   "published_at": "2026-12-09T01:38:00+00:00",
+   "kind": "opinion",
+   "id": "32adae81-1584-4dce-87d9-178e46d48b46",
+   "fetched_at": "2026-12-10T09:25:47.137235+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/09/world/cscap-regional-security-concerns/",
+   "title": "Coercion is becoming the new normal for all the wrong reasons",
+   "published_at": "2026-12-09T01:30:00+00:00",
+   "kind": "opinion",
+   "id": "699767a1-1c60-4257-a3c9-30cc65cf3bb3",
+   "fetched_at": "2026-12-10T09:25:47.140370+00:00",
+   "event_id": "d6514eed-23a0-4786-9f9f-730e7565c0b9",
+   "summary_ja": "CSCAP総会で議論された威圧の常態化を論じるコラム。",
+   "angle": "威圧の常態化",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/dual-pricing-tourist-destinations-overtourism/",
+   "title": "Dual Pricing Spreads at Tourist Sites in Japan and Abroad",
+   "published_at": "2026-12-10T08:15:00+00:00",
+   "kind": "news",
+   "id": "2e6a5248-961d-43da-8601-cccc0b912570",
+   "fetched_at": "2026-12-10T09:25:47.878765+00:00",
+   "event_id": "5c299a17-666a-4694-914a-dd2afa3b9bd6",
+   "summary_ja": "北海道からルーブルまで、外来客への二重価格が混雑対策と維持費確保で広がっている。",
+   "angle": "二重価格の拡大",
+   "tone": "neu",
+   "evidence": "to ease the burden on residents and offset the additional administrative costs",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/surge-cyber-incidents-wake-up-call-tokyo/",
+   "title": "Surge in Cyber Incidents a Wake-Up Call for Japan",
+   "published_at": "2026-12-10T06:15:00+00:00",
+   "kind": "news",
+   "id": "3c7d0ae3-9911-4b28-a26f-c7be9eeed73c",
+   "fetched_at": "2026-12-10T09:25:47.879660+00:00",
+   "event_id": "b4636147-2ae8-4708-a862-0f7e46a4d426",
+   "summary_ja": "高市政権の対応は前進と評価しつつ、AI攻撃が防御を上回り、対策範囲や人材に課題があると指摘する。",
+   "angle": "政府の対応",
+   "tone": "neu",
+   "evidence": "Takaichi administration has responded proactively",
+   "processed_at": "2026-12-10T09:31:21.016524+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/research-integrative-medicine-and-functional-food-icnim-2026/",
+   "title": "Latest Research on Integrative Medicine and Functional Foods Explored at ICNIM 2026 Sponsored",
+   "published_at": "2026-12-10T03:31:00+00:00",
+   "kind": "news",
+   "id": "5e6d265a-183c-41d6-afa7-e5a5345b8159",
+   "fetched_at": "2026-12-10T09:25:47.880455+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/tokyo-mizumoto-parks-dawn-redwoods-peak-autumn-color/",
+   "title": "Tokyo Park's 1,500 Dawn Redwoods Reach Peak Autumn Color",
+   "published_at": "2026-12-10T02:38:31+00:00",
+   "kind": "news",
+   "id": "ce50e958-82ee-40bc-afe2-1f932ca6dcae",
+   "fetched_at": "2026-12-10T09:25:47.881246+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:30:02.878485+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/2027-taiwan-question-china-military-action/",
+   "title": "The 2027 Taiwan Question: Is China Moving Closer to Military Action?",
+   "published_at": "2026-12-09T10:45:00+00:00",
+   "kind": "news",
+   "id": "36c95a0b-38e6-4ab6-80f0-c8c3f726103d",
+   "fetched_at": "2026-12-10T09:25:47.882096+00:00",
+   "event_id": "4e302bf1-4ecb-4b93-9442-b7c13b46cfda",
+   "summary_ja": "2027年の台湾有事リスクをめぐる米側の見方と日本の防衛費への影響を論じる。",
+   "angle": "台湾有事の時期",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/shin-ushijima-chapter-33-japan-for-sale/",
+   "title": "Chapter 33: Japan for Sale!",
+   "published_at": "2026-12-09T08:15:00+00:00",
+   "kind": "news",
+   "id": "3f81f5ef-e6da-435f-b307-e9cbc7431851",
+   "fetched_at": "2026-12-10T09:25:47.882879+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-10T09:27:14.664803+00:00",
+   "relevant": false
   }
  ]
 }

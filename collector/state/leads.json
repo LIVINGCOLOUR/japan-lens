@@ -1,53 +1,8 @@
 {
- "https://www.scmp.com/news/asia/east-asia/article/3375547/jensen-huangs-nvidia-return-buoys-south-korea-japan-stocks": {
-  "lead": "Japanese and South Korean stocks surged in early trade on Tuesday, tracking big gains on Wall Street after the shock reinstatement of Nvidia CEO Jensen Huang.\nThe benchmark Kospi was up 338.61 points, or 7.19 per cent, at 5,047.15 on Tuesday morning after gains triggered a five-minute “sidecar” curb on programme trading.\nJapan’s Nikkei 225 was up 3.88 per cent at 58,623.73 points.\nIn overnight trade, shares of Nvidia rose more than 30 per cent on Huang’s reinstatement as CEO in a stunning...",
-  "tags": [],
-  "saved_at": "2026-11-26T03:29:00.064667+00:00"
- },
  "https://www.tagesschau.de/ausland/asien/suedkorea-russland-100.html": {
   "lead": "Mehrere russische Militärflugzeuge sind südkoreanischen Sicherheitsbehörden zufolge am Dienstagmorgen in Südkoreas Luftverteidigungszone eingedrungen. Erst kürzlich meldeten Taiwan und Japan ähnliche Vorfälle.",
   "tags": [],
   "saved_at": "2026-11-27T03:36:19.321368+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/24/markets/japan-stocks-surge-bonds/": {
-  "lead": "The benchmark 10-year yield led the moves, falling 7 basis points to 2.715%. Five-year debt fell 5.5 basis points to 2.125%.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.702783+00:00"
- },
- "https://www.japantimes.co.jp/commentary/2026/11/23/world/china-getting-inflation/": {
-  "lead": "The country has a problem with \"bad inflation\" driven by raw material costs, which could lead to deflationary forces when they subside.",
-  "tags": [
-   "COMMENTARY"
-  ],
-  "saved_at": "2026-11-26T03:29:39.718620+00:00"
- },
- "https://www.japantimes.co.jp/commentary/2026/11/23/japan/japan-failed-government-communication/": {
-  "lead": "Japan's government is borrowing entertainers and influencers to sell its defense buildup because it lacks a compelling national narrative of its own.",
-  "tags": [
-   "COMMENTARY"
-  ],
-  "saved_at": "2026-11-26T03:29:39.720768+00:00"
- },
- "https://www.japantimes.co.jp/commentary/2026/11/23/world/k-pops-ugly-side/": {
-  "lead": "Existing laws protecting young entertainers' health and education lack real teeth, requiring legally binding obligations backed by penalties.",
-  "tags": [
-   "COMMENTARY"
-  ],
-  "saved_at": "2026-11-26T03:29:39.722930+00:00"
- },
- "https://japan-forward.com/tibet-lobsang-choedak-dalai-lama-succession-process/": {
-  "lead": "Lobsang Choedak calls on Japan to support Tibetan rights through legislation and press Beijing to resume dialogue with the Tibetan government-in-exile.\nThe post Tibet Representative Urges Japan to Back Dalai Lama's Succession Process first appeared on Japan Forward.",
-  "tags": [
-   "Politics & Security",
-   "china",
-   "Dalai Lama",
-   "Dalai Lama succession",
-   "Lobsang Choedak",
-   "Tibet"
-  ],
-  "saved_at": "2026-11-26T03:29:40.530031+00:00"
  },
  "https://www.nytimes.com/2026/11/24/world/asia/japan-international-criminal-court-takaichi-trump.html": {
   "lead": "Sanae Takaichi welcomed the court’s president and vowed to accelerate financial support despite an effort by the Trump administration to cripple the global body.",
@@ -68,13 +23,6 @@
   "tags": [],
   "saved_at": "2026-11-27T03:36:08.328594+00:00"
  },
- "https://www.channelnewsasia.com/business/tech-stocks-jensen-huang-nvidia-rally-reverses-6580451": {
-  "lead": "Taipei, Tokyo and Seoul - home of most of the region's key AI-linked firms - were all down, a day after a surge on the back of the news of Jensen Huang's return as Nvidia CEO.",
-  "tags": [
-   "Business ,Asia"
-  ],
-  "saved_at": "2026-11-26T03:28:56.613709+00:00"
- },
  "https://www.scmp.com/news/asia/east-asia/article/3375681/gangs-swap-credit-card-chips-japan-bathhouse-lockers-spending-mostly-hong-kong": {
   "lead": "Criminal gangs are targeting public bathhouses in Japan, using counterfeit locker keys to swap microchips in customers’ credit cards and carry out fraudulent transactions in an increasingly sophisticated scheme that can go unnoticed by victims.\nChiba prefectural police have identified around 100 cases since June involving the removal and replacement of credit card IC chips at bathing facilities in Chiba and neighbouring Saitama, Tokyo and Kanagawa prefectures.\nPolice believe an organised group...",
   "tags": [],
@@ -85,11 +33,6 @@
   "tags": [],
   "saved_at": "2026-11-27T03:36:13.156486+00:00"
  },
- "https://focustaiwan.tw/politics/202611240025": {
-  "lead": "Taipei, Nov. 24 (CNA) Taiwan's representative to Somaliland, Chenhwa Lou (羅震華), will soon leave his post and return to Taiwan, and Deputy Representative to Japan Chou Shyue-yow (周學佑) has been appointed as his successor, the Executive Yuan announced on Tuesday.",
-  "tags": [],
-  "saved_at": "2026-11-26T03:29:33.707632+00:00"
- },
  "https://www.chosun.com/international/international_general/2026/11/25/HA3DCZDFGI4DSZLBGZTDOZRWGA/": {
   "lead": "젠슨 황 엔비디아 최고경영자(CEO)와의 불륜과 중국 간첩 의혹으로 논란이 된 앨리스 황이 일본에도 회사를 세웠다는 보도가 나왔다.  일본 주간문춘은 앨리스 황이 일본을 방문했을 당시 통역을 맡았다는 현지 지인의 증언을 지난 18일 보도했다. 이 지인은 앨리스 황이 지난 10년간 여러 차례 일본을 찾았으며, 2024년에는 일본에 무역회사를 세우고 싶다고 말",
   "tags": [],
@@ -99,76 +42,6 @@
   "lead": "미국 무역대표부(USTR)가 이르면 24일(현지 시각) 저녁 한국을 포함한 16개 경제주체에 대한 ‘과잉생산 관세’ 조사 결과를 발표할 것이라고 외신들이 보도했다.  미 정치전문매체 폴리티코는 USTR이 중국과 유럽연합(EU), 한국, 일본 등 16개 경제주체를 상대로 진행해 온 무역법 301조 조사 결과를 이날 저녁 발표할 예정이라고 보도했다. 미 월스트",
   "tags": [],
   "saved_at": "2026-11-27T03:36:56.736995+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/manufacturing-union-shunto-pay-hike/": {
-  "lead": "The association's 2027 demand matches the record-high figure it sought during the last round of negotiations.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.680930+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/japan-stocks-retail-losses/": {
-  "lead": "Unrealized losses on long margin positions averaged 19.7% on Tuesday, hovering near the 20% level associated with a heightened risk of forced selling.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.683000+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/tech/china-huawei-us-iran-business/": {
-  "lead": "Huawei was found guilty of charges including bank fraud, wire fraud, sanctions violations and conspiring to steal trade secrets.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.685103+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/tech/huang-nvidia-staff-therapy/": {
-  "lead": "In an all-hands company meeting, the CEO emphasized that Nvidia's board would hold him to account going forward.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.687250+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/trump-tariffs-probe-factory-capacity/": {
-  "lead": "The duties would partly replace tariffs struck down by the U.S. Supreme Court in February.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.689427+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/economy/boj-rate-hike-ex-member/": {
-  "lead": "Makoto Sakurai, who served on the BOJ's board from 2016 to 2021, isn't ruling out borrowing costs eventually rising above 2%, depending on inflation.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.691605+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/tech/patent-litigation-rising-japanese-companies/": {
-  "lead": "Japan Inc. is sitting on a treasure trove of patents, but the country is missing out on profiting from them.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.693809+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/companies/uk-russia-sabotage-companies-ukraine/": {
-  "lead": "The MI5 urged companies to take action to improve their security in the face of what they said was the risk posed by operatives acting for Russia.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.695937+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/24/companies/fujitsu-chips/": {
-  "lead": "Demand for sovereign data security in areas including defense and the public sector is boosting interest from customers in Japan, the U.S. and Europe.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.698146+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/24/tech/us-blacklist-megaspeed-nvidia/": {
-  "lead": "In a filing Monday, the Commerce Department moved to add the company established by Chinese spy suspect Alice Huang to its so-called entity list.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.700522+00:00"
  },
  "https://www.japantimes.co.jp/commentary/2026/11/24/world/myanmar-genocide-ruling-matters/": {
   "lead": "The ICJ's finding will lend support to moves aimed at preventing ongoing violations and securing reparations for victims.",
@@ -205,13 +78,6 @@
   ],
   "saved_at": "2026-11-27T03:37:01.912010+00:00"
  },
- "https://www.japantimes.co.jp/commentary/2026/11/23/world/billionaires-political-grip/": {
-  "lead": "Defeating billionaires at the ballot box won't stop them from buying political influence as long as the rules permit them to do so.",
-  "tags": [
-   "COMMENTARY"
-  ],
-  "saved_at": "2026-11-26T03:29:39.725210+00:00"
- },
  "https://japan-forward.com/wildfires-fewer-but-larger-rainfall-polarization-climate-change/": {
   "lead": "Experts warn climate change is creating conditions for more destructive fires, with long dry spells and strong winds threatening areas once considered safe.\nThe post Japan's Wildfires Are Fewer but Larger as Rainfall Patterns Become More Extreme first appeared on Japan Forward.",
   "tags": [
@@ -237,34 +103,6 @@
   ],
   "saved_at": "2026-11-27T03:37:02.780743+00:00"
  },
- "https://japan-forward.com/israel-ambassador-emmanuel-navon-defending-international-law/": {
-  "lead": "Are international institutions living up to their founding principles? Dr. Emmanuel Navon makes the case for reform.\nThe post Israel Ambassador to Japan: Defending International Law Means Confronting Its Misuse first appeared on Japan Forward.",
-  "tags": [
-   "Politics & Security",
-   "Ambassador",
-   "Emmanuel Navon",
-   "human rights council",
-   "Israel",
-   "UN Security Council",
-   "UNHRC",
-   "United Nations"
-  ],
-  "saved_at": "2026-11-26T03:29:40.528889+00:00"
- },
- "https://japan-forward.com/great-power-diplomacy-us-china-tensions-implications-indo-pacific/": {
-  "lead": "The summit's show of cordiality masked unresolved tensions, and a hollow peace pledge risks sidelining other countries in decisions shaping their future.\nThe post Great-Power Diplomacy: US-China Tensions and Their Implications for the Indo-Pacific first appeared on Japan Forward.",
-  "tags": [
-   "Politics & Security",
-   "APEC",
-   "china",
-   "Donald Trump",
-   "Indo-Pacific",
-   "Russia",
-   "United States",
-   "Xi Jinping"
-  ],
-  "saved_at": "2026-11-26T03:29:40.529456+00:00"
- },
  "https://www.wsj.com/economy/central-banking/bojs-tamura-urges-timely-rate-hikes-bolstering-case-for-december-move-9eb28f90?mod=rss_socialeconomyfeed": {
   "lead": "Naoki Tamura said the central bank needs to bring the policy rate to a neutral level soon, as financial conditions remain accommodative.",
   "tags": [],
@@ -276,48 +114,6 @@
    "Asia ,World ,Business ,East Asia"
   ],
   "saved_at": "2026-11-27T03:36:09.289717+00:00"
- },
- "https://www.channelnewsasia.com/singapore/japan-defence-exercise-singapan-navy-chan-chun-sing-6580986": {
-  "lead": "Both sides also discussed maritime security and closer cooperation ahead of Singapore's 2027 ASEAN chairmanship.",
-  "tags": [
-   "Singapore ,East Asia ,Asia"
-  ],
-  "saved_at": "2026-11-26T03:28:56.612866+00:00"
- },
- "https://www.koreaherald.com/article/10950076": {
-  "lead": "Stoke City, featuring South Korean midfielder Bae Jun-ho, a gold medalist at the 2026 Aichi-Nagoya Asian Games, extended its winning streak to five matches in England&apos;s second-tier Championship. Stoke defeated Millwall 2-1 at bet365 Stadium in Stoke-on-Trent, England, on Wednesday (local time), behind two goals from George Hirst in the 17th round of the 2026-27 Championship season. The victory extended Stoke&apos;s unbeaten run to seven matches, with six wins and one draw, and lifted the club to 35 p",
-  "tags": [
-   "All News"
-  ],
-  "saved_at": "2026-11-26T03:28:58.915928+00:00"
- },
- "https://www.koreaherald.com/article/10950067": {
-  "lead": "Kohzo Tashima, 69, former president of the Japan Football Association (JFA), has criticized FIFA President Gianni Infantino for severely damaging the organization&apos;s reputation as he campaigns to prevent Infantino from securing a fourth term. In an interview with The Associated Press on Thursday (Korean time), Tashima, who is running in the next FIFA presidential election, said, &quot;When I wear a suit with the FIFA logo at Zurich Airport in Switzerland, people say, &apos;Oh, you work for FIFA. That&apos;s ter",
-  "tags": [
-   "All News"
-  ],
-  "saved_at": "2026-11-26T03:28:58.916942+00:00"
- },
- "https://www.koreaherald.com/article/10949871": {
-  "lead": "The United States proposed Wednesday imposing tariffs of up to 15 percent on South Korean goods over alleged excess manufacturing capacity, taking into account a bilateral trade agreement and existing tariffs. The Office of the US Trade Representative announced the proposed measures as it determined that the acts, policies and practices of South Korea and 13 other economies, including China, Japan and the European Union, relating to structural excess capacity and production in manufacturing sect",
-  "tags": [
-   "All News"
-  ],
-  "saved_at": "2026-11-26T03:28:58.917536+00:00"
- },
- "https://www.koreaherald.com/article/10949511": {
-  "lead": "The Trump administration on Wednesday proposed new tariffs under Section 301 of the Trade Act of 1974 on 14 trading partners over industrial overcapacity, while maintaining the 15 percent tariff ceiling agreed upon under last year’s trade deal with South Korea. A senior US administration official said the proposed duties would not exceed the tariff ceilings negotiated under existing trade agreements, Reuters reported. Japan, the European Union and Taiwan would also retain their 15 percent tariff",
-  "tags": [
-   "All News"
-  ],
-  "saved_at": "2026-11-26T03:28:58.918136+00:00"
- },
- "https://www.koreaherald.com/article/10949124": {
-  "lead": "South Koreans are traveling to Japan to buy weight-loss drugs at a fraction of domestic prices, reigniting a debate over whether national health insurance should cover obesity treatment. The growing practice of obtaining prescriptions online from Korea and collecting drugs such as Wegovy and Mounjaro in Japan has raised concerns over medical supervision. But it also highlights a wider problem: Access to obesity treatment in Korea increasingly depends on how much patients can afford to pay. The M",
-  "tags": [
-   "All News"
-  ],
-  "saved_at": "2026-11-26T03:28:58.919328+00:00"
  },
  "https://www.scmp.com/news/asia/east-asia/article/3375836/ill-keep-fighting-until-day-i-die-data-centres-ignite-revolt-japan": {
   "lead": "Until a ⁠few years ago, Susumu Goto’s house in Kashiwa, northeast of Tokyo, looked out on a grassy field where neighbours played baseball and soccer.\nToday, a couple of 31-metre-tall (102-foot) data centres owned by Hong Kong-based asset manager PAG loom in front of it. At least once a month, tests of backup generators send black fumes into the sky and the smell of burning fuel hangs in the air.\n“Every morning when I step outside, my whole view is swallowed up by the buildings,” said the retired...",
@@ -334,38 +130,6 @@
   "tags": [],
   "saved_at": "2026-11-28T03:13:35.145526+00:00"
  },
- "https://www.scmp.com/news/people-culture/trending-china/article/3375830/chinese-restaurant-chain-slammed-forcing-female-staff-even-cleaners-wear-make": {
-  "lead": "A popular restaurant chain in China is under fire for requiring female staff, including cleaners and kitchen workers, to wear make-up.\nFounded in Shanghai, Japanese-style hotpot buffet chain Niu New Sukiyaki went viral a few months ago after introducing “introvert-friendly” booths for solo diners.\nIts individual hotpot meals, averaging 150 yuan (US$22) per person, quickly drew crowds of young diners.\nChina had around 125 million people living alone, according to its 2020 census, fuelling a...",
-  "tags": [],
-  "saved_at": "2026-11-26T03:29:00.065188+00:00"
- },
- "https://www.welt.de/debatte/plus6aff1882c1e8003ef73c4ae8/gefuehl-von-sicherheit-was-wir-von-japan-lernen-koennen.html": {
-  "lead": "",
-  "tags": [
-   "Wirtschaft",
-   "Japan",
-   "Lehrer",
-   "Schulen",
-   "Gesellschaft"
-  ],
-  "saved_at": "2026-11-26T03:29:02.001499+00:00"
- },
- "https://www.globaltimes.cn/page/202611/1375078.shtml": {
-  "lead": "",
-  "tags": [
-   "weapons",
-   "chemical",
-   "japan",
-   "china",
-   "destruction"
-  ],
-  "saved_at": "2026-11-26T03:29:33.471140+00:00"
- },
- "https://timesofindia.indiatimes.com/sports/hockey/top-stories/indian-womens-hockey-team-creates-history-storms-to-world-no-4-after-4-0-win-over-japan/articleshow/136167883.cms": {
-  "lead": "In a remarkable achievement, the Indian women's hockey team has climbed to World No. 4 in the recent FIH World Rankings. This success follows impressive wins against notable Asian rivals, including a historic 6-2 victory over China. The unbeaten streak they’ve maintained in the tournament has secured their place in the semi-finals, showcasing the tremendous growth of women's hockey in India over the past few years.",
-  "tags": [],
-  "saved_at": "2026-11-26T03:29:34.386709+00:00"
- },
  "https://www.chosun.com/international/international_general/2026/11/26/MUYTKZDDGFSDMMJTMEYWCM3DGM/": {
   "lead": "미국 무역대표부(USTR)는 25일 ‘구조적 산업 과잉생산’에 관한 무역법 301조 조사 결과를 발표하며 한국에 최대 15%의 관세를 제시했다. USTR은 한국 정부의 전략산업 육성 정책이 시장 경쟁을 왜곡한다는 인식을 내비쳤다.  이날 USTR은 한국과 중국, 일본, 유럽연합(EU) 등 14개 경제주체가 구조적 과잉생산을 야기하는 정책을 추진하고 있다며",
   "tags": [],
@@ -381,11 +145,6 @@
   "tags": [],
   "saved_at": "2026-11-28T03:14:09.714696+00:00"
  },
- "https://www.chosun.com/economy/science/2026/11/26/GAZDINDCMY2DONZQMUYGCYRYGQ/": {
-  "lead": "일본과 인도가 달 남극에 얼음 형태로 존재할 것으로 추정되는 물을 찾기 위해 공동 탐사선을 개발하고 있다. 2028년 발사를 목표로 하는 가운데 일본은 달 표면을 이동하며 물을 탐색할 무인 탐사차의 시험 주행 모습을 처음 공개했다. 26일 일본 지지통신과 AFP통신 등에 따르면 일본 우주항공연구개발기구(JAXA)는 전날 도쿄 조후항공우주센터에서 달 극지 탐",
-  "tags": [],
-  "saved_at": "2026-11-26T03:29:35.412308+00:00"
- },
  "https://www.theguardian.com/world/2026/nov/25/british-embassy-tokyo-warning-tourists-drink-spiking-credit-card-fraud": {
   "lead": "Social media campaign fronted by British rapper Shao Dow advises tourists not to let their guard downThe British embassy in Tokyo has launched a social media campaign warning visitors to exercise caution after a rise in cases of drink-spiking and credit card fraud against tourists in the Japanese capital.In a recent clip made in conjunction with the embassy, the British rapper and manga artist Shao Dow, a frequent visitor to Japan, notes that although the country “is incredibly safe, that doesn’t mean you can let your guard down”. Continue reading...",
   "tags": [
@@ -397,82 +156,12 @@
   ],
   "saved_at": "2026-11-28T03:14:12.665719+00:00"
  },
- "https://www.japantimes.co.jp/news/2026/11/26/world/trump-birthright-citizenship-judge-block/": {
-  "lead": "The U.S. president had signed the executive order after the U.S. Supreme Court rejected his initial effort to impose restrictions.",
-  "tags": [
-   "WORLD"
-  ],
-  "saved_at": "2026-11-26T03:29:39.604822+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/japan/japan-inherited-home-sale-tax-break/": {
-  "lead": "The envisaged extension is aimed at boosting the supply of homes amid soaring housing prices while reducing the number of vacant homes.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.607763+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/japan/society/children-cafeteria-record-high/": {
-  "lead": "A survey found over 40% of the elementary school districts in the nation have at least one such cafeteria.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.610450+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/japan/young-kumamoto-officials-quake-lessons/": {
-  "lead": "Drawing on their own experiences as disaster survivors, they are determined to support people facing hardships similar to those they endured.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.612768+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/world/politics/us-famine-monitor-funding-staff/": {
-  "lead": "More than half the field workers at the Famine Early Warning Systems Network will lose their jobs by the end of the year.",
-  "tags": [
-   "WORLD"
-  ],
-  "saved_at": "2026-11-26T03:29:39.615087+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/world/spacex-space-data-centers/": {
-  "lead": "SpaceX's plans to launch as many as 1 million satellites have raised concerns from scientists and others in the space industry.",
-  "tags": [
-   "WORLD"
-  ],
-  "saved_at": "2026-11-26T03:29:39.617418+00:00"
- },
- "https://www.japantimes.co.jp/sports/2026/11/26/soccer/manchester-united-lisbon-draw/": {
-  "lead": "United is 19th in the Champions League and on course to reach the playoff round.",
-  "tags": [
-   "SOCCER"
-  ],
-  "saved_at": "2026-11-26T03:29:39.619702+00:00"
- },
  "https://www.japantimes.co.jp/business/2026/11/26/companies/mizuho-avendus-deal-banking-india/": {
   "lead": "Avendus' autonomy was key to the deal valued at as much as $510 million, allowing it to maintain its own brand and identity.",
   "tags": [
    "BUSINESS"
   ],
   "saved_at": "2026-11-27T03:37:01.879874+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/society/hong-kong-fire-victims/": {
-  "lead": "Authorities appear wary of commemorations taking on a political tone and plan no official memorial.",
-  "tags": [
-   "ASIA PACIFIC"
-  ],
-  "saved_at": "2026-11-26T03:29:39.624312+00:00"
- },
- "https://www.japantimes.co.jp/sports/2026/11/26/more-sports/south-africa-nations-championship/": {
-  "lead": "Erasmus is currently serving a six-game suspension for suggesting some of the officiating in the Springboks' 21-19 pool-play loss to France earlier this month amounted to \"match-fixing.\"",
-  "tags": [
-   "MORE SPORTS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.626683+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/japan/hegseth-possible-japan-visit/": {
-  "lead": "The pair are expected to discuss Japan's host-nation financial support for U.S. forces and a possible increase in Japan's defense spending.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.629068+00:00"
  },
  "https://www.japantimes.co.jp/business/2026/11/26/companies/suica-ecosystem-expansion/": {
   "lead": "Its decision to introduce a new mascot and enhance the functions of its smart card system forms part of the endeavor.",
@@ -481,61 +170,12 @@
   ],
   "saved_at": "2026-11-27T03:37:01.882181+00:00"
  },
- "https://www.japantimes.co.jp/environment/2026/11/26/climate-change/opec-eu-cop31-collapse/": {
-  "lead": "In a blog post, OPEC's secretary-general rejected claims that Saudi Arabia, Russia and other oil producers were responsible for the failure of talks.",
-  "tags": [
-   "ENVIRONMENT"
-  ],
-  "saved_at": "2026-11-26T03:29:39.633718+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/japan/science-health/jaxa-moon-rover/": {
-  "lead": "The rover will evaluate traveling performance on the moon's surface and support development of drilling technology to seek water beneath the surface.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.636022+00:00"
- },
  "https://www.japantimes.co.jp/business/2026/11/26/markets/volatility-investors-tariff-tech-pain/": {
   "lead": "The U.S. on Wednesday proposed a series of country-specific tariffs on goods from 14 major trading partners, including India, Japan and the EU.",
   "tags": [
    "BUSINESS"
   ],
   "saved_at": "2026-11-27T03:37:01.884472+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/world/politics/russia-ukraine-germany-merz-aid/": {
-  "lead": "German Chancellor Friedrich Merz said that by supporting Ukraine, Germany was also protecting itself.",
-  "tags": [
-   "WORLD"
-  ],
-  "saved_at": "2026-11-26T03:29:39.640884+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/how-china-got-nvidia-chips/": {
-  "lead": "The drama around Nvidia, the top U.S. exporter of AI chips to China, has thrust U.S. export controls into the spotlight.",
-  "tags": [
-   "ASIA PACIFIC"
-  ],
-  "saved_at": "2026-11-26T03:29:39.643445+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/xi-china-shanghai-chen-jining/": {
-  "lead": "The downfall of Shanghai Party Chief Chen Jining came with little warning.",
-  "tags": [
-   "ASIA PACIFIC"
-  ],
-  "saved_at": "2026-11-26T03:29:39.645947+00:00"
- },
- "https://www.japantimes.co.jp/sports/2026/11/26/more-sports/steelers-cut-aaron-rodgers/": {
-  "lead": "Rodgers will be available to be claimed by any other team on waivers but would become an unrestricted free agent should he go unclaimed.",
-  "tags": [
-   "MORE SPORTS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.648438+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/26/world/politics/trump-tariffs-power-popularity/": {
-  "lead": "The administration new tariffs on 14 major trading partners, a seemingly counterintuitive move that reflects Trump's belief in tariffs and a new political reality.",
-  "tags": [
-   "WORLD"
-  ],
-  "saved_at": "2026-11-26T03:29:39.650941+00:00"
  },
  "https://www.japantimes.co.jp/business/2026/11/26/us-china-eu-tariffs-overcapacity/": {
   "lead": "Tariffs will apply to items from economies the Trump administration accuses of overproduction in some domestic industries and hurting American companies.",
@@ -544,75 +184,12 @@
   ],
   "saved_at": "2026-11-27T03:37:01.886872+00:00"
  },
- "https://www.japantimes.co.jp/news/2026/11/25/japan/judge-casino-gambling/": {
-  "lead": "The impeachment court determined that Judge Akifumi Morimoto, 52, at Niigata Summary Court, \"undermined public trust in the judiciary.\"",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.655815+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/25/japan/new-language-proficiency-test-japan/": {
-  "lead": "The Foreign Ministry is considering the move in response to increasing numbers of applicants and rule revisions, sources have said.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.658221+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/25/japan/ai-nation-aim/": {
-  "lead": "The government will include this goal when it revises the country's three key national security documents later this year.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.660673+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/25/japan/kenta-izumi-political-system/": {
-  "lead": "Izumi's proposal comes as Japan moves away from a two-party system due to the weakening of opposition parties.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.663199+00:00"
- },
  "https://www.japantimes.co.jp/business/2026/11/25/economy/boj-inflation-indicator-hike/": {
   "lead": "Consumer prices excluding fresh food and special factors advanced 3.5% in October from a year earlier, the fastest pace since September 2023.",
   "tags": [
    "BUSINESS"
   ],
   "saved_at": "2026-11-27T03:37:01.889328+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/companies/stabucks-banks-sale/": {
-  "lead": "Starbucks has about 2,000 coffeehouses in Japan, making it one of the company's biggest markets.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.668403+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/gpif-portfolio-review-progress/": {
-  "lead": "The development may revive speculation that it could steer more of its ¥314 trillion portfolio toward domestic bonds.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.670890+00:00"
- },
- "https://www.japantimes.co.jp/news/2026/11/25/japan/politics/japan-defense-spending-focus/": {
-  "lead": "Proponents of fiscal sustainability are pushing for less than ¥60 trillion over five years, while defense hawks say at least ¥70 trillion is needed.",
-  "tags": [
-   "JAPAN"
-  ],
-  "saved_at": "2026-11-26T03:29:39.673381+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/companies/mizuho-avendus-hire-private-bankers/": {
-  "lead": "Its wealth unit, which manages around $9.4 billion of assets, aims to grow them by 20% every year.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.675794+00:00"
- },
- "https://www.japantimes.co.jp/business/2026/11/25/companies/tokio-marine-boost-currency-overseas-bonds/": {
-  "lead": "Tokio Marine & Nichido Anshin Life Insurance seeks returns outside the domestic market even as some peers move money back into Japan.",
-  "tags": [
-   "BUSINESS"
-  ],
-  "saved_at": "2026-11-26T03:29:39.678418+00:00"
  },
  "https://www.japantimes.co.jp/commentary/2026/11/25/world/shenzhen-summit-no-yalta/": {
   "lead": "The Shenzhen summit was more a public relations exercise than a meaningful meeting of three strategically aligned powers.",
@@ -4637,7 +4214,7 @@
    "Elderly",
    "Poverty"
   ],
-  "saved_at": "2026-12-09T05:34:28.220072+00:00"
+  "saved_at": "2026-12-10T09:24:50.360821+00:00"
  },
  "https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html": {
   "lead": "Kick back and relax, or join a rolling party, on trains to the French and Austrian Alps, Japan’s snow country and the Alaskan wilderness.",
@@ -4651,7 +4228,7 @@
    "Alaska",
    "Austria"
   ],
-  "saved_at": "2026-12-09T05:34:28.220699+00:00"
+  "saved_at": "2026-12-10T09:24:50.361487+00:00"
  },
  "https://www.wsj.com/economy/japan-economy-shrank-more-than-initially-thought-in-third-quarter-9277983b?mod=rss_socialeconomyfeed": {
   "lead": "Japan’s economy contracted more than first estimated as exports weakened and inflation squeezed spending in the third quarter, but that won’t be enough to derail an interest-rate hike next week.",
@@ -4695,7 +4272,7 @@
  "https://www.scmp.com/week-asia/politics/article/3377163/japans-takaichi-defends-us36000-image-spending-political-funds-row": {
   "lead": "A row over Japanese Prime Minister Sanae Takaichi’s newly disclosed spending of about US$36,000 on make-up, hairstyling and branding exposes gender double standards in politics, observers say, while others warn it risks further alienating voters struggling with the rising cost of living.\nTakaichi’s 2025 political funds report showed her political fund management organisation paid 12.9 million yen (US$80,330) to Tokyo-based Kaeka last year for services including hairstyling and make-up, “visual...",
   "tags": [],
-  "saved_at": "2026-12-09T05:34:32.117979+00:00"
+  "saved_at": "2026-12-10T09:24:54.954100+00:00"
  },
  "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall": {
   "lead": "Cyberattacks are hindering operations at companies across Asia, from a South Korean battery maker halting plant operations globally to a Japanese software firm that pulled listing plans, as company defences struggle against AI-enabled hacks.\nIn South ‌Korea, Tesla supplier LG Energy Solution said on Monday it had shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3 per cent.\nThe company said it detected a cyberattack in the early hours...",
@@ -4752,7 +4329,7 @@
  "https://www.chosun.com/international/international_general/2026/12/08/MZRGIMRTHBRWKN3DGBTDAZBUMU/": {
   "lead": "일본 정부가 한국인 관광객 등을 중심으로 당뇨병 치료제 ‘마운자로’ 원정 구매가 급증하자 물류업체를 대상으로 실태 조사에 나섰다. 체중 감량을 목적으로 일본을 방문해 마운자로를 처방받는 사례가 늘면서 부적절한 처방과 의약품 유통에 대한 우려가 커진 데 따른 조치다.  8일 니혼게이자이신문에 따르면 우에노 겐이치로 일본 후생노동상은 이날 각의(국무회의) 직후",
   "tags": [],
-  "saved_at": "2026-12-09T05:35:20.193457+00:00"
+  "saved_at": "2026-12-10T09:25:42.442078+00:00"
  },
  "https://www.chosun.com/international/international_general/2026/12/08/GVQTGOLBGM2TQOBXGEYTMNBUGI/": {
   "lead": "LG에너지솔루션이 사이버 공격으로 전 세계 생산시설의 가동을 중단한 가운데, 일본에서는 또 다른 사이버 공격으로 기업이 상장 계획을 철회하고 남아프리카공화국에서는 항만 운영에 차질이 생긴 것으로 나타났다.  7일(현지시각) 로이터통신에 따르면 LG에너지솔루션은 사이버 공격을 받은 뒤 전 세계 생산시설 15곳의 가동을 중단했다. 회사는 한국 시각으로 8일 1",
@@ -5053,7 +4630,7 @@
   "tags": [
    "COMMENTARY"
   ],
-  "saved_at": "2026-12-09T05:35:24.363143+00:00"
+  "saved_at": "2026-12-10T09:25:47.151920+00:00"
  },
  "https://www.japantimes.co.jp/commentary/2026/12/07/world/safety-ai-arms-race/": {
   "lead": "Policymakers in Washington and Beijing appear to share concerns about the risk of losing control over advanced AI systems.",
@@ -5088,7 +4665,7 @@
    "human rights",
    "Human Rights Day"
   ],
-  "saved_at": "2026-12-09T05:35:25.749254+00:00"
+  "saved_at": "2026-12-10T09:25:47.885775+00:00"
  },
  "https://japan-forward.com/company-linked-to-osaka-mosque-case-suspected-of-unauthorized-land-development/": {
   "lead": "Residents fear landslides after a company cleared a hillside without the required permits, prompting Osaka Prefecture to consider enforcement action.\nThe post Company Linked to Osaka Mosque Case Suspected of Unauthorized Land Development first appeared on Japan Forward.",
@@ -5102,7 +4679,7 @@
    "land development",
    "landslide risk"
   ],
-  "saved_at": "2026-12-09T05:35:25.749698+00:00"
+  "saved_at": "2026-12-10T09:25:47.886429+00:00"
  },
  "https://japan-forward.com/mounjaro-rush-disrupts-parcel-deliveries-on-tsushim-island/": {
   "lead": "A surge in South Korean visitors buying Mounjaro has overwhelmed refrigerated storage and delivery centers in Tsushima following a regulatory change.\nThe post Mounjaro Rush Disrupts Parcel Deliveries on Japanese Island first appeared on Japan Forward.",
@@ -5169,16 +4746,16 @@
  "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html": {
   "lead": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
   "tags": [
+   "Murders, Attempted Murders and Homicides",
    "Assaults",
+   "United States International Relations",
+   "International Relations",
    "Politics and Government",
    "Subways",
-   "Murders, Attempted Murders and Homicides",
    "Asian-Americans",
-   "Race and Ethnicity",
-   "United States International Relations",
-   "China"
+   "Race and Ethnicity"
   ],
-  "saved_at": "2026-12-09T05:34:28.219124+00:00"
+  "saved_at": "2026-12-10T09:24:50.360018+00:00"
  },
  "https://www.channelnewsasia.com/east-asia/japan-dental-clinic-gunfire-two-dead-6643741": {
   "lead": "",
@@ -5296,7 +4873,7 @@
  "https://www.chosun.com/international/international_general/2026/12/09/GM4TONZYMUYWKNJRMY2TKMZVMQ/": {
   "lead": "미국 뉴욕과 일본 도쿄에서 닷새 간격으로 중국인이 각각 피해자와 용의자로 연루된 지하철 사망 사건이 발생했다. 중국 정부와 관영매체 대응은 극명하게 갈렸다. 자국민이 피해자일 때는 상대국 치안과 인종차별 문제를 거론하고, 가해 혐의를 받을 때는 개인 범죄로 선을 그었다.  8일(현지시각) 중국 주요 매체들에 따르면 마오닝 중국 외교부 대변인은 7일 정례 기",
   "tags": [],
-  "saved_at": "2026-12-09T05:35:20.190957+00:00"
+  "saved_at": "2026-12-10T09:25:42.439871+00:00"
  },
  "https://www.chosun.com/economy/economy_general/2026/12/09/MEZGCMZVGI4TCYRZGNTGMZRRGE/": {
   "lead": "관세청은 부산신항에 입항한 컨테이너 전용선에서 코카인 294㎏을 적발했다고 4일 밝혔다. 이날 관세청에 따르면, 세관에 적발된 코카인은 시가 1030억원 상당으로, 약 980만명이 동시 투약할 수 있는 규모다. 해당 코카인이 은닉된 컨테이너를 적재한 무역선은 과테말라에서 출항한 이후 에콰도르, 멕시코, 일본 등을 경유하여 국내에 입항한 것으로 밝혀졌다. 관",
@@ -5360,7 +4937,7 @@
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.289855+00:00"
+  "saved_at": "2026-12-10T09:25:47.106907+00:00"
  },
  "https://www.japantimes.co.jp/sports/2026/12/09/more-sports/mclaren-appeals-norris-penalty/": {
   "lead": "The penalty meant McLaren fell from third place to fourth in the constructors' standings, one point behind Red Bull.",
@@ -5409,21 +4986,21 @@
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.302373+00:00"
+  "saved_at": "2026-12-10T09:25:47.109462+00:00"
  },
  "https://www.japantimes.co.jp/business/2026/12/09/tech/chatgpt-safeguards-canada-mass-shooting/": {
   "lead": "The chatbot initially urged the shooter to consult a mental health professional, but seconds later agreed to write a fictional account of her death.",
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.304130+00:00"
+  "saved_at": "2026-12-10T09:25:47.112057+00:00"
  },
  "https://www.japantimes.co.jp/business/2026/12/09/markets/corporate-law-foreign-investor-backlash/": {
   "lead": "Proposed revisions appear increasingly likely to reflect demands from corporate executives who think shareholder rights have gone too far.",
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.305910+00:00"
+  "saved_at": "2026-12-10T09:25:47.114594+00:00"
  },
  "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ulrich-siegmund-afd-germany/": {
   "lead": "Aided by Chancellor Friedrich Merz's unpopularity, Siegmund led the AfD to its best-ever result, claiming almost 44% of the vote in Saxony-Anhalt.",
@@ -5437,7 +5014,7 @@
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.309568+00:00"
+  "saved_at": "2026-12-10T09:25:47.117221+00:00"
  },
  "https://www.japantimes.co.jp/news/2026/12/09/japan/kyoto-bus-dual-pricing/": {
   "lead": "It is the first time in Japan that dual pricing for a public transportation network will be introduced, according to Kyoto city officials.",
@@ -5486,14 +5063,14 @@
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.322505+00:00"
+  "saved_at": "2026-12-10T09:25:47.119856+00:00"
  },
  "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/": {
   "lead": "Tokyo has spent a record ¥27 trillion this year propping up its beleaguered currency, but it's not just the scale of its intervention that's changed.",
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.324366+00:00"
+  "saved_at": "2026-12-10T09:25:47.122509+00:00"
  },
  "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/us-seismologist-trump-xi-meeting/": {
   "lead": "U.S. President Donald Trump twice this year has asked Chinese President Xi Jinping to free the expert on North Korean nuclear tests.",
@@ -5514,7 +5091,7 @@
   "tags": [
    "BUSINESS"
   ],
-  "saved_at": "2026-12-09T05:35:24.330118+00:00"
+  "saved_at": "2026-12-10T09:25:47.125224+00:00"
  },
  "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ocasio-cortez-progressives-2028-candidate/": {
   "lead": "Alexandria Ocasio-Cortez, a star of the Democratic Party's left wing, said she will run for retiring Sen. Chuck Schumer's New York seat in 2028.",
@@ -5535,28 +5112,28 @@
   "tags": [
    "COMMENTARY"
   ],
-  "saved_at": "2026-12-09T05:35:24.355176+00:00"
+  "saved_at": "2026-12-10T09:25:47.140376+00:00"
  },
  "https://www.japantimes.co.jp/commentary/2026/12/08/world/saving-lives-super-el-nino/": {
   "lead": "As climate change progresses, displacement and migration pressures will only grow.",
   "tags": [
    "COMMENTARY"
   ],
-  "saved_at": "2026-12-09T05:35:24.357217+00:00"
+  "saved_at": "2026-12-10T09:25:47.143300+00:00"
  },
  "https://www.japantimes.co.jp/commentary/2026/12/08/protecting-ukraine-power-grids/": {
   "lead": "Moscow's disregard for norms protecting civilian infrastructure highlights how centralized grids everywhere are exposed to modern threats.",
   "tags": [
    "COMMENTARY"
   ],
-  "saved_at": "2026-12-09T05:35:24.359243+00:00"
+  "saved_at": "2026-12-10T09:25:47.146230+00:00"
  },
  "https://www.japantimes.co.jp/commentary/2026/12/08/world/hiv-breakthrough-usaid-wreckage/": {
   "lead": "Breakthroughs like lenacapavir injections and upcoming monthly pills cannot end the HIV epidemic without the on-the-ground community networks.",
   "tags": [
    "COMMENTARY"
   ],
-  "saved_at": "2026-12-09T05:35:24.361203+00:00"
+  "saved_at": "2026-12-10T09:25:47.149075+00:00"
  },
  "https://japan-forward.com/gzero-summit-japan-us-influence-global-leadership/": {
   "lead": "At the GZERO Summit in Tokyo, Ian Bremmer declared that the world had passed \"peak Trump,\" as business leaders weighed the costs of supply chain resilience. \nThe post Eurasia Group Founder Sees No Global Leader Emerging as US Influence Wanes  first appeared on Japan Forward.",
@@ -5570,7 +5147,7 @@
    "geopolitics",
    "GZERO Summit"
   ],
-  "saved_at": "2026-12-09T05:35:25.746154+00:00"
+  "saved_at": "2026-12-10T09:25:47.882883+00:00"
  },
  "https://japan-forward.com/sheep-race-ahead-of-zodiac-year/": {
   "lead": "Farms in Japan are hosting events to celebrate the coming year. In Kobe, six sheep take on a hilly course in a wild and woolly race. Grazing breaks are likely.\nThe post Japan's Sheep Race Ahead of Zodiac Year first appeared on Japan Forward.",
@@ -5581,7 +5158,7 @@
    "Kobe",
    "zodiac"
   ],
-  "saved_at": "2026-12-09T05:35:25.747255+00:00"
+  "saved_at": "2026-12-10T09:25:47.883584+00:00"
  },
  "https://japan-forward.com/devilman-creator-go-nagai-champions-notos-recovery-with-kyoto-exhibition/": {
   "lead": "Original drawings and a Great Mazinger figurine salvaged from the museum fire that followed the 2024 earthquake are among the exhibits.\nThe post Devilman Creator Go Nagai Champions Noto's Recovery With Kyoto Exhibition first appeared on Japan Forward.",
@@ -5593,7 +5170,7 @@
    "manga",
    "Noto Peninsula"
   ],
-  "saved_at": "2026-12-09T05:35:25.748128+00:00"
+  "saved_at": "2026-12-10T09:25:47.884293+00:00"
  },
  "https://japan-forward.com/takaichi-defense-budget-70-trillion-yen-plan/": {
   "lead": "Delayed US weapons deliveries and unspent funds under Japan's current defense plan have prompted Takaichi to personally review its successor.\nThe post Takaichi Takes Charge of Defense Review as Budget Nears $446 Billion first appeared on Japan Forward.",
@@ -5607,6 +5184,578 @@
    "drones",
    "foreign military sales"
   ],
-  "saved_at": "2026-12-09T05:35:25.748680+00:00"
+  "saved_at": "2026-12-10T09:25:47.885016+00:00"
+ },
+ "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html": {
+  "lead": "Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.",
+  "tags": [
+   "Honda Motor Co Ltd",
+   "Japan",
+   "Appointments and Executive Changes",
+   "Automobiles",
+   "Mibe, Toshihiro",
+   "Electric and Hybrid Vehicles"
+  ],
+  "saved_at": "2026-12-10T09:24:50.356570+00:00"
+ },
+ "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html": {
+  "lead": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.",
+  "tags": [
+   "International Relations",
+   "Espionage and Intelligence Services",
+   "Freedom of the Press",
+   "Political Prisoners",
+   "News and News Media",
+   "Decisions and Verdicts",
+   "Putin, Vladimir V",
+   "Takaichi, Sanae"
+  ],
+  "saved_at": "2026-12-10T09:24:50.357938+00:00"
+ },
+ "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html": {
+  "lead": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
+  "tags": [
+   "Christmas",
+   "Travel and Vacations",
+   "Santa Claus",
+   "Prices (Fares, Fees and Rates)",
+   "Holidays and Special Occasions",
+   "New Year",
+   "Budgets and Budgeting",
+   "Inflation (Economics)"
+  ],
+  "saved_at": "2026-12-10T09:24:50.359050+00:00"
+ },
+ "https://www.wsj.com/business/airlines/japan-airlines-cancels-more-than-100-domestic-flights-on-equipment-issues-fe85ba62?mod=rss_worldnews": {
+  "lead": "A major cancellation is an additional blow to the airline that has already seen a sharp profit drop due partly to a surge in fuel costs caused by the Iran war.",
+  "tags": [],
+  "saved_at": "2026-12-10T09:24:50.726264+00:00"
+ },
+ "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss": {
+  "lead": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+  "tags": [],
+  "saved_at": "2026-12-10T09:24:51.176241+00:00"
+ },
+ "https://www.channelnewsasia.com/asia/japan-hong-kong-airports-flights-delay-cancellations-system-malfunction-6649331": {
+  "lead": "Nearly 15,000 Japan Airlines passengers were affected by cancellations, while travellers at Hong Kong airport faced longer check-in times after a separate reported system disruption.",
+  "tags": [
+   "Asia ,East Asia"
+  ],
+  "saved_at": "2026-12-10T09:24:51.576175+00:00"
+ },
+ "https://www.channelnewsasia.com/lifestyle/dining/im-donut-singapore-ion-orchard-nama-doughnuts-6682371": {
+  "lead": "",
+  "tags": [
+   "donuts",
+   "ION Orchard"
+  ],
+  "saved_at": "2026-12-10T09:24:51.577686+00:00"
+ },
+ "https://www.channelnewsasia.com/advertorial/beyond-ski-slopes-why-japans-hakuba-attracting-fresh-investment-6568846": {
+  "lead": "",
+  "tags": [
+   "ski resort town",
+   "alpine skiing",
+   "skiing",
+   "winter holidays",
+   "winter sports",
+   "winter travel",
+   "hotel development",
+   "hospitality"
+  ],
+  "saved_at": "2026-12-10T09:24:51.580009+00:00"
+ },
+ "https://www.channelnewsasia.com/business/hondas-new-boss-wants-restore-youthfulness-struggling-automaker-6660371": {
+  "lead": "",
+  "tags": [
+   "Honda"
+  ],
+  "saved_at": "2026-12-10T09:24:51.580773+00:00"
+ },
+ "https://www.koreaherald.com/article/10965609": {
+  "lead": "World No. 1 An Se-young, who is seeking an unprecedented 12 titles in a single season, claimed her second consecutive group-stage victory at the BWF World Tour Finals. An defeated eighth-ranked Japanese rising star Tomoka Miyazaki 2-1 (16-21, 21-19, 21-3) in her second women&apos;s singles Group B match at the Badminton World Federation (BWF) World Tour Finals in Hangzhou, China, on Thursday. With the victory, An extended her winning streak against Miyazaki to eight matches. An struggled early in the",
+  "tags": [
+   "All News"
+  ],
+  "saved_at": "2026-12-10T09:24:53.890713+00:00"
+ },
+ "https://www.koreaherald.com/article/10965561": {
+  "lead": "Foreign Minister nominee Lim Woong-soon said Thursday dialogue between the United States and North Korea would be the only way to break the deadlock over the North Korean nuclear issue, signaling Seoul&apos;s openness to considering sanctions relief to facilitate such talks. Lim made the remarks during a parliamentary confirmation hearing, where he also pledged to deepen the bilateral alliance with the US and advance relations with China, Japan and other partners amid growing geopolitical uncertainti",
+  "tags": [
+   "All News"
+  ],
+  "saved_at": "2026-12-10T09:24:53.891410+00:00"
+ },
+ "https://www.scmp.com/week-asia/people/article/3377551/japan-city-hit-us31000-lawsuit-over-teachers-cockroach-jibe-pupil": {
+  "lead": "A pupil in Japan has sought 5 million yen (US$31,000) from a local city government for mental distress after being repeatedly called a “cockroach” by a public primary school teacher.\nAccording to a lawsuit filed with the Nagasaki District Court on September 29, the teacher drew the insect on the blackboard multiple times.\nA Kyodo News report on Thursday said the instructor also allegedly told the plaintiff during a school trip: “I’d never want to sit next to G” – referring to gokiburi, or...",
+  "tags": [],
+  "saved_at": "2026-12-10T09:24:54.951345+00:00"
+ },
+ "https://www.scmp.com/week-asia/politics/article/3377462/no-bases-no-pacts-japans-quiet-pacific-defence-bid": {
+  "lead": "Japan is expanding its security role in the Pacific Islands, pledging fresh military support to Fiji and Tonga as regional powers seek to strengthen the strategic resilience of the island nations.\nThe commitments, made during Japanese Foreign Minister Toshimitsu Motegi’s regional tour last week, follow a raft of Australian security agreements with Pacific nations amid China’s growing military footprint and uncertainty over Washington’s security commitments.\nAnalysts say Tokyo’s reputation as a...",
+  "tags": [],
+  "saved_at": "2026-12-10T09:24:54.952689+00:00"
+ },
+ "https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects": {
+  "lead": "Japan has ⁠protested against US demands to ⁠fund small modular nuclear reactors and critical mineral projects, citing unresolved nuclear accident liability and doubts over the commercial viability of certain critical mineral projects, the Financial ‌Times reported on Wednesday.\nJapanese Trade Minister Ryosei Akazawa has sent US Commerce Secretary Howard Lutnick two letters demanding the US withdraw its funding request, the report said, citing people familiar with the matter.\nThe White House and...",
+  "tags": [],
+  "saved_at": "2026-12-10T09:24:54.953393+00:00"
+ },
+ "https://www.scmp.com/business/companies/article/3377579/major-makeover-shiseido-shut-last-self-owned-china-plant-amid-local-beauty-competition": {
+  "lead": "Japanese beauty giant Shiseido will end production at its Shanghai factory by the end of the year, bringing its self-owned manufacturing presence in China to an end amid the rise of home-grown beauty brands, corporate business restructuring and strained Sino-Japanese ties.\nShiseido, the first international beauty group to enter China in 1981, said it would halt production at the Shiseido Cosmetics Manufacturing Shanghai Factory, a consolidated subsidiary in which it holds a 92.6 per cent stake,...",
+  "tags": [],
+  "saved_at": "2026-12-10T09:24:54.954750+00:00"
+ },
+ "https://www.scmp.com/news/hong-kong/article/3377273/battle-hong-kong-how-18-days-fighting-japan-unfolded-1941-scmp-archive": {
+  "lead": "Eighty-five years ago on December 8, 1941, Imperial Japanese forces crossed the Shenzhen River and bombed Kai Tak airfield, plunging Hong Kong into World War II just hours after the attack on Pearl Harbour.\nOver 18 days, fighting swept from the New Territories across Victoria Harbour into Hong Kong Island, culminating in surrender on “Black Christmas” and nearly four years of occupation.\nIn this On This Day article, we chart the 18-day battle through SCMP’s wartime clippings and archive...",
+  "tags": [],
+  "saved_at": "2026-12-10T09:24:54.955429+00:00"
+ },
+ "https://www.globaltimes.cn/page/202612/1375966.shtml": {
+  "lead": "",
+  "tags": [
+   "china",
+   "shanghai",
+   "cosmetics",
+   "chinese",
+   "percent"
+  ],
+  "saved_at": "2026-12-10T09:25:39.756709+00:00"
+ },
+ "https://www.globaltimes.cn/page/202612/1375957.shtml": {
+  "lead": "",
+  "tags": [
+   "China",
+   "Russia and Mongolia"
+  ],
+  "saved_at": "2026-12-10T09:25:39.758181+00:00"
+ },
+ "https://www.globaltimes.cn/page/202612/1375954.shtml": {
+  "lead": "",
+  "tags": [
+   "hiroshima",
+   "dead",
+   "dental",
+   "shooting",
+   "city"
+  ],
+  "saved_at": "2026-12-10T09:25:39.758946+00:00"
+ },
+ "https://www.globaltimes.cn/page/202612/1375950.shtml": {
+  "lead": "",
+  "tags": [
+   "diaoyu",
+   "china",
+   "sovereignty",
+   "waters",
+   "territorial"
+  ],
+  "saved_at": "2026-12-10T09:25:39.759636+00:00"
+ },
+ "https://www.globaltimes.cn/page/202612/1375935.shtml": {
+  "lead": "",
+  "tags": [
+   "Zhuhai Airshow"
+  ],
+  "saved_at": "2026-12-10T09:25:39.760256+00:00"
+ },
+ "https://focustaiwan.tw/culture/202612100008": {
+  "lead": "Taipei, Dec. 10 (CNA) Twenty-four deity statues from 23 temples across Taiwan departed for Japan on Thursday for a five-day religious and cultural exchange, with Interior Minister Liu Shyh-fang (劉世芳) seeing them off at the airport and presenting symbolic boarding passes to the deities.",
+  "tags": [],
+  "saved_at": "2026-12-10T09:25:40.553166+00:00"
+ },
+ "https://www.chosun.com/international/international_general/2026/12/10/MQ4DMMLCMZSDKZRQGQZTSZRZGM/": {
+  "lead": "일본 정부가 이른바 ‘연결되지 않을 권리’를 법에 명시하는 방안을 검토하고 있다. 연결되지 않을 권리는 노동자들이 근무시간 이후 전화나 이메일 등 업무 관련 연락을 받지 않을 권리를 말한다. 스마트폰 보급과 재택근무 확산으로 업무와 일상의 경계가 모호해진 가운데 노동자들의 휴식권을 보장하기 위한 제도적 장치를 마련하려는 것이다.  10일 일본 아사히신문 등",
+  "tags": [],
+  "saved_at": "2026-12-10T09:25:42.435169+00:00"
+ },
+ "https://www.chosun.com/international/international_general/2026/12/10/G44GIMJQG5STKMRQMI2DSYZRMY/": {
+  "lead": "다카이치 사나에 일본 총리가 취임 당시 ‘세계 중심에서 꽃피는 일본 외교’를 약속했지만, 국제회의 참석국에 짧게 머문 뒤 귀국하는 외교 방식으로 다른 나라 정상들과 관계를 넓힐 기회를 줄이고 있다는 지적이 나온다.  10일 니혼게이자이신문에 따르면 다카이치 총리는 다음 주 미국 플로리다주 마이애미에서 열리는 주요 20개국(G20) 정상회의에 참석한 뒤 다른",
+  "tags": [],
+  "saved_at": "2026-12-10T09:25:42.437641+00:00"
+ },
+ "https://www.chosun.com/international/international_general/2026/12/09/HFRWMYTBG5TGGY3DMVSGIOBZMQ/": {
+  "lead": "중국 전기차의 미국 시장 진출이 사실상 차단된 가운데 유럽에서는 중국 전기차가 파죽지세로 영향력을 확대하고 있다. 특히 이탈리아에서는 일본 자동차 업계가 수십 년에 걸쳐 확보한 시장점유율을 불과 4년 만에 뛰어넘으며 무서운 속도로 현지 시장을 잠식하고 있다.  8일(현지 시각) 뉴욕타임스(NYT)에 따르면 중국 전기차 기업 리프모터가 27개월 전 출시한 소",
+  "tags": [],
+  "saved_at": "2026-12-10T09:25:42.439130+00:00"
+ },
+ "https://www.chosun.com/economy/realty/realestate_news/2026/12/10/GQ4DIOBSGQ4DKMLEGU2DQNBVME/": {
+  "lead": "[땅집고] \"모든 거품은 꺼질 수밖에 없다.\"\n \n주가가 고점 대비 반토막 가까이 떨어진 가운데 이재명 대통령이 부동산 시장에 대해서도 '거품 붕괴'를 직접 거론했다. 증시에 이어 집값마저 무너지면 일본처럼 내수 위축, 기업부도 등 경제위기로 전이될 수 있다는 우려도 나온다.  \n \n이 대통령은 10일 청와대 수석보좌관회의를 주재하면서 \"최근 서울 주택 매",
+  "tags": [],
+  "saved_at": "2026-12-10T09:25:42.443417+00:00"
+ },
+ "https://www.straitstimes.com/asia/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says": {
+  "lead": "SEOUL, Dec 9 - North Korea fired multiple ballistic missiles toward the sea off its east coast on Wednesday, South Korea's military said, while Japan reported two possible missile launches around the same time.",
+  "tags": [],
+  "saved_at": "2026-12-10T09:25:43.065078+00:00"
+ },
+ "https://www.straitstimes.com/asia/east-asia/north-korea-fires-at-least-one-unidentified-projectile-seoul": {
+  "lead": "The missiles were fired from the Pyongyang area towards the East Sea, a body of water also known as the Sea of Japan.",
+  "tags": [],
+  "saved_at": "2026-12-10T09:25:43.066049+00:00"
+ },
+ "https://www.theguardian.com/artanddesign/video/2026/dec/10/takashi-murakami-reveals-the-tiny-details-in-his-newest-painting-hidden-gems-video": {
+  "lead": "Featuring 150 works, When the Mountain Is High, the Moon Rises Higher is the largest exhibition of Takashi Murakami’s work ever staged. The Japanese artist takes us inside his latest painting at the Art Gallery of New South Wales in Sydney, revealing the intricate details behind his latest hidden gem. Hidden Gems is a series from Guardian Australia, in which an artist, curator or critic of a major Australian exhibition takes us to – and talks about – the lesser-known works that they love the most.Beautiful, ugly, happy, sad: Takashi Murakami’s biggest exhibition ever opens in Sydney Continue reading...",
+  "tags": [
+   "Art",
+   "Sydney",
+   "Culture",
+   "Japan",
+   "Painting"
+  ],
+  "saved_at": "2026-12-10T09:25:45.625836+00:00"
+ },
+ "https://www.japantimes.co.jp/community/2026/12/10/our-lives/foreign-single-parents-support-systems/": {
+  "lead": "While many single foreign parents return to their home countries, those who stay behind benefit from a robust, albeit convoluted, social safety net.",
+  "tags": [
+   "COMMUNITY"
+  ],
+  "saved_at": "2026-12-10T09:25:47.009936+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/": {
+  "lead": "Thursday's launches come just a day after a similar set of missiles were fired by Pyongyang.",
+  "tags": [
+   "ASIA PACIFIC"
+  ],
+  "saved_at": "2026-12-10T09:25:47.013311+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/companies/australia-corporate-hacker-targets/": {
+  "lead": "An economy dominated by a handful of corporate giants means criminals can get their hands on vast troves of customer data by breaching just one.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.015965+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/land-acquisition-bill-explainer/": {
+  "lead": "The bill would restrict property acquisitions near sensitive facilities, but could complicate transactions between ordinary buyers and sellers.",
+  "tags": [
+   "JAPAN"
+  ],
+  "saved_at": "2026-12-10T09:25:47.018497+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/": {
+  "lead": "Among those challenges are those related to the Gaza Strip and Iran, in matters of politics and diplomacy.",
+  "tags": [
+   "WORLD"
+  ],
+  "saved_at": "2026-12-10T09:25:47.020972+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/society/third-child-payment-policy/": {
+  "lead": "News of the proposal raised eyebrows and the question of whether financial constraints are really what's stopping couples from having more children.",
+  "tags": [
+   "JAPAN"
+  ],
+  "saved_at": "2026-12-10T09:25:47.023474+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/world/politics/uae-nusseibeh-un-chief-sudan/": {
+  "lead": "Diplomats familiar with the contest say that just one of the five veto-wielding permanent members is still holding out against Nusseibeh's candidacy.",
+  "tags": [
+   "WORLD"
+  ],
+  "saved_at": "2026-12-10T09:25:47.025964+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/science-health/vietnam-defense-arms-supply-chains/": {
+  "lead": "Around 370 companies have registered to participate, making it the largest since Vietnam launched the biennial event in 2022.",
+  "tags": [
+   "ASIA PACIFIC"
+  ],
+  "saved_at": "2026-12-10T09:25:47.028538+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/": {
+  "lead": "The world's leading AI chipmaker is reviewing \"certain Taiwan deliveries of controlled products involving one customer,\" it said.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.031055+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/imai-detention-russia/": {
+  "lead": "Yuki Imai will now be in Russian custody until at least March 13, after his initial two-month detention was set to expire on Saturday.",
+  "tags": [
+   "JAPAN"
+  ],
+  "saved_at": "2026-12-10T09:25:47.033625+00:00"
+ },
+ "https://www.japantimes.co.jp/commentary/2026/12/10/world/china-healthcare-weapon/": {
+  "lead": "The Chinese state is turnings access to medical care into a weapon of repression and retaliation against specific groups.",
+  "tags": [
+   "COMMENTARY"
+  ],
+  "saved_at": "2026-12-10T09:25:47.036179+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/sdf-officer-death/": {
+  "lead": "Two trainees sustained wounds that appeared to have been inflicted by whips and bamboo swords, with one officer dying afterward.",
+  "tags": [
+   "JAPAN"
+  ],
+  "saved_at": "2026-12-10T09:25:47.038654+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/": {
+  "lead": "China has been accelerating research into humanoids' combat uses amid growing global competition to develop military robotics.",
+  "tags": [
+   "ASIA PACIFIC"
+  ],
+  "saved_at": "2026-12-10T09:25:47.041183+00:00"
+ },
+ "https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/": {
+  "lead": "According to a FIFPRO official, stronger nations have a significant advantage in preparing for major tournaments, while others struggle with even the most basic arrangements.",
+  "tags": [
+   "SOCCER"
+  ],
+  "saved_at": "2026-12-10T09:25:47.043755+00:00"
+ },
+ "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/eddie-jones-brave-blossoms/": {
+  "lead": "Jones, whose mother is Japanese, has a good pedigree at the World Cup, having led his native Australia to the 2003 final and Japan to a famous victory over South Africa in 2015.",
+  "tags": [
+   "MORE SPORTS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.046363+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/": {
+  "lead": "The U.S. Federal Reserve also signaled that further monetary-policy tightening is likely next year.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.048958+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/top-court-same-sex-ruling-spring/": {
+  "lead": "The upcoming ruling would be the first top court judgment on the constitutionality of the Civil Code and family registration law provisions in Japan.",
+  "tags": [
+   "JAPAN"
+  ],
+  "saved_at": "2026-12-10T09:25:47.051516+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/australia-china-missile-weapon-destruction/": {
+  "lead": "China launched an unarmed intercontinental ballistic missile into the Pacific in July, shortly after Australia and Fiji signed a security deal.",
+  "tags": [
+   "ASIA PACIFIC"
+  ],
+  "saved_at": "2026-12-10T09:25:47.054099+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/": {
+  "lead": "Underage users merely have to lie about their age when opening new accounts or simply continue using those they opened before the law took effect.",
+  "tags": [
+   "ASIA PACIFIC"
+  ],
+  "saved_at": "2026-12-10T09:25:47.056708+00:00"
+ },
+ "https://www.japantimes.co.jp/culture/2026/12/10/music/2026-music-review-idol-culture/": {
+  "lead": "Japanese fans embraced idol pop in a big way this year even as AI made inroads both online and offline.",
+  "tags": [
+   "CULTURE"
+  ],
+  "saved_at": "2026-12-10T09:25:47.059400+00:00"
+ },
+ "https://www.japantimes.co.jp/culture/2026/12/10/music/howie-b-qxqx-ai/": {
+  "lead": "The trip-hop veteran teams up with Tokyo project QxQx to explore how artificial intelligence might open up new possibilities for making music.",
+  "tags": [
+   "CULTURE"
+  ],
+  "saved_at": "2026-12-10T09:25:47.062122+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/hiroshima-dental-clinic-shooting-men-identified/": {
+  "lead": "An 85-year-old South Korean patient is suspected of killing the dental office's director before taking his own life.",
+  "tags": [
+   "JAPAN"
+  ],
+  "saved_at": "2026-12-10T09:25:47.065014+00:00"
+ },
+ "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/joshua-fury-news-conference-barbs/": {
+  "lead": "While both fighters are past their prime, the \"biggest fight in British boxing history\" sold out in the space of an hour.",
+  "tags": [
+   "MORE SPORTS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.067644+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/world/politics/us-congress-military-israel-ties/": {
+  "lead": "The move authorizes an unprecedented $1.15 trillion in military spending, an amount roughly equal to the annual GDP of Switzerland.",
+  "tags": [
+   "WORLD"
+  ],
+  "saved_at": "2026-12-10T09:25:47.070392+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/companies/us-house-ban-chinese-cars/": {
+  "lead": "The bill, which must now be passed by the Senate, would prohibit the importation, sale or manufacture of Chinese cars in the U.S. for 15 years.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.073119+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/japan/flight-disruptions-ease/": {
+  "lead": "The glitches hit Japan's two biggest carriers, Japan Airlines and All Nippon Airway, as well as others, on Wednesday.",
+  "tags": [
+   "JAPAN"
+  ],
+  "saved_at": "2026-12-10T09:25:47.075857+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/": {
+  "lead": "The plan — DiversifyEU — will first focus on broadening supply chains in high-risk strategic sectors, starting with permanent magnets and inverters.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.078514+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/companies/honda-ceo-replace/": {
+  "lead": "Mahito Shikama will be promoted to CEO effective April 1, replacing Toshihiro Mibe, the company has said.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.081228+00:00"
+ },
+ "https://www.japantimes.co.jp/sports/2026/12/10/basketball/fiba-praises-nba-interest-europe/": {
+  "lead": "The NBA and FIBA announced in March 2025 that they would work together on a new European league, a project that could reshape the sport's financial landscape on the continent.",
+  "tags": [
+   "BASKETBALL"
+  ],
+  "saved_at": "2026-12-10T09:25:47.083959+00:00"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/10/world/politics/greenland-leader-us-base-trust/": {
+  "lead": "U.S. President Donald Trump had repeatedly threatened to annex Greenland or seize control of the island before the parties agreed to start talks.",
+  "tags": [
+   "WORLD"
+  ],
+  "saved_at": "2026-12-10T09:25:47.086656+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/": {
+  "lead": "The hike was approved unanimously by a central bank united in the need for higher rates and now poised to keep borrowing costs elevated for longer.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.089392+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/09/mergers-acquisitions-boom-aozora/": {
+  "lead": "\"It's only just begun,\" Oomi said of the wave of mergers and acquisitions sweeping Japan.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.092220+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/09/companies/koike-rapidus-semicon/": {
+  "lead": "Artificial intelligence will be used so that improvements and innovations can be tested in the virtual replica of the chip factory.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.095137+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/09/companies/jr-east-driverless-trains/": {
+  "lead": "The company plans to roll out driverless trains on Tokyo's Yamanote Line and Joetsu Shinkansen, amid a smaller labor pool.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.097985+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/09/tech/australia-social-media-firms/": {
+  "lead": "A law banning those under 16 from having social media accounts seized global attention, but studies show most teenagers maintained access.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.100905+00:00"
+ },
+ "https://www.japantimes.co.jp/business/2026/12/09/companies/tepco-foreign-ownership-deal/": {
+  "lead": "Sources said the plan envisages granting the Japanese government a \"golden share,\" which would give it veto rights over important decisions.",
+  "tags": [
+   "BUSINESS"
+  ],
+  "saved_at": "2026-12-10T09:25:47.103857+00:00"
+ },
+ "https://www.japantimes.co.jp/commentary/2026/12/09/japan/defending-arab-states-iran/": {
+  "lead": "The Saudi-Qatar defense pact highlights growing Gulf concerns about the reliability of U.S. security guarantees.",
+  "tags": [
+   "COMMENTARY"
+  ],
+  "saved_at": "2026-12-10T09:25:47.128024+00:00"
+ },
+ "https://www.japantimes.co.jp/commentary/2026/12/09/world/americans-wwii-lessons/": {
+  "lead": "Trump often seems tighter with the autocratic states assailing the global order than the front-line democracies defending it.",
+  "tags": [
+   "COMMENTARY"
+  ],
+  "saved_at": "2026-12-10T09:25:47.131212+00:00"
+ },
+ "https://www.japantimes.co.jp/commentary/2026/12/09/world/spacex-tesla-merger/": {
+  "lead": "The failed merger drew attention to the gap between Tesla's market value and underlying financial performance.",
+  "tags": [
+   "COMMENTARY"
+  ],
+  "saved_at": "2026-12-10T09:25:47.134176+00:00"
+ },
+ "https://www.japantimes.co.jp/commentary/2026/12/09/world/cscap-regional-security-concerns/": {
+  "lead": "Economic power is increasingly viewed as the foundation of geopolitical influence.",
+  "tags": [
+   "COMMENTARY"
+  ],
+  "saved_at": "2026-12-10T09:25:47.137240+00:00"
+ },
+ "https://japan-forward.com/dual-pricing-tourist-destinations-overtourism/": {
+  "lead": "From a Hokkaido parking lot to the Louvre, higher prices for outside visitors are becoming standard for managing crowds and paying for upkeep.\nThe post Dual Pricing Spreads at Tourist Sites in Japan and Abroad first appeared on Japan Forward.",
+  "tags": [
+   "Economy",
+   "Society",
+   "admission fees",
+   "Biei",
+   "dual pricing",
+   "inbound tourism",
+   "Japan Tourism Agency",
+   "Louvre"
+  ],
+  "saved_at": "2026-12-10T09:25:47.877259+00:00"
+ },
+ "https://japan-forward.com/surge-cyber-incidents-wake-up-call-tokyo/": {
+  "lead": "Tokyo has stepped up its response, but AI-driven attacks are outpacing defences, prompting calls for stronger public-private cooperation and wider protection.\nThe post Surge in Cyber Incidents a Wake-Up Call for Japan first appeared on Japan Forward.",
+  "tags": [
+   "Economy & Tech",
+   "Politics & Security",
+   "cyberattack",
+   "cyberattacks",
+   "Sanae Takaichi"
+  ],
+  "saved_at": "2026-12-10T09:25:47.878772+00:00"
+ },
+ "https://japan-forward.com/research-integrative-medicine-and-functional-food-icnim-2026/": {
+  "lead": "Amino Up, a sponsor of the conference, reports on research into two functional food supplements and their potential in cancer care and athletic performance.\nThe post Latest Research on Integrative Medicine and Functional Foods Explored at ICNIM 2026 Sponsored first appeared on Japan Forward.",
+  "tags": [
+   "Science",
+   "Amino Up",
+   "Cancer",
+   "Japan 2 Earth",
+   "medice",
+   "sponsored"
+  ],
+  "saved_at": "2026-12-10T09:25:47.879665+00:00"
+ },
+ "https://japan-forward.com/tokyo-mizumoto-parks-dawn-redwoods-peak-autumn-color/": {
+  "lead": "Autumn colours at Mizumoto Park are expected to last until mid-December, staff say, as warmer temperatures have delayed the seasonal change in recent years.\nThe post Tokyo Park's 1,500 Dawn Redwoods Reach Peak Autumn Color first appeared on Japan Forward.",
+  "tags": [
+   "Culture",
+   "autumn",
+   "park",
+   "Tokyo"
+  ],
+  "saved_at": "2026-12-10T09:25:47.880459+00:00"
+ },
+ "https://japan-forward.com/2027-taiwan-question-china-military-action/": {
+  "lead": "While intelligence assessments suggest Beijing has no immediate invasion plans, US officials nevertheless warn of growing risks across the Taiwan Strait.\nThe post The 2027 Taiwan Question: Is China Moving Closer to Military Action? first appeared on Japan Forward.",
+  "tags": [
+   "Politics & Security",
+   "Admiral Phil Davidson",
+   "china",
+   "taiwan",
+   "Taiwan contingency",
+   "United States"
+  ],
+  "saved_at": "2026-12-10T09:25:47.881250+00:00"
+ },
+ "https://japan-forward.com/shin-ushijima-chapter-33-japan-for-sale/": {
+  "lead": "Author and lawyer Shin Ushijima analyzes the strains in Japan-US commercial relations following the Plaza Accord and 1986 semiconductor agreement in Chapter 33.\nThe post Chapter 33: Japan for Sale! first appeared on Japan Forward.",
+  "tags": [
+   "Books",
+   "Business",
+   "business",
+   "Chapter 33",
+   "corporate governance",
+   "Japan for Sale!",
+   "Japan-US",
+   "novel"
+  ],
+  "saved_at": "2026-12-10T09:25:47.882102+00:00"
  }
 }
