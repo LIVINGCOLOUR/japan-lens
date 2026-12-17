@@ -19521,7 +19521,7 @@
    "target": "防衛費の規模と装備調達計画",
    "judged_count": 18,
    "first_seen": "2026-11-13T02:00:00+00:00",
-   "updated_at": "2026-12-15T05:16:07+00:00",
+   "updated_at": "2026-12-16T11:00:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "防衛省は5年間で70〜80兆円が必要と見積もり、財務省は財政の持続性を理由に50〜60兆円を主張した。高市首相は増税に慎重で、消費税減税も掲げる中で最終判断を行った。政府内には、数字合わせではなく実際に調達できる装備に基づく予算にすべきだとの声があり、与党の防衛重視派は大幅増を求めた。",
@@ -19542,21 +19542,15 @@
    "japan_main": [
     {
      "outlet": "NHK",
-     "title": "防衛費5年間で66.3兆円 3文書改定に向け検討急ぐ 政府与党",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LSDgtUzdON3pJYXZmbzk1SkRFcmozME5jTFk0cGtoaGVGNWl1M0NRY1ZBVVB6SmtFeVQ0NTk0VVVzenc3VHhqNmRxLXlGNG1SX2diamVxLTRYQ1FJSXJV?oc=5",
-     "published_at": "2026-12-11T20:30:54+00:00"
-    },
-    {
-     "outlet": "NHK",
-     "title": "高市首相「防衛費 来年度からの5年間で66.3兆円」 | NHKニュース | 安全保障関連3文書、安全保障、高市内閣",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYUG1OZlYyWXhfQ3lqS0FrRE5jSFI5eE9BYVkydnhrZm91NmFweFptcFJjZXY2eElFUmVvQTJDWDlFYXp4eFRuN0FKWDlFTHhPQ1hHdk9KaF91R1VYSEtj?oc=5",
-     "published_at": "2026-12-11T07:25:41+00:00"
-    },
-    {
-     "outlet": "NHK",
      "title": "防衛費の追加財源 5年間で16兆円程度を確保へ",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95a0RpZVV5TWJ0U3pfZUcxb2hWR0F1R2NfX0pNc0s4NnlPWmVSdGcxaHJnbUxlQkZEdk1HR1lvUFJ0RnFCRGdtTWNsc01jUmRESHpkNkRpcjFxUFZlb0JV?oc=5",
      "published_at": "2026-12-15T07:01:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "防衛費5年間で66.3兆円 3文書改定に向け検討急ぐ 政府与党",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LSDgtUzdON3pJYXZmbzk1SkRFcmozME5jTFk0cGtoaGVGNWl1M0NRY1ZBVVB6SmtFeVQ0NTk0VVVzenc3VHhqNmRxLXlGNG1SX2diamVxLTRYQ1FJSXJV?oc=5",
+     "published_at": "2026-12-11T20:30:54+00:00"
     },
     {
      "outlet": "NHK",
@@ -19566,9 +19560,9 @@
     },
     {
      "outlet": "NHK",
-     "title": "【安全保障関連3文書】焦点の防衛費 高市首相の判断は",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QVGVudFE0aXRSSjkwdHNfN2JzSjMwaU4yalc5WlJXbVNkQy1TbUdLYzVacU0zT2MzcE5jQzJ6ZVJKYWRRZm9OTFNGRkdfVHZjaGptVXpGTVlfQUhvLUc4?oc=5",
-     "published_at": "2026-12-11T14:15:50+00:00"
+     "title": "高市首相「防衛費 来年度からの5年間で66.3兆円」 | NHKニュース | 安全保障関連3文書、安全保障、高市内閣",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYUG1OZlYyWXhfQ3lqS0FrRE5jSFI5eE9BYVkydnhrZm91NmFweFptcFJjZXY2eElFUmVvQTJDWDlFYXp4eFRuN0FKWDlFTHhPQ1hHdk9KaF91R1VYSEtj?oc=5",
+     "published_at": "2026-12-11T07:25:41+00:00"
     },
     {
      "outlet": "朝日新聞",
@@ -19584,12 +19578,6 @@
     },
     {
      "outlet": "朝日新聞",
-     "title": "防衛費総額66.3兆円程度、来年度から5年間 法人増税含め検討へ",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmN1FYNkYxYWd0WXhBaWtNakFIUnJnWVYyQ3pGbjF2NkJPSzBGZm9lT0FXX0hBRFZBZkk4U1F1WDYyTm5ONnRsY0hxVTRqUUh3azNvNzI2ZWl1NHJwSEVRWHJWOVlsT28?oc=5",
-     "published_at": "2026-12-11T13:17:00+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
      "title": "高市首相「装備品ごとに積み上げた」 防衛費66兆円決着の背景は [高市政権の安保見直し][安全保障関連3文書]",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CRzhPU0RJdUY4RnhLZlgwNUlWRHNncldGaFNzRndpSE15WS1xOTlnbVhiT180c0RpWVpIalMybWV5cHVRVmcxc3lDZ2M5U0gyczl3bEhJd0IzajUzTnl3Rk92MmFRQW8?oc=5",
      "published_at": "2026-12-11T15:43:29+00:00"
@@ -19602,9 +19590,15 @@
     },
     {
      "outlet": "毎日新聞",
-     "title": "政府、防衛費68兆円で調整 与党引き上げ要求で前回上回る増額幅",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fTGFtaXNqUEJnMGxLbERRVjhKY2RXMi13Q1JDd0dFdXF6TnJZb1ZXQ2F2OTEyZEVkRk9IVUNlOVd0dmdScjJmS1k2bno1RjVQbU81YlpvbjFZcE92ckhibFhxRzE3RWtq?oc=5",
-     "published_at": "2026-12-11T01:10:57+00:00"
+     "title": "防衛費5年66・3兆円、高市首相表明",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNXzhWLXAwTFBxWmtoTTIwdFBKVHdzWGxKUERGRHBBZHlsWXZLTlNNQlh2QUlRMGhXYjRONE1mSGRBUXhTS0lVSkdLME5HVkJDNGJGSUdsbkg0T1NNek1pdzd2anBaYmQtZ2hvVWx1Z1k?oc=5",
+     "published_at": "2026-12-16T08:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "防衛費66兆円 2027年度から5年間で 首相判断の政府方針",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZVhaR3pCTFdqUUo0LVNGVlB3VUlQVF85WXU5cWxuZ1g4VTRSVnBfUHc5clRUalFfMlkyVGtycy1kNXI0RXlWUGd3OW42Q2VwcFVSS2xfRFUxS09XOGVnaXFpek9ab0Zk?oc=5",
+     "published_at": "2026-12-11T13:18:51+00:00"
     },
     {
      "outlet": "毎日新聞",
@@ -19614,21 +19608,15 @@
     },
     {
      "outlet": "毎日新聞",
-     "title": "高市政権の行方,インサイド霞が関：防衛費議論先延ばし 消費減税「最優先」の高市首相が招いた混乱",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BVzhEc2sxMkZOaTFhYnU0QmUzS0tmZTVISm5iRGhrVXF5YWl1WjMxWWtKYllhMUFoeTVBam83cDQ2LVFJRUZMWDZSYkF4ZzAzbDUtMVBuUFI0ekVDUXVwZGZTZFh3VlVj?oc=5",
-     "published_at": "2026-12-11T13:26:10+00:00"
+     "title": "社説：防衛費5年で66兆円 根拠欠く膨張の無責任さ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiSXhTbURUajROQkw0Vk85bkEyaGZkNXFoYXhhblRKaWJDd0s3ci0xNzVPTDUybnJlQU83a05zMXNZcTNCREh6VkJsVVFuR3lGRUtNOFlEd1lVa18xcGdJa3F3MVZtYUJw?oc=5",
+     "published_at": "2026-12-15T17:01:13+00:00"
     },
     {
      "outlet": "毎日新聞",
      "title": "経済プラス：大幅増の防衛費財源「乾いた雑巾絞るようなもの」 カギは法人税",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zUUJfeDNQTzZLb1d3WkNCWkFIUmxNWEkxNW03dWxZRWdYNGNCLVVaSnd6RjhTUmllZHNlbGVvNzhnZjgzekdaVjFFZHpOUmlkci1JWVZDT3l0OUw1X0dOTzcwaU1TZ3Bk?oc=5",
      "published_at": "2026-12-11T14:08:49+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "＜QAで解説＞高市氏、防衛費増額を発表 法人課税で財源確保か",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UlRZa0h0SHZrSV8xOHpYdnRCdlFmbE8wNE1DZk1VNHFGeEVSRGdxOFprYWRlMENnckRmZl82SUluY010elBKejEtY181R3UwbU1lakFmdHA3WldDamlIWWVFR1loS0l1?oc=5",
-     "published_at": "2026-12-14T03:10:52+00:00"
     },
     {
      "outlet": "産経新聞",
@@ -19651,14 +19639,14 @@
     {
      "outlet": "産経新聞",
      "title": "防衛費増額など安全保障関連3文書改定について説明する高市早苗首相＝12月11日夜、首相官邸（梶山裕生撮影）",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDVEalV5YU0tZlphY2xMZk1JX0ZPMnVRbDU0c3JZcC1fUFVXSVM5Q1NpSDEwcnZtVFd1eWJKUUl3a01hQVh0UDlENWM2NzVERVBYOWg2dFZJbjBxejY4UVhpbGxTNV9DM3R1VWhnT1BRNWYwYjJVRjhXc1YyMjJHVzVkcWNtQ0dvSUpRQjVUMGlISDBLNFF6VFVGQUg2NEpST3c?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVVVqMXdwOXZ5Z1F3Z0FGTlAxZ05Jd0p4NGhmRXVKRUFURUxhamlKenVkOHdKU3VuZkxRZXNtVlNnUFlwSjlQcWZyWnYtcl84VndWNGxKZEhqLXJpOVdvVko2Z0Jnb19EaEU2UnR4SjJwQTV6VDN5NllMRTJ2VWplM2thQ2F5a0s3ZjZudTRYajFxYjNCSG54bW9Jd3Y2b2tFaXpURnZaNzN2eXVfLTVaM3VwMERwOE5Sd2Jlb0RhQm5ZaUF1V1haWk9aLVd4Rm1MLTJwLQ?oc=5",
      "published_at": "2026-12-11T12:54:05+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "高市首相「防衛費精査」急ピッチ「緊縮・財務省」を打破し「70兆円台」確保へ 有元隆志",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1JQLU95UWhrRFpTT3FUbHY1N1M1Zk1WUEgxZWViTi0yMXg5bFlZQzh0YksyOWtMaXZYTERfalFVWkNFdzV5a0dMblBmZHJPam9Xak1nSlNaSU1ldjJORmp1NVc5SF8xTExSNVhrNzdVSnEtZ1RvWlZKNGdrQXpRWWVCcUotdjlyQmF6N2VCUGtrWjhRcWhzZ1pFQ00?oc=5",
-     "published_at": "2026-12-06T08:00:00+00:00"
+     "title": "防衛費5年70兆円視野 安保関連80兆円超、13年度GDP比3％ 11日にも首相指示",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hZXMwcEJpaTBVVjNTdTM5c09naHZBZGYycEZDY1N0S3ZRTE9XU3RhcmxQRVRkYi1rZDlNUlZ2NnAyVXJoeXp3ZE56VVUtSWN3bVhtVG1RelMzeXUyMVVmbVFYU2lQajNpR2QweF9wc0RfTTlRZ1E?oc=5",
+     "published_at": "2026-12-10T12:04:31+00:00"
     },
     {
      "outlet": "日本経済新聞",
@@ -19680,15 +19668,15 @@
     },
     {
      "outlet": "日本経済新聞",
-     "title": "安全保障関連経費、2031年度GDP比3% 高市早苗首相の防衛費に関する発言の全文",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTa2dob3RqOHhKTl9ia256UE1ub19qTERjQ0c1OEY5NXBacEFWaWZyMlBJYnFzSXduTmxzQVdNcWxSZnFjOERSamNNRDRKRS1kazM3S3dCelp5UW5Zem1BR09UZ2NkN0hIS1Rybg?oc=5",
-     "published_at": "2026-12-11T14:40:00+00:00"
+     "title": "政府が防衛財源案提示、歳出改革などで16兆円 27年度から5年間",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jdXRxX3d0MjZMZTd3YUVndnBVSkxRSC1TcU5Od3FHUDloN3RLc1lkTHN5c2w0dGw5N3VBazc0NVVtMFpvTE8wMjVCekNkaEJjTmYwbFB1SWJQc180YjBtR3hEOHc2Y0VCQnI3Ng?oc=5",
+     "published_at": "2026-12-15T03:00:00+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "［社説］防衛費5年で66兆円 「新しい戦い方」へ重点化と安定財源を",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HU0RQc3d1QzRsTEZTd2VrQ1Zvajl1bXk2dm5FNzlTanBHenRDY1g4U3IxVmlLUW9hdDgyUjNvQncxQWVueDJkYy1SNHotMHZhM2s4SUx4Z1YtbUhpYnlhc0hyNmFLY3NkR1I1Yw?oc=5",
-     "published_at": "2026-12-11T13:55:49+00:00"
+     "title": "安全保障関連経費、2031年度GDP比3% 高市早苗首相の防衛費に関する発言の全文",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTa2dob3RqOHhKTl9ia256UE1ub19qTERjQ0c1OEY5NXBacEFWaWZyMlBJYnFzSXduTmxzQVdNcWxSZnFjOERSamNNRDRKRS1kazM3S3dCelp5UW5Zem1BR09UZ2NkN0hIS1Rybg?oc=5",
+     "published_at": "2026-12-11T14:40:00+00:00"
     },
     {
      "outlet": "日本テレビ",
@@ -19709,16 +19697,16 @@
      "published_at": "2026-12-11T13:34:00+00:00"
     },
     {
-     "outlet": "日本テレビ",
-     "title": "“防衛費増額”の背景に日本の「新たな防衛の形」 小泉防衛相を追って見えたものは…『追跡取材 news LOG』",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrcVYwdTVORUYtN2J2SzdtMVlpS0V0clR2WFcxT1NhdG5xY0ZLYmluRkxJMmdzeVNDS3NfM2dVWEUyWjVIT3g0Q05kcG9BZ0xRbkVHNENGNG9Rb292ZHdiUjdWVXVta2lMZUpwT0xLRDZsRUd2dXlxMS1nQkhxdw?oc=5",
-     "published_at": "2026-12-13T03:53:00+00:00"
-    },
-    {
      "outlet": "TBS",
      "title": "高市総理「防衛費5年間で66.3兆円」表明 「地域の平和に深刻な脅威」中国国防省が批判",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LbU1hcHVVQV96UmJ0Z0RSbFhKX2Mxc1d6R1NVMENUaGxReTRTdHZxYl9jNGN4VllDc285cFJUa1h1MHdxXzZrcVIyRU43UnNJS0lKcE90aw?oc=5",
      "published_at": "2026-12-15T08:27:39+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "高市首相、防衛費を5年間で66.3兆円に大幅増－くすぶる市場の懸念",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSHZ0dUVLZzNVNFVlNndvMW5JWkQwTkZ3c2hueU9jbEpfYjJkU3hncmlPczk5VjBTVzEwYVdFUWdlLW11NElJb1docTVDaUlYSWpoTjZjTTJZd0tQbENDTXpMTy1KRnVLWkp1MUtid0FibUdxeUtCSERFUlE4ZTg1NWdLYkowLVk?oc=5",
+     "published_at": "2026-12-16T17:34:16+00:00"
     },
     {
      "outlet": "TBS",
@@ -19728,21 +19716,21 @@
     },
     {
      "outlet": "TBS",
+     "title": "【速報】防衛費66.3兆円 高市総理指示を受け小泉大臣「作業を加速」",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRm1PQ05WWW9BUy1yLXRoZ25yUTlKakxlNHlUOWdnVFI4UGI4QkJyMFMycWM0czhEc2V6UkhLalI5Yy00SzF3QUplbjJtdkQtVnAwSE5uam11V3U1Q2FHLTE5Q2habzg?oc=5",
+     "published_at": "2026-12-11T15:01:21+00:00"
+    },
+    {
+     "outlet": "TBS",
      "title": "高市首相、防衛費を5年間で66.3兆円に大幅増－現行は43兆円",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCVnFtRV9qeHZSR25pNDFBZGdhZldEX0dydG1SbEJVUVFEM0lnUVJYMFEySmRoOVMtb2ptNjMxRGJPdXBRd2NSd3hlWno0ODZQeV9VcDlJenZlVlJhTXRIOGJoZUhkdmlNb2FFb0JkSFVKS1JJ?oc=5",
      "published_at": "2026-12-11T14:00:00+00:00"
     },
     {
-     "outlet": "TBS",
-     "title": "【速報】高市総理 来年度から5年間の防衛費 総額66兆3000億円程度と表明 関連予算と合わせ90兆円程度に 安保3文書改定",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vam14TWx1MzhoRUZZZS1CQXg0TkNHblVLYkcwTUdoMnRfQ21GNW9Pc05xTkdrRGlSSkxWWWhYUWxEN1o3RnA5Wk5YbEFVbDBETUkweko2ZHF5cF9DOU84blltMVRsWXc?oc=5",
-     "published_at": "2026-12-11T13:08:22+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "【速報】防衛費66.3兆円 高市総理指示を受け小泉大臣「作業を加速」",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mMXJQQU1JaXg5QVZ5QnhnZ0p5VnpzVmJvQ1JON0g1eDA1cGVraDR6Vk4wamN2RFlaNFhoNW1ZMXg5cWZKbEJHTzgzdXpQdnBQUERzSGRvSjJZRFFIQU03Z2FqUmtpbGtFWmhjWFVjb0FpNnlP?oc=5",
-     "published_at": "2026-12-11T15:01:21+00:00"
+     "outlet": "テレビ朝日",
+     "title": "防衛費増額 追加財源の内訳が明らかに 政府 16兆円程度を予算改革や税収増などで確保",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HWWJ5NE9uNFF4RFJ5X3R4RmxDN0k4MEhSWnJvNU15NXFwa3pmM1hoTjJnOE1pQnFvcUFDb05SU0dteE4tS0hXMFBVSXhOT3ZhTEQzQXBTRFE4aUJFLW9oUTRlV1d5X3BNelZqUndodDJsdw?oc=5",
+     "published_at": "2026-12-15T11:09:25+00:00"
     },
     {
      "outlet": "テレビ朝日",
@@ -19752,27 +19740,15 @@
     },
     {
      "outlet": "テレビ朝日",
-     "title": "防衛費増額 追加財源の内訳が明らかに 政府 16兆円程度を予算改革や税収増などで確保",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HWWJ5NE9uNFF4RFJ5X3R4RmxDN0k4MEhSWnJvNU15NXFwa3pmM1hoTjJnOE1pQnFvcUFDb05SU0dteE4tS0hXMFBVSXhOT3ZhTEQzQXBTRFE4aUJFLW9oUTRlV1d5X3BNelZqUndodDJsdw?oc=5",
-     "published_at": "2026-12-15T13:58:13+00:00"
-    },
-    {
-     "outlet": "テレビ朝日",
-     "title": "自民・維新協議 防衛費総額66.3兆了承",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5feXBQVnc2ZEU4TlFmS1NjUmNfSkw1OXJ0SlYtMGpqWjJZMUFwdE9UWVJoSjgxS0N2SDNfLXY1NDZmOHBoNGxvdWQ2TzRXQkpzWUdkdTJsNG80dDV0SThBN0tJUUpGMTRjSkNETDJRN2NTUVU?oc=5",
-     "published_at": "2026-12-14T12:32:21+00:00"
-    },
-    {
-     "outlet": "テレビ朝日",
-     "title": "維新 防衛費「70兆円確保を」高市総理に要望 自民に党内調整を指示",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CZkRRandkVm8yOTNra3g1eXVzNFJMUVJVWFlLZzZzdVV4NVplNTJGT2lRMXdITXhDbU1zd2kyZDhKVlU1MjYxczZJdC10Q1o0ckdHUm5CUTEwX096TGY2RUJCSUR3Y2tJVDRrcEFRQzVLM3c?oc=5",
-     "published_at": "2026-12-10T11:42:37+00:00"
-    },
-    {
-     "outlet": "テレビ朝日",
      "title": "自民 防衛費の財源めぐり異論相次ぐ 「財源論後回しにすべきでない」",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaSy1IRTk2ZFkwOExWb282T1BkTFBfSWdmWUtpNVJKQndtbGtHRFUzOXZnc09LeVpTbGN5RGFVTlN0eGVxOUU4dDZuWFk5aWEwUnZ5MUZXeURKR0VZZUpMZlJWRXRTUkg2dHA0WWNKTVlmMlU?oc=5",
      "published_at": "2026-12-14T10:21:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "防衛費5年間で66兆3000億円規模に 総理が表明 GDP3％相当、財源として法人増税検討",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZd0trMlE2bGM2eTR1VkFhMUVxZ3pBbjEtSHZZQ2t6WFlZMTFscGdpWWh2Q20xWi1JZWRBSF8tcHFkb0dpZmEweno3amVqbXhhSHE5Y2JtSWNVLVFNUTBRNC1aelRUcjN1OGpXaEgyeEpqeW8?oc=5",
+     "published_at": "2026-12-12T02:38:17+00:00"
     },
     {
      "outlet": "フジテレビ",
@@ -19787,8 +19763,8 @@
      "published_at": "2026-12-14T11:41:00+00:00"
     }
    ],
-   "japan_main_count": 18,
-   "japan_main_checked_at": "2026-12-15T15:38:59.021367+00:00"
+   "japan_main_count": 19,
+   "japan_main_checked_at": "2026-12-17T01:48:22.884573+00:00"
   },
   {
    "id": "4f902b8e-0edd-4179-9b95-262e3419bacc",
@@ -23759,7 +23735,7 @@
    "target": "JTのインペリアル買収参加検討",
    "judged_count": 3,
    "first_seen": "2026-11-27T00:40:16+00:00",
-   "updated_at": "2026-12-16T05:51:41+00:00",
+   "updated_at": "2026-12-17T01:36:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "JTは報道についてコメントを控えている。日本側の報道では、アルトリアと組んでインペリアルを買収し、資産を地域ごとに分割する案が検討されていると伝えられている。",
@@ -23775,6 +23751,12 @@
    "search_ja": "JT インペリアル・ブランズ 買収 アルトリア",
    "japan_main": [
     {
+     "outlet": "朝日新聞",
+     "title": "JT、米たばこ大手と英インペリアル買収検討 5.9兆円規模か",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDRnkzLUp4MmVHd2xzTzg5SHNwSnFFdnE4UExlMS1NR3RVMFNEbVBvQW51dmUxVi1jTVp6cGtuclhXYUd1aVAzU0VybE96SVE4cTdEdEVBbVdpZjBjYVc2dDBZWmhEUUk?oc=5",
+     "published_at": "2026-12-17T01:20:00+00:00"
+    },
+    {
      "outlet": "読売新聞",
      "title": "ＪＴ、米たばこ大手と共同で英たばこ大手「インペリアル・ブランズ」の買収を検討か…時価総額は約５兆４０００億円",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5takxrUFV4TFFNZnFpbll2YUZ6V2NVZVplZC1YcThvLUoyUWV0cEw0akpQcGRpeC1mQ2lOeXl3QzJhVEs3aU1yZXdLanlfbktMMTFPUU1hb3FqUUdQQWFDZ3BTTHU?oc=5",
@@ -23788,15 +23770,21 @@
     },
     {
      "outlet": "産経新聞",
-     "title": "英インペリアル・ブランズ、米アルトリア・グループ、日本たばこ産業（JT）のロゴ（ロイター＝共同）",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOanJfWkRicmg2LTc1Y1Nqd2ZsUmc5Y085ckZ0cGRNTjczZXZPTVB3TlJIckRKUUt0bmhQNGJqX0FFbk1aTnpjTlN2SlpBLU9mV01iVkUtNXQ1eUxhSElUcUJtTGVKbUNsTGlrbURZU2lqVlhVbEtoN3pscWJoWXNoU3ZVTGZPRlczSWFYMnNibXM4M0tUaDlrWkl0MjBvNFMzS1E?oc=5",
-     "published_at": "2026-12-15T22:13:39+00:00"
+     "title": "英たばこ大手を6兆円で買収へ JTと米アルトリアが提案、国際的な業界再編の可能性",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mS3ZOUjc3SVlicjJqcG1qOEdpNS1DSXJWRVJOX0hsalhCSmQtQnhZRWRDTDNzM0JqV2dmMkhfXzNUT0s2OEhyNlpfblg0M1l5ZjJocHo1RWNfU2R6eDRQTzhwaXBKZFZWYkxWaVdYQkVjQ1Y1Tnc?oc=5",
+     "published_at": "2026-12-16T23:41:26+00:00"
     },
     {
      "outlet": "産経新聞",
      "title": "英たばこ大手インペリアル買収を検討か JT、米アルトリアと共同で 初期段階",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zUDJMdTBNcE1IZVFBaVVMWVhtS2hDLThuWS1lSWg5VE04Qlc3dDJ5TlJJR2NVUlVvb3Raa2RZYklzWlNvX2U1UVAxdVdQbUZjX1hGY3ZrY2lDYzIwemJYU3lfSUNKMWNBeWhoeTlMRVFiR3gtSUE?oc=5",
      "published_at": "2026-11-27T08:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "JTと米社、英インペリアルに5.9兆円で買収提案 価格引き上げ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56bUcwWE9CWkVCMWxfNHhtUnlUd3dUQjBvdGZ6Sk53TmkzcG4teFZSc0JJWW5STi1QNHhfMWVkbXdxZi1qWnpBV3RhVUFtTlpLSE1qbmFDdlY1eVY5eHlycHB1Z19heXBnMVVzRQ?oc=5",
+     "published_at": "2026-12-17T00:03:04+00:00"
     },
     {
      "outlet": "日本経済新聞",
@@ -23812,31 +23800,31 @@
     },
     {
      "outlet": "日本経済新聞",
+     "title": "日本たばこ産業株が続落 英インペリアルの買収提案額を引き上げ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWDRDb0J1Y0l1aklYUlFQZ2NDLW1mMmc1Wmgycl9fc0pySUVxTnNpOFhqUHE0N2hHdUFCRlhSWUdoMktON1psRTN0aWQxbGxERkpBZmh0RTF1Y2NPSFdXdFdhN3Qxcy02SzJERA?oc=5",
+     "published_at": "2026-12-17T01:13:49+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
      "title": "JT、紙巻きたばこ大国の米国に活路 巨額買収で地政学リスク分散",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6UEFDeVRZek5xU3NsRXVtZW1kRlVNS25ydGVMZWlyMFpiLTdjNE9Lb1JWWXkxMFJ0WU9VQXp5ZmpNNmxUdnZFaHJOT1JObkNvemdJZHF6amNzcWxJQnhEWkNsODVlaVBGMjdmNg?oc=5",
      "published_at": "2026-12-12T02:30:00+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "JT、強固な財務生かし大型買収 株主還元に抑制懸念",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFOU55YThXUUIxUTZrZmgzTmprYjQ4UXdJcjBJcXZDWnVtQk9nc2lZWU11RU50OHVNMFp3akJPT3c0aXRvNGpUVzJoaXgwaGI2UDkwS0x0RzZJVjU1Z1JiazZHQjlzYnRRUVZHQg?oc=5",
-     "published_at": "2026-12-13T19:00:00+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "JT続落 「英インペリアル、買収提案拒否」報道で（16日の株式市場）",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MQ05KVHRKN01fZXZGSFpvRkRRWlBIeC1KWWczcnhRUHh1RjM5OHhqeXU1X2wxTHROanVYVVZUeEEwY0Zjc09fSlo0ZzBfMlpqdlBCRXl2aGttWC0wSWZVcTBIeTlKVTBJdzk0Xw?oc=5",
-     "published_at": "2026-12-16T07:30:14+00:00"
     },
     {
      "outlet": "TBS",
      "title": "JTとアルトリアによる買収提案、英たばこ会社インペリアルが拒否－FT",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwUW8xSHBxOWVLLTlld1M3dUJ4OG96WHp2dktybnR6Y0hKcTJ3dzlKUmpBTXZLUko3Yi15SlRpT004cFB2cXR0V0RpbGFhcHo3NzJHc3dYYTR2R280U0hhWWVrbDBlSkU?oc=5",
      "published_at": "2026-12-15T23:11:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "JT･アルトリア連合、英インペリアルへの買収案引き上げ－総額5.9兆円",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HdzhSdTJUdUlWNjdCcXFBZm9HUFcwb3lwQXllU19CSUtWS3pPb2pJX3dUM3R1MzMtU2JMVlUwVEs5by15SnNsOTU0d2M2RmxEX2stQTRxeFRiR1J2YXdpSnhxNHp5Wms?oc=5",
+     "published_at": "2026-12-16T21:20:00+00:00"
     }
    ],
-   "japan_main_count": 3,
-   "japan_main_checked_at": "2026-12-16T09:36:56.103072+00:00"
+   "japan_main_count": 5,
+   "japan_main_checked_at": "2026-12-17T01:48:34.873278+00:00"
   },
   {
    "id": "754bbc44-1846-4c1b-b8c4-e9c151ee1e4d",
@@ -24842,7 +24830,7 @@
    "target": "EU産業加速法での日韓部品の扱い",
    "judged_count": 0,
    "first_seen": "2026-12-01T22:52:27+00:00",
-   "updated_at": "2026-12-01T22:52:27+00:00"
+   "updated_at": "2026-12-16T17:58:54+00:00"
   },
   {
    "id": "ebc34499-fe11-4cd9-ad43-b26f59a506d0",
@@ -25402,7 +25390,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-03T11:20:00+00:00",
-   "updated_at": "2026-12-04T01:48:59+00:00"
+   "updated_at": "2026-12-16T10:53:00+00:00"
   },
   {
    "id": "617e2cc8-f47b-462a-a11e-74f4afeccdbf",
@@ -25577,114 +25565,6 @@
    "search_ja": "尼崎 同性婚 家裁 フランス 控訴",
    "japan_main": [
     {
-     "outlet": "NHK",
-     "title": "“海外同性婚 日本でも有効”裁判所判断に尼崎市不服申し立て",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XX0NpVUhYLUdnMTI0QnRFa25TdVcyM0tiLW1tbmdIRDc2bUQyTDJ0SUtreHpJdFBUbUhzbVlfT3YwOFVyV3NzTzY3UkhNRnFPVGRHSFg2TFBIZ3NHQ3FB?oc=5",
-     "published_at": "2026-12-15T06:05:28+00:00"
-    },
-    {
-     "outlet": "NHK",
-     "title": "“海外の同性婚は日本の法律上有効”当事者「希望感じている」",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UMGRWTXl3WktTdTdzZzg2UHEyVTBpLVZsYmphYzZHVVRnbFIxbGhkNkJSekN0V3huTVl6X0h3aWN2NDV1WGVMN3AxVElnQzBrdllHNHliaEpqdW9YUXpz?oc=5",
-     "published_at": "2026-12-08T12:05:55+00:00"
-    },
-    {
-     "outlet": "NHK",
-     "title": "同性カップルの海外の婚姻 国内で認める判断 家裁尼崎支部",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XR1hDZWIzaWgxODFGN3B1VUZEVFFidjFMejZKM0NRMzFOWVVrLXlIaUZqbHoxS0dRMlZxS1hBalVHRXF6bFJ4UVVQem82bWV3UllJQTdLRmh2LXpYTnJr?oc=5",
-     "published_at": "2026-12-04T08:00:00+00:00"
-    },
-    {
-     "outlet": "NHK",
-     "title": "海外同性婚カップルの婚姻認める判断 国内初か 尼崎",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jdENjQ3Vqak1faEZFLW9yT0pzMzlBUmxHZU41NVRiQWlSRHRrY0RsQ3U1T085LVptZGw5VDVHZHphUHpLVlZDLXdvc1lEUkJiajB3NDRwNnIzOFFFU1RR?oc=5",
-     "published_at": "2026-12-03T20:51:44+00:00"
-    },
-    {
-     "outlet": "NHK",
-     "title": "兵庫 尼崎市“海外同性婚は日本でも有効”審判に不服申し立て",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HVmZ4T0tQcUFZa0QtZ0M1RTB5Xy1NdjJva1NONW1PQl8wdUpnUXlndjlablQyaXF1TWRybkQ0eHhHajJZLWt5T0tyd3VqNVY0VURaeklRaW1WY2Q1QjBN?oc=5",
-     "published_at": "2026-12-15T03:44:47+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "海外同性婚「国内も有効」判断に即時抗告 尼崎市長「法務省の意向」 [兵庫県]",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02bzFuenB1MWxoM1ZLQUZHZHpEdUJScWM5SV9GN1ZDR3hKRE50bWhvQVZzelhoclp6elhjcEI5NnBGbDFvYVQzY04tUlFrOWV3RGpNTHpwTk1TZjdoRXlwa3lmWHRPSkk?oc=5",
-     "published_at": "2026-12-15T02:59:00+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "海外同性婚「国内でも有効」判断に即時抗告 尼崎市「国と協議した」 [兵庫県]",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY29qOHpXSHNVU04yTktMN3BVSDBmUE5UXy1ZTzl1Ym02aHViZ3dWZjEyUnd4SHFTU2Jmbk1tSm8yYlNWYlIxUGJORDhuSFRFbmNfSHAzdnRGeElVdjU3aC1xQmtiWWctT0QtaHZnVVg5TnduVklaajRXY2VJSXZycDF5cGwzZw?oc=5",
-     "published_at": "2026-12-15T02:59:08+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "早朝のメール「温かさ感じた」 海外同性婚「国内も成立」の家裁判断 [兵庫県]",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZ2FwZGRYaWdSUTgwbHIwMlFTN1F1VndpMnl2aUE0NmsxMGFQUHlsLUpSMmVkYXVZRmZTcURpY1IwQ08xNC1QNXF0alhLQmFmMFdGUFNXY2dabVdwUDJNWG5ZYzRXZk0?oc=5",
-     "published_at": "2026-12-08T11:30:00+00:00"
-    },
-    {
-     "outlet": "朝日新聞",
-     "title": "海外での同性婚、日本でも「有効」 初の司法判断か 神戸家裁支部",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZm1NUnRBb0U5OVlJSFhGWmVEMUwxT3NlS0pXbS1FSGJQd3FsYi0xb0pCZlFuTFVBbGJLZGtFWjZSME5jNGJFbHhqaURTc1ZZbDhnYmJGNjFnMXFQMG1DeFhrTU96c0E?oc=5",
-     "published_at": "2026-12-04T08:00:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "フランスでの「同性婚」を有効として婚姻証書の受理命じる、尼崎市が家裁支部の判断を不服として即時抗告",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oQ0U4cl9xMlQwZENfSjhfYlBPWHZUc0lPcV9UbUFjTkJCMk5wLU9sMEdlY1lHUnpqV2ROeGo4Z3NRam1CYWhKdk11clphZlJVWDFKYktIVkpRbXV0eFJ3bkVEZWlMdw?oc=5",
-     "published_at": "2026-12-15T10:55:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "フランスで結婚した女性カップル、家裁が尼崎市に婚姻届の受理命じる…海外で有効に成立と判断",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlM2JGWUdYRFRMcWFMS3RnWW9KR2NnSkdQYWRJTkV0TUtOVnVYYV9lUWlrbTNnUldYTkZhbEZDbG1jclFJS0tLWUNVS3BrbHo1REh5bXEyT1h1dlNGTmlnZGtNUl9kQQ?oc=5",
-     "published_at": "2026-12-04T08:00:00+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "海外同性婚「国内でも有効」に抗告 兵庫・尼崎「多大な影響」",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lT0VJbUdVNWtJMEhlaEFjcmpib1A0dW9saU5WLWtvbi12NjA0dV8wNWtFai1JaGlIdkl3WVZaWFdiRGlrekw2VHhwMHJ0NXBEci0zN2MxeE56NVNSZzV3cXNkM3lFQWxY?oc=5",
-     "published_at": "2026-12-15T06:11:22+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "「仏で同性婚 日本も有効」 神戸家裁支部決定 戸籍記載命令 初の判断",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMTWVSSkFQbGx2SlpzbkhMMFFqbGdoOFR1WHZBZGdaYXlZa25LNzg0SU9NU3hCWmQ0RzZVS1lkTXREVldlYU1EMGVoSmhmYkk1LXlxRVYxemlPTDdiVldUNkpISXBPMzd6?oc=5",
-     "published_at": "2026-12-05T08:00:00+00:00"
-    },
-    {
-     "outlet": "毎日新聞",
-     "title": "「海外で同性婚、日本でも有効」 家裁支部、市に戸籍記載命じる",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pdHozV1BDb1lyTm9nMEhGVTk3MlhMWkFVaXNQWnhNc1oxRUFDSnVQdjVWVFZpRmlRSE9fek9iamI4RDBFLWRMQ084b2RNdFZ2aXVLM3l3cFpSZzhiN1Q3VWdyZU0waUJq?oc=5",
-     "published_at": "2026-12-04T08:00:00+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "海外同性婚「有効」認定の家事審判に兵庫県尼崎市が抗告 「戸籍事務に多大な影響」",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2dEVFNjlwX3B3RXc2Z2otS0FocVlMOVJRMHV6MjF1TS1LbkNMOXBZelMxSEJrc3ZDM1dpcWNYY09IVF9YU1NySXpkQ0dHdWxBVi1DNmU5R1EwQm5rbC1MYnBlcTU2M3hXbUZaVzdmc3lYUVFNYlE?oc=5",
-     "published_at": "2026-12-15T03:36:19+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "海外での同性婚、国内でも有効 神戸家裁支部 弁護団「婚姻関係成立と認めた判断は初」",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IQ1N1RmxuSDZsczZHMkxMVW1PUTMtZktGVkJ1aDdaUXhPVlRiTldhSlREWGpNUkFPWFp5c2Y0LXcyQk9FaUFBVHlpNHc0WU9OWEhEVkhLQVh1YzFyWU5ldTRGaFY5OTVXLUhoeThwMzFvSXlsUGc?oc=5",
-     "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-     "outlet": "産経新聞",
-     "title": "海外での同性婚「有効」審判への対応を協議 兵庫県尼崎市、官房長官「コメント控える」",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vd2F5aGwtd2cyOVVrYTNsNDc5emtUd3RrbEZOTTlPVEVjQlZ3NENQa2lObWc1X0VPWkkwTGJkUDZ6a0FNY1I0anpITDlRdkc4OEN5LVhsR2J4Wms5by1qaWR5Nl9EeHJwZ0tzZ2s1b0hxb2NCZGc?oc=5",
-     "published_at": "2026-12-04T08:00:00+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "兵庫県尼崎市、海外同性婚「国内でも有効」判断に即時抗告",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HLUw3NjF3VHc4TWRyUVY2UzJFeVZHc3B2eTkzX0VYVW1sc2d4bmxQdm9USF91aTF0XzRYQWZqM1ZWQ204YVkwQW93UGIycW9TNTc3Ums1TGs5ZG8tU0VEYlNxLXIwRUNjSHBQdQ?oc=5",
-     "published_at": "2026-12-15T03:40:00+00:00"
-    },
-    {
      "outlet": "日本経済新聞",
      "title": "海外での同性婚「日本国内でも有効」、神戸家裁支部 初の司法判断か",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0aXh1YTh1M2FkZ2ZuOWJVSkU4aVBwa1VzNEdYX005VFU5QzN0dHU5ckVkM3lkeEpBWnlDS2FWM0RLTXd2YnVvUV9SM3RjUjEtbWVCdmh2NWZLcWV4NHVJSDgyMmVCcVdfZFFqbg?oc=5",
@@ -25692,43 +25572,13 @@
     },
     {
      "outlet": "日本テレビ",
-     "title": "【速報】「海外同性婚は日本でも有効」神戸家裁尼崎支部の判断 尼崎市が大阪高裁に即時抗告 市長「全国統一の戸籍事務に多大な影響を与える」",
+     "title": "【速報】「海外同性婚は日本でも有効」神戸家裁尼崎支部の判断 尼崎市が大阪高裁に即時抗告 市長「全国統一の戸籍事務に多大な影響を与える」（2026年12月14日掲載）｜YTV NEWS NNN",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyLUM1OGVtWGd2bmROb2lkLUt5dE1YY2ltVEZ1dk51R3pRZXZlRVh6QnRhOUs0SGhmWFhPVm1TZnlSQWlJYVdhUG1uRkdMNks1TGpOTzhiT1RrVWo1cmVBV1FESXR2NTFMc1lfNF9wS1hvQlpWVFpiY1hvRWpJNU0?oc=5",
      "published_at": "2026-12-15T06:19:00+00:00"
-    },
-    {
-     "outlet": "日本テレビ",
-     "title": "【速報】「海外同性婚は日本でも有効」神戸家裁尼崎支部の判断 尼崎市が大阪高裁に即時抗告 市長「全国統一の戸籍事務に多大な影響を与える」",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzBtOVJ2c3NGbDZEQndOMG1HQnB3TVRTVHR0N01GWHdzTG5uOFVXNUFXcnBLdTg0Z2pSejN1SVhKY21aWkZrWFlJRFFKTHJFMFdIaHZPOFFZSGVlc2FpOE41cFVIN0FuOEE2ZVRFU0lmRXo4RDVUcS1VLWE4TExVbExUYjRUMEE?oc=5",
-     "published_at": "2026-12-15T06:19:00+00:00"
-    },
-    {
-     "outlet": "日本テレビ",
-     "title": "【速報】海外で結婚した同性カップルの訴え 婚姻証明は日本でも有効と判断 神戸家裁尼崎支部が国内初の判断",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YNERpcjY2YjdNLWdZMnF1RHo0anRGQ1dhV3Jsd0dDdjJPSWZFLWZRdVZ1RzROcmZBZGh2Unphb2QxSmN5VC05eFUySG9fVjFUczI0NE5qTm9KM1hVdjU2MEx1Y1VncjZTYmtKZnROQlVpY2lTalY2UzIzT2NOVE0?oc=5",
-     "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "海外での同性婚「国内でも有効」と判断 神戸家裁尼崎支部 カップル「難しいと思っていたことが少しずつ現実に…」",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92ODBfRnJ5UXBtSGc3WXZwSVgtLVZZLWVxcm5aQjFUNTdHVlk0WUVabExyVmlGM0ttN2tqMEhpeGNWS09MVW8ySWtwdWZtRjlLd0c4X01WUElQZFVRMXBld0xCamx0RWM?oc=5",
-     "published_at": "2026-12-09T00:58:20+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "「全国の事務に影響」…尼崎市が“不服申し立て” 海外で結婚した同性婚カップルの婚姻関係は「国内でも有効」との裁判所の判断に対し | MBSニュース | 関西の最新ニュースを分かりやすく。 (1ページ)",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04LTFWbFZFRGFoOF9mMkxiXzR6U2Vpelo0QzFhdm9pMGhCeHphTktIRHkwMklBSGlBc296NHhVWWVsdC1wc1hwSzhKMjhXa1FEa21NYXlwdWFWRVU3NXFzV2ppNWx3b2M?oc=5",
-     "published_at": "2026-12-15T06:20:08+00:00"
-    },
-    {
-     "outlet": "TBS",
-     "title": "海外で結婚の同性カップル「日本国内でも婚姻有効」認めた家裁審判に尼崎市が即時抗告 市長「全国の事務に影響」",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BeG1tQ1BrQnVyUTRBbGthMnkyeEwtOHNtUDI4QTZDWUNNQjlSbS0tek05bHhPU0tlNDFhTmNCZ3lpTzUweXY0VTE2eTNCTzdibEZtZzlLRXFIaEU2SkFFR2kwZGJ3UVU?oc=5",
-     "published_at": "2026-12-15T09:31:48+00:00"
     }
    ],
-   "japan_main_count": 5,
-   "japan_main_checked_at": "2026-12-15T15:39:57.946757+00:00"
+   "japan_main_count": 6,
+   "japan_main_checked_at": "2026-12-17T01:48:45.108393+00:00"
   },
   {
    "id": "652d9bde-759f-48d8-b5e1-20014aa2a8ea",
@@ -26896,75 +26746,75 @@
    "japan_main": [
     {
      "outlet": "NHK",
-     "title": "弘前 陸自隊員「私的な訓練」参加後に死亡 長野県警が捜査",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIYlZfdkYtTXRWU1hqWWhNU0RrOXU0N1A3MTNTOHMzZktGamZTS3BjYnZWNFBpZzJsZGdzVzNtaVJab2JENGIyakZuZFQxNXJCSmJpeTdxLUlNMUlTS05B?oc=5",
-     "published_at": "2026-12-07T21:37:22+00:00"
+     "title": "陸自隊員死亡事件 陸自トップ “報道まで大臣に直接報告せず”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1idU00RjRDNzFZUmpwOTh4U3hvRFpHeWg1eHl5Y1hmRUpTXzhKQmZodnAxcWlLbXJsMll3Y05sSEQ5VGY2UHF0cV9ubDQzQTV2eFNlZHpfR0Z4U2F2ZHRj?oc=5",
+     "published_at": "2026-12-15T03:04:12+00:00"
     },
     {
      "outlet": "NHK",
-     "title": "“私的訓練”自衛官死亡 遺族が会見「笑顔 もう見られない」 | NHKニュース | 防衛省・自衛隊、青森県、長野県",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0QzRPRXVoVmJhRk16elNQX3k5WjBneC1NdVIwdFJmLU1PbUVfOTUxUElLbmJHcjFoLUZMTmpka05hUXZEVmJiY1RRSkVHanhqXzFuREwzNjlrZzY4SnBz?oc=5",
-     "published_at": "2026-12-09T11:28:45+00:00"
+     "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える | NHKニュース | 防衛省・自衛隊、事件・事故、防衛",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yT2JWQlRpdWI3Q3dpaE1kS3RNMlNSc1FEVzVMWkNiOEVMdFY3ZTRBdUllMlE4NzAycGZxUU5wejFBVzVrdk1nOThHRVV6OWtHbnJ2ZXlVQ3h4OXFGSGp3?oc=5",
+     "published_at": "2026-12-16T03:01:09+00:00"
     },
     {
      "outlet": "NHK",
-     "title": "陸上自衛隊弘前駐屯地の20代の3等陸尉「私的な訓練」参加後に死亡 体に多数の傷 複数人で指導か 警察が捜査",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5RHJLRlhLU01yTC1jU0gyLV9DMXE1WjV6OXl1V3dGREExYjNRXzNyU0hUR0x5SUZNXzd5TkZ0aGNDLTMtY3NlRElIR3VpNnFOR2dXcHJ0RFVoaUI5Q1Jr?oc=5",
-     "published_at": "2026-12-07T19:20:49+00:00"
+     "title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か | NHKニュース | 防衛省・自衛隊、防衛、事件・事故",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dlc1NTBSbFhsemMxd0VTMG9sUnpTaVFKUUtxYmwySTZCZ0NlNXlzd0tGWWtLaEFzOGcwR29zc0t3emFFNlZCMWJtc3JDQkRPWXJyZmVPLTRIaURDcmZR?oc=5",
+     "published_at": "2026-12-15T10:04:59+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "小泉防衛相「特別防衛監察」表明「私的訓練」後に自衛官死亡で | NHKニュース | 防衛省・自衛隊、事件・事故、防衛",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPT2xLcVZpbXVtWUxnVEYyZnZ1d3Y3dmdtb2ttVlZfSVROTm8ydFh6NWc5VUxpbFRZX0JFaUc0aTVOMEZsaHVMZ3g4TjBDTzFFamU4Vll0TzgwXzVMYmQ0?oc=5",
+     "published_at": "2026-12-14T04:19:05+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "小泉防衛相 陸自隊員死亡事件受け 実態把握を陸幕長に指示 | NHKニュース | 防衛省・自衛隊、事件・事故",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YZnZ6Tkw1NzZQWW9WYnJHUnpVdU9kc0dOWDlfSkE0X1NBZ3NhN1V1cVJvMDM3LTFLaE1GQ0ZsU2FJUEY0STJzRjRZVk9TMzNQY3BTZFptWEFkS2JnMkZV?oc=5",
+     "published_at": "2026-12-11T04:03:48+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "「警察沙汰になる」私的訓練参加者、病院搬送に難色か 陸自3尉死亡",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsb3BBRGozZ3dpRFVmcE45R0lMRkYwMjdlT0hzMVBXMDBvVDF4NnljSkRfM3VXcVlSM3NITE1PS04yelJnRWh5UElBNk5jWHItU0hHOGx6eDd5aG9PU3psSjlMbGJXeWs?oc=5",
-     "published_at": "2026-12-14T03:00:00+00:00"
+     "title": "【自衛隊員死亡「私的訓練」】これまでの経緯",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRjNTWHl6WnpxN25lTG85ZkR5MjRDV2xJQTJiQXpFRTdwRVBCYmVlQk9FQ3MyRDhiZU5Tc0hQekZpYXRiejZINXd1aU5lTkFnaGRBYm5PUFgtb3NBVUZzR3Fpdk9CWjJqMEdPWEthSE9ERVRWdUV1MF9MY2lJd0h4Uld2OWZ6b1h1Smk1VTFuOHNYWE9fVGRocHF2RS1DQUF2NUtqRmMxdElkcWFJc3RfWFlzRjk2T05rZ2gwaUNNTU9nM3dOd1VXNkpDaFhRbXVTRHM4R0JxcmtGRWV4UE5CYlNWLURTU0E0bFdpenluamN4WGlaNkV5anhNd3piZFdFWW4wMTNKVUF0RVlocHM3YjJrZElDek50TzJ5Vk5R?oc=5",
+     "published_at": "2026-12-16T09:26:46+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "小泉防衛相が「説明足りなかった」と陳謝 陸自の私的「訓練」事件で",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiVUt2MF9ZRzF3UEZnTWY5clJJaGo1U0tPSjExeGkyQ21GOG1IZVJ6SVFkYURSUTRZOUlrYlNxa0Q3RUlGMzktVGxvLS1KZ2JnSjVyNkt4ZGY0RHNmUzJyelZveXpoUHc?oc=5",
-     "published_at": "2026-12-11T01:49:28+00:00"
+     "title": "陸自隊員死亡は「小泉氏自身が検証対象。国会に委ねよ」参院で訴え [いのちの党（旧党名：れいわ新選組）]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGZkN5TGY0bkZWbzVWRXF6NnA2UjhPSlF0YkFhQ1pENlZkTXc0SUVNemNoYjhvY3o3ZVBKSXZQNjRKZXhzUVQxUlpKTEx0NTN6OC14TGpYZ0lKZVdacU15TUN0SVYtUGM?oc=5",
+     "published_at": "2026-12-16T06:00:00+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "私的「訓練」参加の3等陸尉が死亡 暴行受けた可能性、長野県警捜査",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qdzlBR1FJbUVNTEk0bHlXQXd1RXBwdlpTYUN2SHpTSFJtZTFGVFB1MEprM1h6NWFXRU40SUpEQjBlU1dwOGhBc0NqLWV4QTROalNQOFZSSEFmcEl1WTRhWUNoY1ZxalE?oc=5",
-     "published_at": "2026-12-08T04:58:00+00:00"
+     "title": "小泉防衛相と陸幕長に認識のずれ 私的「訓練」事件で残された疑問点",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94MG56eU1SUWxVNWJ3QWpJWFRMbWN3dHdMdU1WREx2SVo5by1nYVpsNVJhMS1RZzBmd0xpT1dSdVZBTXVWY3VSTUlyeElMWDZGbGpES0Rfc3ZpbXFIMGkxa0hYU2poMTQ?oc=5",
+     "published_at": "2026-12-16T02:00:00+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "陸自の私的訓練「精神力鍛える」指導役説明か 警察がむちや竹刀押収",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pT3h6Q2NJa3U5TGdzYU9xd0pqMFNKc0JzWlNpSzBSTUI5ZzY4aENUdHppaEpucXhnZnVCeUMzTHNjYWNmb0RERFBnZXpPNWlRdHZnWWtsZ2xJMGpEeHlRTzJ1U0EzUWs?oc=5",
-     "published_at": "2026-12-09T21:00:00+00:00"
+     "title": "陸自報告を鵜呑み、後手に回った小泉氏 私的「訓練」の実態解明は",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwY1JTWmp3dU5wWndhb0VXcXc4VkxFTl9MMFNNckpZSnhIQUg4emZUeHN4VDZqSENHYi03bTNHZlltYl91VHVPcUhxcWFrMklxSEYxcmNDN3VQb2p2WklROHZPMm5VbTQ?oc=5",
+     "published_at": "2026-12-15T13:00:00+00:00"
     },
     {
      "outlet": "朝日新聞",
-     "title": "なぜ自衛隊員が自主訓練？ 安全第一に「物足りぬ人」、意図に疑念も",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yamVIc0d5ZENkYlhDLXBjd09RY21hbHBKaUtFMkIwZ3NzWVFiczV5ekpZTlgxWno5a3ZGcnFwb3hSWGRhc1IxUFQ0aEVzWlp2d3RtYlFwTFhQRDVLQjBNUmp1TWJHWEE?oc=5",
-     "published_at": "2026-12-09T08:00:00+00:00"
+     "title": "報道出るまで大臣に詳細報告せず 私的「訓練」事件、陸幕長が説明",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hLWhHbWZzSkUxeVpiNS1UMWxEaS1ZYmdYZFg0OUdNNDVDTk9BR1doWWpBZHZiUVBEdTJScm1vNUJER1AtSGwtRVlIdkFHeTdwNXRkdUpxbWRRNWxENkR0RDhHb1NHYjA?oc=5",
+     "published_at": "2026-12-15T10:30:43+00:00"
     },
     {
      "outlet": "読売新聞",
-     "title": "死亡の３等陸尉が「私的訓練」で骨折の際、指導役「一人で山歩きで転んだことにしろ」と口止め指示",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EeXQ3OVJseXpqVWJScmhkV21PWGlYVVVPN2NUTWVMWGpWaXExNjNnLVFmc0cxTEhQVy16T3A5NXlHYjJrdGprRFBSR3lvWTBPQWxjZWpTZ0Jsd1ZZWjM1ZkVFYm1XalBHWEo3MnJyX3oyQQ?oc=5",
-     "published_at": "2026-12-12T20:00:00+00:00"
+     "title": "自衛隊員が「私的訓練」で死亡、翌日の報告は「格闘技イベント」…小泉防衛相「率直に言って課題ある」",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Na0I0MWZ4c3plczd3OERkYnZuVElnZU05YjBxLWFIMXY2ZkFmNmltT3NyN2xfTFVNVExWTkRfNk1QcnpqZjlOVVdQUmY2RHNHczg1M0tjMHZMLUZtVE9teFdHZmp6OHlfekpRYjZrZzA3UQ?oc=5",
+     "published_at": "2026-12-15T12:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
-     "title": "陸自隊員らの「私的訓練」で２０代の３尉死亡、松本の山中で鞭や竹刀を使い集団暴行か…長野県警が捜査",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FdGp6ZWRSYWlPOVVpeEE1UTFJRVNjdnJ6WEpQc18xOHlNMDZmRy1CZ0lJcl8yZGtWTHlFN3lmSDJibWctdml2dDVldDB2X3F3UW96YlUzMDk5aDJQd2h4QUF3TTVmaWdpZWU3TkFRUEJHUQ?oc=5",
-     "published_at": "2026-12-07T20:00:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "死亡の２０代自衛官「私的訓練」後に自力で歩けず…発覚逃れか、他の隊員ら「血圧安定」と病院搬送せず",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJTWxlV1NHZTZvemRLMmZJVzBEV2FTUGNOb3RfbkdoWkpWSjhZYWJTOWlPbWdTV2s1Ujd6WDRQOGdmdzVoVzJXUkI2ZHI1UmQyNVJwUGFULXJfdW43bTE0WTJhaGU2LXRGSm5ZZzRuUXNoZw?oc=5",
-     "published_at": "2026-12-09T20:00:00+00:00"
-    },
-    {
-     "outlet": "読売新聞",
-     "title": "私的な「訓練」で陸自隊員死亡、小泉防衛相「ご冥福を心よりお祈り申し上げる」",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0V2xvUDdvMXVDdWZXR0pUd3didWhWcHZOaENUczViT1loeERWdnliU2dYN0hid3VndXNyYTBnNmRydGtKX2ptOGQ1SUo1dkNPaVdUNkh6dTZKVEMwSzIyQ0xieFByQQ?oc=5",
-     "published_at": "2026-12-08T01:35:00+00:00"
+     "title": "自衛隊員ら私的訓練「格闘技イベントで死亡」、防衛相に最初の報告時…詳細把握なら「別の対応あり得た」",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UOWpLb3RjeGx1eHBrcTVzdXFManBualRzbGF5eXBaLVZCVmxXYzY1YmRnY2E2anJTOWo2OFVUa2h4MGdBZkU3a3lYcHN6QkdRdTlfNmFKanhXT1g5QUVWb1RLRWlNZHhEaTQyOVl0a0xidw?oc=5",
+     "published_at": "2026-12-14T20:00:00+00:00"
     },
     {
      "outlet": "読売新聞",
@@ -26973,64 +26823,88 @@
      "published_at": "2026-12-14T13:08:00+00:00"
     },
     {
-     "outlet": "毎日新聞",
-     "title": "「私的訓練」で陸上自衛隊員死亡、「指導役」がムチで集団暴行か",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjTTBGRWpvbUVEaGdqMWtJUks4YXNTY295ekhkNEV1M3hjZW9mb3NjaFo1aVpCWmhzNTZiQ3VkZm9ZdUp2M1JEMlhscEcweG9NVVQxT2VXWURyVXRmN2FvYTNuRnJ0QXNf?oc=5",
-     "published_at": "2026-12-08T02:14:29+00:00"
+     "outlet": "読売新聞",
+     "title": "２０代自衛隊員が死亡した「私的訓練」事件、特別防衛監察を実施へ…小泉防衛相が方針固める",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuSU9yY21oZkxsbkRRVUd5QUNhRzIwNEFiSnJZVmpzTEVTU0R3ZE5XbWJzMG0zVkhOQU5HNk5pSE5paXl1WWdIaFM4a3Z1STMzS0pUNnNBZWZDclFhTUtYaXJyRjVtbXJxREs5R0JISkVWZw?oc=5",
+     "published_at": "2026-12-14T04:42:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "死亡自衛隊員、「捕虜になり拷問に耐える訓練」か…小泉防衛相は部外活動で悩みを抱える隊員の実態把握を指示",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12T28zOEFDX3REU2lEaFkxRFNVb1lJaWZLQW9ic0tKUHFBYmlhdTVQQ09IVXAwYVExdDdOUHc5UEhQazZMZ3loSkk1R25Vam96dEFCX1NLUHlySUNxaHBXMzZ5Z1lZQQ?oc=5",
+     "published_at": "2026-12-11T12:18:00+00:00"
     },
     {
      "outlet": "毎日新聞",
-     "title": "20代陸尉 「私的訓練」後死亡 集団暴行か 県警捜査 長野",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91b19JSDV4Y3huaUVMc1RhRWVLU0lYX0MxSjhGbHFoZjdPQnQzS1pISWZHUWk5SWdfUzVsN3dVOXpueF9OWXlWM2RCMENrRDJIN0RNMTJWc2FjdnJ2bDhwNmdqUERpX0Zj?oc=5",
-     "published_at": "2026-12-08T17:00:58+00:00"
+     "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yUjZlVG9rdm1BRmpfUVVSUXNYSWxMZ2ZvVzUwemRTSHFBUWJHQVN2M0FveUMxM3BxdVdaNEZGTzl0RHZWYVB3STZPTjJDT3RTX203YjB4V0ZQM2dDbE5kNGRIMGZXaVZh?oc=5",
+     "published_at": "2026-12-15T12:16:46+00:00"
     },
     {
      "outlet": "毎日新聞",
-     "title": "「私的訓練」 「家族の居場所知っている」 陸尉に危害示唆か",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVFljbklMN0RScmhKZ2ZsU3ZncHZ4R0V0ajlRV3U2ZFRpV3hLRFVaOGlhbnF1TmRmZVMwcHpsNDNscjJMT0pkcGhaVS1MdDRWSGgwazZPSHFHM1Rtel9GQktMTl9YcUlk?oc=5",
-     "published_at": "2026-12-11T17:01:44+00:00"
+     "title": "小泉防衛相「文民統制に課題」 「私的訓練」死亡の情報共有で",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MdVBkR2UxNExHMmJwNFdneXZLdkg0SHRDcGpPbXZ2WElibmREajN4Sk9pVHBCcE8xNTZKSnBmZDYzclJ2UmxFM1BVYlVkOVpYVTk0aW1KRlc1U0dsSGg1MEtuSWtRcEhZ?oc=5",
+     "published_at": "2026-12-15T01:18:43+00:00"
     },
     {
      "outlet": "毎日新聞",
-     "title": "「指導役」が死亡の陸自隊員を脅迫 「家族の居場所知っている」",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QVUpvR1RQMTBhdHpXNXVhMkp6QXFTOVVHRWhaOE45dG4zSUplOS1pVGo2enJfQTZaWExhVloxVkp5RzZtQndhajFWT09XR2VURDZGTkduM3AzWU9waUVHVW5yT2JGMnN6?oc=5",
-     "published_at": "2026-12-11T20:00:00+00:00"
+     "title": "小泉防衛相、陸尉死亡で特別防衛監察を指示 類似訓練も調査へ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVNEJxMEN0TG0tWDYxSW9jSGRqNlI1YmJmX0plVUZMTUZ6WFl2bktUM3cxMl9uSmdnNWljSlFqekJXNGdSQzdpcHI0VmxDTkpFdElpa3NRd2xsZm02dktUcVFGenpKbE9j?oc=5",
+     "published_at": "2026-12-14T12:26:44+00:00"
     },
     {
      "outlet": "毎日新聞",
-     "title": "むちや竹刀使う訓練「現代の陸自では考えにくい」 幕僚長が言及",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80M201TGFZTWZnMWo1TlJjdVByV2k3OGpFcWNMcU5IZTViZVV5aFhEOXhRU1B0dFBxQ01yMUVlUVhoT3dVUTJrOVpabWFvY3hYdlJlVVlTZmRRUUNia1FwQXdqckVJY25G?oc=5",
-     "published_at": "2026-12-09T06:48:47+00:00"
+     "title": "「私的訓練」で自衛官死亡 組織の根幹揺るがす問題",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wblVkV1VScU44X1hQX211MnFKdXlFZGFMelFHNHZZOGZILUp3MkpleURfYXU5ejczaGJfN0JyLVFYSHJGY0g5aXFWYjRVbnJPeDJJbFUzQUxYbEpDZU9qVXNNMjlHVXJP?oc=5",
+     "published_at": "2026-12-16T17:02:15+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "数百万円の支払いも要求か 私的「訓練」参加の隊員ら5人逮捕",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TSGlyTS05Zy1fT0RUb3dlVl9PNGFLX3NudmM1QTFPdVc0cUhGN2VOd0w0MDVVM3FvWjFvX1JxeFFmdkZtV3I0SlN2b3k0UlA0RE9EdGdrdzVIay00N215T043ZXJHemlF?oc=5",
+     "published_at": "2026-12-16T22:31:46+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "別の「受講者」の負傷も判明 「私的訓練」参加後に陸自3尉死亡",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tcDdfUXB5MXNjdXBmNVBPek5iMnNIQ1BxemRyYVNZYTg2UmJmcTF3N1BtMUo3RTRVUFhfSXo3X0pzdlJiUkZreHh2U2RoMU1rZmZiYlR1TkJ6RFRIM01mMXZqcU05NmpzOFRobktBdHVMWWx3Nnc?oc=5",
-     "published_at": "2026-12-14T22:24:04+00:00"
+     "title": "小泉進次郎防衛相が隊員の安全確保へ特別訓示 「私的訓練」で3尉死亡踏まえて対応",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNREdpNm51cXRHYVNOZ0FkbzdxVzFpamxReWlZeWRTTklyNHl4cnZ3OEx0U1gyUDFCak1ObFZQbnJVRV9faWZZT1FWRG1RSlJLSWdaT00wUUNpN3NDSWFSOG5abFZxOXN5d3hhV1JIYzhkVzZ5TEE?oc=5",
+     "published_at": "2026-12-14T06:46:15+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "陸自3尉死亡「袋かぶせられた」と証言 私的訓練の参加者 傷害致死容疑など視野",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSMGxGOFBtZk14U2FPVWxyYzBMUUFzT1gxSjc3azVrMUNqZjFyaGJ2MnhqNmFKWWMwa3BxSWM3Uk5STllONGFobkdqRWhfM291dWxqYmJXNU9yXzVHdDBwaTdrZFVkV09UY2dFWXp2VU15YUlodkE?oc=5",
-     "published_at": "2026-12-12T02:52:58+00:00"
+     "title": "小泉進次郎防衛相が特別防衛監察実施へ 職員に安全確保の訓示 「私的訓練」死亡受け",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZSW5xY1cxZUJBY1U3cVVnNjAtX29lRDhOZWRJb3dtQkV2QVV5VW5pMzRZWXdhbmZwTjJtelhmQTdOU2FHVzRyOW5UUmN0OVNGT2NuU1ZwOEdZRm1vRnZSRXkxNkRTR3l4bHh0cklKNjc4UFdpRmc?oc=5",
+     "published_at": "2026-12-14T07:45:46+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "「自衛官とすら呼べない」小泉防衛相、陸自3尉死亡事件巡り「私的訓練」という呼称も否定",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnFwWktWTktsTVRyQTJsb0xQbzdfTkpQdEhEdHZFQktNTEtoMEw3d250S2l1d2pCWGl1VkFwaktaZVE4UlZLbU9ZQlJJT3VldWNBYmdCNTR1TmdGMHdsZEVwX0tzTDVQVVFDQVJ1NGdNRVZ0aVh5SkZQZFdaR2ZWZHY0dnBFMkpGU0lUMQ?oc=5",
-     "published_at": "2026-12-11T09:23:31+00:00"
+     "title": "【動画】なぜ小泉防衛相に直接報告せず 陸自トップ「私の中の判断」3尉死亡事件で逐次情報把握も",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SZE9rTXYtRG5uV2hxTUxBalI1X0ZFSF9iQ3I3SUk3dkctMUx5ejI0bVE4SkEwb1paVkNrbGpkcEwtMl94TkxNeDR3ekNGZWE3NlhlTFF6RGExTlljdm10M0tqZWpUMGFBZjFuT1BBU2stQ0ZiVGc?oc=5",
+     "published_at": "2026-12-16T01:17:22+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "陸自3尉死亡「検視要請」で事件発覚 青森の医療機関が県警に、集団暴行を受けた可能性",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FX3V3VnVORTh2a0h0a0hPX0p1dndoanhnSXZqWkdYXzZ0VElXeXItUXNGdUFMamw4ei1iUGFDTGhuZkFwam5PWWpwV0FiQVlwT3hvUHFHNzBUTDNKQ29jakphblhueVN2Mm5BR3ZtRHJwMC1VdVE?oc=5",
-     "published_at": "2026-12-10T21:48:04+00:00"
+     "title": "陸自3尉死亡事件、小泉防衛相「隠蔽するだけの事実は上がっていない」官邸への報告もせず",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UQUNmMDR0MW5RYVRMYXBqeXRpbHJkeW14Q2lSekhWTTA3Qlg1emNxcEt2LVhONmIzMEhVWFdsS1g3TU41R3ZVc09aT2FYSmFKVWhpbUxRbVJVMEVCU2psWlNmNEJ6UkJ0bUxWb1N1bFVoMTlLSlE?oc=5",
+     "published_at": "2026-12-15T09:24:58+00:00"
     },
     {
      "outlet": "産経新聞",
-     "title": "死亡の3尉、全身に傷 山中の私的訓練に複数回参加、離脱の意向を示していたことも",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHM0RnNWtXdlpLVmJibFlodlFnME5iUTNNMXFBakJ6SUJtYVFGZ1pTa1VfaVRzSkdPOVZNR1FiaWxzbEhnNjNZVW1MVUJjY0JsTWlWenFzcmlSa3Bnd29YMjB0U2xsNldLeVBDcmpyaTN5aFhCaUE?oc=5",
-     "published_at": "2026-12-09T12:22:23+00:00"
+     "title": "小泉防衛相「報道されている内容であれば対応違った」 3尉死亡、当初報告で内容分からず",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45aExmM2RrRF9US01nMXROY3I5ZTNmUnQwYnNaZ0lXS0VTdDZnZDNodWlJQmc3UEhMamFFYy1pR09sazdCbGJFYVpjSnEzb2xoOVN1ZHk2OUhRYkxldUtsMFhfTGxoZXhtaW96VW51VGpodl9EdEE?oc=5",
+     "published_at": "2026-12-15T01:52:40+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "陸自3尉死亡の一報、防衛省にも共有 高市首相「事実解明し厳正対処」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUGlkVUxPUkNfYnczT0FkS3NEWkFTMTFUQ2JkZF9XdlZzNnhmb3I4bzdmcFVaUEJmcks3c2dFbXJ5aDBkUmhmUm9vNWRZMnN0aWUtMEF1VWtlMGc3V25OMVB3TEl2RWVMVEJqVg?oc=5",
+     "published_at": "2026-12-16T06:30:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "［社説］陸自の「私的訓練」 文民統制ゆるがす事態だ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FQThXZW9DVTFLQVRLaFVmbGotNkNfMGF6cXJLQVlPWUdPcjc1QjlLUnZ5QXNFNmZLbC1mTEVqMGp1bjdMcnRNUkpqdzRDWHI2aGZUazdDV3pHZkR1czdXQUdBQzhXNnRoVWR4Yg?oc=5",
+     "published_at": "2026-12-16T10:00:00+00:00"
     },
     {
      "outlet": "日本経済新聞",
@@ -27040,145 +26914,139 @@
     },
     {
      "outlet": "日本経済新聞",
-     "title": "陸自隊員死亡、長野県警がむちや竹刀押収 私的訓練で使用疑い",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbzEtOHRQTDZoQnVGV24xWHRtYnk4QkxFbVNnMkd4TkhLeGpacWdXS0RPU2d3MWtxZUlxbk1YbGFtb2hwdzBwejBFdVlMWUlxUXB6cjNLcjktdTJEVXBmSFNROW5tYWdpcnJXUQ?oc=5",
-     "published_at": "2026-12-09T09:40:30+00:00"
+     "title": "「私的訓練」参加の3等陸尉死亡事件を巡る問題 最新ニュースと解説",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RMzZVS2x6TXhOc0k4WEVZOXBmRWk2QVBLbkxBazVaQUdzeDdUc2ZEUGdkOVJQTlhXcnB6R2RNYURKRnFPbW5jVHdZSjc0ak5Zbk1iYW1mbzZybzRHbFpV?oc=5",
+     "published_at": "2026-12-16T02:07:36+00:00"
     },
     {
      "outlet": "日本経済新聞",
-     "title": "死亡の陸自隊員、過去に私的訓練で骨折 家族に「やめたい」",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zZ2JtRXVyUkE3bExELUpwdS1kLUFGOGVaWk1iX29IaFliTExrZ0ZHR05MZGRVN2VKWVhadXc1UHh5QVJsS0xJa0FreUh3em1rNDlnRks1RHJNTmQyeDRtSnl2cFNhWUZyaVV0Rg?oc=5",
-     "published_at": "2026-12-09T12:51:58+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "「私的訓練」後に一時駐屯地へ 死亡の陸尉、病院受診せず体調悪化か",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CVjRJNm5OZDhobndkNFZhX0lSaW5BbmFDeG9BQU5XRXBIajM5eEd0QU5yQW0yUjVfX3pyUTBSSVRWaXBEbUtUb3ZQTTJFb3o0UkkyWDhKSlNvUzN1UkMtbl8zS3R6bkNvUXR2Sg?oc=5",
-     "published_at": "2026-12-10T11:09:54+00:00"
-    },
-    {
-     "outlet": "日本経済新聞",
-     "title": "死亡の陸自3尉に袋かぶせたか、「私的訓練」の参加者が証言",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5NEp0LUJ1S1ZsbTR2T3VLV2tPLTR4VlVuRXBHbndVN19ISTNUTE5lMDMtenlyc0Q4ZTZoU21NYUZVNVZkell4Rk1ibDM5S3QyNk5NR3pwc2t1UE00ZUJJVUxTazlQNW1KR3dDOA?oc=5",
-     "published_at": "2026-12-11T23:26:04+00:00"
+     "title": "陸自3尉死亡、野党が防衛相の責任追及へ 17日参院委員会",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KazYtUURmYS1ZV3N5VTd6bTBGNXhPRkNHem9wclBUdjlQNE1LeTM4a292UkE4cVN5RkxlQTR4VFR4eG9wVzlEcjlLcnRyYW1CSHdtaWk4RTkzaVBoUGplWVVJeVBDLUZ3Zkd3eA?oc=5",
+     "published_at": "2026-12-16T20:00:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "「参加やめたいと言っていた」遺族明かす無念 私的訓練で陸自隊員死亡 ムチや竹刀で暴行受け病院搬送されず",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRnMxNzRjM3gtVmpGZHdJc1laZHRmY1RvUFRnSUFLb3ZneUlSTTBha1JZaWh6WHI0dl9ZdkZmUV85U3pzX1ltUEJ2Sm5ockhtYXFKSVdieTlCUWZTcmNXSDdwVmw4djE5RkhuZ0ZiSUxCUU9WWGZkcFNCejZyaDhMTFpuSU0yM0U?oc=5",
-     "published_at": "2026-12-10T08:48:00+00:00"
+     "title": "“口外で数百万円要求”…報告は 小泉防衛相「隠ぺいではない」野党側が国会で追及へ “逐一の情報共有されず”高市首相も苦言 “私的訓練”で自衛隊員死亡（2026年12月16日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4SjQ5SXpyYms3ZWptZjcyNEMxT1lNWWZvZWV1VERVM082NnF3b2ZVZDNucGJmVzJOczZjakg1TjBpY1VQNE1GNFRKQnZXSGVSdG9UdzBac2tsUTYtcW15LXJiVXM3b3FTNTdiNEFKOExMSU5LQnphTWRPb3ladw?oc=5",
+     "published_at": "2026-12-16T20:55:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "【陸自隊員死亡】現場にいた隊員「いじめ、リンチのようだった」“私的訓練”後、指導役“病院に連れていったら警察沙汰になる” 傷害致死の疑い視野に捜査",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pUUdLd2cwRkVwVXJBM0VXZlduZS1qTHVFcXJiLXBGVU9DWlRVay11SUk4al90TVZGVmdPajUzMDA1R0FyUFhuUXcwa3hiUG9xNWIwdWlneEJiZ0JsZ29tbE5MMExOVS13MDQwdnlrYXpjc0JYYUxtRTlwakM?oc=5",
-     "published_at": "2026-12-11T11:59:00+00:00"
+     "title": "【陸自隊員死亡】小泉防衛相、17日の国会で追及受ける見通し “私的訓練参加を口外で数百万円要求”遺族から防衛省に伝えられるも…報告は （2026年12月16日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LUXJZaGtCTHhsYVJwcTRrU3Zya3lpRW1zWmRtT2FjdWRjaTR1WGZSN1oxUG1WY1Q1RjVyLVBVeGtYUTdMYzhKOUZwQlpjdldidTJwNHR6bEZaQU5LSXI1Z3FIOEhTVmctZWNHVzRLRnJ5czBoTzI4eU9Bd3Z4UQ?oc=5",
+     "published_at": "2026-12-16T15:10:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "「私的な訓練」で死亡の陸自隊員、“拷問のような暴行”受け訓練後に歩けず（2026年12月9日掲載）",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FWWRweUZ2a2hFeXlTWG1pMnJ2aTExWVlzVXVoTUtoa3hTUXlfVTR3Z3U1WFRaV2Q2VXhvQzQwd2VwQkhJYW5oQi0yNEloWmx2QVpLc0xiNDUzSTB5eVBBN0VpcXdpTnlhLWgtNmZKSW1fMHlILVFHaXBIczA?oc=5",
-     "published_at": "2026-12-10T03:01:00+00:00"
+     "title": "【解説】「文民統制が形骸化している」専門家指摘 小泉防衛相の責任を指摘する声も “私的訓練”国会で質疑へ",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTGdYME9jc25odjJacHRBaVFJS05KbTBLbmdBUEhvamlCQzZHQmo0N0h0VDZJZ3RmZzBoXzdRakEzdjdsYUoyTFBXQUNwX1NMUkpQREItUFRpUjZ2LVByN3B0VmYydjZkd2FNYXo0cHBIR01MYzdveUF2bTJhUQ?oc=5",
+     "published_at": "2026-12-16T15:10:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "過去にも参加「傷だらけだった」 私的な訓練後に死亡した陸自弘前駐屯地隊員の遺族が会見「若い方たちをいったい誰が守ってくれるのか」（2026年12月10日掲載）｜青森放送NEWS NNN",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVctV2JWdkM1Z3RDWjFWdUJuYnhDdDQyMVp3el9mRkQ1ZlFOWk9KRjVkUE1oVU0wdGVCSWdZeWFPMmNhRWhYamZVejN1SFllOUJ6TVV6ZFB1QWRXd3BaUDlUbnZKVTJWWFFqY1QzcWF1WnJUTW1qeWtTUzVSajZidDU0RS05Um8?oc=5",
-     "published_at": "2026-12-10T10:31:00+00:00"
+     "title": "“私的訓練”陸自隊員死亡 「ケガは自己責任」事前“同意書”求めたか 報道まで首相にも防衛相にも実態報告なし 「信じられない」中谷前防衛相が課題指摘（2026年12月16日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ocUR4RHdoN0hMWFBpYVFiaWgxd1JxdnpFQlFFbjMzVWtTdk1QVGM5WWpkUER2SUpnRGRCRHRrSnhxYW1XMG1wWWliUGdNUWFxVHRqYjZKSGhXYlVaQnh4eWdhY3NaVkpTOWloMFRva2I2a21uWG9TQ1ZnNTVtQQ?oc=5",
+     "published_at": "2026-12-16T11:56:00+00:00"
     },
     {
      "outlet": "日本テレビ",
-     "title": "【自衛隊員死亡】尋問耐えるため…拷問を模した“私的な訓練” “訓練”後は松本駐屯地に運び込まれる（2026年12月10日掲載）",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BekRCbXl5NER6aU96X3VaSllkbUdNUEVmZWlWdGNZZWtHbzNETUcyNm0wazVXdlYwbUxWOUEyaEdBTW5abTNNdlpIbWkzbFl3SWZTM25XSExvbnB3ektpZVNtMklvUnpGOEVBVGdRZnpwelpURWFaZ0doNms?oc=5",
-     "published_at": "2026-12-10T21:22:00+00:00"
+     "title": "\"私的訓練\"参加口外で「主催者が数百万円要求」死亡した自衛隊員の遺族が防衛省に伝える（2026年12月16日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bW9wMlcyR2NvWnZ2UWhwbGdQTUljeUZMVmNDN09pOVphWkJnd0oxV0lZM1B2a05rT0RpTG1ZQVJVUFhhdXlHRnVNVnpZY1dMUnBXc0pDMmNjVTVkS3JEcGtjSHBtRmVvSV83SHFZYXZGRVhhMjllOXZrZkdlZw?oc=5",
+     "published_at": "2026-12-16T12:28:00+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "「重いリュック背負って…」【私的訓練・陸上自衛隊員死亡事件】過去に自衛隊員とみられる姿を目撃「むち」や「竹刀」押収、集団暴行されたか…長野・松本市の山中の訓練に20代男性隊員参加「全身に傷が」",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yNTdYaU5zUUNiTHFReE0wTjNNazhXQUdmV1Z3N2w1YUhfRDZvZGxlQUpLbkhSTmZlMTcwS1hFNF91N0U1VzVjSVU5c2pRQU1XUFBQSGd6RVFCUQ?oc=5",
-     "published_at": "2026-12-09T09:45:00+00:00"
+     "title": "陸自隊員死亡の“私的な訓練”めぐり小泉防衛大臣「格闘技イベントに参加した後に死亡と報告受けた」 シビリアンコントロールも問題ないとの認識",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52QXd2eWJXUjZhLUxHZDFBekFaRGxJMENVU2hGWXI2VGFoTXNfeFFBQllpWlJSZDV1c29zTkZ4aDRtS1JQbW5KWHhZV0pqLUU4bm9MRXhuSQ?oc=5",
+     "published_at": "2026-12-14T19:05:43+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "遺族が涙の訴え「全身傷だらけで、殺されてしまって…」【私的な訓練・20代陸上自衛隊員死亡事件】「自衛隊は若い人を守ってくれるのか…」長野・松本市の山中「指導役は現役の隊員だった…」",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41ZG9fUzBWM0ZNN1NFZHNaTlUzRVVHWHRBREFhTnVLczYwQndqWkdkRXpRbnY5a1pienNieXhTUFpHMk9tZnR2ZWhoVDFkRG5tR0FJSW9Lc2N0Zw?oc=5",
-     "published_at": "2026-12-10T09:24:00+00:00"
+     "title": "「隊員は格闘技イベントに参加した後に死亡」との当初報告 小泉防衛大臣【“私的訓練”による陸自隊員死亡事件】約2か月半にわたって「公表せず」に関しては「隠ぺいではない」と強調 「捜査に支障」など理由に | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ)",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjS3o3NlFUc3JRVmN0NGtycDhVb3dTalFuSXlvR1RiS2FweDM4Z2NlYkdYdFF0LWQtVzdpeWs1clE5dEJFaHVLcHVXU0J0bWppOF93NEg2VUtHYld2NzRKR0NRc21aNEE?oc=5",
+     "published_at": "2026-12-14T10:50:00+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "死亡した隊員は過去にも複数回「私的訓練」に参加 「やめたい」と話す 長野県松本市の山中で行われた「私的訓練」は9月19日から4日間 死亡したのは青森県弘前駐屯地所属の20代の3等陸尉 長野県警は傷害致死などの疑い視野に捜査 | SBC NEWS | 長野のニュース | SBC",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CT2hManQ3bGFJLUsybmRMTGlNNU9oRWF0TjNZY0NPZGw0WFpYN3ZZQUlYX0ZmWmdmajJ4dHRWd0Y4MHE0T04wOWpqY2NFR0xDQkJpWXFUN3lqYThpRVVyNU1Cc3FDdms?oc=5",
-     "published_at": "2026-12-09T08:27:00+00:00"
+     "title": "小泉大臣 報道後に「格闘技イベント」ではないと把握 “私的な訓練”で陸上自衛隊員死亡「報告体制の課題」にも言及",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90RmZlWFYxb2wycWtsS0dGOUpSMnJNWEtTTFAxRExkSThQVk40WERlQWVVdXFTSVFKUWlFQk81Y3N5UFpseDhNSFkybWw2MFJtajBuaTRvcw?oc=5",
+     "published_at": "2026-12-15T07:11:29+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "「いじめのようだった」現場にいた別の隊員が警察の調べに対して話す “私的な訓練”に参加の陸上自衛隊員が死亡の事件 “私的な訓練”は「訓練などと呼ぶに値しません」と小泉防衛大臣",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZ3RlRU01SHR4ZGthZV93MmEwOWNleEh1ODJrN2Q2eDcxeFV5RVNyNUdSY3hBOGxjZG9NNm1VSnM1WXdzbGs5YTZmZk5kUUJQODVxaFBkVnZTSmtuejdEeDdkU1ZiUzQ?oc=5",
-     "published_at": "2026-12-11T12:37:00+00:00"
+     "title": "【速報】小泉防衛大臣「極めて深刻に最大の危機感を持って受け止めている」 現役自衛官4人逮捕受け “私的な訓練”自衛官死亡",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xVlk0VzZCWUdnZ29pQUEtVFVxMUFLWU9yY01TNDVHMUZjOVhIVUZPVExxWHNVd2h6c3ZPbmVZVW41S19VRERDMGplTUNZVGNYTVJ3OEMtbw?oc=5",
+     "published_at": "2026-12-17T01:09:33+00:00"
     },
     {
      "outlet": "TBS",
-     "title": "訓練を受けるために「数万円の受講料」支払われたか…長野・松本市の山中、男性隊員「集団的な暴行」受けたか…別の受講者も「けが」【私的訓練・陸上自衛隊員死亡事件】",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkcUJYWkZIZEM5YTc0Tl9maDZrTmR5NW83dnBvaVFkUVIweGRZaE5mclo2dnF5R0JuUEwzVUYwb3RXdkxFMDhPSDVScWRseTl1M2FtdVVyRQ?oc=5",
-     "published_at": "2026-12-15T02:30:00+00:00"
+     "title": "小泉防衛大臣「知らないことを隠蔽するわけない」“私的訓練”参加の自衛隊員（25）死亡…なぜ「格闘技イベント」と報告？陸自トップの釈明【news23】",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DVHg1ZE1jT2xoWE5UQnhqNG91V2tIdVE1b2JyZDc0RTdfMUdoODlRVm5fWnlQU0V5NzhCaEw5MmQ3bkVkbTFmeksxeGs4a2dseFJTdTZSRQ?oc=5",
+     "published_at": "2026-12-15T16:10:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "【更新中】小泉防衛大臣「報告体制に課題」特別監察実施へ 「私的な訓練」後に陸自隊員死亡 陸幕長 死因は「格闘技イベントではない」可能性認識求",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00M3Vmdl95dTJJRE1vcDJrVldhUEVub0tmcUhlUlNKV1pqUEo3Y25GQjNsMVVGQ2JMMWYxRFc1OWw5SG9vNHVuQXl1X0djdVZTb1NlT0xZdk82elRpLXM0czlSVWRwWThuN3pTODlIVDc1Zw?oc=5",
-     "published_at": "2026-12-15T11:00:00+00:00"
+     "title": "「私的な訓練」死亡の隊員に“数百万円要求”小泉大臣への報告は？",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42TkhDMHAtRlJnVEI4Yy1MSUpWemJSR0habHM4UU1oYjZuTWI5ekx5NmxHRTVLWDR1TlpDRzZLcmZTMjUyUnlpRms4cnlaT2JGd0hWV2JIeWdmQWhQSnFVSnd4REg4clZENnpNakpLTkJkdzA?oc=5",
+     "published_at": "2026-12-16T09:25:58+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "「私的訓練」で陸自隊員死亡 家宅捜索でムチと竹刀押収",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsOWpyNDBmcWJlaFM5Vlp5SHQzVU1vQ2g3Qm5RenYtZVNoNzZTR0NidExsQl8zUm5WYkNkenZsQUJlNUhrRkJrTzM2REJoVklhcjI0UngzM1pnVlEtY3ZKQTctZjB4eWdMUDFTNnpfVmdjUQ?oc=5",
-     "published_at": "2026-12-09T02:59:53+00:00"
+     "title": "当初「格闘技イベント」と大臣報告 “私的な訓練”陸自隊員死亡 特別防衛監察へ",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKaS10ck5qaElUbGZQa25BcGtkYV92MzYzc0xCQ2U4OU1TWW9wRUFtTk8xMnZaOHBScVljYlQ0S1lMX0FpeWFEbkZla1hVOWdIdFRGRnp3ZkRKeHlWQlROamZSaG5JUTdyTG85bEFGQXFRU0E?oc=5",
+     "published_at": "2026-12-15T02:54:00+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "自衛隊員死亡「私的な訓練」OBが企画 ムチや竹刀使用は「ただのいたぶり」と元幹部",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DWU9FOUFhYW56WWswR3ZhWHQ5RW5LQjNIYmw5dUZsS1VYc3hLWEdYWmd5amF6RGZQdGRoZjlUU2M4WjJFdGE4ZlJ4WGRCQXRDdDZCMU91QnBPVHFlTG1UNEV1dDNaYjhxVDM4WndJUWN3UQ?oc=5",
-     "published_at": "2026-12-09T02:00:00+00:00"
+     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tcWxTWXRJRFVMQ3VGUmtqZ3p3cFREVm1lNHpaZFdUNy1qM1Z1X1lPZS1PdU04Z2VnM0lsTzJOSUdENk5hekFBNjNDMUM5d2F6bmc0MXc3OEg2SUwxVjlfTi1kQVJIQk91UWgyRDNrRE1lNFE?oc=5",
+     "published_at": "2026-12-16T08:29:12+00:00"
     },
     {
      "outlet": "テレビ朝日",
-     "title": "陸自「私的訓練」めぐり 野党「看過できない問題」 国会での説明を要求",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjN3did3FsTXNUdFhXdURuQmZiZzRsSFZJY2dGRmxrZzNQYjQ5MllidzVSbkdOaHlMY3VlRHZ1am1pTEtQVjFPdTVJWkJTaVMtSEU0ZURqZlFVbkt1ZFZpMlZic0EzYkIwcWJQc1JlQlJiZzg?oc=5",
-     "published_at": "2026-12-15T06:56:38+00:00"
+     "title": "“私的訓練”陸自隊員死亡受け 高市総理「報告のあり方含め反省を」",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JSHRpekRoczRmWW42eExGd2NxdndJY0tPZFFlcW5hNUxmMG9BRDJDVUdwelhOWUlhd3NubktkajdfOTFzM2VUYUk5V3hTMy1XbVkxTGpUSzVXbFhjRUdmTW9JQzFWTWxXRy1zX3l5a3RzMnc?oc=5",
+     "published_at": "2026-12-16T01:52:10+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "「格闘技イベント」と小泉防衛大臣に誤った報告 陸幕長「重く受け止める」",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WUHhXU0psT2lJM2xfZ1h1Z3E1S3FsRXJEdW5fWEt1Y05zQUxUX1hwSEktaTRfalRpOWItanhHQVlSak4wckM3MEFQLXpESk9NYkhxQzBEdkNrQW5GaDlUQlQ1YnB2T3B5NEkteXRsN2VDVWc?oc=5",
+     "published_at": "2026-12-16T04:11:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "「私的な訓練」で死亡した自衛官の母親と2人の妹が会見 「全身傷だらけで殺され、かわいそうで仕方がない」「毎日とてもつらい」【遺族の会見 全文】",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjWVhLOWJkenhZNjBaTGNNaEZKQTM0eDJyOWxSWkRGdUpKRl9VcEVIendkZXUzcnNQQTgtV1JNYl9qeVFjdzRrd0hGZFlvam40YkV0R1REVDdva2gwVllZ?oc=5",
-     "published_at": "2026-12-11T12:32:00+00:00"
+     "title": "陸上自衛隊「私的訓練」から小泉大臣・高市総理への報告、特別防衛監察までの3カ月 隊員死亡と経緯 時系列まとめ",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XcGx4Nm1ZRjk4aDJ2c3FrV1BsSk9PVW1Wd0hGZlZkdWJid3Bmeml0Umh2MzNfYS13R3p0b1dxc2JqY2Faa0s5MHhWOGJuZw?oc=5",
+     "published_at": "2026-12-16T05:42:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "集団で暴行か“私的な訓練”の実態 終了後歩けず…病院連れていかず",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wM2dzbjN3cnN2WGRQZjVZVVZXTTBIOGUxUmxvVUFlYUhXV25BSWhpTHp2VHJJdU5TLUZWcEJWSE9Lb3I4N0FKZmlRTUxJZw?oc=5",
-     "published_at": "2026-12-10T15:56:00+00:00"
+     "title": "小泉大臣「隠蔽とは全く違う」 陸自隊員死亡の「私的訓練」 知ったのは2カ月半後の報道と説明 特別防衛監察を政治部長が解説",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sVWZVY3NLaUUxSFpyN19KaEdhWjlya1ZBN0dJcVRkdno0TjVjWHRCUExwbjlNaTVtbWlodlRrczBOY3dPUkE5cGd1M1VFUQ?oc=5",
+     "published_at": "2026-12-15T20:30:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "「私的な訓練」で死亡した自衛官の妹「全身傷だらけで殺され、かわいそうで仕方がない」 母「毎日とてもつらい」 「世界平和に貢献」を目標に自衛官に 自己研鑽のため「私的な訓練」に参加 「やめたい」過去には骨折も",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kXzFzOG9vSkhJQXpTWHh0WUxIRk1SZVItMU9nODd3WEJWSnFBZE45Ry12djZDWlQzcTd4N3hPQkFaQ3Y1SlhJR0xDQkZscDNqU2M3UWl6dFhoalB1dGNJ?oc=5",
-     "published_at": "2026-12-11T05:34:00+00:00"
+     "title": "小泉防衛大臣は「隊務運営の責任大きい」中谷前大臣が指摘 「私的訓練」で隊員死亡「主体性もって解明する努力を」【インタビュー全文】",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tRzdPMlRzX21BYkI4VVFKZFB1dkJ3VFhZSnFwQk1SXzVIWkJaRFhJOWc3NGlfSjNlWFNlSm16alJtUnExbUVVbkRjM2dEUQ?oc=5",
+     "published_at": "2026-12-16T10:27:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "小泉防衛大臣が「特別防衛監察」の実施を表明「実態を明らかにし、必要な措置を」 “私的訓練”で20代の自衛官が死亡 対象は防衛省職員と自衛隊員全員",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02X3BhR25KZ1JhUHQ3VVZHamtDMHFkbHMzSV9XU0hhdFFRMjdwQ1RSNzZmZVF1MWFaXzgxWkxxU0R1QnVac3ZvNi12YTd3UQ?oc=5",
-     "published_at": "2026-12-14T10:34:00+00:00"
+     "title": "「私的訓練」で陸自隊員が死亡、拷問模したか 現役隊員「我々の訓練ではありえない」 陸自幹部「許せない。ただの犯罪だ」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ldkZ6UDVIa2hKZHZEUjJXUDc2SzA0ZmNwR0txYnZOV3Z6M1I4aC1EcU1GOExldjNENzl6RURvRjNSdGlRQTFwdklXN2dqQQ?oc=5",
+     "published_at": "2026-12-13T04:30:00+00:00"
     },
     {
      "outlet": "フジテレビ",
-     "title": "死亡した陸上自衛隊員「参加をやめたい」 “私的な訓練”で過去に骨折も「外での訓練だと病院にも行きにくい」 母「笑顔をもう見られない…毎日つらい」 妹「全身傷だらけで殺され、かわいそうで仕方がない」",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlSnYyRjQxcV91SlNIbUZ0bWc5Yll3eXMteXhzcTJfZktMYk1sakJ0cFUwRU1DZHJaT3VQTXNmS2Rrd29FVlA0Z1ltbngzQQ?oc=5",
-     "published_at": "2026-12-10T09:04:00+00:00"
+     "title": "小泉防衛大臣が特別防衛監察の実施を表明「実態明らかに」 陸自「私的訓練」隊員死亡 遺族と「11日に直接会った」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MeHJ0ZUxISC1oZDFoXzF1Z0xDem9uOEJ0bWNfNmZ0dTBwOHAzdm9Gd1VtaW5Fa3RmX2tXeVdxazJsU0JyWjdEVkk2SEh3Zw?oc=5",
+     "published_at": "2026-12-14T07:58:00+00:00"
     }
    ],
-   "japan_main_count": 8,
-   "japan_main_checked_at": "2026-12-15T15:40:10.939240+00:00"
+   "japan_main_count": 9,
+   "japan_main_checked_at": "2026-12-17T01:48:59.302746+00:00"
   },
   {
    "id": "88e5a7e0-5ea6-4516-986d-a3755635b1a0",
@@ -27564,7 +27432,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-09T14:08:01+00:00",
-   "updated_at": "2026-12-10T08:46:14+00:00"
+   "updated_at": "2026-12-16T09:35:00+00:00"
   },
   {
    "id": "db7358ff-08d5-43dc-a747-ef92e3aebc59",
@@ -27894,7 +27762,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-11T10:41:00+00:00",
-   "updated_at": "2026-12-13T19:01:00+00:00"
+   "updated_at": "2026-12-16T14:51:00+00:00"
   },
   {
    "id": "197815a5-e50a-4a7b-a3b8-dc1d14e1cc1b",
@@ -28617,7 +28485,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-15T00:56:56+00:00",
-   "updated_at": "2026-12-15T20:59:47+00:00"
+   "updated_at": "2026-12-16T12:11:03+00:00"
   },
   {
    "id": "fda88331-2c83-4705-a30e-c15860286c50",
@@ -28757,7 +28625,7 @@
    "target": "高市首相の対中関係への取り組み",
    "judged_count": 3,
    "first_seen": "2026-12-15T23:30:59+00:00",
-   "updated_at": "2026-12-16T08:10:00+00:00",
+   "updated_at": "2026-12-16T15:41:00+00:00",
    "judge_version": 2,
    "read_count": 0,
    "japan_position_ja": "高市首相は記者会見で、地震の対応状況を尋ね、日本が支援する必要があるか聞いたと説明した。戦略的互恵関係を包括的に推進し、建設的で安定した関係を築く考えを示した。",
@@ -28779,6 +28647,18 @@
      "published_at": "2026-12-15T18:03:00+00:00"
     },
     {
+     "outlet": "朝日新聞",
+     "title": "高市首相、習近平国家主席と1分半の立ち話 G20会場で連日の接触 動画",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmR3b0JzS1JJYUF0UTN5M3hXeTAwZ0tyYWNFbmNvSnhWaXMtWEFDcEhpNkc1cTdib3RfYmlaWFFSbmdZQXM0X2RzdklBcnpQbDVvOXNLcHJRaVJlUjd3ZHgzUFhXYlNGT3cweURMNklGTkFBT0pyeG5RTG5iX0h3QjNkc291U2NvRGF1RjRnMjA?oc=5",
+     "published_at": "2026-12-16T00:39:03+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "高市首相、習近平国家主席と1分半の立ち話 G20会場で連日の接触 動画",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTERlc2lNekVaWFVxVzc0YW5jai0wamNDcjExOThYa1h0alB5eGc5TUhfV05FcGdHUXBDT3pmMzlGb2QtY2VQb3o0ZFRMQkRRRFdXM2hKNF9rR1RmRFdpb2ZNSnVhX2g4SExyV2ozU1IyelBFWmJUMXJCOHBIYWUtaHNIWGNsc1E4bU1n?oc=5",
+     "published_at": "2026-12-16T00:39:03+00:00"
+    },
+    {
      "outlet": "読売新聞",
      "title": "高市首相、Ｇ２０サミットでの習近平主席との立ち話は「甘粛省地震への支援の必要性を尋ねた」",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3STVHOXQwTUZUSWdRcl9ING15U2d1Y2hWNF9tU2I5TkFTNTBBU0xZSHcxZUJlU1R0aG1BQ0wzelFsalc2elBCa3pqalhhTFg2NGFNZjdBZ2o5YTVwM2Y4MTRiWTlkZw?oc=5",
@@ -28797,6 +28677,12 @@
      "published_at": "2026-12-16T02:48:00+00:00"
     },
     {
+     "outlet": "読売新聞",
+     "title": "首相、習氏と「立ち話」 １分半",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NSjhMeVU1ZkM2VFpvaV9DZjY5NHZTQXJJemRHak5kNUM3d3JzUVJES2RFTUhaOXpvNmlWbW5hdnZUMzd5dTBxR1A1dXpYdEwyQUsxV09kbFJuSi1fczViUkpaTWZtQQ?oc=5",
+     "published_at": "2026-12-16T20:00:00+00:00"
+    },
+    {
      "outlet": "毎日新聞",
      "title": "高市首相、習近平氏と1分半立ち話 謝意を受ける G20会場で",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uY3l2Yk54dEVWWElUQ3RINFFHemx5UmpnM2tDQjBSTi1xcmdLUWhoMWR3R3ZQZ0dBN0hVdFk5YVUzUU91ZW16N2hvQ2syN0NsekNwT0QwMUV4VWpic2cxRHRjUG5DYmhv?oc=5",
@@ -28810,15 +28696,15 @@
     },
     {
      "outlet": "産経新聞",
-     "title": "高市首相と習近平氏が立ち話 G20首脳会議開始前の数分間、複数の輪に入りサシの会話に",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbU5PbHN3R0Vnc1FQZ1Jrc2NrZnkwRG5aaXlZSDVxbVNtQkZ1bjE2WWdubVhycWUyT1NXa2YzVlZCMVNEbW1paUh2QlBZYVpNR0phcGpLTkptTHdQYlloMk9mS1hyeEs1cV8yWG1TX3ZSNEV6YVV1SEZ4V2RGN2ZzMWo2cHR6YjA0NUdxNQ?oc=5",
-     "published_at": "2026-12-15T16:31:27+00:00"
-    },
-    {
-     "outlet": "産経新聞",
      "title": "高市首相と習近平氏が立ち話 G20首脳会議が始まる前の数分間、複数の輪に入りサシの会話に",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYUszaGRfdmdoRHR5VUhNVzFIV2F5ejZtY0FCSmhlYjZwWXpNZVR0UnM5dU1jWm5GOUJkYTNnNVhISjVPTlQtQ2pvaVJ6NmtIWVhjdGhzWkZIOHg2dHlsTlQwWUZJZE00SlE0VW5GMEc4cklfbG9jQ1g1RXZxR1VJdC1jR0NSdVB1YkQxdA?oc=5",
      "published_at": "2026-12-15T22:01:59+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "高市首相と習近平氏が立ち話 G20首脳会議開始前の数分間、複数の輪に入りサシの会話に",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbU5PbHN3R0Vnc1FQZ1Jrc2NrZnkwRG5aaXlZSDVxbVNtQkZ1bjE2WWdubVhycWUyT1NXa2YzVlZCMVNEbW1paUh2QlBZYVpNR0phcGpLTkptTHdQYlloMk9mS1hyeEs1cV8yWG1TX3ZSNEV6YVV1SEZ4V2RGN2ZzMWo2cHR6YjA0NUdxNQ?oc=5",
+     "published_at": "2026-12-15T16:31:27+00:00"
     },
     {
      "outlet": "産経新聞",
@@ -28841,7 +28727,7 @@
     {
      "outlet": "TBS",
      "title": "【速報】高市総理と中国・習近平国家主席が立ち話 G20サミットで",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zamZqaEFNWlhJSVZZNFhXMFRlZTRLTHZtMmNPdTE0Y0o0M3ZpM2pHbnpxM2swYnU3VVhXOWxWa3Bucmt2bDNaVy1ZVWhPM0RuQ2VfNjh1cw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkeVlaZkJKZzVpT09Ra0Y0S1RJenhEUmMyUE5weGtBN2c0SDZyclV0U1dYelVoTDh6dUNuT2xqY1hmQklRYmdJbkJUejBGYnFkRjN4M084XzVSWDUzMWs2emEzb2E0Z3ROZzZ1bW9HR2ZPTTVQ?oc=5",
      "published_at": "2026-12-15T16:33:23+00:00"
     },
     {
@@ -28867,10 +28753,16 @@
      "title": "速報 G20開始直前 高市総理と習主席が立ち話 カメラが映像とらえる",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MSkpiTURqeXBZa3J1bWY3VFF5bnpHbWFlQ1VfUUF2NTEwTGF0X0FhMWhySXdGUXJmWkpCdWV4Z0FRVTJXcTBFZlppcGxndw?oc=5",
      "published_at": "2026-12-15T16:52:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "高市総理と習近平主席の立ち話 中国外務省は具体的な説明避ける",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvOWh6NFh2cHBYYlJ2cWtUcEFLNEZZa1BhMG9TT19mNXRWSjhSMnJXY3RhSzJWeS1hOXd5YXRBV2RxRURKcmRjRUpudXc0QQ?oc=5",
+     "published_at": "2026-12-16T10:21:00+00:00"
     }
    ],
-   "japan_main_count": 3,
-   "japan_main_checked_at": "2026-12-16T09:37:25.887071+00:00"
+   "japan_main_count": 5,
+   "japan_main_checked_at": "2026-12-17T01:49:13.426125+00:00"
   },
   {
    "id": "b22ac3bc-bebc-4b2d-ae5d-830c5ff37e97",
@@ -29134,6 +29026,76 @@
    "judged_count": 0,
    "first_seen": "2026-12-16T16:08:00+00:00",
    "updated_at": "2026-12-16T16:08:00+00:00"
+  },
+  {
+   "id": "fe5ec7a2-a59e-48b1-8422-10ff5ed77ba9",
+   "title_ja": "ホンダがホンダジェットの自衛隊訓練機向け供給要請を断る",
+   "fact_ja": "共同通信によると、ホンダは政府が自衛隊の訓練用に求めたホンダジェットの供給を今秋正式に断った。",
+   "category": "企業・産業",
+   "target": "政府の民間技術の防衛転用推進",
+   "judged_count": 0,
+   "first_seen": "2026-12-15T18:32:08+00:00",
+   "updated_at": "2026-12-15T18:32:08+00:00"
+  },
+  {
+   "id": "e6339b81-a5c2-4283-8091-bc0f1ccbc32b",
+   "title_ja": "台湾と日本が包括的経済協力協定に署名",
+   "fact_ja": "台湾と日本が東京で、半導体、AI、サプライチェーンなどでの貿易・投資拡大を目指す包括的な経済協力協定に署名した。",
+   "category": "経済政策",
+   "target": "日台の経済協力協定",
+   "judged_count": 0,
+   "first_seen": "2026-12-16T11:13:05+00:00",
+   "updated_at": "2026-12-16T11:13:05+00:00"
+  },
+  {
+   "id": "019500fb-a178-48c5-8a93-a9dc150c4e26",
+   "title_ja": "11月の訪日客が同月として過去最高の362万人",
+   "fact_ja": "政府観光局推計で11月の訪日客は前年比3%増の約362万人。中国からは39.5%減で12カ月連続の減少。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-16T12:18:00+00:00",
+   "updated_at": "2026-12-16T12:18:00+00:00"
+  },
+  {
+   "id": "d273ba4b-1219-4b4b-a6f1-197ae449cf82",
+   "title_ja": "東京・北区の住宅で乳児の遺体、ネパール人女性が関与示唆",
+   "fact_ja": "東京都北区の住宅で乳児の切断された遺体が見つかり、同居する20代のネパール人女性が母親とみられ、警察が死体損壊事件として調べている。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-16T13:41:40+00:00",
+   "updated_at": "2026-12-16T13:55:00+00:00"
+  },
+  {
+   "id": "71e37602-1662-44d9-bbe4-10bd2eb88e88",
+   "title_ja": "JPモルガンなど米銀が日本の対米投資案件の半導体工場に融資へ",
+   "fact_ja": "日経報道によると、JPモルガンとバンク・オブ・アメリカがニューヨーク州の半導体工場2件への最大210億ドルの投資の融資を支援する。日本の対米投資の一部で、国際協力銀行と折半の見通し。",
+   "category": "経済政策",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-16T18:04:05+00:00",
+   "updated_at": "2026-12-16T18:04:05+00:00"
+  },
+  {
+   "id": "f8d0edef-cf4b-48ff-b5eb-7c9cfddc4a2b",
+   "title_ja": "日本・豪州で非上場化買収が増えアジアの投資ファンド案件が回復",
+   "fact_ja": "ロイターによると、日本と豪州の上場企業の買収が増え、アジアのPE案件の回復をけん引している。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-16T23:04:05+00:00",
+   "updated_at": "2026-12-16T23:04:05+00:00"
+  },
+  {
+   "id": "94578478-35b9-44ca-8b0f-9536ed3a51e1",
+   "title_ja": "高齢化に対応する日本の介護テックの取り組み",
+   "fact_ja": "WSJが、急速な高齢化に直面する日本の外骨格や介護ロボットなどの技術を紹介している。",
+   "category": "社会政策",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-16T19:04:00+00:00",
+   "updated_at": "2026-12-16T19:04:00+00:00"
   }
  ],
  "articles": [
@@ -128776,6 +128738,536 @@
    "processed_at": "2026-12-16T09:31:10.208158+00:00",
    "relevant": true,
    "basis": "body"
+  },
+  {
+   "outlet_id": "wsj",
+   "url": "https://www.wsj.com/world/asia/exoskeletons-and-robotic-caregivers-inside-japans-bet-on-age-tech-fdeffde9?mod=rss_worldnews",
+   "title": "Exoskeletons and Robotic Caregivers: Inside Japan’s Bet on Age Tech",
+   "published_at": "2026-12-16T19:04:00+00:00",
+   "kind": "news",
+   "id": "2196a60a-e47f-4e3a-8e9f-3055a9e92ac6",
+   "fetched_at": "2026-12-17T01:45:25.001975+00:00",
+   "event_id": "94578478-35b9-44ca-8b0f-9536ed3a51e1",
+   "summary_ja": "高齢化が進む日本で、外骨格や介護ロボットなどの技術を紹介する動画。",
+   "angle": "介護テック",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/japan-australia-drive-asia-pe-revival-surge-in-take-private-deals-6721621",
+   "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+   "published_at": "2026-12-16T23:04:05+00:00",
+   "kind": "news",
+   "id": "7749fe2e-7147-4754-8698-f4f299f7a4ea",
+   "fetched_at": "2026-12-17T01:45:25.337774+00:00",
+   "event_id": "f8d0edef-cf4b-48ff-b5eb-7c9cfddc4a2b",
+   "summary_ja": "日本と豪州での非上場化買収の増加がアジアのPE案件を押し上げている。",
+   "angle": "買収案件の回復",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-6721186",
+   "title": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+   "published_at": "2026-12-16T18:04:05+00:00",
+   "kind": "news",
+   "id": "94e60df5-cb22-477c-bd26-6d6a368a4c51",
+   "fetched_at": "2026-12-17T01:45:25.338300+00:00",
+   "event_id": "71e37602-1662-44d9-bbe4-10bd2eb88e88",
+   "summary_ja": "米大手銀2行が、日本の対米投資の一環で米国の半導体工場2件への融資を支援すると日経が報じた。",
+   "angle": "対米投資の融資",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/eu-countries-vote-made-in-europe-proposal-dropping-japan-south-korea-6721181",
+   "title": "EU countries to vote on 'Made in Europe' proposal dropping Japan, South Korea",
+   "published_at": "2026-12-16T17:58:54+00:00",
+   "kind": "news",
+   "id": "2aafc9cc-d753-48e2-a170-6490968b9266",
+   "fetched_at": "2026-12-17T01:45:25.338723+00:00",
+   "event_id": "c92c3bb7-a350-4368-8717-c67a27575c7e",
+   "summary_ja": "アイルランドが、EUの「欧州産」規則の対象国から日本と韓国を外す案を提示した。",
+   "angle": "EU規則の対象除外",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cna",
+   "url": "https://www.channelnewsasia.com/business/altria-japan-tobacco-sweeten-imperial-bid-364-billion-after-two-rejections-6721036",
+   "title": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
+   "published_at": "2026-12-16T16:39:47+00:00",
+   "kind": "news",
+   "id": "92b56fb0-67b7-4f0d-8964-f133a4c051af",
+   "fetched_at": "2026-12-17T01:45:25.339148+00:00",
+   "event_id": "d61e74ae-57fa-4f7d-9329-bb7742ba8c9e",
+   "summary_ja": "アルトリアとJTが、2度拒否されたインペリアル買収案を引き上げ、株主に直接提示した。",
+   "angle": "買収提案の引き上げ",
+   "tone": "neu",
+   "evidence": "highly attractive offer to Imperial shareholders",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3378364/infants-dismembered-body-found-tokyo-house-day-after-woman-gave-birth",
+   "title": "Infant’s dismembered body found at Tokyo house a day after woman gave birth",
+   "published_at": "2026-12-16T13:41:40+00:00",
+   "kind": "news",
+   "id": "65b99de8-d6ed-4179-8bd6-4a7707fab87d",
+   "fetched_at": "2026-12-17T01:45:29.578643+00:00",
+   "event_id": "d273ba4b-1219-4b4b-a6f1-197ae449cf82",
+   "summary_ja": "東京の住宅で出産翌日とみられる乳児の切断遺体が見つかり、同居のネパール人女性が関与を示唆した。",
+   "angle": "事件の概要",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/china/science/article/3378344/chinese-rig-tests-new-depths-could-it-be-first-drill-mariana-trench",
+   "title": "Chinese rig tests new depths. Could it be the first to drill in the Mariana Trench?",
+   "published_at": "2026-12-17T01:00:15+00:00",
+   "kind": "news",
+   "id": "8fcf3edb-8165-4d0f-b1f5-ba0c30c2d3f5",
+   "fetched_at": "2026-12-17T01:45:29.582683+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378380/i-love-your-country-melonis-k-pop-loving-daughter-writes-lee-korean",
+   "title": "‘I love your country’: Meloni’s young daughter writes to leaders of South Korea, Japan",
+   "published_at": "2026-12-16T18:18:36+00:00",
+   "kind": "news",
+   "id": "d7bc4e67-06a3-4abb-84cf-79ca7158388e",
+   "fetched_at": "2026-12-17T01:45:29.583121+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378329/sanae-takaichi-courts-xi-jinping-g20-while-rallying-allies-against-chinas-squeeze",
+   "title": "Sanae Takaichi courts Xi Jinping at G20 while rallying allies against China’s squeeze",
+   "published_at": "2026-12-16T13:00:07+00:00",
+   "kind": "news",
+   "id": "3247cfb7-08ec-4232-b998-121049b209d7",
+   "fetched_at": "2026-12-17T01:45:29.583569+00:00",
+   "event_id": "746fead1-fc54-45e2-86c0-de0819f70c10",
+   "summary_ja": "高市首相がG20で習主席に再び接触しつつ、中国の圧力に対し同盟国との連携も進めていると伝える。",
+   "angle": "対中接触と連携",
+   "tone": "neu",
+   "evidence": "second high-profile overture in as many months to Chinese President Xi Jinping",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1376400.shtml",
+   "title": "Honda says no to 'civilian-to-military shift' - Japan should not put business jets on a military track",
+   "published_at": "2026-12-15T18:32:08+00:00",
+   "kind": "news",
+   "id": "2bb84333-25ef-4dcb-a84b-d8be513f9c10",
+   "fetched_at": "2026-12-17T01:46:02.385921+00:00",
+   "event_id": "fe5ec7a2-a59e-48b1-8422-10ff5ed77ba9",
+   "summary_ja": "ホンダの供給拒否を、民生産業を軍事に向ける日本政府の動きへの懸念の表れと論じる。",
+   "angle": "民生の軍事転用",
+   "tone": "crit",
+   "evidence": "push civilian technologies and industries toward military applications, blurring the distinction",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "focustaiwan",
+   "url": "https://focustaiwan.tw/business/202612160019",
+   "title": "Taiwan, Japan sign economic cooperation pact to enhance trade ties",
+   "published_at": "2026-12-16T11:13:05+00:00",
+   "kind": "news",
+   "id": "cbe53e56-ea84-4c89-b62f-06e8689cd5c5",
+   "fetched_at": "2026-12-17T01:46:03.380666+00:00",
+   "event_id": "e6339b81-a5c2-4283-8091-bc0f1ccbc32b",
+   "summary_ja": "台湾と日本が半導体やAIなどを含む経済協力協定に署名した。",
+   "angle": "日台の経済協力",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "focustaiwan",
+   "url": "https://focustaiwan.tw/politics/202612160017",
+   "title": "Taiwan monitors over 630 businesses near military bases amid spy risks",
+   "published_at": "2026-12-16T10:30:00+00:00",
+   "kind": "news",
+   "id": "6f83c24b-09f2-4db8-a4e3-7dc57e1386d2",
+   "fetched_at": "2026-12-17T01:46:03.381066+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/17/6SMN43XV2JC7FEN3M7MHFABMEU/",
+   "title": "다카이치·시진핑, 13개월 만에 90초 대화… 日언론들 대대적 보도",
+   "published_at": "2026-12-16T15:41:00+00:00",
+   "kind": "news",
+   "id": "682e487a-d9dc-4437-b23f-d07bacb69786",
+   "fetched_at": "2026-12-17T01:46:04.496063+00:00",
+   "event_id": "746fead1-fc54-45e2-86c0-de0819f70c10",
+   "summary_ja": "高市首相と習主席が13カ月ぶりに90秒間言葉を交わし、日本メディアが大きく報じたと伝える。",
+   "angle": "日中首脳の接触",
+   "tone": "neu",
+   "evidence": "일본 언론들은 대대적으로 이를 보도",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/17/MQ4DOM3DMYYGIYJSHA4GKNTGHE/",
+   "title": "美 공화·민주 한목소리 “中 조선업 맞서려면 韓·日 손잡아야”",
+   "published_at": "2026-12-16T22:54:42+00:00",
+   "kind": "news",
+   "id": "e9972a81-652a-4540-acba-b89ef76f67a5",
+   "fetched_at": "2026-12-17T01:46:04.496559+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/17/GM3TQMZUG43WGZRYGUZDCMZSGU/",
+   "title": "\"하루 114억씩 팔았다\" 신세계 강남점, 국내 첫 단일 점포 연매출 4조원 돌파",
+   "published_at": "2026-12-17T00:54:56+00:00",
+   "kind": "news",
+   "id": "8439a32d-0e98-44f2-a867-80e3af169b8c",
+   "fetched_at": "2026-12-17T01:46:04.502394+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/two-of-three-aboard-crashed-training-plane-off-japan-were-from-ana-wings-airline",
+   "title": "Two of three aboard crashed training plane off Japan were from ANA Wings airline",
+   "published_at": "2026-12-16T14:51:00+00:00",
+   "kind": "news",
+   "id": "f17971be-b519-42ed-9ba2-041459ff1514",
+   "fetched_at": "2026-12-17T01:46:05.498433+00:00",
+   "event_id": "7366fc6c-918f-45fe-9005-cedbaca3568a",
+   "summary_ja": "愛媛沖に墜落した訓練機の搭乗者3人のうち2人がANAウイングス所属だったと伝える。",
+   "angle": "墜落機の搭乗者",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/dismembered-body-of-infant-found-in-shared-tokyo-house",
+   "title": "Dismembered body of infant found in shared Tokyo house",
+   "published_at": "2026-12-16T13:55:00+00:00",
+   "kind": "news",
+   "id": "e43e0552-0f1f-4b96-b061-bc0b55f1601b",
+   "fetched_at": "2026-12-17T01:46:05.499065+00:00",
+   "event_id": "d273ba4b-1219-4b4b-a6f1-197ae449cf82",
+   "summary_ja": "東京の共同住宅で乳児の切断遺体が見つかり、警察が死体損壊容疑で調べている。",
+   "angle": "事件の概要",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/foreign-visitors-to-japan-hit-november-record-of-3-62-million",
+   "title": "Foreign visitors to Japan hit November record of 3.62 million",
+   "published_at": "2026-12-16T12:18:00+00:00",
+   "kind": "news",
+   "id": "688845e0-957b-400a-ba81-9e1c3624183a",
+   "fetched_at": "2026-12-17T01:46:05.499653+00:00",
+   "event_id": "019500fb-a178-48c5-8a93-a9dc150c4e26",
+   "summary_ja": "11月の訪日客は同月として過去最高だが、中国からは39.5%減少した。",
+   "angle": "訪日客の動向",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/opinion/takaichi-caught-in-battle-of-hawks-over-japans-defence-budget",
+   "title": "Takaichi caught in battle of hawks over Japan’s defence budget",
+   "published_at": "2026-12-16T11:00:00+00:00",
+   "kind": "opinion",
+   "id": "fbb2d8e2-3fd6-4e64-9156-7c1672ce137e",
+   "fetched_at": "2026-12-17T01:46:05.501294+00:00",
+   "event_id": "7dc8d034-41ba-4f1f-acba-a84465eabcd1",
+   "summary_ja": "防衛費増額を目指す高市首相が、緊縮志向の官僚との綱引きに直面していると論じる。",
+   "angle": "防衛費の財源",
+   "tone": "neu",
+   "evidence": "ambition to raise military spending runs into resistance from austerity-focused bureaucrats",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-16/news-1SVnH9BPB2o/p.html",
+   "title": "USGS: 5.0-magnitude earthquake hits 277 km SSW of Severo-Kuril’sk, Russia",
+   "published_at": "2026-12-16T18:44:00+00:00",
+   "kind": "news",
+   "id": "383f0ebb-7311-4b6e-9b3a-157ac0ca2e4c",
+   "fetched_at": "2026-12-17T01:46:06.648517+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "sz",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSUxDejNrMkZueS1LeHZfQUUyV25PN3dyRTQ2clhwRl9WZlhESEFHUmMyTlhWQzEtRUdSSVNELWtSQmQtWW85c3U2VnpYZXJrdktiV1VzVTdWZ3dzYW5QQzk3RXp2MFNtRk85ZlV0UUl5aXRTbzNaMHVrTHJHREtNNldiWWZjaEVOZWJN?oc=5",
+   "title": "Japan reagiert energisch auf Nordkoreas atomare Drohung - Politik - SZ.de",
+   "published_at": "2026-12-16T12:11:03+00:00",
+   "kind": "news",
+   "id": "838880bb-d076-467d-ae87-4911219fd43c",
+   "fetched_at": "2026-12-17T01:46:06.930701+00:00",
+   "event_id": "124c95c3-c206-447a-9983-4e1737cef6d9",
+   "summary_ja": "北朝鮮の核戦力強化の表明に日本が強く反応したと独紙が伝える。",
+   "angle": "日本の対応",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "faz",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGZVSTQ3amVhZjNUTXljazhQQTlISWtPVndMaW9xMU8xS2M5clRSRDIzQkFPLUQxaGF2TnZfWl9uNkVSV1hrQTRkSnZ1eDJ1SldDX0hfWHU3MUpsX2JMYnd4ZDhzR1M2YVZHdUhGcXJrUHk2M1pDeVJZd2h2cWhjOXVaeG5Sek95dFJJU3l1ckhOUQ?oc=5",
+   "title": "Tajima Japan Pull 265 Fluorine Black",
+   "published_at": "2026-12-15T06:43:04+00:00",
+   "kind": "news",
+   "id": "4ab02097-b1b5-42f2-9f03-0fd93bb8be38",
+   "fetched_at": "2026-12-17T01:46:07.164012+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "abc",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDVvWU1BLTRrcmlVUlVRbGVsMHlLbDdoZVdmei1YZW1pNDdTcXU5a0VpbWoxbHBIV1R2VHl1ZGI2S3FxSklEVlE4TzBiSlJQVG9kSTlSYkluQ1RtNVE5dmxVeDlNX0c4ajhoMllWcmZUNUxzaEhWM0pEN1h5MTlNZXB6eXo0MVZIRE1aWHdsWHlROTlpTTkybg?oc=5",
+   "title": "Visiting Japan with Anthony Dennis",
+   "published_at": "2026-12-14T11:00:00+00:00",
+   "kind": "news",
+   "id": "5bfe9f7b-b1b5-4190-972f-0726a5575c92",
+   "fetched_at": "2026-12-17T01:46:07.444788+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-new-acquisition-offer/",
+   "title": "Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion",
+   "published_at": "2026-12-17T01:36:00+00:00",
+   "kind": "news",
+   "id": "9363a88e-278d-487b-8721-8beefc356499",
+   "fetched_at": "2026-12-17T01:46:08.384978+00:00",
+   "event_id": "d61e74ae-57fa-4f7d-9329-bb7742ba8c9e",
+   "summary_ja": "アルトリアとJTが、インペリアル・ブランズへの買収提案を約285億ポンドに引き上げた。",
+   "angle": "買収額の引き上げ",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:40.557105+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/lutnick-lfg-hearing-us-chip-curbs/",
+   "title": "Lutnick hearing to amplify calls for tougher U.S. chip curbs",
+   "published_at": "2026-12-17T01:29:00+00:00",
+   "kind": "news",
+   "id": "ae7ebce1-85ae-4cf6-93a2-0a8f70719465",
+   "fetched_at": "2026-12-17T01:46:08.386677+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:40.557105+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/life/2026/12/17/digital/internet-memes-2026-viral/",
+   "title": "Japan’s internet went global in 2026. Things got weird.",
+   "published_at": "2026-12-17T01:21:00+00:00",
+   "kind": "news",
+   "id": "9b7c8d0e-090a-46d9-b77f-31a8dffea6ec",
+   "fetched_at": "2026-12-17T01:46:08.388236+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/canada-spy-russia-iran-china-india/",
+   "title": "Canada spy chief says threats rising from Russia, Iran and China, without naming India",
+   "published_at": "2026-12-17T01:09:00+00:00",
+   "kind": "news",
+   "id": "89dafc5a-7b56-46bd-8c09-c10646360342",
+   "fetched_at": "2026-12-17T01:46:08.389886+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/china-trump-chips-xi-dinner/",
+   "title": "China says Trump vowed to ‘cooperate’ on chips at dinner with Xi",
+   "published_at": "2026-12-17T00:39:00+00:00",
+   "kind": "news",
+   "id": "5b96ce7b-dbbc-47a0-87a8-8e11f8acc435",
+   "fetched_at": "2026-12-17T01:46:08.391528+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/17/film/best-anime-films-series-2026/",
+   "title": "Anime had a monster year. Literally.",
+   "published_at": "2026-12-17T00:35:00+00:00",
+   "kind": "news",
+   "id": "84d97f1e-b731-46e5-a191-e811a56a9bbc",
+   "fetched_at": "2026-12-17T01:46:08.393092+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/lee-takaichi-g20-summit-miami/",
+   "title": "South Korea’s Lee meets with Takaichi at G20 summit in Miami",
+   "published_at": "2026-12-16T10:53:00+00:00",
+   "kind": "news",
+   "id": "baaf3e73-3e34-4b3e-8344-238f82532399",
+   "fetched_at": "2026-12-17T01:46:08.394740+00:00",
+   "event_id": "28caacb7-9dc8-4e7d-a585-18596146f170",
+   "summary_ja": "李大統領がG20会場で高市首相と挨拶を交わし、1月に福井で会談する見通しと伝える。",
+   "angle": "日韓首脳の交流",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/",
+   "title": "North Korea fires at least one ballistic missile, Seoul says",
+   "published_at": "2026-12-16T09:35:00+00:00",
+   "kind": "news",
+   "id": "984a1268-b05e-427c-823f-6eaa9d77a452",
+   "fetched_at": "2026-12-17T01:46:08.396275+00:00",
+   "event_id": "5fa916a8-9307-479b-a76c-53370f155fb5",
+   "summary_ja": "北朝鮮が黄海方向へ短距離弾道ミサイルを少なくとも1発発射したと韓国軍が発表した。",
+   "angle": "ミサイル発射",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/yasuko-kanazawa-legacy-calligraphy-new-year-kanji/",
+   "title": "Remembering Yasuko Kanazawa: A Calligrapher's Vision for a Peaceful World",
+   "published_at": "2026-12-16T10:45:00+00:00",
+   "kind": "news",
+   "id": "0f30d429-da8e-4aa4-9e08-263b6412c64f",
+   "fetched_at": "2026-12-17T01:46:08.533591+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-17T01:47:32.166848+00:00",
+   "relevant": false
   }
  ]
 }
