@@ -1,6 +1,7 @@
 import Link from "next/link";
 import FeedView from "@/components/FeedView";
 import SiteNav from "@/components/SiteNav";
+import Updated from "@/components/Updated";
 import { getFeed } from "@/lib/data";
 import { MIN_OUTLETS } from "@/lib/rules";
 
@@ -22,6 +23,7 @@ export default function Home() {
         <Link href="/about" className="about-link header-about">このサイトを作った背景を読む →</Link>
       </header>
       <SiteNav current="japan" />
+      <Updated at={feed.updated_at} />
 
       <FeedView feed={feed} />
 
@@ -54,10 +56,12 @@ export default function Home() {
 
       <footer>
         <span>本文は掲載していません。見出し・リンク・自前の要約のみを表示し、記事は各媒体のサイトで読めます。</span>
-        <span>要約と記事の論調はAIによる自動判定です。誤りを含むことがあります。</span>
-        <span>「報道なし」は、このサイトが対象にしている媒体で報道が見つからなかった国です。その国のすべての媒体が報じていないという意味ではありません。</span>
+        <span>要約と記事の論調はAIによる自動判定です。誤りを含むことがあります。「評価なし」は、評価の手がかりがなかった記事です。</span>
         <span>
-          「AIで本文を読む」を押したときと、「記事へ」で記事を開いたときに、その記事をAIが読む予約をします。毎朝6時ごろの更新でまとめて本文を読み、要約と論調を示します。読んだ結果は、記事の論調の表示に反映されます。媒体がAIによる閲覧を認めていない記事（robots.txt）や、有料記事は読めません。
+          国ごとの論調は、その国の独立した媒体の記事で、いちばん多いものです。件数は、その論調の記事の数です。1件だけで決まる国もあります。見出しか冒頭に日本が出てくる記事だけを集めているため、並んでいない国でも、出来事そのものは報じていることがあります。
+        </span>
+        <span>
+          「AIで本文を読む」を押したときと、そのボタンがある記事を「記事へ」で開いたときに、その記事をAIが読む予約をします。次の更新（1日1回）でまとめて本文を読み、要約と論調を示します。読んだ結果は、記事の論調の表示に反映されます。媒体がAIによる閲覧を認めていない記事（robots.txt）や、有料記事は読めません。
         </span>
         <span>
           論調の判定の材料は媒体によって異なります。AIによる閲覧を認めている媒体は記事の本文を、認めていない媒体は見出しとリード文を使っています（各カードに表示）。

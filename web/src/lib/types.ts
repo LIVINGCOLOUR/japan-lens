@@ -1,3 +1,5 @@
+import type { JapanMainArticle } from "./japan-main.ts";
+
 // none = 評価の対象がない、または見出し・リード文に評価の手がかりがない
 export type Tone = "crit" | "neu" | "fav" | "none";
 
@@ -45,8 +47,9 @@ export type NewsEvent = {
   japan_views?: { outlet: string; view_ja: string }[]; // 日本の媒体ごとの伝え方
   japan_split?: boolean; // 日本の媒体どうしで見方が食い違っているか
   overseas_view_ja?: string; // 海外の見方のまとめ
-  japan_main?: { outlet: string; title: string; url: string; published_at: string }[]; // 日本の主要媒体で見つかった記事
-  japan_main_checked_at?: string; // 日本の主要媒体の報道を確かめた日時。なければ未確認
+  japan_main?: JapanMainArticle[]; // 日本の主要媒体で見つかった記事（媒体ごとに1件）
+  japan_main_count?: number | null; // 確かめたときの記事の数。なければ、まだ検索できていない（lib/japan-main.ts）
+  japan_main_checked_at?: string; // 確かめた日時
   first_seen: string;
   updated_at: string;
   articles: Article[];
@@ -55,5 +58,6 @@ export type NewsEvent = {
 export type Feed = {
   outlets: Outlet[];
   events: NewsEvent[];
+  updated_at: string | null; // 最後に AI が記事を処理した日時
   source: "live" | "sample";
 };

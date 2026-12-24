@@ -1,6 +1,7 @@
 // 世界の主要ニュース。収集処理（collector/world.py）が web/data/world.json に書き出したものをビルド時に取り込む。
 // どの出来事を載せるか（主要なニュースの条件）は collector/world.py が決める。ここでは並べるだけ
 import world from "../../data/world.json";
+import { onePerOutlet, type JapanMainArticle } from "./japan-main";
 import type { Outlet } from "./types";
 
 export type WorldArticle = {
@@ -24,11 +25,10 @@ export type WorldStory = {
   updated_at: string;
   country_views: { country: string; view_ja: string }[] | null;
   difference_ja: string | null;
-  japan_main: { outlet: string; title: string; url: string; published_at: string }[] | null;
+  japan_main: JapanMainArticle[] | null; // 媒体ごとに1件（いちばん新しい見出し）
+  japan_main_count?: number | null; // 確かめたときの記事の数。なければ、まだ検索できていない（lib/japan-main.ts）
   japan_view_ja: string | null;
   japan_main_checked_at: string | null;
-  // 出来事が起きた国・主な当事者の国。各社の国際面から集めているので、この国の媒体は国内面で報じていても拾えないことがある
-  place_countries: string[] | null;
   n_outlets: number;
   n_countries: number;
   n_independent_countries: number;
@@ -50,6 +50,16 @@ type Stored = Omit<WorldFeed, "stories"> & { stories: Omit<WorldStory, "articles
 
 export function getWorld(): WorldFeed {
   const data = world as unknown as Stored;
-  const stories = data.stories.map((s) => ({ ...s, articles: data.articles.filter((a) => a.story_id === s.id) }));
-  return { generated_at: data.generated_at, rules: data.rules, areas: data.areas, outlets: data.outlets, stories };
+  const stories = data.stories.map((s) => ({
+    ...s,
+    japan_main: onePerOutlet([...(s.japan_main ?? [])].sort((x, y) => y.published_at.localeCompare(x.published_at))),
+    articles: data.articles.filter((a) => a.story_id === s.id),
+  }));
+  return {
+    generated_at: data.generated_at,
+    rules: data.rules,
+    areas: data.areas,
+    outlets: data.outlets,
+    stories,
+  };
 }

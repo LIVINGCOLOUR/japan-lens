@@ -37,3 +37,5 @@ export function isEligible(overseasOutlets: { ownership: string; country_code: s
 
 // 出来事ごとに報道を確かめる日本の主要媒体（NHK・全国紙5紙・在京キー局4局）の数。collector/outlets.py の JAPAN_MAIN_OUTLETS と同じにする
 export const JAPAN_MAIN_COUNT = 10;
+// 日本の報道が見つからない間、最後の記事から何日後まで探し直すか。collector/coverage.py の AFTER_DAYS と同じにする
+export const JAPAN_SEARCH_DAYS = 4;

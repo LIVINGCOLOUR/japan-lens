@@ -40,7 +40,7 @@ async function loadQueue(env: Env): Promise<Queue> {
   return Object.fromEntries(Object.entries(queue).filter(([, at]) => at >= since));
 }
 
-const QUEUED_MESSAGE = "AI が本文を読む予約をしました。毎朝6時ごろの更新でまとめて読み、ここに要約と論調を表示します。";
+const QUEUED_MESSAGE = "AI が本文を読む予約をしました。次の更新（1日1回）でまとめて読み、ここに要約と論調を表示します。";
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
