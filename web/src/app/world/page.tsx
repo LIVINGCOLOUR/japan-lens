@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { countryName } from "@/components/Countries";
 import SiteNav from "@/components/SiteNav";
+import Updated from "@/components/Updated";
 import WorldView from "@/components/WorldView";
-import { REGION_LABEL } from "@/lib/regions";
 import { getWorld } from "@/lib/world";
 
 export const metadata: Metadata = {
@@ -28,6 +29,7 @@ export default function World() {
         <Link href="/about" className="about-link header-about">このサイトを作った背景を読む →</Link>
       </header>
       <SiteNav current="world" />
+      <Updated at={feed.generated_at} />
 
       <WorldView feed={feed} />
 
@@ -49,7 +51,7 @@ export default function World() {
                 {list.map((o) => (
                   <li key={o.id}>
                     <span className="flag" aria-hidden="true">{o.flag}</span>
-                    <span className="cc">{REGION_LABEL[o.country_code] ?? o.country_code}</span>
+                    <span className="cc">{countryName(o.country_code)}</span>
                     <a href={o.homepage} target="_blank" rel="noopener noreferrer">{o.name}</a>
                     <span className={o.ownership === "国営" || o.ownership === "政府系" ? "own-tag gov" : "own-tag"}>{o.ownership}</span>
                   </li>
@@ -63,7 +65,7 @@ export default function World() {
       <footer>
         <span>本文は掲載していません。見出し・リンク・自前の要約のみを表示し、記事は各媒体のサイトで読めます。</span>
         <span>出来事のまとめ、各国の伝え方、要約はAIによる自動判定です。見出しとリード文だけを材料にしているため、誤りを含むことがあります。</span>
-        <span>「報道なし」は、このサイトが対象にしている媒体で報道が見つからなかった国です。その国のすべての媒体が報じていないという意味ではありません。</span>
+        <span>1日1回、各社の国際面の新しい記事だけを集めているため、「報じた国」に並んでいない国でも、報じていることがあります。</span>
       </footer>
     </div>
   );
