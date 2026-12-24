@@ -24,6 +24,8 @@ from outlets import GOVERNMENT
 # 未設定ならサブスクリプションの既定モデル。例: CLAUDE_MODEL=sonnet
 MODEL = os.environ.get("CLAUDE_MODEL")
 TIMEOUT_SECONDS = 600
+# 出来事を1件ずつ処理するとき、続けてこの回数失敗したらやめる（利用枠切れや認証の失敗では、残りも全部失敗するため）
+MAX_FAILURES = 2
 # 「日本が政治的・経済的にどう見られているか」に関わるカテゴリー。それ以外はすべて「その他」
 CATEGORIES = ["政治", "外交", "安全保障", "経済政策", "企業・産業", "社会政策",
               "エネルギー・資源", "科学技術政策", "歴史認識", "その他"]
@@ -141,6 +143,7 @@ target が空の出来事では、全記事 "none" にし、angle だけ書く�
   「ロイター配信」「今回の材料は○○のみ」など）を書かない。材料の出どころは画面に別に表示する。内容だけを書く。
 - search_ja: 日本の新聞・テレビがこの出来事を報じたかを Google News で調べるための日本語の検索語。
   出来事を特定できる語を2〜4個、半角スペース区切りで（例: 「日銀 利上げ」「王毅 岩屋 台湾」）。人名は確実に分かる公人だけ漢字にする。
+  1語目と、残りのどれか1つを含む記事を探すので、1語目はどの媒体の記事にも出てくる語（主体の名前など）にする。
 たとえば「利上げの見通し」の段階で作られた出来事に「利上げを決めた」記事が加わったなら、決定した事実に合わせる。
 書き方の条件は元の見出し・説明と同じ（中立的な一文、複数の媒体が一致して伝えている事実だけ）。
 
@@ -228,7 +231,8 @@ REJUDGE_SCHEMA = {
 
 
 CONFIRM_SYSTEM = """あなたは海外メディアの日本報道を比較するニュースサイトの編集者です。
-1つの出来事と、日本の新聞・テレビのサイトを Google News で検索して見つかった記事の見出し（候補）を渡します。
+1つの出来事と、日本の新聞・テレビのサイトを Google News で検索して見つかった記事（候補）を渡します。
+候補は「id|媒体|日付|見出し」の形です。
 候補のうち、この出来事そのもの（同じ会談・発表・事件・決定など）を報じている記事の id だけを選んでください。
 - 出来事への反応・論評・社説も、この出来事を扱っていれば含める。
 - テーマが近いだけの別の出来事、検索語が偶然一致しただけの記事は含めない。
@@ -315,14 +319,11 @@ def rejudge(event, articles, outlet_names):
 
 def confirm_japan_coverage(event, candidates):
     """日本の主要媒体の検索結果のうち、出来事を報じている候補の id の一覧を返す。"""
-    payload = {
-        "event": {"title_ja": event["title_ja"], "fact_ja": event["fact_ja"],
-                  "first_seen": event["first_seen"], "updated_at": event["updated_at"]},
-        "candidates": [{"id": c["id"], "outlet": c["outlet"], "headline": c["title"],
-                        "published_at": c["published_at"]} for c in candidates],
-    }
+    about = {k: event[k] for k in ("title_ja", "fact_ja", "first_seen", "updated_at")}
+    lines = [f"{c['id']}|{c['outlet']}|{c['published_at'][:10]}|{c['title']}" for c in candidates]
     result = _run(CONFIRM_SYSTEM, CONFIRM_SCHEMA,
-                  "次の候補から、出来事を報じている記事を選んでください。\n\n" + json.dumps(payload, ensure_ascii=False))
+                  "次の候補から、出来事を報じている記事を選んでください。\n\n出来事: "
+                  + json.dumps(about, ensure_ascii=False) + "\n\n候補:\n" + "\n".join(lines))
     return [i for i in result["matches"] if isinstance(i, str)]
 
 
@@ -345,7 +346,8 @@ WORLD_CLUSTER_SYSTEM = f"""あなたは、世界の出来事を各国の媒体�
 - 見出しが1件だけでも、上の条件に合えば出来事を作ってよい（あとで別の媒体の見出しが加わることがある）。
 - 日本が主な対象の出来事（日本政府・日本企業・日本国内の出来事）は japan_subject を true にする（別のページで扱う）。
 - 新しい出来事には title_ja（中立的な一文の見出し、30字程度まで。評価を含む言葉は使わない）、category、
-  search_ja（日本の新聞・テレビがこの出来事を報じたかを調べる日本語の検索語。出来事を特定できる語を2〜4個、半角スペース区切り）を書く。
+  search_ja（日本の新聞・テレビがこの出来事を報じたかを調べる日本語の検索語。出来事を特定できる語を2〜4個、半角スペース区切り。
+  1語目と、残りのどれか1つを含む記事を探すので、1語目はどの媒体の記事にも出てくる語にする）を書く。
   既存の出来事では title_ja と search_ja は空文字でよい。
 - category: {"・".join(WORLD_CATEGORIES)} から1つ。
 - 出来事ごとの articles には、その出来事を報じた見出しの id をすべて入れる。1つの見出しは1つの出来事にだけ入れる。
@@ -378,7 +380,7 @@ WORLD_CLUSTER_SCHEMA = {
 
 WORLD_COMPARE_SYSTEM = f"""あなたは、世界の出来事を各国の媒体がどう報じたかを比べるニュースサイトの編集者です。
 1つの出来事について、各国の媒体の記事（見出しと、あればリード文）と、
-日本の新聞・テレビのサイトを検索して見つかった見出しの候補（japan_candidates）を渡します。
+日本の主要媒体（新聞・テレビ）がこの出来事を報じた記事の見出し（japan_articles）を渡します。
 このサイトの目的は、日本の報道だけに頼らず、同じ出来事を世界の各国がどう伝えたかを並べて見せることです。
 
 次を書いてください。
@@ -391,11 +393,10 @@ WORLD_COMPARE_SYSTEM = f"""あなたは、世界の出来事を各国の媒体�
   違いを無理に作らない。どの国も事実を淡々と伝えているなら、そう一文で書く。
   国営・政府系の媒体の主張を「その国の見方」「各国では」のような全体の見方として書かない。
 - articles: 記事ごとに summary_ja（何を伝えているかを日本語の一文、60字程度まで）と angle（何に焦点を当てているか、12字以内）。
-- japan_matches: japan_candidates のうち、この出来事そのもの（同じ会談・発表・攻撃・決定など）を報じている見出しの id。
-  テーマが近いだけの別の出来事、検索語が偶然一致しただけのものは含めない。見出しだけで判断できないものも含めない。
-- japan_view_ja: japan_matches の見出しから、日本の主要媒体がこの出来事のどこに焦点を当てているかを、各国の伝え方と比べて1〜2文で。
-  見出しから分かる範囲に限る（例: 日本人の被害や日本への影響を中心に伝えている、など）。japan_matches が空なら空文字。
+- japan_view_ja: japan_articles の見出しから、日本の主要媒体がこの出来事のどこに焦点を当てているかを、各国の伝え方と比べて1〜2文で。
+  見出しから分かる範囲に限る（例: 日本人の被害や日本への影響を中心に伝えている、など）。japan_articles が空なら空文字。
 - search_ja: 日本の新聞・テレビがこの出来事を報じたかを調べる日本語の検索語（2〜4語、半角スペース区切り）。
+  1語目と、残りのどれか1つを含む記事を探すので、1語目はどの媒体の記事にも出てくる語にする。
 - place_countries: 出来事が起きた国、または出来事の主な当事者の国の ISO 3166-1 alpha-2 コード（例: 米大統領の決定なら ["US"]、
   ウクライナとロシアの攻撃の応酬なら ["UA", "RU"]）。国際会議など特定の国に当たらなければ空の配列。
 
@@ -429,12 +430,11 @@ WORLD_COMPARE_SCHEMA = {
                 "additionalProperties": False,
             },
         },
-        "japan_matches": {"type": "array", "items": {"type": "string"}},
         "japan_view_ja": {"type": "string"},
         "search_ja": {"type": "string"},
         "place_countries": {"type": "array", "items": {"type": "string"}},
     },
-    "required": ["title_ja", "fact_ja", "country_views", "difference_ja", "articles", "japan_matches",
+    "required": ["title_ja", "fact_ja", "country_views", "difference_ja", "articles",
                  "japan_view_ja", "search_ja", "place_countries"],
     "additionalProperties": False,
 }
@@ -448,13 +448,14 @@ def cluster_world(lines, existing):
                 "次の見出しを出来事にまとめてください。\n\n" + json.dumps(payload, ensure_ascii=False))
 
 
-def compare_world(story, articles, japan_candidates):
-    """1つの出来事について、国ごとの伝え方と日本の主要媒体との違いをまとめる。"""
+def compare_world(story, articles, japan_main):
+    """1つの出来事について、国ごとの伝え方と日本の主要媒体との違いをまとめる。
+    japan_main は、出来事を報じたと確かめた日本の主要媒体の記事（coverage.py）。"""
     payload = {
         "story": {"title_ja": story["title_ja"], "fact_ja": story.get("fact_ja", "")},
         "articles": articles,
-        "japan_candidates": [{"id": c["id"], "outlet": c["outlet"], "headline": c["title"],
-                              "published_at": c["published_at"]} for c in japan_candidates],
+        "japan_articles": [{"outlet": a["outlet"], "headline": a["title"], "published_at": a["published_at"]}
+                           for a in japan_main],
     }
     return _run(WORLD_COMPARE_SYSTEM, WORLD_COMPARE_SCHEMA,
                 "次の出来事について、各国の伝え方を比べてください。\n\n" + json.dumps(payload, ensure_ascii=False))

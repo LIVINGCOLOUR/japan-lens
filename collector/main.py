@@ -1,4 +1,4 @@
-"""収集処理の入口。1日1回（日本時間の朝6時）実行する想定。
+"""収集処理の入口。1日1回、GitHub Actions から実行する（.github/workflows/collect.yml）。
 
     python main.py              # 収集して AI 処理まで
     python main.py --no-ai      # 収集だけ（AI を使わずに動作確認するとき）
@@ -6,17 +6,16 @@
 
 import argparse
 import sys
-import time
-from datetime import datetime, timedelta, timezone
-from urllib.parse import urlparse
+from datetime import datetime, timezone
 from pathlib import Path
 
 from dotenv import load_dotenv
 
-from ai import available as ai_available
+import coverage
+from ai import MAX_FAILURES, available as ai_available
 from body import fetch_body
 from fetch import fetch_outlet
-from outlets import COUNTRY, GOVERNMENT, JAPAN_MAIN_OUTLETS, JAPAN_SIDE, OUTLETS, public_outlet
+from outlets import COUNTRY, GOVERNMENT, JAPAN_SIDE, OUTLETS, public_outlet
 from reader import ok_readings, read_reserved
 from store import LEADS_PATH, STORE_PATH, Leads, Store
 
@@ -29,12 +28,6 @@ MIN_OUTLETS = 2
 JUDGE_VERSION = 2
 # 日本の主要媒体の報道を確かめる出来事の数の上限（1回の実行あたり）。残りは次回に回す
 COVERAGE_LIMIT = 20
-# 日本の主要媒体の記事を探す期間。出来事の最初の記事の少し前から、最後の記事の少しあとまで
-COVERAGE_BEFORE_DAYS = 2
-COVERAGE_AFTER_DAYS = 4
-# 媒体ごとの検索で AI に見せる候補の数と、検索の間隔
-COVERAGE_PER_OUTLET = 5
-COVERAGE_PAUSE_SECONDS = 0.5
 # 掲載するカテゴリー（web/src/lib/rules.ts と同じ）。これ以外は判定し直さない
 SHOWN_CATEGORIES = {"政治", "外交", "安全保障", "経済政策", "企業・産業", "社会政策",
                     "エネルギー・資源", "科学技術政策", "歴史認識"}
@@ -132,7 +125,7 @@ def process(store, leads):
     total = 0
     seen = set()
     while True:
-        batch = [a for a in store.unprocessed_articles(BATCH_SIZE) if a["id"] not in seen]
+        batch = store.unprocessed_articles(BATCH_SIZE, skip=seen)
         if not batch:
             break
         seen.update(a["id"] for a in batch)
@@ -156,7 +149,7 @@ def rejudge_events(store, leads):
     names = {o["id"]: o["name"] for o in OUTLETS}
     # 読者が「AIで本文を読む」で予約し、本文を読めた記事（reader.py）
     readings = ok_readings()
-    done = 0
+    done = failed = 0
     # 期間では絞らない（判定済みで記事が増えていない出来事は下で飛ばすので、毎回の負担は増えない）
     for ev in store.recent_events(days=3650):
         articles = store.articles_of(ev["id"])
@@ -172,8 +165,13 @@ def rejudge_events(store, leads):
             material = _with_material(articles, leads, readings)
             result = rejudge(ev, material, names)
         except AIError as e:
-            print(f"  判定し直しを中断しました: {e}", file=sys.stderr)
-            break
+            # 1件の失敗で残りの出来事まで止めない（失敗した出来事は次回また判定する）
+            print(f"  判定し直しに失敗しました（{ev['title_ja']}）: {e}", file=sys.stderr)
+            failed += 1
+            if failed >= MAX_FAILURES:
+                break
+            continue
+        failed = 0
         by_id = {a["id"]: a for a in material}
         for r in result["articles"]:
             if r["id"] in by_id:
@@ -190,65 +188,21 @@ def rejudge_events(store, leads):
     print(f"  並べて判定し直した出来事 {done} 件")
 
 
-def _outlet_by_host(href):
-    host = urlparse(href).netloc.lower()
-    for o in JAPAN_MAIN_OUTLETS:
-        if host in (o["domain"], "www." + o["domain"]):
-            return o["name"]
-    return None
-
-
-def _japan_candidates(ev):
-    """出来事の検索語で、日本の主要媒体の記事を Google News から探す。
-    全媒体をまとめて1回で検索すると結果が一部の媒体に偏り、報じている媒体を見落とすので、媒体ごとに検索する。"""
-    from fetch import google_news
-
-    first = datetime.fromisoformat(ev["first_seen"]) - timedelta(days=COVERAGE_BEFORE_DAYS)
-    last = datetime.fromisoformat(ev["updated_at"]) + timedelta(days=COVERAGE_AFTER_DAYS)
-    candidates = []
-    for o in JAPAN_MAIN_OUTLETS:
-        query = f"{ev['search_ja']} site:{o['domain']} after:{first:%Y-%m-%d} before:{last:%Y-%m-%d}"
-        entries, err = google_news(query, "ja", "JP")
-        if err:
-            return None, err
-        for e in entries[:COVERAGE_PER_OUTLET]:
-            if e["link"] and _outlet_by_host(e["source"]) == o["name"]:
-                candidates.append({"id": f"c{len(candidates)}", "outlet": o["name"], "title": e["title"],
-                                   "url": e["link"], "published_at": e["published"].isoformat()})
-        time.sleep(COVERAGE_PAUSE_SECONDS)
-    return candidates, None
-
-
 def check_japan_coverage(store):
-    """掲載中の出来事について、日本の主要媒体（NHK・全国紙・在京キー局）が報じたかを確かめる。
-    「あえて報じない」ことを見えるようにするため。記事が増えた出来事だけ確かめ直す。"""
-    from ai import AIError, confirm_japan_coverage
-
-    done = 0
-    for ev in store.recent_events(EVENT_WINDOW_DAYS):
-        if done >= COVERAGE_LIMIT:
-            break
+    """掲載中の出来事について、日本の主要媒体（NHK・全国紙・在京キー局）が報じたかを確かめる（coverage.py）。
+    「あえて報じない」ことを見えるようにするため。途中で検索を断られても上の出来事は残るよう、新しい順に確かめる。"""
+    pending = []
+    for ev in sorted(store.recent_events(EVENT_WINDOW_DAYS), key=lambda e: e["updated_at"], reverse=True):
         articles = store.articles_of(ev["id"])
-        if not shown(ev, articles) or not ev.get("search_ja"):
-            continue
-        if ev.get("japan_main_count") == len(articles):
-            continue
-        candidates, err = _japan_candidates(ev)
-        if err:
-            print(f"  日本の主要媒体の検索に失敗しました: {err}", file=sys.stderr)
-            continue
-        try:
-            matched = set(confirm_japan_coverage(ev, candidates)) if candidates else set()
-        except AIError as e:
-            print(f"  日本の主要媒体の確認を中断しました: {e}", file=sys.stderr)
-            break
-        found = [{k: c[k] for k in ("outlet", "title", "url", "published_at")}
-                 for c in candidates if c["id"] in matched]
-        store.update_event(ev["id"], {"japan_main": found, "japan_main_count": len(articles),
-                                      "japan_main_checked_at": datetime.now(timezone.utc).isoformat()})
+        if shown(ev, articles) and coverage.needs_check(ev, len(articles)):
+            pending.append((ev, len(articles)))
+
+    def save(ev, result):
+        store.update_event(ev["id"], result)
         store.save()
-        done += 1
-    print(f"  日本の主要媒体の報道を確かめた出来事 {done} 件")
+
+    done = coverage.check_all(pending, save, limit=COVERAGE_LIMIT)
+    print(f"  日本の主要媒体の報道を確かめた出来事 {done} 件 / 確かめる必要があった出来事 {len(pending)} 件")
 
 
 def main():
