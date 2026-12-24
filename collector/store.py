@@ -111,8 +111,10 @@ class Store:
     def articles_of(self, event_id):
         return [a for a in self.data["articles"] if a["event_id"] == event_id and a["relevant"]]
 
-    def unprocessed_articles(self, limit):
-        rows = [a for a in self.data["articles"] if a["processed_at"] is None]
+    def unprocessed_articles(self, limit, skip=()):
+        """まだ処理していない記事を古い順に返す。skip は、この回で一度試して決まらなかった記事の id
+        （それを含めて limit 件を数えると、決まらない記事がたまったときに新しい記事まで進めなくなる）。"""
+        rows = [a for a in self.data["articles"] if a["processed_at"] is None and a["id"] not in skip]
         rows.sort(key=lambda a: a["published_at"])
         return rows[:limit]
 

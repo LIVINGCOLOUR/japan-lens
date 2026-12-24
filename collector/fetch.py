@@ -71,7 +71,28 @@ def _published(entry):
     return datetime.now(timezone.utc)
 
 
-def _parse_news_sitemap(url):
+CHINA = timezone(timedelta(hours=8))
+# サイトマップの並びが前後していても、これより小さい入れ替わりなら、午前と午後を取り違えない
+MAX_SWAP = timedelta(hours=2)
+
+
+def fix_clock(entries, clock, now):
+    """サイトマップの時刻の書き方が実際とずれている媒体（outlets.py の sitemap_clock）を直す。entries は新しい順。"""
+    if clock == "china_as_utc":  # 北京時間に UTC の印（Z）を付けている
+        for e in entries:
+            e["published"] = e["published"].replace(tzinfo=CHINA)
+    # UTC を午前・午後の区別なしの12時間表記で書き、北京時間の印を付けている。
+    # 0時や13時以降が出てくるなら24時間表記に直っているので、そのまま使う
+    if clock == "utc_12h" and all(1 <= e["published"].hour <= 12 for e in entries):
+        newer = now
+        for e in entries:
+            morning = e["published"].replace(hour=e["published"].hour % 12, tzinfo=timezone.utc)
+            evening = morning + timedelta(hours=12)
+            # 新しい順に並んでいるので、1つ新しい記事より（MAX_SWAP を超えて）後にならないほうを選ぶ
+            newer = e["published"] = evening if evening <= min(newer + MAX_SWAP, now) else morning
+
+
+def _parse_news_sitemap(url, clock=None):
     """Google News 形式のサイトマップを RSS と同じ形のエントリーにする（RSS がない媒体用）。"""
     try:
         raw = urllib.request.urlopen(
@@ -92,9 +113,12 @@ def _parse_news_sitemap(url):
             "link": html.unescape(loc.group(1).strip()),
             "title": html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", title.group(1))).strip(),
             "summary": "",
-            "published": published.astimezone(timezone.utc),
+            "published": published,
             "tags": [{"term": k.strip()} for k in (keywords.group(1).split(",") if keywords else []) if k.strip()],
         })
+    fix_clock(entries, clock, datetime.now(timezone.utc))
+    for e in entries:
+        e["published"] = e["published"].astimezone(timezone.utc)
     return entries, None
 
 
@@ -109,8 +133,9 @@ def google_news(query, hl="en", gl="US"):
         feed = feedparser.parse(url, agent=USER_AGENT)
     except Exception as e:
         return [], f"{type(e).__name__}: {e}"
-    if feed.bozo and not feed.entries:
-        return [], str(feed.bozo_exception)
+    # 断られたときのページや空の返事を「検索結果0件」と取り違えない（0件でも、正しい返事には RSS の版が入る）
+    if feed.get("status", 200) >= 400 or not feed.get("version") or (feed.bozo and not feed.entries):
+        return [], f"HTTP {feed.get('status')}: {feed.get('bozo_exception', '')}"
     entries = []
     for e in feed.entries:
         source = e.get("source") or {}
@@ -161,7 +186,8 @@ def fetch_feeds(outlet, feeds, japan_only, max_age=MAX_AGE, search_pages=2):
     """フィードの記事を返す。japan_only なら日本関連の語を含む記事だけ（「世界の主要ニュース」では絞らない）。"""
     found = {}
     errors = []
-    oldest = datetime.now(timezone.utc) - max_age
+    now = datetime.now(timezone.utc)
+    oldest = now - max_age
     for url in feeds:
         if url.startswith("gnews:"):
             # "gnews:検索語|言語|国"。RSS に日本の記事がほとんど流れない媒体を、Google News のサイト内検索で補う
@@ -173,8 +199,8 @@ def fetch_feeds(outlet, feeds, japan_only, max_age=MAX_AGE, search_pages=2):
             entries, err = _parse_gt_search(url.split(":", 1)[1], search_pages)
             if err:
                 errors.append(f"{url}: {err}")
-        elif "sitemap" in url or url.endswith("googlenews.xml") or "latest-articles" in url:
-            entries, err = _parse_news_sitemap(url)
+        elif "sitemap" in url.lower() or url.endswith("googlenews.xml") or "latest-articles" in url:
+            entries, err = _parse_news_sitemap(url, outlet.get("sitemap_clock"))
             if err:
                 errors.append(f"{url}: {err}")
         else:
@@ -193,8 +219,10 @@ def fetch_feeds(outlet, feeds, japan_only, max_age=MAX_AGE, search_pages=2):
             if not link or not title:
                 continue
             published = entry["published"] if isinstance(entry.get("published"), datetime) else _published(entry)
-            if published < oldest:
+            # 1日より先の日付は記事ではなく催しの告知（taz のサイトマップにある）なので取り込まない
+            if published < oldest or published > now + timedelta(days=1):
                 continue
+            published = min(published, now)  # 少しだけ先の時刻は、配信元の時計のずれとみなす
             description = _clean(entry.get("summary"))
             if japan_only and not JAPAN_PATTERN.search(f"{title} {description}"):
                 continue

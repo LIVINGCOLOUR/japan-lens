@@ -24,6 +24,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+import coverage
 from fetch import fetch_feeds
 from outlets import AREA, WORLD_COUNTRY, WORLD_GOVERNMENT, WORLD_OUTLETS, public_outlet
 
@@ -52,7 +53,8 @@ KEEP_LOOSE_DAYS = 4
 JST = timezone(timedelta(hours=9))
 PUBLIC_ARTICLE_FIELDS = ("id", "outlet_id", "url", "title", "published_at", "summary_ja", "angle")
 PUBLIC_STORY_FIELDS = ("id", "title_ja", "fact_ja", "category", "first_seen", "updated_at", "country_views",
-                       "difference_ja", "japan_main", "japan_view_ja", "japan_main_checked_at", "place_countries")
+                       "difference_ja", "japan_main", "japan_main_count", "japan_view_ja", "japan_main_checked_at",
+                       "place_countries")
 
 
 def _now():
@@ -224,24 +226,39 @@ def cluster(ws):
     return True
 
 
+def check_japan(ws, chosen):
+    """日本の主要媒体が報じたかを確かめる。日本の出来事と同じ方法で行う（coverage.py）。"""
+    pending = [(s, len(ws.articles_of(s["id"]))) for s, _st, _day in chosen]
+    pending = [(s, n) for s, n in pending if coverage.needs_check(s, n)]
+
+    def save(story, result):
+        story.update(result)
+        ws.save()
+
+    done = coverage.check_all(pending, save)
+    print(f"  日本の主要媒体の報道を確かめた出来事 {done} 件 / 確かめる必要があった出来事 {len(pending)} 件")
+
+
+def needs_compare(story, n_articles):
+    if story.get("compared_count") != n_articles:
+        return True
+    # 日本の媒体の記事があとから見つかった出来事は、日本の伝え方を書くために比べ直す
+    return bool(story.get("japan_main")) and not story.get("japan_view_ja")
+
+
 def compare(ws, chosen):
-    from ai import AIError, compare_world
-    from main import _japan_candidates  # 日本の主要媒体の検索は、日本の出来事と同じ方法で行う
+    from ai import MAX_FAILURES, AIError, compare_world
 
     names = {o["id"]: o["name"] for o in WORLD_OUTLETS}
-    done = 0
-    for story, _st, _day in chosen:
-        if done >= COMPARE_LIMIT:
+    done = failed = 0
+    # まだ一度も比べていない出来事を先にする（新しい出来事が毎日入るので、後回しだと順番が来ないまま消える）
+    for story, _st, _day in sorted(chosen, key=lambda x: bool(x[0].get("compared_count"))):
+        if done >= COMPARE_LIMIT or failed >= MAX_FAILURES:
             break
         articles = ws.articles_of(story["id"])
-        if story.get("compared_count") == len(articles):
+        if not needs_compare(story, len(articles)):
             continue
-        candidates = []
-        if story.get("search_ja"):
-            candidates, err = _japan_candidates(story)
-            if err:
-                print(f"  日本の主要媒体の検索に失敗しました: {err}", file=sys.stderr)
-                candidates = []
+        japan_main = story.get("japan_main") or []
         shown = sorted(articles, key=lambda a: a["published_at"])[:COMPARE_MAX_ARTICLES]
         short = {f"a{i}": a for i, a in enumerate(shown, 1)}
         material = [{"id": k, "outlet": names.get(a["outlet_id"], a["outlet_id"]),
@@ -250,28 +267,25 @@ def compare(ws, chosen):
                      "published_at": a["published_at"], "headline": a["title"], "lead": a.get("description", "")}
                     for k, a in short.items()]
         try:
-            result = compare_world(story, material, candidates)
+            result = compare_world(story, material, japan_main)
         except AIError as e:
-            print(f"  世界の出来事の比較を中断しました: {e}", file=sys.stderr)
-            break
+            print(f"  世界の出来事の比較に失敗しました（{story['title_ja']}）: {e}", file=sys.stderr)
+            failed += 1
+            continue
+        failed = 0
         for r in result["articles"]:
             if r["id"] in short:
                 short[r["id"]].update(summary_ja=r["summary_ja"], angle=r["angle"])
-        matched = set(result["japan_matches"])
         story.update({
             "title_ja": result["title_ja"], "fact_ja": result["fact_ja"],
             "country_views": result["country_views"], "difference_ja": result["difference_ja"],
-            "japan_main": [{k: c[k] for k in ("outlet", "title", "url", "published_at")}
-                           for c in candidates if c["id"] in matched],
-            "japan_view_ja": result["japan_view_ja"] if matched else "",
+            "japan_view_ja": result["japan_view_ja"] if japan_main else "",
             "search_ja": result["search_ja"] or story.get("search_ja", ""),
             # 各社の世界・国際面から集めているので、出来事が起きた国の媒体は国内面で報じていても拾えないことがある。
-            # その国はサイトの「報道なし」に含めない
+            # その国はサイトの「見つからない」に含めない
             "place_countries": [c.upper() for c in result["place_countries"] if isinstance(c, str)],
             "compared_count": len(articles),
         })
-        if story.get("search_ja"):
-            story["japan_main_checked_at"] = _now().isoformat()
         ws.save()
         done += 1
     print(f"  各国の伝え方を比べた出来事 {done} 件")
@@ -284,11 +298,14 @@ def export(ws, chosen):
     for story, st, day in chosen:
         row = {k: story.get(k) for k in PUBLIC_STORY_FIELDS}
         row.update(day=day, **{f"n_{k}": v for k, v in st.items()})
+        if not coverage.checked(story):  # 以前の、検索に失敗したのに確かめた日時がある記録を「見つからない」にしない
+            row.update(japan_main=None, japan_main_checked_at=None)
         stories.append(row)
         for a in ws.articles_of(story["id"]):
             articles.append({**{k: a.get(k) for k in PUBLIC_ARTICLE_FIELDS}, "story_id": story["id"]})
     data = {
-        "generated_at": _now().isoformat(),
+        # 画面の「最終更新」。AI が使えず、見出しを集めただけの回では進めない
+        "generated_at": ws.data.get("updated_at") or _now().isoformat(),
         "rules": {"min_countries": MIN_COUNTRIES, "min_areas": MIN_AREAS, "per_day": PER_DAY, "days": DAYS,
                   "per_outlet": PER_OUTLET},
         "areas": AREA,
@@ -307,7 +324,10 @@ def run(use_ai=True):
         collect(ws)
         ws.save()
         if use_ai and cluster(ws):
-            compare(ws, select(ws))
+            chosen = select(ws)
+            check_japan(ws, chosen)
+            compare(ws, chosen)
+            ws.data["updated_at"] = _now().isoformat()
         ws.prune()
         export(ws, select(ws))
     finally:

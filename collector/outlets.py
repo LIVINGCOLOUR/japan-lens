@@ -190,6 +190,8 @@ OUTLETS += [
         ],
         "read_body": True,
         "world_feeds": ["https://www.globaltimes.cn/sitemap.xml"],
+        # サイトマップの時刻が実際とずれている（2026-12-24 に記事12本の表示と比べて確認。直し方は fetch.py の fix_clock）
+        "sitemap_clock": "utc_12h",
         "lean": None,
     },
     {
@@ -286,6 +288,8 @@ OUTLETS += [
         # 記事ページ（news.cgtn.com）の robots.txt を確認できないので本文は読まない
         "read_body": False,
         "world_feeds": ["https://www.cgtn.com/sitemap_latestnews.xml"],
+        # サイトマップが北京時間に UTC の印を付けている（最新の記事が毎回8時間先の時刻になる。2026-12-24 に確認）
+        "sitemap_clock": "china_as_utc",
         "lean": None,
     },
 ]
