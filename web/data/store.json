@@ -25217,26 +25217,26 @@
   },
   {
    "id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "title_ja": "円が160円を割り込み、介入の時期が焦点に",
-   "fact_ja": "円は一時1ドル160.90円まで下落して7月下旬以来の安値となり、FRBの利上げ後には161.68円をつけた。片山財務相や三村財務官が口先で警戒を示し、木原官房長官は米財務省との連携継続を表明した。",
+   "title_ja": "円安が162円台まで進み、為替介入の時期が焦点に",
+   "fact_ja": "円は12月に1ドル160円を超えて下落し、米FRBの利上げ後には161.68円をつけた。当局は口先で市場をけん制し、下旬には一時162.91円まで下げて、政府がいつ介入するかが引き続き注目されている。",
    "category": "経済政策",
    "target": "政府の為替介入判断",
-   "judged_count": 10,
+   "judged_count": 11,
    "first_seen": "2026-12-02T07:08:26+00:00",
-   "updated_at": "2026-12-11T23:42:00+00:00",
+   "updated_at": "2026-12-29T11:08:00+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "片山財務相は、市場で必要なら大胆に行動する方針は変わらないと述べた。三村財務官は行き過ぎた動きは是正されるとし、木原官房長官は米財務省と緊密に協力し適切に対応すると述べた。",
+   "japan_position_ja": "片山財務相は為替の安定に強く取り組む姿勢を示し、三村財務官は市場の反応が行き過ぎで、過度な動きは必ず修正されるとけん制した。日本の当局者は、特定の水準ではなく変動の速さや無秩序さが重要だと強調している。",
    "japan_basis": "japanese_media",
    "japan_views": [
     {
      "outlet": "The Japan Times",
-     "view_ja": "口先介入が続く一方、再介入の可能性や、今年の介入額が過去最大の27兆円で手法も変わった点を伝えている。"
+     "view_ja": "160円超えで再介入の可能性が出たと伝え、当局が予測されにくい形へ介入の手法を変えたと分析した。下旬には、当局はさらに円安が進むまで待つとの市場関係者の見方を紹介している。"
     }
    ],
    "japan_split": false,
-   "overseas_view_ja": "SCMPは、東京は直ちには介入せず、来週のFOMC後まで待つ可能性があるとみる。シンガポールのストレーツ・タイムズ（ブルームバーグ配信）は、日銀がタカ派的な見通しを示せなければ円安が進み、再介入の観測が強まると伝えた。ジャカルタ・ポストはロイター配信で、160円超は介入警戒圏と見られる一方、夏の介入は費用が大きく持続性に乏しいとの声を載せた。CNAは、元日銀委員の見方として、介入は単独になりやすく効果は限られるとする。",
-   "search_ja": "円安 160円 介入 片山財務相",
+   "overseas_view_ja": "海外では、160円を超える水準は介入の警戒圏とされる一方、日本がすぐには動かない可能性も論じられている。シンガポールの媒体は、日米の連携を続けるとの日本側の表明や、介入への警戒が強まる中で日銀の対応が円安を助長しかねないとの見方を伝えた。インドネシアの媒体は、介入は一時的に相場を動かせても持続しにくいという市場関係者の声を紹介している。政府系のCNAは、円が160円を大きく超えて下がれば日本は単独で介入する可能性があるが、効果は限られるとする白井さゆり元日銀審議委員の見方を報じた。",
+   "search_ja": "円安 介入 片山 三村",
    "japan_main": [
     {
      "outlet": "NHK",
@@ -25405,10 +25405,100 @@
      "title": "【速報】外国為替市場で円相場一時1ドル＝161円台に下落 約4カ月ぶり円安水準",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KN053VFBob1dfSWJlZmJyTTdudHU4ZW82Y1M2ZjVySU5OVkZSTUNxWDlRcm9mbmlWWWV5Zmx2RWx6Tmp1Sks3djdBMTNvV29DZ3lRdHl4MjBSd2p0bjFsaUJLQXFhd0Q0LXNUWUdsS2R5dw?oc=5",
      "published_at": "2026-12-02T08:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "経済プラス：過去最大の為替介入に3度の利上げ なのに続く円安、打つ手は？",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XTUpwNVdiLUttMkpOM0I0akRybjdmYWszNjhOanRrM0h3VVB4bmM2MmpubjJockFuRkplTkJZSWY1X19MVW05OTJDM2x5cTBTcHAtRXJDMGpHT2J3Nzhra1FJWDhlSzRo?oc=5",
+     "published_at": "2026-12-28T22:30:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "外為・株式：介入しても円安、打つ手は 今年過去最大27兆円、際立つ「円の弱さ」",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yX1RPTjYxejhWU28wVC03NzFzQXdXbHVqSnlzY2Z5VHk4dm8xTkh3R1ROUVZ5TDRDa0ZjOGluVjMwTjJtMUxzNzhTdy1KWjJjQXM2eVFMQzZYdHBlNGlySEdVYlJSRVFk?oc=5",
+     "published_at": "2026-12-28T17:02:21+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "円安進行、一時162円台後半 キューバ攻撃で有事のドル買い",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RQWZQR2J1QWhRb2F1cXBVMHlYRWJfcnJIM0lFalNwYVpmYkRpbDFaMGFhWGhHY2tyeVd5dkJRMXNkT0k4TVBjdkllNlA0Z2pRNTRlNS1feVlYaUlqeENxNld0RURBVGh6?oc=5",
+     "published_at": "2026-12-28T13:13:28+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "NY円、162円台後半 米のキューバ攻撃や日銀の為替介入警戒",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yZHVzZExFNlNvWmNZT0MzS2RPTDdNX3pTZWh0TnlBNDNBajBBeUZ5S09jTWZNcW9qNTVXdG42TmtKbk0zMHlWZVlEQjVzQ05GWmtwdWJweFhxcngxMGRuZU9EWGtaVjI5?oc=5",
+     "published_at": "2026-12-29T23:51:02+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "ひろゆき氏 円下落162円台後半、安値水準に「あと何回為替介入できるんだろう…できなくなったら」（スポニチ）",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZU5QTF93Mm1MR0Z4WHU4UGY5Q2s1ZXdHZzZmSXZzQVByMHAtb244eTNoQWJPNEJtc004dml3R2lLV2xNVHdfai1GUS1pZS1GUkxQYzVJQVhWNm1xOWtPOVAtZlQyUEJm?oc=5",
+     "published_at": "2026-12-30T00:19:59+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "片山財務相、米財務長官と3日夜会談へ 円安相場で意見交換か",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LNWwxa2ZBdDZNMXk5cXpGSnpVNlh6Zm1fTWdFNnRzVE5LM1V0ZERFVkVic3V5RXJ3dXhJWERPQ3JlMzhpZ0pQQnl6a25RVFBqaDZkcVVBOTVRbFR3OWp1a18zSmZJZS04?oc=5",
+     "published_at": "2026-12-03T08:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "片山氏「今は何もコメントできない」 米財務長官と会談へ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JeFBsa3VFS0RqV1VJQU5xZkx6U1A0QWpkZWxnQjRzUkNGckpEZWcyR1NRY1gyRmMxb2lSZE8tX096NGlIbzdnMkF4T3pzdktrb0NfTG1Wd0xNWEVJNGhhbzk5QUxNVTBw?oc=5",
+     "published_at": "2026-12-03T08:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "日米財務相会談 片山財務相、為替動向に「断固たる措置」",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91NE1UaE03cWxlN0NtUmIyRGtqSHRoQkdXcGdnTGpIODdpdUtVcjczdC1heDBQa0NBT2pzSTNib3JRRUl6ajVaOE0zS19ZeEt5bzlMeUpGSUQxbHdXZVVDeUljeHM4ZzNX?oc=5",
+     "published_at": "2026-12-04T08:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "円下落、160円台後半 米利上げ観測で4カ月ぶりの円安水準",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MS3MzaVhLNlItT25Kc3RveGJ1Ym5HTmQwVlR4UDFpWEcxVEFtNXBVdkd0Yzd0RTQ5VzFLQWIwRjU0WWFjdEQwVkctcVdLZGEySEh1dUNjUUV4YnV2YjVyRXktbkU4ZTVH?oc=5",
+     "published_at": "2026-12-02T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "片山大臣 米・財務長官と会談 円安進行 一時161円台半ばに",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jM19qMWNVNExKY3pEclRRVTJWWEljbUlwaGFwcjF3NzUzZDJGT1Jwd0JXeEMzeVV6aWdhMmJib2p0bWtvR0VDWmdUMGctUQ?oc=5",
+     "published_at": "2026-12-03T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "円安加速、一時161円台半ば 為替介入へ警戒感 片山財務大臣がベッセント財務長官と今夜オンライン会談へ",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwLUY0Q3lXcThDZkFQNmJNY0tva2RTck5XWExzOG1UZ0xYazRMeFNwZmliY1lyZ25zU1pRcEZSS3VPTXNxX3BRTzZRams5QQ?oc=5",
+     "published_at": "2026-12-03T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "片山大臣が円安けん制「果断な措置」 4カ月半ぶり161円台後半",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qMjZxUGZFRE9pZDRSUk9VOWZpb3FqUmZ1YTFKRHIxR29FTmZueWNmQVVRNE5oeUJrZzh4ZW11OUFCeU55YkgxQXFjQzhDQQ?oc=5",
+     "published_at": "2026-12-11T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "4カ月ぶり円安水準に「躊躇なく断固たる措置」片山財務大臣 市場をけん制 アメリカ・ベッセント会談とオンライン会談",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YRTRoQWY4cUlYMkJ5amFEY1Y4M2lnQVJJTEN4aFhaQy1YSWNzLXFlaWZyS21tcTlYMWVfdndYbHhzaDhHeGRlbVpWcWk0dw?oc=5",
+     "published_at": "2026-12-04T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "片山財務大臣「高い警戒感もって日米で連携」 ベッセント長官と会談も円安止まらず、一時再び161円台 介入警戒続く",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFU2hrUHRkVi1yOWo5NlpGZkVJWkVubGVkZ2Y1dTMybEx1S2xjSUtBSXZNM0VPbDlicmI0eHRVZWVYVGd2TDQ5NFk4TGJWUQ?oc=5",
+     "published_at": "2026-12-04T08:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "円相場が一時1ドル162円台に下落 約4カ月ぶりの円安水準 FRBの利上げ継続観測で円売り・ドル買い続く",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpdUdxcFExSjQ5RlJsSUZXVHRuejEwUW5ubXU1ajVYcG5sYTAtQzVybnNwZ3dIOGt0enRmcGVPRnlUaldaYzY0UVBzTUEzdw?oc=5",
+     "published_at": "2026-12-15T08:00:00+00:00"
     }
    ],
-   "japan_main_count": 10,
-   "japan_main_checked_at": "2026-12-12T11:04:30.071779+00:00"
+   "japan_main_count": 11,
+   "japan_main_checked_at": "2026-12-30T01:55:57.572181+00:00"
   },
   {
    "id": "ca6ece53-9f1b-4edd-b125-f51b2242e976",
@@ -25598,7 +25688,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-03T11:20:00+00:00",
-   "updated_at": "2026-12-16T10:53:00+00:00"
+   "updated_at": "2026-12-29T06:27:54+00:00"
   },
   {
    "id": "617e2cc8-f47b-462a-a11e-74f4afeccdbf",
@@ -31545,7 +31635,7 @@
    "target": "重要区域の外国人不動産取得への対応",
    "judged_count": 0,
    "first_seen": "2026-12-22T03:57:00+00:00",
-   "updated_at": "2026-12-22T03:57:00+00:00"
+   "updated_at": "2026-12-29T23:15:00+00:00"
   },
   {
    "id": "e5bd9abf-8656-433d-ac7c-345044c331c4",
@@ -31569,13 +31659,126 @@
   },
   {
    "id": "3e3f4e4e-d984-45a5-8bfe-5fe42305f50f",
-   "title_ja": "防衛省が宇宙監視衛星を来年2月にも打ち上げ",
-   "fact_ja": "防衛省は、他国の衛星を監視する宇宙領域把握衛星を早ければ2月27日にH3ロケットで打ち上げると発表した。",
+   "title_ja": "防衛省、宇宙監視衛星を早ければ2月27日に打ち上げへ",
+   "fact_ja": "防衛省は、他国の衛星を監視する同省初の衛星を、早ければ2月27日にH3ロケットで打ち上げる予定だ。",
    "category": "安全保障",
    "target": "防衛省の宇宙監視衛星の打ち上げ",
-   "judged_count": 0,
+   "judged_count": 3,
    "first_seen": "2026-12-22T04:50:00+00:00",
-   "updated_at": "2026-12-22T10:47:00+00:00"
+   "updated_at": "2026-12-29T05:00:10+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "防衛省は、宇宙領域把握（SDA）衛星を早ければ2月27日に種子島宇宙センターからH3ロケットで打ち上げると発表した。衛星は他国の衛星の外観や位置、性能を分析するもので、軌道投入に成功すれば防衛省・自衛隊が単独で運用する初の衛星となる。",
+   "japan_basis": "japanese_media",
+   "japan_views": [
+    {
+     "outlet": "The Japan Times",
+     "view_ja": "中国とロシアが「衛星攻撃」技術を進展させる中、宇宙で競合国の衛星に目を光らせるための初の衛星として伝えている。"
+    }
+   ],
+   "japan_split": false,
+   "overseas_view_ja": "日本が他国の衛星を監視する初の衛星を打ち上げる動きとして伝えられている。香港のサウスチャイナ・モーニング・ポストは脅威を探知する日本初の軍事衛星と位置づけ、中国やロシアの宇宙機が接近した際の警戒に役立つとする専門家の見方を紹介している。同紙は、地上からは把握しにくい活動を監視でき、脅威を受ける衛星を退避させる時間を稼げる可能性にも触れている。",
+   "search_ja": "防衛省 衛星 打ち上げ H3",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "防衛省 宇宙空間の能力向上図り来年2月に衛星打ち上げ調整",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DZXRPdlBFTjZsem1EMzBvdkdxMUNrZEo2ZG8xRDVyX2RRaUZuRGVueV9JaXNJWHdlR09WV3dodXMwcEdaSF83eE1MODNfbUVFVHdwT0tYb0haWFdEZFUw?oc=5",
+     "published_at": "2026-12-21T20:28:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "H3ロケット12号機 防衛省の衛星2月27日打ち上げ 鹿児島",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTeFFOOWxqUllXeDFLcGxuUVppd1ZZcTlOXzE1Mko5WVBJNzlqc0NtT1d5MHhKLVllbTF4OG82b1R3QzkzWDdoM0hxcnAxNzlfU3c3dnA2ci1XVE93dFVn?oc=5",
+     "published_at": "2026-12-22T08:05:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96LWNHaFZVRTBKVVpLc09qWUQ5SXU1akNLbE5tVWdUNTJhVFRkWWdjeDFXZW8teHdsWWNMT083dWQ0RHFtRzJUZnM1Szhmb3o4T1c3RXItblRmRHhGcUM2bEJzcEdiSjQ?oc=5",
+     "published_at": "2026-12-22T08:26:57+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "Ｈ３に宇宙空間の監視衛星搭載",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSjZtRVJuU0E0blE2RmhiNC1uSlU2c3A0Sk1WdGpHa295LVRvQkZBVjQxdTJhd0dJNnpFYlhTdEFsUVRRaXNPNkE5ZVBpSm5ERnB1X29xTWFOdm9N?oc=5",
+     "published_at": "2026-12-22T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "他国の人工衛星を監視する「ＳＤＡ衛星」、初号機を２月２７日にもＨ３ロケットで打ち上げへ",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZmdaS0p3blVnLTJDMGxIRGh2RzFFTm5kWnVUR2xSNngzazNhZGdFUzRsampLZGhrOUhvYXlxeXBnU3VOaXpBMjdHZU14Y29GUUltcURmLTlpYlAzUkRsRzRWcGE0UQ?oc=5",
+     "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "監視衛星 ２月２７日にも 打ち上げへ防衛省調整 防護体制構築へ",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5panNYdHhLRkphZnF0OW5YcnRrNFJLOW9wa1ZfZGw2dkFRV3dNRmFRbUpwbzVyZEFKVnIzUzBUanV0NGlHR3MtR0VhYm1Uam96T1JId0V0emVWdExkQUpnZi1wdw?oc=5",
+     "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "自衛隊が単独運用する初の衛星 H3ロケットで来年2月打ち上げへ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlVUo2b1hfYWtSLVNPaHpXcm5GU1NtYjRIN2hoZERQUkt1UjhWWXAxVXRMT2hOSW9HUDFZV2w1a0VicVBaSTdoUXJXcVFoRVU3Q2l4bHpuM0IzUkRwbV9pMkl5MFE1UU1m?oc=5",
+     "published_at": "2026-12-22T08:51:21+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "防衛省、27年2月に監視衛星打ち上げへ 中ロの「キラー衛星」警戒",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54d1BmMUdPOFdNMDJaN3VSWVIxbHlOcDVFSmJwS1FtTldOa1AxRGxmOGpBYTdiV1pmN1JDYmV6YUgtZGFKNnJZWDJ3YWotVURhS2thOW5OdWhaWFJNUHBXSkl4MjluVXlhUzdEZw?oc=5",
+     "published_at": "2026-12-22T08:30:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "JAXA、H3ロケット12号機によるSDA衛星の打上げについて発表",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TWTdxSXdYUlpxc0ZRS2xPOW5MWld3UzM5NWhkdWJqNHZXdmNpbVFXazRoemplRVN1N3NnbjZULTg5a3RyNXNvajNjUkdFZkxsdE5BaGhRZ2dGR21pTVYwTjVkd0Q4Z1IxMFRtVw?oc=5",
+     "published_at": "2026-12-22T02:45:54+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "H3ロケット12号機 2027年2月27日打ち上げ 自衛隊初の保有・運営するSDA衛星を搭載",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWtib1hnLUJsaHVQN3dVSVpobFhZbnlrMGxwM3A4YW9FWGE0RlBnVE03WjBtR2JrSVc0aGFmOTlPbEZCWjFzNlhmR1p1eTJDdC1UbkN4RzFlMnJucTM1YzYwRGs5clpfbm5NZFJLUTZqUjVQS2Y0ZFhQbjhrRC1sUWxaby1QTUk?oc=5",
+     "published_at": "2026-12-22T09:56:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "防衛省 「SDA衛星」来年2月27日打ち上げを発表 宇宙空間の物体の能力を推定可能",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QUGxBLVowMExJT2V4SGZvN1NNR0JQa3ZIUkpLNjg5NTJjSGpWSHhnbW5mdmlpS1J5eE16M0MySmRBdk04UUtRNmEta2gwcHRjZUdWaUZ4WQ?oc=5",
+     "published_at": "2026-12-22T03:28:21+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "防衛省 「SDA衛星」来年2月27日打ち上げを発表 宇宙空間の物体の能力を推定可能",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fTFdQM1FQV1dXRjUxdVpiZGRMQW5QMDF6Nk9nZDdYQzdKQ1pfcDV5VHdvQ2owUmJUalNJdDFGcDRIZFF6SndfNDB6ZnJkdDJNQTRJSzJSaHN5ckUza1JXUzZRYWRsb1k?oc=5",
+     "published_at": "2026-12-22T03:28:21+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "H3ロケット12号機打ち上げ 防衛省単独初「SDA衛星」宇宙空間の監視力強化 鹿児島",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OLVljR3JYRnZ1b0NJTkpyVVpqaGFkckVtTUZvSXFkQThUU3ZKa0ZUVTlJRGRjRGplT2wycU4wanpjc29VcFFqSWhBVFAwR3NVQnpwZUhuNA?oc=5",
+     "published_at": "2026-12-22T06:59:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "H3ロケット12号機打ち上げ 防衛省単独初「SDA衛星」宇宙空間の監視力強化 鹿児島",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PRmRTLTl2NkluUktVNDFWZmhFMFVtT0tfaEd2bGh4dGZxUXIwc2k0ZkJYdHR2RWNQbTVLbU90dmZJU3ZrXzZhZUxldmJrbi16aXJsSmV1Z1ZEREJRcnU0UA?oc=5",
+     "published_at": "2026-12-22T06:59:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "H3ロケット12号機打ち上げ 防衛省単独初「SDA衛星」宇宙空間の監視力強化 鹿児島 | TBS NEWS DIG",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FN1NKamkyVXBudUM5bVFsVHRoQlhubUF3RGpxQ19vNXk2X2FtdEtISXZaZnd3R1BOWlJoQWJTd3U4eVdvTWZXWE1GMFJ0SnNSMUF5QUdGV2xqbHVG?oc=5",
+     "published_at": "2026-12-22T07:43:42+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "Ｈ３ロケット１２号機 ２月２７日打ち上げ 宇宙監視衛星搭載 鹿児島・種子島",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10UXM2a2J0SGpGTlRfdllXQTliangtZy1fV0dkODdEenBGM29PVkFYdDR0VU5LalMtdVF5Y2tibEg3NU5YS2dUaWp2SWl1Zw?oc=5",
+     "published_at": "2026-12-22T10:40:00+00:00"
+    }
+   ],
+   "japan_main_count": 3,
+   "japan_main_checked_at": "2026-12-30T01:55:52.365025+00:00"
   },
   {
    "id": "9fcb25ad-0431-4a37-8f67-e3fe20d2a2e3",
@@ -33159,7 +33362,7 @@
    "search_ja": "出産 保守 少子化 女性",
    "japan_main": [],
    "japan_main_count": 2,
-   "japan_main_checked_at": "2026-12-29T03:47:42.918806+00:00"
+   "japan_main_checked_at": "2026-12-30T01:56:33.457656+00:00"
   },
   {
    "id": "1aba2b21-547e-44b3-ba92-55091c4bedbc",
@@ -34450,7 +34653,7 @@
    "target": "外国人への教育受講を求める政府案",
    "judged_count": 0,
    "first_seen": "2026-12-25T06:12:00+00:00",
-   "updated_at": "2026-12-25T06:12:00+00:00"
+   "updated_at": "2026-12-30T00:00:25+00:00"
   },
   {
    "id": "852fed23-14dd-4e0d-8540-1425bfcc9c78",
@@ -34971,7 +35174,7 @@
    "target": "",
    "judged_count": 0,
    "first_seen": "2026-12-26T15:30:00+00:00",
-   "updated_at": "2026-12-26T15:30:00+00:00"
+   "updated_at": "2026-12-29T16:30:00+00:00"
   },
   {
    "id": "606808ab-80d4-4c40-a054-48e9414211a0",
@@ -36174,20 +36377,20 @@
   {
    "id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
    "title_ja": "相模原殺傷事件の植松聖死刑囚ら2人の死刑を執行",
-   "fact_ja": "日本政府は12月28日、2016年に相模原市の障害者施設で19人を殺害した植松聖死刑囚と、強盗殺人罪の死刑囚の計2人の死刑を執行した。",
+   "fact_ja": "日本政府は12月28日、2016年に相模原市の障害者施設で19人を殺害した植松聖死刑囚と、強盗殺人事件で死刑が確定していた男の死刑囚の計2人の刑を執行した。",
    "category": "社会政策",
    "target": "政府の死刑執行",
-   "judged_count": 8,
+   "judged_count": 10,
    "first_seen": "2026-12-28T02:29:00+00:00",
-   "updated_at": "2026-12-28T07:15:27+00:00",
+   "updated_at": "2026-12-29T10:31:22+00:00",
    "judge_version": 2,
    "read_count": 0,
-   "japan_position_ja": "法相は執行を発表した会見で、突然命を奪われた被害者の苦痛や恐怖、遺族の悲しみは計り知れないと述べ、もう1人の事件も極めて身勝手な理由による悪質な犯行だと説明した。施設の理事長は、植松死刑囚が最後まで歪んだ主張を続け謝罪しなかったことは残念だとした。政府調査では死刑を「やむを得ない」とする回答が83%に上る一方、日本弁護士連合会は執行に強く抗議し、死刑制度の廃止と執行停止を求めた。",
+   "japan_position_ja": "法相は執行を発表した記者会見で、突然命を奪われた被害者の苦痛や恐怖、無念は計り知れず、遺族らの悲しみも察するに余りあると述べた。もう1人の死刑囚の強盗殺人については、極めて身勝手な理由による悪質な犯行だと説明した。日本では死刑への世論の支持が強く、2024年の政府調査では83%が死刑は「やむを得ない」と答えた。",
    "japan_basis": "overseas_reports",
    "japan_views": [],
    "japan_split": false,
-   "overseas_view_ja": "海外では、日本で最悪級の大量殺人の一つとされる事件の死刑囚に刑が執行されたことが、事件の衝撃や差別的な動機とともに伝えられている。あわせて、日本がG7で死刑を維持する数少ない国である点にも触れている。ドイツのディ・ヴェルトは、直前の告知や独房収容など執行の運用と収容環境への人権活動家の批判を取り上げた。シンガポールのストレーツ・タイムズやインドネシアのジャカルタ・ポストは、国内の死刑支持の強さを示す一方、長期の独房生活、情報公開の不足、冤罪の例にも言及している。",
-   "search_ja": "植松 死刑執行 相模原",
+   "overseas_view_ja": "海外では、戦後の日本でも最悪級の大量殺人事件の死刑囚に刑が執行されたと、事件の内容とあわせて伝えられている。ドイツのDie Weltは、日本が死刑を維持する数少ない先進国であり、当日朝の告知や独房収容などの扱いを人権活動家が長年批判していると指摘した。インドネシアのThe Jakarta Postは、死刑への世論の強い支持を紹介する一方、透明性の欠如への批判や冤罪の事例にも触れた。インドのThe Times of Indiaは、死刑廃止を求める声がある中での執行だと見出しで伝えた。",
+   "search_ja": "植松聖 死刑執行 相模原",
    "japan_main": [
     {
      "outlet": "NHK",
@@ -36658,7 +36861,7 @@
    "search_ja": "ユニクロ 韓国 売上 不買運動",
    "japan_main": [],
    "japan_main_count": 2,
-   "japan_main_checked_at": "2026-12-29T03:47:08.894194+00:00"
+   "japan_main_checked_at": "2026-12-30T01:56:22.141736+00:00"
   },
   {
    "id": "44d60ba8-520d-45c9-b12e-39a6430f2136",
@@ -36668,7 +36871,7 @@
    "target": "政府の個人情報管理",
    "judged_count": 0,
    "first_seen": "2026-12-28T09:37:00+00:00",
-   "updated_at": "2026-12-28T09:37:00+00:00"
+   "updated_at": "2026-12-29T08:31:00+00:00"
   },
   {
    "id": "ece86235-ef66-4712-ad91-5df8645d5dcc",
@@ -36772,13 +36975,1092 @@
   },
   {
    "id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
-   "title_ja": "米軍がキューバを空爆",
-   "fact_ja": "トランプ米大統領の指示で米軍がキューバを空爆した。",
+   "title_ja": "米軍がキューバを空爆、各国の反応は分かれる",
+   "fact_ja": "トランプ米大統領の指示で米軍がキューバの軍事施設を空爆し、米側はドローン開発などによる脅威を理由に挙げている。",
    "category": "安全保障",
    "target": "米国のキューバ空爆",
-   "judged_count": 0,
+   "judged_count": 14,
    "first_seen": "2026-12-28T22:50:00+00:00",
-   "updated_at": "2026-12-29T02:12:00+00:00"
+   "updated_at": "2026-12-30T01:41:00+00:00",
+   "judge_version": 2,
+   "read_count": 0,
+   "japan_position_ja": "茂木外相は米国とキューバの双方にさらなる緊張の激化を避けるよう求め、国際法を尊重する日本の立場を強調したが、米国を名指しした批判はしなかった。高市首相も法の支配の重要性に触れつつ、情報収集中だとして空爆への賛否を明らかにしていない。",
+   "japan_basis": "japanese_media",
+   "japan_views": [
+    {
+     "outlet": "The Japan Times",
+     "view_ja": "日本政府は緊張緩和を求めながら米国への批判を避けたと伝えた。空爆については国連や欧州での批判、米国内の異論、法的根拠への疑問を多く取り上げる一方、中南米で賛否が割れていることや米側の正当化の根拠も報じている。"
+    }
+   ],
+   "japan_split": false,
+   "overseas_view_ja": "韓国の朝鮮日報は、高市首相が法に基づく国際秩序の重要性を強調しながら、米軍の行動を支持するかどうかは明言しなかったと伝えた。同紙は、中国をけん制する際に法の支配を訴えてきた首相が、同盟国である米国との関係を考慮して正当性の判断を留保したとみている。中国の国営系メディアのグローバル・タイムズは、米国を批判しない日本の姿勢は二重基準だと主張している。",
+   "search_ja": "キューバ 空爆 米軍 茂木",
+   "japan_main": [
+    {
+     "outlet": "NHK",
+     "title": "キューバ滞在の日本人全員の安全を確認 茂木外相",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Y0VkUldldGhBZ2JPMEVMMU14SE5zVTVuTkhUc0U0NWhYdnk5aldsZjRmN0ljWUNSb1FtSHdwSXd1X0FzUW9tXzMyMWJzT1FLQUpCQ0FvSE9Lc096N3R3?oc=5",
+     "published_at": "2026-12-29T00:59:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tek1VTExtdWg4WXUxb3B0SGVTOEdjaTR3YlR6Rmx0ZF9XTFY4R0IwWXpWcUtzMy1UYWFzWmV4M3Q0VXkzSEx3LWhFdERtQ3RYR2tnNkVYUkYyeHNiVG5B?oc=5",
+     "published_at": "2026-12-29T20:36:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "アメリカとキューバ 今後の対話は不透明な情勢に",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrNkhQRXZ3d002Mnl3cXlzR3Z3UnNLcDlCTWFQTU10T2JmNC1hb3RNOFNXNjc5RU1xZXFueEtTbGNuVnRzVW9wQmU5Rk1GVTg3V3hEd3YyMVlIaHd3NGRV?oc=5",
+     "published_at": "2026-12-29T09:04:46+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xWWlPalV5VVplZDFPVG11X2dMaFk3V0h4NHdFaVpSclQwZnUySS02MElMMXNZR3k2WVNBV09fYjVhTmZGaEVoU1FaaEdIREgwbi1BYUlaSGkzZkNfQmFv?oc=5",
+     "published_at": "2026-12-28T07:26:20+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NYTk1azltcXIydmFXbTlJVzd1cFBtd1lQRWZwVnI4WGlKdXd5RlpHRGptS2xoWk5QMFAyZ01wUFV2cXRwWExvUldvZ044MndVTlZRSE5aZkNpeGt4WG44?oc=5",
+     "published_at": "2026-12-28T11:32:01+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aQ0dQNTVMck5uLTR6N2ZDcWV2TmpCWldpZXlpaWVBajNkWXJIUnRURXg1NXptQU5LSDNueXBzZVJvYmpJb1FENExHbURfSkdma2c3YXpQd2tzM21PSzEw?oc=5",
+     "published_at": "2026-12-29T20:10:14+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "アメリカ“軍事施設など攻撃” キューバ“攻撃正当化できず”",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyRzFyaGZ3SzNtaGdkZWRwVzVYanRkd1VYT1M2VEFrekIwdXFENUl0Mi01Y2ZlWnpTOHZtYzJWMngxOW45b204OU8ybDNiU1l2ai1NTlhfMHROWFh5RjlZ?oc=5",
+     "published_at": "2026-12-28T13:12:00+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "“キューバに約50人の日本人 被害報告なし”外務省",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Kbng4WThGdWRZc094NWxtYW9OVVdMUGozZGtfS0REMS1ublFTLTdXTi1MOC1PWU0xaU5LWFpWMTFYOVZnTS1xeXY1T0l6NGZVMGU0LXJYdUZJeXh3Q2lN?oc=5",
+     "published_at": "2026-12-28T08:37:48+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "米がキューバ攻撃 なぜ今？今後は？【専門家解説】",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yUmZ1TVJ2bmJIOUdkdnlfT2tNTDVPaURHUzFLdW5iajhRMENNbzI4OWFjaWNvOVZtVVd5eE5BRFpvSXBsb0NrX2U3WEZTejVEcHdXSU56VnY4V0dSVEQw?oc=5",
+     "published_at": "2026-12-28T09:06:29+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "米専門家「キューバ攻撃はトランプ氏が次の功績狙った行動」",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNkhWSExtNXA5T0laTDhfdjUwVi04TTctWWxRcXlZczlnLVFLa0JvbEpCaTBleTJGNEdlcjRXemZUM3VMeEo1LUF0UnNjWE5QUmdmT3BQdGktNTBKUGJB?oc=5",
+     "published_at": "2026-12-28T14:07:34+00:00"
+    },
+    {
+     "outlet": "NHK",
+     "title": "外務省“渡航延期含め再検討を”米キューバ攻撃受け注意喚起",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IX2ZkUE1YeHJSS3dtc1hYU3VTRW5YT0ZvQWNDUU5HMFV6Vm9IbUdyYWJNeVI5ZmI3U2xDMnlFbUFxa3RRZWxTWWhmVmJLU1pfbko3YVV4QlFQTFhodXg0?oc=5",
+     "published_at": "2026-12-28T14:46:21+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "「国際法違反、強く非難する」 駐日キューバ大使、米軍攻撃を非難 [トランプ再来]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MSFV6SUxndUVVM0FQT3ZDdG01OVU5TlVpRzdLTlprR3NtUGFUTnoxTGE1S0tJRVpQVzV2VXJoVG0zek5PellrNDdPeTZFZVpEUjhpVS1kNElNU2lSa2hQamRLUmlCMTA?oc=5",
+     "published_at": "2026-12-28T11:31:05+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米国、キューバを攻撃 体制の転換視野「軍事施設と造船所を破壊」 [トランプ再来]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LLXdfZjBLdFpGNms1S2NJN2YzUG8tLWhKVlhtRDE5RmxQTU5tWXJ6MDJ0d2s4dXFUamc1a2dZbGpxZ2Raa3JuV0lOWkFuZVJNSGR4bWFocWR2bjdUWTFoWDRDTktOdm8?oc=5",
+     "published_at": "2026-12-28T07:30:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "高市首相「情報収集中、邦人の安全確保を最優先」 米のキューバ攻撃",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MUDNYQUlrVDFSMjdkNjIwMWZvRDczUzY4VnNhR3Bac1IyS0piRjRqVC1rekcxUjkxSGV2YkdQeElhZ0ZiVjRlT2ZZOUtFRWhxenRVNDFoLXBkcm10dmFvSUdDdmJZbzg?oc=5",
+     "published_at": "2026-12-28T09:47:37+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "アメリカのキューバ攻撃の最新ニュース速報・解説",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MVVJpaGJaZ3oySXp1akVGRFRVcW01bFZ4VUZUdDhpcklPMXp0Q0JRa2pkSFRqWTFVX2RKcE9RUzl4b2JlbUpVTENhYnRzVldoR216a1k1QU9tOHVqaHpzTkU2ZEROS2s5WXRnMGg5WTRRZTN6WEpjNA?oc=5",
+     "published_at": "2026-12-28T09:41:46+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "ハバナ港の倉庫にステルス機から誘導弾32発 未明のキューバ作戦 [トランプ再来]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaWW9xOElCTmVFSlRVUWxsaVh3LUUwVGJaeEFRMTFLVFU2ZGdVQTNWcWZoVXJYWF9udXloUXVnTTZ1VDV2ZjV6WXBQTXlCOWhxNmFKZTJWbnhfc093VllYN2ZNVjk0Y28?oc=5",
+     "published_at": "2026-12-28T21:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米国、キューバを攻撃 体制の転換視野「軍事施設と造船所を破壊」 動画",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPREpEbEVkV3ExaDFCQjkxeXhnVzBUN1plTzFVZUhPTF9IeEV5S2NONXgzTjVrS2dKSEIxbUxNNk5URTNBc1dJeGtNbkFfUDJaTF93NTVKb2x5dlhjaEs3dEJWcGppZDh2bmdwNVBDSkc3X2tQN19KdlZvUm1IMk9ZNkowOW0zWXdXNzZKbTF2Vlg?oc=5",
+     "published_at": "2026-12-28T21:22:24+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "【社説】米のキューバ攻撃 「将来の脅威」で戦争を始めるのか",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81TDZXT1dpVF8yWXBYQ3NTQjZaYUJHZVZKeUZoWm9YOWh5UFZuRnZIc0Q5RVRQUTYxdzF6WTM1Mk9EeEc0NUpQazZTOGY3eWNfVGVDUmFKWS1kS1hxSUxaVnluTkU1eWc?oc=5",
+     "published_at": "2026-12-28T12:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米がキューバ攻撃 体制転換視野の他国攻撃、今年３例目 キューバ「米と外交断絶」",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NQm11cUhMRFF4NzZQZWF4NWd4clNxY2Y4aW9WcWZHTnZvRFhmbmxBY19ldTRCNG9LUHdwaWh2VFIyRUxYcl9MRU5nUHB1UWdzc1RERFJZLWtaTHdn?oc=5",
+     "published_at": "2026-12-28T20:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "「聞き慣れない鈍い音が5、6発」 現地の日本人が語るキューバ攻撃",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wSHBFMXNYRTE0cWloS1VEMkZpbW0tWmJXS2VOT2o0dnRGN19VN2NZVklDbnZTNlpoU29vczZLeExhNURldEtXdVU5eksxX0dWYUU5emV0b05vVWdKM1pCdy1FQUFYYTQ?oc=5",
+     "published_at": "2026-12-28T10:27:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "【アメリカのキューバ攻撃】これまでの経緯",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmYzWEhhWFZwUWwxWkNWMmt4RUxkZmc0b3FLUU1FaUx0XzdzY0ttWGNmaFJweDg2bGozc2NpUTZraGtEcUgzY0xkaTF2X1ZGb2Q5NndWR3I3U1d4Y1ZJMXkxMU8ybEpoYWJjOWh6UWkxOHZEZXFVa1A1eS1USmFLYnlRVmpLRDR3LUxBRVpTSGpMNnZ4V2p5RkU0VnZVTmZaRlJJaFItOUItZ3JHZFRUVkVQblctMndGWXdJNQ?oc=5",
+     "published_at": "2026-12-28T10:04:40+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "攻撃後のキューバ、米大使館前で数千人が抗議 米マイアミでは歓喜も",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91aXFKdHBFdjNCaDNvRmhiNWFpby1tNHUwaFIzTThoSDRha0F4RjZkSWFLdkJlWjJUVXNjbUtIckMxM01GSm80eFAxMTVCcEJ6M1R4QmpFekN6RDBiSlZpVnRCTkpfNU0?oc=5",
+     "published_at": "2026-12-29T03:30:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "高市首相「邦人の無事を確認」 キューバへの攻撃めぐりXに投稿 [高市早苗首相 自民党総裁]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ha0ZJWFVPRmtVcnN4YTViSFE4WTFIN2pEc3ZOV1lCRVRPMjVXWUVyZmZPTU9EOW1xa01ycVBmUXV3cnNUWkhCSjZldWNocHhubkNaWmZOLW9yTy1FLUV2a05mNEVJZTQ?oc=5",
+     "published_at": "2026-12-29T06:06:09+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米国のキューバ攻撃は「ジャングルのおきて」 各国から非難が相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdV9FV3NqQ3BSRWxTSTBQM0w0WHE3ZUZ2bmJzQTF2VXJ6ODA2RzNlTkJVMHloUWhUTzFWd2xTM2VobWpOMGJVN1pCRHdrRDVTUU92OFFZZmtHaUtNNmU0RnF4YjVFanM4eVBuaXBnS19CbmZnSjc5OFRXd2ZqaFNiMktfQ2xZcnFhdW5UbWh3?oc=5",
+     "published_at": "2026-12-28T12:44:37+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米がキューバ攻撃 トランプ氏、国際法違反指摘に「聞いたことない」 動画",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oV0p1LVQzcERwcUg4YnlsdW1saXNUb1AzXzFteHhRaExYNjFteWYxRFp6V1VtMllXNUs5eGYxa2dZSmNFbW1sclJwT1AyVXdSdng3UFdWTlB3Z19tVG9XbS0wVUtibkhuSmZ1c2NkTQ?oc=5",
+     "published_at": "2026-12-28T18:40:02+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米国のキューバ攻撃は「ジャングルのおきて」 各国から非難が相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tM0ZUZ012REg4Z1NiWngxOXZnclk0YVpPVzhxTE1zUUsxLUNPeWRCM3NaakFYWloybXFmSUNIRnAwbEJDN0xYOUxuTFdodDR6Tk5jV285dWdEcTJUcEljNENPZ04xSUU?oc=5",
+     "published_at": "2026-12-28T12:44:37+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "円安、一時162円台後半に 米追加利上げ観測とキューバ攻撃で",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SSGdVTEFwMURPcnIyT0pqVVU0QnJvNFBhN2hxNzJqN3kyV1JQMTBPQVdyTmMwOW9xLWhsYUJrRGlGT2lWaUl2X2g1QlRmMlZiMW9CczNjaUVwa3RzV29aaHRVWTJCYTA?oc=5",
+     "published_at": "2026-12-28T07:31:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "米がキューバ攻撃 トランプ氏、国際法違反指摘に「聞いたことない」",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3NE4xdi1uVE1pZUJfSkVaMHVIbXJvUjZ5SEpkTXlZbktMMUFqRlZiLVJ5ZkE1Y0U0ajZZTWFBYWZDVTFsSzMxR3dIUDJoZ1ZDRGs2bFl5WWM1YlFIcThtQjhxTU9ZRzg?oc=5",
+     "published_at": "2026-12-28T18:40:02+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "円安、一時１６２円台後半 米利上げ観測・キューバ攻撃で",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WcTA0NnVDOUJHVTZjYU1hNkZ5ajZ5dU5RSkZxZC1KeGNxX3ZJeDRSazIwb1FlbG5oc1I1bXlLSUx1WFoyWXdjS0RIYmtrSXdDemFGLTBMS0ZubHRn?oc=5",
+     "published_at": "2026-12-28T20:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "「完全な成功」戦果誇る米 攻撃正当化の理由に疑義も キューバ攻撃",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HVHg1N2hDRGNLTjFEclRYZXBzTUdCTlh1RlUtRGkzZmdYbXhSdW9DbVluOFlGRmtZS29RSXl2dWFzTHNyd0RXOXNsY2NiYXBfRnZadVJ0bk1wUHlX?oc=5",
+     "published_at": "2026-12-29T20:00:00+00:00"
+    },
+    {
+     "outlet": "朝日新聞",
+     "title": "（社説）米キューバ攻撃 国際法踏みにじる暴挙",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UZFd3VGdqRTB5blFheE16dmptQXE0MXg3d0g1X3AtSUw1R1kzZW5SN19OSUsyeHRxdnFFQ3FxWnN2Z3lUSkxLYmF3enE3bGdDbkxMU2FWeE1vc0hO?oc=5",
+     "published_at": "2026-12-28T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍制服組トップ、キューバ空爆は「悪天候の週末の最も暗い時間帯」…民間人のリスク「最小限に」",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SdjlXc2xIcDA0MVotcHkxZjdxUkVoLS1wOVBhWGIwUUJpcjl5NzVUYjY5Ymtsb1NQb0NYVExwRUtfbGRGNjRHRTZCRm1FM0FRVzNUT3FMT2JpOTRqR2xxcFhR?oc=5",
+     "published_at": "2026-12-29T00:21:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍侵攻なら「死を選ぶ」、キューバのラウル・カストロ元議長が自身の殺害指示か…英紙報道",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yMXN4RWZZY3hQRURudW1GUl9JWnh0WDZyOUJhb3R5ZlRkdHd2cHJDWlQwOHMwTjJuc3hMN3MxbHFFbUpnTnpiQXZadS1JeHpHWGV3b0twLWpjdmZVSlBWemNB?oc=5",
+     "published_at": "2026-12-29T10:36:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍がＦ３５でキューバ攻撃、攻撃用ドローン破壊…ヘグセス氏「射程圏内にこうした兵器の存在容認しない」",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xYy1VbFVRTGxYSEd4UXNXWTdSQnI5ZGNXczViRDJVMHA1RXFxcGRlLUFyMzFWdGg5dmYyVTZ1Wkp0X2Ztb2NLWWMzOV9WNzMyWExUT3Jfbi03S2dZdG1pNHBR?oc=5",
+     "published_at": "2026-12-28T08:24:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍がキューバを精密誘導弾で攻撃、全３２発が標的に命中…トランプ氏「無人機開発を無力化」",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03djhlWmlITXBhcnlFeXNjV3RXcE5yV2tfMDZqR09VWk1jcnpHUkVqVTRXQi1WZkltSW5iUTFvQmdJc3JXMFUyTEtPQzBLOEF0ZE1sWUYtZUkwV2Nrdm9xRWV3?oc=5",
+     "published_at": "2026-12-28T07:31:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍がキューバ攻撃、ハバナ住民「大砲のような音が聞こえた」「窓ガラス揺れて割れそうに」…米国に憤り",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CbWcyX2dpSWNzY0JBSEt0WkZHVGJRMm1NeFZUMEF0U1VQbWxCcFA1amF3QW9YYUZvQ0Nzak8zSVhVWllHWW9ITEt0UHMwY0l5M3pFZzRmVnppRG1aNjhDRl9n?oc=5",
+     "published_at": "2026-12-28T12:03:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "高市首相、米軍のキューバ攻撃受け「外交による早期の緊張緩和が重要」…邦人全員の無事も明らかに",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yT1VvY1J6OHR4NW1GYjRXLXYzdmJfWi1aMWFmNDVGZkVRa29YOGlMTkwwTTU1V0JiUVVNU3NjNUZyRkhKTHVlRnYxaWdGRVFhWmZNZzR4UEFvLVdJaDhOQ09CeUJnZw?oc=5",
+     "published_at": "2026-12-29T10:16:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍、キューバを攻撃",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94RGJuRHlGRWVwS3BiSGlWRG51S1VicF9NN21RcWltNHNVS1FrRUNUdHFJZkVCd1pfR1BMRDdWcWRVN1FHTDBrQTIyb0JSbUphUDh2ZlVpYWhOYnNraVE?oc=5",
+     "published_at": "2026-12-28T13:49:28+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍のキューバ攻撃、トランプ大統領自身が記者会見で説明へ…ロイター通信",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sallxdU1RRTJrVl8tMnVSQjNaaHRhcVAyVGtBTDRfcjdBVURGSWVCSWlzbkVJc1BfaGZveUhaOUxnaTlqelpWX2xmRk5lc245OTdaRTBNTFpEdTFTSDdXZ0d3?oc=5",
+     "published_at": "2026-12-28T09:34:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍のキューバ攻撃、露中イラン「国際法違反」と一斉批判…西側諸国からも攻撃中止を求める声",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CaExWZlZ5VkhmNk1QRFR5RXlCNkwyOXcwM0xSQm1TaXJsaTNXajVVWlRhdnNqRlgyWlBWcFRrbDdvY0twTGlqVlZlMV91MUx4ZmJ5YndLZnpVVHZmMm43a0hn?oc=5",
+     "published_at": "2026-12-28T13:43:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍のキューバ攻撃で高市首相「在留邦人被害の情報接していない」「邦人の安全確保を最優先に取り組む」",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LTUppbTJvMWJOT2IxRzBtRzNqTEVFcFFySUNQMkJXVW9pOVZKQzRIdzhRUmY3UGVOQ3FRclNqaFBpVE82ZlZ5TXFuVFdERENWbk82WEV0aVNESXRKVUxvMlE2bjVOdw?oc=5",
+     "published_at": "2026-12-28T09:25:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "［スキャナー］米軍のキューバ攻撃、「米への脅威」に疑念…無人機「高度なものには見えない」の見方も",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wU2ZMblhENHI0QnZxVGN5YXpubXlCamNfNWRNTzVnMGhPM2hZbXBkbkdMQmtSdGRobHlTUDhVekJKaHpLZUZGdm4ta3JKa01tZDZRVUFvT0YtWFRCMjdjQmx3?oc=5",
+     "published_at": "2026-12-29T20:00:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "国連安保理、米国のキューバ攻撃巡り緊急会合開催へ…キューバの国連大使が要請",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RU2pXM2xFRnY0VzF0RHphNXMzSG5aeFI0c0NtN1o4TmMtTi1FX180NVctZENjdF9UdFQtd1VHLVJ5cTAxdW5YVVNzdFdNNEN5YW1lS1hpVTBLNXZ5M2tKeEJR?oc=5",
+     "published_at": "2026-12-29T01:41:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "米軍がキューバ攻撃、ハバナ住民「大砲のような音が聞こえた」「窓ガラス揺れて割れそうに」…米国に憤り",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FZzhlNzhrOGR5N0UxZElqX2xKbVFYbFFCSUVUWXlWY28wYzlkMHVncGFlVHF5eDJxcGlZNVZ3TDRhMkRMbjFGSVFabTJRTFNNaTdSTWYyVDlCNDJ5UkF0M0hNTHlzdWNQWWxSSUsxNA?oc=5",
+     "published_at": "2026-12-28T12:03:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "トランプ氏「自由なキューバがみたい」、標的の軍事施設と海軍造船所への攻撃「完全に成功」…ルビオ氏は会談へ",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WNVVSTWVNZ2tYOUkzT0NUS3AySEdUTXd2S1F2aXJXVWdDaERSQmMyVE1ZTnROWFBqamRQczRYTENvMVpSMUxyVWFWRG1BMGdaN2twLXRnRFVRd0NfU1ZkaWlR?oc=5",
+     "published_at": "2026-12-28T15:30:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "キューバ、首都攻撃受けアメリカと断交…２０１５年に５４年ぶり国交回復",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPWXV3VS0tcXRwbXJKMzBRVzFONHRIbnVrWUFGRnZaSFFTUlpaQWVMZmFJTmhGZVR1eGRha2hlRVR4ZG84ZEVYSDM3a3c1NS1lN3hRbDlDalVkS0NuMlB2NnJ3?oc=5",
+     "published_at": "2026-12-28T14:43:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "大統領命令からキューバ攻撃まで３２分、トランプ氏は武力行使を正当化…安保理緊急会合で国連事務総長が米国非難",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxWm0xNHJ3RnBjWDhzRWotTWNnMVVHSGdtZmFyN1hHRkE1Z3dtMUQxMTh5TFZwNlNvQTV2a2RNaS00RzVFZmxaMXZZVXBLVTFuMXkzejNfZHg4YXpsSFc5dDB3?oc=5",
+     "published_at": "2026-12-29T11:06:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "キューバ攻撃で米当局者「作戦は限定的」「さらなる攻撃は計画されていない」、ドローン倉庫４棟攻撃…米ＣＢＳ",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YdTFBTUpkTXJRS3Bzd3NfdE16M0s0MlVNZjI2U0d6SUVkaU5ZM2dURl9wLTROSFhveF9iVDdUMlAwWV9INk9vTGw3Y1BTOU5WeFRsUXl4aUlDdnN3V2tqVF9R?oc=5",
+     "published_at": "2026-12-28T08:09:00+00:00"
+    },
+    {
+     "outlet": "読売新聞",
+     "title": "トランプ氏、キューバ「我が国の国土に対する直接の脅威」と攻撃正当化…報復なら「力で迎え撃つ」",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqZjYwWTBUSVFBdVYwSFpjSW5mX0ZPeTBCejItY203ZkN5MmM0Vk1vVlc1NmJlSlAyQ3Y3RE1kV19xUUx3X210Y3BPUjFPdFJKbUp5QW14QjVGZTFVVDI4U2Fn?oc=5",
+     "published_at": "2026-12-28T15:12:00+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "「爆発音で目が覚めた」キューバに空爆、付近住民が証言 米報道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seXYzdGZmQWRVRWF0eHZGSHBISWxkMG5FLWRYMzBfbVM5RUpDYnlOeHFmUnhuWVdCUDY5UjExWWgwY1FNY0Zkek05TGU0TzY5VlhqN0JXeERrcU1oRTJTNWVTd3pjNW1J?oc=5",
+     "published_at": "2026-12-28T10:34:42+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "米国がキューバ攻撃 [写真特集1/11]",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdFRNT05nUFBEOVRrOG5pWEhoX2F5Qkc2aHhTSXdFZk1NRlFaNHdiRWNsaXdIS3VhR3JCU2h2NXJRRHRNakZNdi11TU9NTU9VRmpYQV9LeHJNWm5TdFpFQVVvckFSRUlpOUVqYmhXdEloUlE1NHo1S19LUWR6T1h0YnNlTmE5ZVk?oc=5",
+     "published_at": "2026-12-28T12:14:52+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "米軍のキューバ攻撃、邦人の被害情報はなし 外務省",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1QlR0MGFmYi1hcTgxaWpBYTJ2ZU5NWE1CNDU2a2E4T1NHWUF3QWNDWTNYNjkxUXpTeC0yUXQ2U0RhQm1LYXQ2dzl5MTV3Q1BBSXhaZkFzZFA1ejNvWDMtOFNtVUVHT19v?oc=5",
+     "published_at": "2026-12-28T08:44:36+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "「平和守れ」 米軍基地集中の沖縄でキューバ攻撃に抗議のデモ",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kWUVMNUhlUDZZMWl2SnVabDVOVnFoN1F1TmZyLXRPUmZCMEJvUm9SOHVGelA2Z1c5S20yRUs2dDdmdlhlQ2xmckFiVE9rOHg3cXJUaTZGNk1KZmpVRThNTEhNb3Q1VmNs?oc=5",
+     "published_at": "2026-12-29T11:11:04+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "キューバ滞在邦人、全員の安全確認 米軍の攻撃受け 外務省",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xM0tVa24xNHdMQXRFel90WjVKRGJOOUVFQ2Noekd1NjdyYVhPMG5XYlByX0g3Wkk1Zl9KZTRRUGthbVpyc0VGN2J4S1ktVm5MQmYzMUdQajdzUmkta2Z2NjY0ZGVDTDU4?oc=5",
+     "published_at": "2026-12-29T04:58:23+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "【速報中】米国がキューバ攻撃 キューバは断交表明 トランプ氏は攻撃正当化 最新情勢",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KS29ad3BLSWVrLUx5aHhpSF9MVW9UZV94VlREM3ZiaGNfMUM1V3dnQkZ2U05Ma0tROVZqa3hNZ1ZDeVhURTBYdkxfY3FGVzF6N0kxZFlhZ2JqRXlmc2l2VmV2bmt0QXNW?oc=5",
+     "published_at": "2026-12-28T08:14:18+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "米「報復せぬなら追加攻撃なし」とキューバに通告 CNN報道",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01M2k2TnYzOTB1TFljbWZDejVsY3pxZ19Hb1BSUXJTeVlfVVh3dlBVVks0aTdNQWNDVUp1RkZoNkVING9ZUmt2X2V6ZDhCOHF6R0pvZ2FvaTN1UlExMEpNOS1tWkNDUU1T?oc=5",
+     "published_at": "2026-12-28T09:01:37+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "またも独善的な軍事作戦 キューバ攻撃、トランプ氏への批判必至",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UUUxjTk5UNHhtNW9OeUd4RmFsR2RCUi1OSnZjTnNnTWxSR2tsSFcwcDhYWlBuaWsyZk00ZnlodlZQcXJkSmxhVkc3dWd1UFpHMEY4TXlZWXlGNFFyX3Yyc1RZcmIxNjkz?oc=5",
+     "published_at": "2026-12-28T11:26:55+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "米世論調査、キューバ攻撃「反対」が58％ イラン攻撃より不評",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90NFVaVENVTHB5Q21IU0NTaW1mcHpPR01mUDVKWUExdExXWVRnSm1admFyN1l2NDY1ZW5hNTN3VHN0cmh1NktnQ2tQeW93VGVyZlBfSVQ4TVFhNFg5MlMxLVJiVXU2ak1i?oc=5",
+     "published_at": "2026-12-30T01:46:34+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "社説：米国のキューバ攻撃 力の乱用を強く非難する",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTmZMYzcxNEYwbUMta3RIbjhYYTlCY2ZPZEtyVEQ1RkdweThsYmx4NHE1ZHJJUE9WaUtDRERNaEwyWE81Z1hDeDR3ZFUwRWlmY3RGTEJLYTJzc1U0Ums5NTJSMFFyYzZT?oc=5",
+     "published_at": "2026-12-28T17:01:56+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "キューバ攻撃は「国際法違反」 国連事務総長、米国に対話求める",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zMkhkZXc1SkxFcmZocEt6OXRWMTFkak9lZ1pteDlMYWsxaHhlbkJjazdfQlJWVFNQY2xVWEcybnhCSlhFQkpfSlMxa0dYa29HWGZHUlAyekhqcWI1STNkSGY5aTFKZkVr?oc=5",
+     "published_at": "2026-12-28T15:32:56+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "米のキューバ攻撃に「国際法違反」相次ぐ 評価避けた高市首相",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjSjNQLXpvUHRjVDdxdk1xLXFQMGJjb2RwVVZEdWNCQTUxZFNJOUpDX3NKcldXYkt1OVIycFgwS0ZvLTVOQkVjajgxN3pyMkRDY2cyaUVmWDg3NWhFOGM1eTEyTWR4ZUYw?oc=5",
+     "published_at": "2026-12-28T14:02:04+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "キューバ攻撃、中露は米国を非難 同盟国からも懸念の声",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XeGYtY1FyWFFheC14TlFCcTlJS20zclpyWGFGQTVzdno2aHlPOFBQZHhmN0thYk5fMlpZNlB4Z2VfY2ExZjVlR21aVl9KUHVyRzZuZmNldVFqZnN6eVk2ZGVaM212M1Nr?oc=5",
+     "published_at": "2026-12-29T09:45:04+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "中国、米キューバ攻撃「強烈な非難」 イラン作戦時より踏み込む",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPcHA3c3daQlpfM1Z2eXVqd3l5WGZhODBrU1c3eFJUUzAtaThRRXFtUENFdXptU0VQR0UyQWhyTzN4Szh1TTdBNFJ2REV2WUJLSTUxZmRWdGxNWGtqUjV5cE1MWk45TWVV?oc=5",
+     "published_at": "2026-12-28T11:59:17+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "トランプ氏「攻撃は完全に成功」キューバを「残忍な独裁」と主張",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93ZThvLUJuQnl6SlBpbVZuN1VoSERkRE1PWlVZZ2J5WHQtYTBLcGI5WUU4M2ZNWTBvUEFxM09DYV91cEdWTE9xZ1NLNVV0VTFmcjkzZUpnUkMzcmpNN29ROEtlTVQyV1ps?oc=5",
+     "published_at": "2026-12-28T08:49:26+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "米キューバ攻撃、同盟国のオーストラリアやフィリピンも懸念",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oaHhXV0VYTmFYQmQyZ3d1X05WUlJDd3NMdnpFcExCbnZZekM1UjFKazd2LU02RndwZ1VQVGtheFI4dWtONHJLSHpwSHl3bThjeExDZ3ZUU0hQUVJYYlBoS194VUFLMDUt?oc=5",
+     "published_at": "2026-12-29T07:37:52+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "中国の王毅外相「恣意的な武力行使に反対」 米のキューバ攻撃",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwNGs3cHVjZXVTZ1pEU3FEdTUxRTh2OFl3MTdtOXY4ZVNtV2UwZURjTHMyLUdPdWplQ3hseFRNcmtNNVptZ3BTRzVHeHUxOGdFbU1hOG1KQlkzVy11NDB1NzdhVUhLU2lu?oc=5",
+     "published_at": "2026-12-29T06:59:01+00:00"
+    },
+    {
+     "outlet": "毎日新聞",
+     "title": "キューバの米大使館近くで抗議集会 大統領「誰一人降伏しない」",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFVUltOEtKNGN6c01Ra25NajVTVWZHeGJydDBfV1k0NlVjR3ltZDRBTUk2WmhpM2FLbWRhTlJTZnFfdEM1RmV0NVhxSGZRSnIya0liRDlETkVIdTBZS3NJNTNRQlFwZ29Y?oc=5",
+     "published_at": "2026-12-29T04:28:34+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "中国メディアが米軍のキューバ攻撃を速報 11月には北京で外相会談、王毅氏「支持」表明",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDlIa1ZHc2JGemVKbHYtUXNJVzNORlozMFpNcjRCRC1jOVVrdWlMWnN3M2ZwSEtDcFZwcHdqcU1IWTZ1YXlqZHhNRDJJM3JsVTN1RF9TemswZ3oyQU9zSUM5bTRLQ0tyU0FGYUtEZTdpUlFrQmJJb1ExaVowQTFld0RLZ2YyUWVYY3ZGXw?oc=5",
+     "published_at": "2026-12-28T08:22:39+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "キューバ攻撃、米軍F35戦闘機4機が兵器工場に爆弾投下 悪天候の中で夜陰に決行",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Jd2NlY0p0U1RQQVFRU3V3RjNFVGdWUFBFcG5waVQ2RENzTGdMR3RVUE1TdG9mZVBxS2J0SHZRV09NSkZicF92MkliWDJGaURvZklDaGhpMXJWUFEzc3UzUk9aMEtRWTdOTU82YXhaZVBwV1FhelE?oc=5",
+     "published_at": "2026-12-29T01:56:26+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "NY円、162円台後半 米軍によるキューバ攻撃を受け「有事のドル買い」優勢",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVTIyZFJkY0JoRDNybU1HVnlnR3FHQWJNSWQxaXRSRkNDb3V1R2NqajdjMV9MNm5tSFlXczVKaDBEYjZ6eFNfZkp3YzJLVkhjU19raFVjSkNOWjBhRjB4VDFjN0hMeHN4cmprVlpfRUNsVm42YkE?oc=5",
+     "published_at": "2026-12-28T23:07:25+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「いかなる正当性もない」キューバ国連大使、米軍の攻撃を非難 国連本部で記者団に語る",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oc0h6aDJoOHBmaFNvZTh5TDN6OXpXelF3dmhiQmEzeUEtRld2OC1PQ3VkR3ZrTnpnNUFHYjR5UE9SSnppaFdlSW9Da0FkNFRoeHhrbVdCVFlPcnZqYWRNcnI2VGRhWG41U1lkQ2R3ZzR6SWRzMnc?oc=5",
+     "published_at": "2026-12-28T21:58:03+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "米軍のキューバ攻撃、悪天候の未明を選んだ理由 情報の契機は1月のベネズエラ攻撃か",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tb1g1LVlVOFNTQ0tMcmlkcXlzSVZZTzlwT1hWMFNpUFVqSXl5eTByZlRBY0o2enc0UGtuLWdOQnNnd2pKVjFza0hFOEJBU2MwZFp3RDJOMU1TSzZ4cVhEd2ZwU0tUMnVEMGRoT1JhbEg2YURaalE?oc=5",
+     "published_at": "2026-12-29T09:17:41+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「キューバ当局関係者らに深く感謝」高市首相 邦人安全確認受け、茂木外相もメッセージ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUERiQzIzVEdJYkh5Q2RCaUdNUld3R3cxb1lqeFFGa2pFMWxScEY0TmhEZWdzUDNUU2dPc3hMREdVSHhrM2NkakV3S2Jqd3diWEp2UXhjNWNNTkF5cndvNHQ5RWJOeFE4dlV1LTVGMFUzWmdrUHc?oc=5",
+     "published_at": "2026-12-29T03:12:44+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「最高の大統領」と祝福、米南部のキューバ系住民 米軍のキューバ攻撃で体制転換を望む声",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lNGpBLTZJOWRVLVpMYmROU1FSdzB0TXpWRUc1c1hwbFBZZ2thN01CQlVfbXZOY1hfbmpTbjU0ZHhTRTExVHZOTUZQTU9SaTdLLV9qNW9QeVlWUElKUlFoOU9IbFpBODJSaHR4OTN0bWVYZWNBcmc?oc=5",
+     "published_at": "2026-12-29T04:04:51+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "NY株反落、174ドル安 米軍によるキューバ攻撃で投資家心理が悪化し売り注文先行",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96U1NXeVdsVFNNTlY0UW04bi1uUWlkQnJLZ2ltV1pmaXVrbWdQLVpOVlhwbjNyOVJtQUVMU0ktTWlreWJaWkFLbHdNeVZCa0FwWElBNzU0Uk5xU2ZWRVRpN2thX1A0Q1dmanpNNjRGQ0FTdDRMY1E?oc=5",
+     "published_at": "2026-12-28T21:46:45+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "茂木外相がキューバ攻撃で談話「外交による緊張緩和が重要」 攻撃への論評は避ける",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzlHajVoTVVtY1cxSTZrZDN4U2o3MVEyWDRVd2RVUTM2VU9mck5sQlh6SElrLTYxZnlkci1qZVpCZ2JlblBHM040MVdQS0FKM1V3Tm5Pc2F2M190NUhwUW9BTWF5NHJvcnIyaGVYa3VGT01QRi1PckJqNHRISlc4OERNNVRqZFFSMTd4WQ?oc=5",
+     "published_at": "2026-12-29T09:09:04+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "滞在邦人「約40人全員の安全確認」キューバ攻撃で茂木外相 「邦人保護に万全」",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9STHFzLUgtT1p0Smhud0dwakcxUEZQY3o0WFZUZ3hSc1ZER05ndzh3cW4yalRYNThYOUpQTUFqcjFJaXhtX3ZmY3VhS0ZOR1BmZlQ0Tll4S2Z4dllGX2p4V1Q4TFdNOENRREY1aE5UVEZGWUxNVXc?oc=5",
+     "published_at": "2026-12-29T01:18:21+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "茂木外相がキューバ攻撃で談話「外交による緊張緩和が重要」 攻撃への論評は避ける（写真・画像 1/1）",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGttd1FNSUpzel9DbF9GSERkX19VXzAyaTB1NThVZTZyNjUwYUtLU2M4RnF0UWlYSUM3SF9kRFlXYld1b0VEVFJETHFld3FnNFZhLTBzMGhzUFF6WXo0MUVtUXROWl95VG5rU3pWMnZHZ2JoclVHbXFuX21zT21aV014RXdvWXdYaE1WeXV4YVZ3bDFEQUJ6dlBOOG5vSkNIUVE?oc=5",
+     "published_at": "2026-12-29T09:09:04+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "「いかなる正当性もない」キューバ国連大使、米軍の攻撃を非難 国連本部で記者団に語る（写真・画像 1/1）",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLV94RG1ZaHNudndtczNxNU1oREtjbV93NTRyc1pMUzVWSDBCSmFfRHBXZUxlRGFZZEJzb1AwNFNFMC12eVZsNEJzTDZUcldQZWRydl93dm5RWV9YM3lSOFA4YlJ4dEtWLXVzeFN4UE8xazlNWmdUWkpRTkFzLXpWTWxZcllUeG1JbWd4cE1CUml5dXF6SGl0ZDU0WVhhUzNyM2c?oc=5",
+     "published_at": "2026-12-28T21:58:03+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "米軍のキューバ攻撃、悪天候の未明を選んだ理由 情報の契機は1月のベネズエラ攻撃か（写真・画像 1/1）",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcktJMlZ1S0FiSm9WaEFxbmhqNkE1R0FSbHFDZ3g1VmZOenZtQmRiQTJjTHM0cG5CQjlWc1BxZGxUc2F1ZTdQSHFRdmFfa2dSdWI3dkVkTnJBR01WUmROMk83YlllcDZpcC1DakdvVXQzXzA2TlBfUFFKaUJ1ekdSRGp2dDROZlJrTXpmaTY5Mlp4NDJITDFqR09obkVIRHVZeHc?oc=5",
+     "published_at": "2026-12-29T09:17:41+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "トランプ氏「自由なキューバを望む」 体制転換に含み、ルビオ氏が近くキューバ側と協議",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZm5MYzhTTXVNc0Z5bVVZYy03MzEwdDIyU013bUU4QjZGOHhGWkZlalQ0R0hpOGZNRE1IX0xnYl8tWEx3OXNNMmRxMGJZWFVsNkNNWk9KbjNxSkZ3aFVHelhFMXZTR1dGb1FMWjBXUVlQd2wxVEY5MWtXXzlHOVVORDRRaWdhVWxJaW9SSA?oc=5",
+     "published_at": "2026-12-28T16:30:08+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "【動画】米、キューバに精密攻撃 トランプ氏「ドローンやミサイル破壊」、反撃なら拡大",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHNXV2RhbDRYTmV1Uy1jSklCVUJCbTR6bzk5WUo1ZUFRUXFKWEhTaW9abVNudlRSNDJ2cWdGRU1OaFZmc1ZJTDFzbldXeVEzT0RsYy1qVl85UlY0RVl5c05BTEhRM0MyU3YycWdDdGRsRzJuVG1CXzdtZVprTVEtbGpOaHFYYWk4ZG9JaQ?oc=5",
+     "published_at": "2026-12-28T09:11:47+00:00"
+    },
+    {
+     "outlet": "産経新聞",
+     "title": "トランプ氏、モンロー主義強調 キューバ攻撃正当化、「外国勢力のスパイ拠点」とも主張",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXIzZ0lXOERKSnk3dGRBSTZLeDRZeE1ZbDRyMUwwTjZPWEMteFlQVy11Vzcxa0IwSDh4S3A4eHYteWI1X21BV3EwNS1yeVdfVGxqbEZ1OU1oQm5ucktFbEhIRnpmcXgwdWFmUTM5MFoySU9STUNpU3diejRyMC1hV094OVRYREJmbjlfaA?oc=5",
+     "published_at": "2026-12-28T15:24:51+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "キューバのカストロ氏、米軍の逮捕迫れば「自身の殺害を」と指示",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IT3BRbnFBTGZSQWtUbFR6WWI5U0VkU01HdThoZUdNcTBaVUNJbkcwUDBLMC11QkI3NElpZUs0YUMweXNmZkx1X3BJQXVNbDdrMEZkV2t5ZlJUS2xMcURMWS15dFdrLWtERFFibg?oc=5",
+     "published_at": "2026-12-29T17:01:25+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "米国がキューバ攻撃、軍事施設など空爆 トランプ氏「報復なら反撃」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16OW41V19QeVlTVlhaVEtZeURONXFwbjdQNmJDaFFWaEx3OEdINmN6OWN6ZnU2QzRtQldWZ2taWXlrMmVpNlRPakpRNHJfdFdQRkFUajVJYnNGWGwxUDZlbTU2V2tMWEhmVVhLRA?oc=5",
+     "published_at": "2026-12-28T07:45:05+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "米軍、「週末の夜中」と見定め32発空爆 対キューバ作戦にバンス氏は距離",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhNTJqbVJRQUZZN2hhNU5nbVE2UDFybVY3MURrSWc1YXAxMng5VGx2THlFVFJaV2xWYUh1TnVubEE2NmVtQW9nRV9JNUsydVhZUm13SzdLRUhjdkxUd3laRjYwZjc0MW9ITV9EUQ?oc=5",
+     "published_at": "2026-12-28T21:08:58+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "上海株寄り付き 小動きで始まる 米軍のキューバ攻撃で先行き不透明感",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9US3BUdV9lbklWLTZzS25LMTFNU3NxZVVBSDUyZFpLcVp6elprcjJvVTFmaVR6SEJEX0syazVxSDF6cUt1RDhlQnUycjlrQmhKdGtBSkZoc0p1dUZ6TEJDcUJ1ZXdOaC1MWnp5SQ?oc=5",
+     "published_at": "2026-12-29T01:43:50+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "米軍、キューバ首都の海軍施設を攻撃 圧力高める",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nYlhpMnVlY0xzaVB0VGZ0NlMwd0Zwc2hGR2RUZWk5bnJFRGpSekl1VFdZLTZkRUlJU2xqZC1iMkNVbks1Y2N5RFR5UjlIai11TExvVGw5VzlZZ2IxeTdkb3VuQ3dHQ2VhbDdpZjFRaUJtdUtVQlIw?oc=5",
+     "published_at": "2026-12-28T09:52:19+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "米のキューバ攻撃でハバナに巨大な火柱 未明の首都緊迫、市民ら動画をSNSに投稿",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iRFE0RWhOTVh4R0xCRW5hdndHLWJyRDdMUGNSVzA2dFdsU1phcVRSREhfRF9oSzJuRE03Q0x4bElYVncyY29iaVFqNG1ILVd2U0tyaE9Md3NSd1gySmNSbXR3RlE2d2tibFFtTg?oc=5",
+     "published_at": "2026-12-28T09:58:16+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "今日の株価材料（新聞など、29日）米国がキューバ攻撃、軍事施設など空爆",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVDZJVVBIdTRwcWRORVlMeXNuQW1Yd0dmU2ExV0JIYkdKaHZVaFFXNk5GN0lTeWxScXBEY1NUb0FVNDdobmNyMTdES2VOcXZHREh2NlVsSjE2YWxoMUNvaEZwbFhsR1FsMW1oaQ?oc=5",
+     "published_at": "2026-12-28T22:05:59+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "トランプ氏「キューバのドローン兵器能力に衝撃」 攻撃を正当化",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wX3JKWTUyNEZqTEpUZ2FxZGdib3E4c2E4OEgwM3d5UmFWcjdwLXdMVXU4UVN2cmpwMkRjaUl1X3JfeXpSN2puakk3eVdmZXA0N0w2NHN4a2l1cnMtdkd6Z1RfbjNZRlFtWFJaQw?oc=5",
+     "published_at": "2026-12-28T20:07:49+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "キューバ滞在の邦人、全員の安全を確認 高市早苗首相がXに投稿",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WXdSbzNQMVF1STJILWhZWmR4bmNpMEpfck5zNU5xWkJGTk0tcHBRWEFnMUp0WnRONEw5b0NvOFNNcGZoYm9IZGhOZFBUQzM5bkZHcDd5dHNXbWI4N05EdHRROHpoR0VxTzNDRA?oc=5",
+     "published_at": "2026-12-29T01:30:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "兵糧攻め1年、細るキューバの反撃能力 対米の国交回復は11年で幕",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Td0YzRjJnUF96SmtXY3ZCazc1anQ0djFoLUg4WUtUUFZFazZLV2NmSWFERXYwNXJBZHMwUUk4Y0NsMFN1THoyOHNoNHhVTV9raUhNLXBZcVBSeGFIQlV1WUhoc2VvZl91NTB4aw?oc=5",
+     "published_at": "2026-12-28T21:30:32+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "高市首相「早期の緊張緩和を」 米キューバ攻撃、国際法違反は言及避ける",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YRHhjMkJWUkM5bzdfbV9UZ3pjYmM1dmRPWWcxejdUdWY0aWtCTnpza0lqNlhaVkVEU2RTbERxTnd5RDdMWXlTNzZwcWNicER5NnJWYWltekNaaTF5VkhqbVp4SmpJeVprZnRHcg?oc=5",
+     "published_at": "2026-12-29T09:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "「キューバは残忍な独裁国家」 トランプ大統領のSNS投稿全文",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yWFJrY29pa0lCbmRJd0dCSmlsNEhJTy04aHgyM3ZrcWVsc2FTN0FpSloxWFF4cXd6SklzVnRFQ3J0TUh1MHBaZEQ2QTV1TzdnZHB6dGxaMXpucG42a0d6Yzl0SGlLUk9NT1pLdw?oc=5",
+     "published_at": "2026-12-28T08:59:20+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "キューバ攻撃、カリブ海に強まる警戒 メキシコ「武力行使は断固拒否」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RaHBBYklCb0VtYTdRY002TXVVZWt4WFpyZHI5SzFpX2Vac2U3SEVmeWFYNUNXbFFfc2c2Q0NDLTc4aEJuWWZkY1F0cjZoR2o0VHdfYk5Nd3B5SGNGZ0V0X2tYNHNSV0lEcjdJLQ?oc=5",
+     "published_at": "2026-12-27T21:07:40+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "米キューバ攻撃、高市首相「情報収集を迅速に」 邦人の安全最優先",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XeEV5THVUOHlBLWpWYUg1a1J3RkVxdmR6RGE0d2JVWC1ibUFCXzJUX0stLWl6eWp1bG9Ca1hYVksxdFczRzlqeWVadS05aHozS1hKaVNaQlFfTDhmV1A5Tmxfc0pqRlVCOWI4Vg?oc=5",
+     "published_at": "2026-12-28T08:54:55+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "キューバ攻撃、見送ったカストロ氏拘束 トランプ氏「まだ第1段階」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Fa0EtWkpVM2pnV2NpbEowZlBGZ0VKM3JEMEdPY1dHRDNQTTBfcU14SGJCVWZnMG9tSkpNeGJyUW5DT3p6SVIzVk9HaGVNVWFTWHJqZkMyUWNNVnlXQXpWWFFRcldtTEhoWHMxUw?oc=5",
+     "published_at": "2026-12-29T19:54:34+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "トランプ氏、キューバ攻撃を米議会に「事前通知」と主張",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZWk51M0NvRVUwSnFyLXROaHNnckxTLXljUDVybW5YNElPUWFVM2FrZTBDRG1jNGhJdmVsTk56S3pJNmRRM2hRbnZHZzMxb2dScHJWakVCbE1RUXJYTEZVZWxYVjdYUm9vaWlETQ?oc=5",
+     "published_at": "2026-12-28T19:24:22+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "米識者「キューバは27年1月まで抵抗か」 米政権は「イラン教訓学ばず」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PUUc0anlhWTFVd21Cb3BkQ2FzRDlkSDVpX2o1aElIbmN6QUhRXzk1SnJfQXZ0ekVTaFFtQkEtbkRJZ0V5Z2lvU1FpZDAtc2Ixa2NoMUxMQ2J6QnIwSHplRTU4SVVYTzU5dHk2OQ?oc=5",
+     "published_at": "2026-12-28T20:54:19+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "キューバ攻撃、トランプ氏の無理無謀 世界に3つ目の泥沼戦争リスク",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLTXYxMFlRUjEtYjBDRXpnbzgyWVJkY09tTFRFM0NILWkwYlFVRzhTZ3lEeEVMaXBZRTlZOS1QRmZYZzRZdFN3RklqSkhUMnlqdzZVYWxfNHpseWFsbVlrd2VSYk9Fdm5nNmx5Mw?oc=5",
+     "published_at": "2026-12-28T20:00:00+00:00"
+    },
+    {
+     "outlet": "日本経済新聞",
+     "title": "キューバ攻撃、アルゼンチンやコロンビアが称賛 中南米で賛否割れる",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEUk1UaGdZMHhXcnduSTc5YU9Eb3Y2VWdvMkY5WWhlRGgxX3g2VFhuSHdOemFpVGJaMlkzSndUNWxuSGZXaXBPSElQZi1Md2t1N21rcmtsQXFybFNJenI2Mi14eU10X3NNWVU3Nw?oc=5",
+     "published_at": "2026-12-28T20:57:14+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【解説】米軍がキューバ攻撃、目的は？ なぜこのタイミング？ 今後の展開は 明海大・小谷教授に聞く",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFhXUFFXeW5YbUptaVJnb1Yyb19MMmFqTnJhd01XalMzcnRybkxTM0ltcVozdTU1ZUZJbWNiU0hqN3NLWXZDTl9EaVdTbWlueW1sUFBweUJHQnJJTzhfYXp0ekpZSTBCSkVFdTEwSmI4TGg1TWtWUzF4TWlBUk9OMG91eFA?oc=5",
+     "published_at": "2026-12-28T08:54:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "トランプ大統領「米軍がキューバ攻撃」発表 攻撃の目的“キューバの攻撃用無人機とミサイル計画の排除”",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUo3WW9yTHV4WVVmQWE2SGd3cl9ubkpUT3hwY3NjY0FhMnplTVc5NWZpNk54bWdxRnNrUGZoSm13YVlqQTR3b0J1aEd6Z0pVMno0MDVzNllWWlJMTDJzYUoxQjJmaHBKNjVybXJKZTdjRUNxTmNRVnNWdTQyN3dsenpCdG8?oc=5",
+     "published_at": "2026-12-28T07:43:02+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【速報】トランプ大統領「米軍がキューバ攻撃」発表 「多数あった兵器は排除」（2026年12月27日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcldoOEpVUkVnQ2FVNWlFQ1BLV1RaVzhkVnFTc0ZNUzJYaVdkN3ozYUw2c3RlQWlaSGNEMUJ5NUZtRFoxbUp3ZUhYZ2w5RGVtTG51MWkwLTNrUDN1OWRpb09VdFFMMmdNNFJCakl6M2pBM1B6bGtXR000T1FlTWlHOXhwVmY?oc=5",
+     "published_at": "2026-12-28T07:33:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米軍がキューバ攻撃 トランプ大統領「完全に成功」と強調 対立の歴史…かつて核戦争危機も",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2o2Z0lQdWVaUHk0ektYckhxbU5zYlBiZ2tlRHB6enNudUpSbXdEcnM1cFVHd29ZSEdQWUxDSzVMM0J4S2JoU2tBUlo1Wks4Rlk5SDZmNk1Tc0ZuY3h1RDJWRDFyZm53bHV6bDNHekthQ1poS0x5SExlYVU4clpXdUcyTWY?oc=5",
+     "published_at": "2026-12-28T15:23:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米がキューバ攻撃 現地の日本人に「被害があったとの情報には接していない」茂木外相",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00VG9kOHpLTnRUWlA2NXU2cWNKejVsdzNGVmtTRFpLd25mYVhNbFpJTDcxQmV1MDhJeXJXT2RGY05zd0pRTkhaMmJLdkM1QzNtblZiMnFtZ0YxMWNRVDFvYkJHaUY2OWJxUWFBZVBXb3NRS0JBR1pVY085cmJxZw?oc=5",
+     "published_at": "2026-12-28T09:01:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米軍がキューバ攻撃 目的は？ 米・ワシントン支局長が解説（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVN0YTZoSDdXOGxrNmFtMXNncUJvZ0gzSFQ3SDBnU1JLSjhmeWExWXdUM19hTHZtX25NUGhiX3FDYkJZQ1pCYkxqbngyTGVBcUhWN0E0WmxfT1ZuNzBOS3J1ZnV2cVpxb0UybVpLMVdKRVZKZHBteklEcGRCTGlScUpmc0M?oc=5",
+     "published_at": "2026-12-28T08:16:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【米軍がキューバ攻撃】トランプ大統領“ドローンとミサイル計画を排除するため” キューバ側は反発「あらゆる侵略を撃退する準備ができている」 両国の対立の歴史（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2tuVjFaSTlnZzNrZlFPWG9GbmZkRUZodGh3Yk9iZ2g5SjVWRnU5WWhpaUdrbFJZZXRCaG55UlJTV1B0QURUSUQ2ZUZkWUNFWHJFXzJXM1R1REltZW8wMXUwWXo0VmhkRjhiclhDUnJsZ3dQSXBjRWN2aUZxRnBYckZTbVk?oc=5",
+     "published_at": "2026-12-28T21:11:00+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "外務省 キューバの邦人の安否確認中 約50人が在住（2026年12月28日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEhFdU5jYWJ2dWlNOTFNbVFnQ1Y5Z1o0WkhPaUFxczhIUm9kSU5ESzd2Q0RnMU1KTFJ6WDdnWlhfV0R2Q0FyNG9VSE9tR3VTSVg0X1NydFVGcnpSVG15ZFdja1RpeXRWVDRuZ2VZR3o0ZV9qOU83S2dUNWk2cjdMN2ZCaTY?oc=5",
+     "published_at": "2026-12-28T08:52:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【動画】アメリカ軍によるキューバ攻撃 トランプ大統領が会見（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeW51bFg2MFpUVlk5RndKcnJtRzkyLWV6V09ZMlhRMTFXUTRiOXIzR1g3aFFwRVJPT3haQ0NKSUhibUoyX0dtUjdKQUU1UFBqdXE2bTRKZndNUTB3bXBVNzdfb3pmTnZiZUFfMTQ4dXFtUmE5dUczc0ZoSnNzeU9kanJURS0?oc=5",
+     "published_at": "2026-12-28T15:25:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米のキューバ攻撃 ロシアが強く反発、イランも批判（2026年12月28日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2lzS3BhNUdrcGJvWEgtdkQ1VEpib1d4ZnRVRGF6RS1WT1cxa1ZCQTcyWG4xQU16cHZWUU5LU1dCM05ZZDI5eGdKMURxaEdrc29JeXVfbGEwU0RxVHlqUlJzbnBYRVFTMy1sLXdGbXpZSXRDQnZETDltTUtRR005MlNrZkI?oc=5",
+     "published_at": "2026-12-28T10:35:04+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "トランプ大統領攻撃を正当化 キューバは「直接的な脅威だった」（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmNCNFBwMWFsT1p3ZnI2LVRQOEpjRjdqQXNwa2VjVkVkOUZpMWhDMUVVVFJOOHJfcWx4SkNxNkdsVDF4bWotQVpOckxVNDVzdTd4enowQVBjU2t2SWRMVGNQTlE3NWlkZE5kaFZxR0E1R01qVFFNSmVHVTBwcGFyRlVGVHk?oc=5",
+     "published_at": "2026-12-28T18:43:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "アメリカ軍がキューバを攻撃 トランプ大統領「攻撃は完全に成功」「反撃に踏み切った場合もはるかに強力で激しい攻撃が彼らを襲うだろう」（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWkVyeVNvMER6bV9nUk5PdVlMMklnQXUzWWpsa01ZNXF2cjVYUkgtOUZrSTl6WXdXX0RnRE1qYnd1REd4SkhlT09oTW5fSXF5ZnFzbWo5eTlpMHpsWTFDbUdzRW5PWFNGT0t0NEVaUDNkalV4STNQUi11R0hBVFc5YTB0Nmo?oc=5",
+     "published_at": "2026-12-28T09:34:02+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "【解説】トランプ大統領 キューバ攻撃 タイミングの背景と踏み切った狙いは（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZU9jRkRBRGhJYWo5QkhNWVpZS1I0WkVSM0pxa0IxOVRhaVVOMnFJQkNGVl9Udzl4UG5wZXdNSVVSTHdtX1p4NnJwN1FHREZSVU1MZUJvSkdnMjVoaXVLUzFzY0VMLTRzUWlDcXdxOS1kUWZUSkN0SlprdFEzQWV2UHNGUjY?oc=5",
+     "published_at": "2026-12-28T14:27:02+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米がキューバ攻撃 米当局者「攻撃は限定的で更なる攻撃は計画されていない」米・CBSニュース（2026年12月28日掲載）",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlJLOVFUY2V4ZzNWRmJqMHJBa29OOE1tTF82Q04ya1BQejc5Q2tCYk44S1dObVVaS2RCU1RsYmc0LUM2SUhhajZxR3Jfa29ic1lDNWJYQXZwQmhtdnpGSTU1VURVMV9DcTNHOGpCTXdySEdiZ3VfTVNxNXdsOHZaQ3BNR2E?oc=5",
+     "published_at": "2026-12-28T10:34:02+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "トランプ大統領 キューバ攻撃非難した仏マクロン大統領を揶揄（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaW0xdlRvVXF0NU1nSmZ1TVhSOHdCakFLdmVJdi15eTdBWHhFWDZkMjBZa080Rjc4Y1hoSzJjNTludmpBUktTYVJxUjBsWmxVYjhwa3RCY0lZOFZKR01nRFBtVGVxbmFIODZRQl9FMVBXMEM1em9jdUhXRzBnY0h3WURWdEg?oc=5",
+     "published_at": "2026-12-28T20:22:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "米のキューバ攻撃 ヨーロッパ各国の反応 仏・マクロン大統領「国際法違反で遺憾に思う」",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU01SX3FXY3EtTTVDb2RyMmpidGZIUkZRQ2g0SVVIUGpyQ21weWVXNEpVbnlmSmhJTmZBWXVRYjJzYzluLThHNi0wOGNPWmtOTWhteDFBb3p3eENqRFFNQVpmUUVxakQzNk5SNnpGbGJNWVQ1Skd5NFQ5ZWdScl9EZ2x5ZnM?oc=5",
+     "published_at": "2026-12-28T14:04:02+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "トランプ大統領「直接的な脅威だった」キューバ攻撃を正当化も 政権の説明に複数の米メディアから疑問視する声",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWE3REl3M1VPeEV0OWZIU0M0eTh0dFhMUTJTdzI4UnZiQlRCYTNjM2pRRE1xclZzdGEtR1lKRzFWd1NKeFhmR1c2RHh3VFV4TkJyejVBY2RJNmV0bjRMUVAwWEMyellGOXMtVDR5bVB3WVpQUE0zeWpTak1zd3N5UGtfRW4?oc=5",
+     "published_at": "2026-12-29T13:53:02+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "トランプ政権による攻撃…キューバ側「侵略行為で正当化できる理由はない」と強く反発",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnI3S3g1bFRLN0VhaFl2MG1vdVFlQzl6NUU0N1MzTEFFams0aDVkTks0YUlJbll4WHhRQ25kOTJ5SktaQ1k3YVRUUVIyTVpHU2QtblpjR3lWVjhCbjh2Vy1nQ09RTkk4VGZYTmdPVFduLVF1UmZ6d2U5YzUzTHNnNmc3Mm0?oc=5",
+     "published_at": "2026-12-28T11:09:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "トランプ政権による攻撃 キューバ大統領「いかなる侵略も撃退する準備ができている」と強調 「軍事的エスカレーションを避けるために全力を尽くす」と言及も",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMjF2a2ZGSWlWa3ptWE5CdjI4Q2w3OTFGT3dsZG5kWHhlYjVSVW52YzBZOWVyLUNkNUFwLTA1SkdmWnQyaTVCYmlld2tSbkNoaUN4WlVHYmx1Z0hERk1lNDZpOEU0MDA4a0w4LVk0RjQ0TFVUeGJ4bEZEWjJTd0tyVkd5cGI?oc=5",
+     "published_at": "2026-12-28T13:09:03+00:00"
+    },
+    {
+     "outlet": "日本テレビ",
+     "title": "キューバ外相「アメリカとの外交関係を断絶する」と宣言（2026年12月28日掲載）｜日テレNEWS NNN",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXVJUVh3QXJJV3FuOTJkb3RRaDdvU24ybzdBWU9qS2J2QnFpRGNmdjFUSmM0aUVtTDNsNmlPbXd3emdSVV8zYUhTWENOZ2p0MkFUaC04VG1JQTl4SFNTZ3c0bi1xeVptc0JaWWl3SnptNV9zYUg2c2FMNmZ3cWc1dm9tV1Q?oc=5",
+     "published_at": "2026-12-28T16:04:02+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "日本市場、キューバ空爆限定的で株上昇へ－円は対ドル163円に接近",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83N0JRbFdHWVhTem9hQXFlZDRoV0I1T0FiSGc1MkpOMGZueGFCSVdCclZyOFY3X1Q3NWZCOHlqR0ZFSkgzbnMwRkN2NTZiLU9aT2swZS0xSnJCaERjOGlrLVN1a2szOVU?oc=5",
+     "published_at": "2026-12-28T22:59:32+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "【米国市況】株反落、AI半導体規制とキューバ空爆が市場を揺さぶる",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SZG56VGh5bjRoM2daeWtEM1E1WTN6cTRjY3hPTjhkT1pVTFZGTE0xV3BVdlZQMElMWDNodEpWbmVnWWh1TmEtanJlQjliQi1icEhFT3hTZ2VMNlZvTFZNcEJRbThlUVE?oc=5",
+     "published_at": "2026-12-29T01:31:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "米防衛関連株が上昇、キューバ空爆受け－クルーズ船銘柄には売り",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xSEpISnA3eDJ4M2Rjc3p6M0JTaHJCX093VFl4UHFoQnEtajdLQzI1WF9yVUZoVXQ1Um51cTN1azB0WUdhNzMyQXlhVGdKN0dmaTZ5T29OaHNhejhadi04bUhrczFseUN2YWlzT2oxQ2FaSG5Q?oc=5",
+     "published_at": "2026-12-28T22:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "日本市場、キューバ空爆限定的で株上昇へ－円は対ドル163円に接近 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBETVE5Y3h4dlA0cmZFcHoxTzhCMUU1R2RtRmc0bDhab3JxSHBTTjQ2b3UyMHlTQmVpZ2tDSHhFVDhPcUNvNWhDbTA2NFhJMWJYYnRXdEozb1d2NFFva1JseVRsYUg3Q2JnZUZMbmhCMW5OdGxkZWVaM1I2Vk0?oc=5",
+     "published_at": "2026-12-29T00:23:36+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "米国のキューバ空爆、各国から非難相次ぐ－中国「国際法に重大違反」",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrdXdEcGVkTHRxTkRUcVNXVUkyTms1UkUwZlpQUUtia2s3V2NTQVZTVnhPRlBDVkp4b244aHRFWkFWd0FSaFQ2aVFWNWZrMmZad1Q1bUNHbkhjd2Z2UldDX3ZSeS1fb0k?oc=5",
+     "published_at": "2026-12-28T13:14:12+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "米国とキューバ、介入と対立の128年－空爆で迎える新たな局面",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ubTQtWnlqRUhKRmJ4T1NtNl9JUVFpMmlEMHBUQVhBOW52VHJHMzkzQUhCdDJqaFlXQ0phenZFRUZkajk5Uy10N1B0cHNOQTNITmY2TlAyQVhUcXFqNGQ4QlNlZFlxQlE?oc=5",
+     "published_at": "2026-12-28T17:18:49+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "米国とキューバ、介入と対立の128年－空爆で迎える新たな局面 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ1c4bGpMb2J0RkY5VEcxRWxTbHZ1ci11a25ndFljei1jc25oMkhTQWJQRnpVeTg4UXNSYkc2SU5ibEVoakpDZDVxTjN0WmwwWFBFZmE0NGJqTTZUT3VWczNEYUd4TktpVmp5ZE5MUkQ1bGs0OXBQeUhYenBWX0lDMEdMdk0yWmw4c2NDT1NTWTROLWtCYjZvRzl2V2VvUzdvd0xhdmZUajBfZHRjMGN4TTZrN1lZc2gxeVVJbzZZR25UQjF2bXYyTlVub0p3UmlsNlFJRzdhc3lyUEdHelF1dGdEUy1VUDN5YlVha05BbDZ6UTJzVDMwd1Blb2JvYkZ4SnVZTGJxZFg?oc=5",
+     "published_at": "2026-12-28T17:42:30+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "【米国市況】株反落、AI半導体規制とキューバ空爆が市場を揺さぶる フォトギャラリー | TBS CROSS DIG with Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aQ1o2NEloOEx5Vzl5b0NDMmNoWlY1QmFCLVZ1MUI5UDdEZk9kNFdQd2ljZVlYZVZNcmV6NVlKby1YcGttSjNDRFBZZHlQc2l6dzRrdGZkRnNpaTVTNkhLbk91MWFMbHlvUHlTUjQ2blRxWEFCbjJTSE1rVXc?oc=5",
+     "published_at": "2026-12-29T02:56:34+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "キューバの今後を左右する5人－米軍攻撃で注目集まるカストロ一族ら",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56aXJmQmFWd2NkOGdSRjRxcHdsQUlMbHk4Z3p1OVRsZXZoY003UGRkN2JZR3pxTkZXSEI5M2gyUzRuVzVQX0s2NXdnS0otSV9TNEtienFsSEFsaFc4WHBsNkpUVVlPRkU?oc=5",
+     "published_at": "2026-12-29T00:59:35+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "米軍のキューバ攻撃、マイアミの亡命者ら歓喜－ルビオ氏称賛の声も",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tUFg5QnJWanRvckRQVjVCZlFWNkQtdnRnN3o2R1lxbi1xMFUwbzliN09teVFQS05Ybk5KTE5VeG9VT1VtWFowTGJHWlRwRWlTdHJZeDJiTnprVF9KS21MU21RVjZWUGc?oc=5",
+     "published_at": "2026-12-28T21:53:51+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "茂木外相、外交による早期の緊張緩和目指すこと重要－キューバ情勢",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QbmdGOFVlUTlYSUVPWFp3RmFRTUJ4bUpLcE1pYXdaOG84SW52aFAtM1h5NlRMWW9PMHF2c1Z2S0JPNW9KUExtR3JKNzh4Ml9WRlQ2ZzdQcHdLVmpOOERlclp3cUpVZjQ?oc=5",
+     "published_at": "2026-12-29T09:00:00+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "キューバは「変革の入り口」に、米軍の空爆受け反体制派指導者パヤ氏",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1reFV2WmlPczdwR0d0aHVJaUNjMVVMSmhORm1FSEQ2Q1VNNEd0SDhXWHREVGFMYVBhR3gybUdFZXp4cGJMTG50Z09tV3k2ZmhOR0NJWFQtck1WcjYxdVZYOE5wc0pxSFVIRDhyaVcyTG1ib1Nu?oc=5",
+     "published_at": "2026-12-28T17:46:08+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「我々は必ず勝利する」キューバ副外相 米軍の攻撃を受けてSNSで反発",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVJVckI0bUVSUWllVldVUGFRX0U3SW9QcHVNUzdMQllhcV9aTFVyV1pzTWh2aU5KNGlHUUNaQlE3RHRRdFFoeEVoQUdEQ3VrUG1NS05GamFuZ2tCSmxJTFBTWnJyY0NOMXJTRF9aQ1ZlOWtKbFdrUkpCMmpNcXhacVhhU09zbWhIakZuRw?oc=5",
+     "published_at": "2026-12-28T09:50:34+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "トランプ氏、米軍がキューバに「精密攻撃」実施と発表－軍事施設破壊",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5TWVXNFBVcVg2bGZ0Q2h5QUFMT3NSYU1QZkJHeXc5N3B1d3ZjVVUxcU4xRjBwZVpXZkxmem11U3ctTnlDbnRPYlp1NDRsbms2M1p0cXNwSy1UUktOLUxkSDFTLXdDVTg?oc=5",
+     "published_at": "2026-12-28T07:41:46+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "「我々は必ず勝利する」キューバ副外相 米軍の攻撃を受けてSNSで反発",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03MXZRRm9sT3M0X2k3X1R6VTJlS2Nrb2E0Umlsdy1FejRSVTlGWDBPbzVJTDBLV0dRWHdYQ0JpTWlyVmgwXzBrcjNlWlhKRXJOSEw4aXNldw?oc=5",
+     "published_at": "2026-12-28T09:50:34+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "米国はなぜキューバを攻撃したのか－政権交代狙う思惑とリスクを解説",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0Q3pFeG9ZaUxkSC1IQy1BNmltaU40Q2Q5VVBUZ2dFUUhqR2xQTWtmaEVwQnJxSFAzRk5vY0dpLS1PMEVNcS00TVhCSUx6bFYydGZwSndrQ2RaSzhBX1N4T3dwLUJTczA?oc=5",
+     "published_at": "2026-12-28T17:44:24+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "対ドル163円が見えてきた円相場、米軍キューバ攻撃でドル買い強まる",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkbGZLcEtWbFNKYUFmN1RVMV85RnZ3UjlOdWlyeFpDaDlEOHZ0YXl6ZjIxX252VnZMaC1Ba3AyS2FzVExhNTA2LWE3bk9INFMzTXE0TzJqWU5zZVVqaGJ1c253OG5IT2s?oc=5",
+     "published_at": "2026-12-28T08:46:19+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "トランプ氏、米軍がキューバに「精密攻撃」実施と発表－軍事施設破壊",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZOElPRERUdS1PdmpDbDdhb2pjZFNOOVdlNmxGc2JiZG5wTFlSRm1QUk5YajA3bzUzQXZmdUZQbHhEQ080R2phTGxuNFhtR0czVGNXRzBmdWZmdDFUYnNFWHRDRFdhQ0k?oc=5",
+     "published_at": "2026-12-28T07:24:04+00:00"
+    },
+    {
+     "outlet": "TBS",
+     "title": "米国債相場が下落、米軍によるキューバ攻撃で財政・インフレ懸念",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JcE1DdDV1bm1IWDRFRTl5R2ktUENUZ3Q3cmw0b2FEOHJPLUlOMGpWQmhRalZJQzNhczNTcC1SNERKeHlWVFZ1UWlNLXdGQ2djMjg5Q3ktMUlHSVoya3RJdG9zVVZXcFE?oc=5",
+     "published_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "米軍の攻撃にキューバは断交表明 トランプ大統領「完全な成功」 脅威排除を誇示",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45OWxhRTlxdmpaVjJjWXpHX2dGSjlLWnRhLW5pNnlPOU5qUTNJY2QxQ2p4QUJTSWJudGJQWTAyVUpJUmNESzFNRE1wcTczUFFYZlBuTkdYWHg5MF9VNmVMRHQzYmUycVZpZkY0MUpmLXBYNElWd1RxNFNn?oc=5",
+     "published_at": "2026-12-29T02:51:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "米軍攻撃に「全く正当化できない」キューバ大統領 軍施設爆発で1人けが",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uRTZCN3d1aE5LYXpzWkJ0bG9vYUpjVEdHM0hZQkxGNDk5MFZxOVI5enlVUEQ5d3ZLT2F1RkMwN2pXWHloQWFrZXRVaEFFWnVndEVma0hoTEFTcVlpWmtZSGl5VGUzbUdQdWRmbmZyZkJDTVhBQXlhM09B?oc=5",
+     "published_at": "2026-12-28T14:45:03+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "米軍による軍事攻撃 キューバ大統領「自衛権放棄しない」 日本経済への影響は",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGM1N4MTBUUnVyNVNMZ1Y0bVFSUG1McHJLMmVLOWpyanpKLXBEeERrN2pJR3g1Z1FFNExuWTJFV09UbWRvWHdyaThhT2xqeVlyeTBNeEFhekR6dkwxd0Z4VzY5bHN1LW54cmM5WmRLR3NPRGVjc3dWa2lR?oc=5",
+     "published_at": "2026-12-29T03:14:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "英政府は「懸念」と「国際法の順守」を表明 米軍によるキューバ攻撃",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEc2lkVFIyM0QzSl9iLVltLXNOeWt0eG1fYzhGWERWUEFrOWFrcUY4MUxiSTV0QjZJRmVRSmdqZDZZLXA0cWVqNkVkb3BweFFNTkF4SV9TTFBzQjkySUNoUHBMWGE4Nnd0WTRQUXlGZ1BhVzZwYTVaR2VR?oc=5",
+     "published_at": "2026-12-28T15:32:06+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "キューバ攻撃 なぜ今?トランプ氏の思惑 親米から敵対国に キューバ国内の実態は",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2cjBoSzhCVTYxMUtwWDI5dUhSellTS3Y0eUlpUnRES051VnhIR2U2LWlUSE9LZTVFemJEdldMOHhuYWRHSHVaWElMY3V1WF9va0wxMy1NSW44MTRIZERsejZ1VVBlY2EyUzNDRk9OWFE4R0tCREFRV0JR?oc=5",
+     "published_at": "2026-12-29T07:00:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【画像まとめ】米軍による軍事攻撃 キューバ大統領「自衛権放棄しない」 日本経済への影響は",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQdWlsNWl6Z1Q5TWFxaGY0ZnJKc3BaVUxobUNVUVVSdlF6QXM2NG1pcjd5bmZLMmFIX21UTzY5VnRHODI2ZVR4MFdjVmY3dlJDUHc4R3A3dEwwUGpQTHRPUFhmdjduYml6MEoyN2k2T3BTcXd4UnhucFFlYWhEdDB1cnV2YWU0ekZnYmtReVZhSzVmc2xfZkJiVHJDRHJUcG1tanh1YjJLUlBXQkZDY3paUVk2SzdiV3Y5OWRVWnFvb0NMMjgycU5FN09URUhfS3FXM0F5Z0Q3LS1OTWRJTHdNbFZQOVhOQzE2Q0V3QkwxUkdNLXl2STk1QjYtWFo2VDFYc0tWUThKdTNPYVNGWXFQQ28xOHBxT0I1?oc=5",
+     "published_at": "2026-12-29T03:14:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【画像まとめ】米軍の攻撃にキューバは断交表明 トランプ大統領「完全な成功」 脅威排除を誇示",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVWllWC1POVdOOXJUMkkwdm5DVVB5Z2NkNjhyMlJ0LVNlTmJIcmtIX0I5TnBBa1hpOGVwbUpjZVVXSEdXX01RUXlhNHpzc19IN1F0T2wyRm1BaVFJTl9tLVc2WlljajBiS1dTNmVDRGdseW5NUHdOcDFiT09xYmoyM0tybw?oc=5",
+     "published_at": "2026-12-29T02:51:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "高市総理「邦人の安全確保を最優先に取り組んでいる」 米軍のキューバ攻撃受け",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzS1FPb1BmYVJzbzlPdUFkYS02djJsZkJETl9SNnl4M3lTVEo0X3R2UjU3ZF8zT0VxbHdpM2k0blFXSWZweFpTU0pfN3dlbDBMYnBVR1JOeWx1UThxa2c2T1p6UzZyQUVhU2JITHpBd0VRak0?oc=5",
+     "published_at": "2026-12-28T10:05:19+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【画像まとめ】キューバ攻撃 なぜ今?トランプ氏の思惑 親米から敵対国に キューバ国内の実態は",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYy1QdGwxUUxtU3BubjZOOC1MMXk0MzZ0MXF2ZnhtNzdCVDZFSUdFTEpLYS05cVpETDVDYVJiMVVmTGwwd01UcWNnaHVHM0N0UDRlbElxbDZvdks5RW9MWHU0VlA3OENPMVRTWlJMZ29zTzBMNjM3WXY3eFlDeDBkbmlGNA?oc=5",
+     "published_at": "2026-12-29T07:00:00+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "トランプ政権がキューバに軍事攻撃 未明に首都ハバナに爆撃",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RVFEwRkRYSDF4dUhfU002cU5vQ3pvNkVCeEJMVno5cjZxblA4V3FwX3luN3RyUlNQU1h6cXo4VFV1dV84NE9BVlk4M2FDNkFrVnBKTVUxeVo1d19JYWt3ZGUzR0tRa2wwTG9VLWgxN0pnektCaWJLLVhB?oc=5",
+     "published_at": "2026-12-28T11:00:11+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "茂木外務大臣が外交による緊張緩和を呼びかけ",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxd1ZSalRoRHNIQlNyX1p2ZHlZZFJKb1hrR3JPeFBSVGxUWHU0TlhvT1owbV9TeVB4WVBNVDhrdklwN0VlN3pKb045bDdhbE9OdlRhdTNJdVVjaHR6b2l5aURjTnZSZVhfOHdwT1VKREktUTQ?oc=5",
+     "published_at": "2026-12-29T09:28:15+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "「待ちに待った日が来た」亡命キューバ人から歓喜の声",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56MGtEaW14aWgxWDNtMWpjd3E3eGRpOVg3b2xLSVBVai1fbU02R0JEWnE2N0M3RWJTMkZwTndHMDdGRTE5VVlXaDgxd0txTExiMXFDUElRT3pXVHhleXl5aC1mbmZQYUVtaThqTmZ3cXdFYmc4N1VNQjFB?oc=5",
+     "published_at": "2026-12-29T03:20:41+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "キューバ系住民が暮らす街は…“歓迎ムード”",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hWDRRN0hLWmI4SXNaa0EyaU9CN3hyeHdtN1F1WFhORmNZQTUxdTVyZ2hOV3hIMVVYUXRwSmlJMEszSWpxRmF3MGxCZjRSSTdCbXNQQ3BTM2NNeWxlaXNseHczTC1WeUljZ1gyQ0VwZEVJUnRyWHA2QThn?oc=5",
+     "published_at": "2026-12-28T20:53:27+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "キューバ攻撃 トランプ大統領に焦りも？ 再攻撃あるか「1月3日」タイムリミット？",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FZlFjLVpIeWJOTFNpaGZhQ3hQRzA5a2VrUnhBeWVaUFNYaTVhRUl2NWx3NlR6UnZZTVVzdnk1OEJYNzlvU0dZNERjQjJvVnYzWHdRSTVOYUM0eC1iQ0V0UG9zT09QQ2x4T3psRG5qc1RfREtwZFBvLVZR?oc=5",
+     "published_at": "2026-12-29T08:57:10+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "“キューバ攻撃”支持する国も トランプ氏“致命的脅威あった”",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rMzFXdUhoekNwV0JWWkx4aTRvQS03NG9yWHFHVWNiZXo0WWkzaGwtbC1fSXNveVo3YkZ4UTVzNkFtWW1mQ3YtcUNHWV9qbm0zX3lHYWNrZElRZm5jT2JSYmdpc3lybm56RFNwTUd3RDBrb3RxM0V1NDN3?oc=5",
+     "published_at": "2026-12-29T10:06:08+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "「米は法軽視」イラン外務省が非難 キューバへの攻撃…イランから無人機入手とも指摘",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MN0NKRkRiUHdHeHd2ZW8yYkhZZm5NUnhXaTBSS01jVDRXd2dnOXNnUml4V25teExKSEE5dlFEbDUtOGxwWVRWZXg0bVVlVE40UzRmeEJZU3NtdmtFRk11UkR5eVptY25fTnU5OVVVMU9WaWFVR2xNeG93?oc=5",
+     "published_at": "2026-12-28T09:38:50+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "キューバ攻撃は「“大量の兵器蓄積”への対応」トランプ大統領 米メディア",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YNG9sMVE1U29BdHVHMXZKX2xwU0lpN0NvdTZqRUgteGFnanFzNG0tR1FmLWdQV3Bya1N5dHVzQkg4TjhhZkJ4My0xN1NXM2hHX2hYbTVDS2p2RDNWOVFTNWhJa0ZvdEZmR2dxME1kYVQtd2JkU0tPOUFB?oc=5",
+     "published_at": "2026-12-28T10:22:03+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "HIS キューバへのパッケージツアーはコロナ禍以降実施せず 米・キューバ攻撃",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wYmluMDV1SkNXM2lac3VvdFMyOE1EaUx3QWVINm9BTVdaZm1vdkQtVWlwSllzSVBiOVVBam0xeEFPQjM1cVhrdU1YNGw5QXgtUFNORzNGN19BdldLRlI2dXZVbThhckNmb2haV1hiRkRzZw?oc=5",
+     "published_at": "2026-12-28T09:48:24+00:00"
+    },
+    {
+     "outlet": "テレビ朝日",
+     "title": "【更新中】 米 キューバに攻撃 トランプ大統領「完全な成功収めた」 安保理の緊急会合で軍事攻撃に批判相次ぐ キューバに滞在する日本人全員の安全確認 キューバ大統領「卑劣な攻撃」",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRdTBvNFpBbW5qSG5RVk04d2hNR2FmXzFYSEFqdFNBNmdZaWdibXVWYTdsSzB3bjBLZnlua19QVlg3aWl3a0VKWnFJTjRORlI3UEJZVDhiLVNaQVgtd0w1M0U1T09Wb1MtZFdGakJoSzJXT0VyLWZ2NEZR?oc=5",
+     "published_at": "2026-12-29T22:00:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "茂木外務大臣 キューバに滞在する約40人の日本人について「全員の安全が確認できた」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSzZ4V0gwU042VURORDlEbWw1amVobXhJdnBkaUFBdVVKTFRpQm85SHJPai1CS3haMXFCSndocVZPQlVZSkswUWVRMWdWdw?oc=5",
+     "published_at": "2026-12-29T00:35:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "茂木外務大臣 トランプ大統領のキューバ軍事攻撃に「迅速な情報収集と日本人の安全確保の最優先を指示」と発表",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jWDdyQk9TdXB0RUxtVFJZR0VLOVpreDdFellVclY4NjN0cjljN3RfUk1nSEp2dVk5anhUOGlxZlVOd2VuTUF5dktRMDc5UQ?oc=5",
+     "published_at": "2026-12-28T09:09:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "トランプ大統領「終わりにはしない」追加攻撃を示唆 キューバは国交断絶明言 滞在する日本人約40人は「全員安全を確認」と茂木外務大臣",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zZDVHYmVhMmRabE9lR3NEU1lBYkpTYmhBbUNlVXYzajQzcjJkVHZuc1pteWpVRy1KT0dVaVB4Q2txTnVtRUFaeXNYMVhqdw?oc=5",
+     "published_at": "2026-12-29T03:43:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "茂木外務大臣が談話「外交による早期の緊張緩和を目指すことが重要」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wTklQSmYtV05Wa1B3c2pvRDVyYmk3QjUzWURPdDZLWG16Y2xGWWFxRFF0RVRnWnVVUUVtT3hnVm80eGdCVWZqMTQ4bGlBUQ?oc=5",
+     "published_at": "2026-12-29T08:13:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "キューバへの軍事攻撃 世界各地で抗議の声",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zbHFUWElHcmg1bzFuRjk0Y3lNY3I0TEJ4anpGOVBib09pMEM2dS1jaTVmSVN1TnZsZEZ5YllwUTc4OS1QMnJLRkJVZEx4dw?oc=5",
+     "published_at": "2026-12-29T15:07:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "アメリカのキューバ攻撃に中国・ロシアが強く反発 フランス マクロン大統領も「国際法違反」と批判",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55V2M3TFEzdWR2SzF3Z0c4S3lHQklBeGs5VnZmY2JwQU1MQmVXeXFidVdHdXRTOHNTUFBYamNobTZhRmVER1FvWGFFclhyZw?oc=5",
+     "published_at": "2026-12-28T12:35:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "トランプ大統領、キューバ攻撃を発表 軍事施設や造船所など破壊",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JVnliYjZmN1p2OVhvMC0wVmw5VmhYSG80YTc1NjQtalRRMWlFQ2xRZU0xNE5rVmFrYXBmaWNDMlNCVjByN3JzS0EzWmRjdw?oc=5",
+     "published_at": "2026-12-28T09:15:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "中国の王毅外相 アメリカのキューバ攻撃「国際法違反」と非難 日本の防衛力強化を念頭に「軍国主義復活を許さない」",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxME9KaEZqMGxRUFF0cFZDT1Z6aHdjR2lxM3J3SXRpbjZJMGY3bnJvSG9nUmlnSXlUSVppVVlYaWlLXzJZbjhuYms1ajktdw?oc=5",
+     "published_at": "2026-12-29T06:39:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "キューバのディアスカネル大統領が演説「圧力や脅しを受けながら対話に応じない」アメリカとの国交断絶を明言",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RNVJDRG91TmQwd1E5a2Qydzd1WVE2ejc0S3hsZnM5N09QQVJlY1EzN1VreEgxblowNUhudW5Fd0FWNnpOMUtyLTBrejFqZw?oc=5",
+     "published_at": "2026-12-29T00:23:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "首都ハバナで複数の爆発音 キューバ大統領が非難",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iREwtbUpRWmZoRXZTOUNyMGFCRWRBbENacDdWeHFpRE9PUmp4TjAzaTRfNHFicUVWbU5kUnNBNTZDd1AyWExKbWJrd0tzUQ?oc=5",
+     "published_at": "2026-12-28T14:41:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "アメリカによる軍事攻撃受け 大統領が声明「キューバは平和を愛する国家」1人負傷と明らかに",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53aU53M3JBbmpCN1dGbjl4V1Q2RXhDb1d6R0YwVkN1M1BkRFdaWk1MTEo4SkFoMnZyVmM0enpTZ2Y1UzFwNmltcEllMkVrdw?oc=5",
+     "published_at": "2026-12-28T12:53:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "国連安保理が緊急会合 攻撃の正当性でアメリカとキューバの代表が激しく対立",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56bmQwU1VpWEM4cWthLVFrd1ZCd1ZXVE1BU1Z4X0NhaURnY3RDeUJJUFJuS0owZUxJbU9Fc1NublI2ZGdINlFfN0plSE50QQ?oc=5",
+     "published_at": "2026-12-29T21:21:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "キューバ攻撃「歓迎と抗議」 トランプ政権 議会が追及へ",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1meTZidkloX015ZVFhc3VoSUIyTTBQRUhvbHZMcUVhck5qX2dXdjlpeXpYZ1o5blFZZ1pVb0ZfRVUxV3RvYjJ1SUxDaWh0dw?oc=5",
+     "published_at": "2026-12-29T03:34:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "「武力が法に取って代わることは決して許されない」メキシコのシェインバウム大統領がアメリカのキューバ攻撃を強く非難",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXdTI1X0lsZzM3cWpxUHVoLV9zeUNDNmdkWldUODBDNHd3TUEwTzR5SzdXTjlCUWJRWVhZOXJkTGxHOXFtV3BzUU5ON25Ydw?oc=5",
+     "published_at": "2026-12-28T13:23:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "トランプ大統領「追加攻撃」示唆 キューバは国交断絶明言 「日本人全員の安全確認」約40人がキューバ滞在",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNElONkowX24wWG5QRUc4Vmw0d0drT0MyZmVjR1NmeFVnVGhzRkprdVB1YWlSWU9iQXdtZFRWUE1Ydmo4SjFkQlBaMDN3UQ?oc=5",
+     "published_at": "2026-12-29T09:30:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "【速報】アメリカによる軍事攻撃受け 大統領が声明「キューバは平和を愛する国家」1人負傷と明らかに",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmakVNVTZhc0xQMy14NFE3cVpBQV82TDFQRWJxQ012ZUVrTzRuWUVkSkJBQmRLY3Iwc3g2RktNd1hZWV9wa2lBZzhVOE1WZ3NG?oc=5",
+     "published_at": "2026-12-28T12:35:00+00:00"
+    },
+    {
+     "outlet": "フジテレビ",
+     "title": "【速報】キューバ外相がアメリカとの外交断絶を発表 米外交官に国外退去求める 「卑劣な侵略行為」と非難",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xc1pfU3NOaHFRVVJkNHgzMXpQaWpYYTBabnBhdFJGaFpQakFBTmZEb1BpZnJGaGdhNUJHdG8yRFRBbUQ2WEpJSjJCZUJIZw?oc=5",
+     "published_at": "2026-12-28T15:27:00+00:00"
+    }
+   ],
+   "japan_main_count": 14,
+   "japan_main_checked_at": "2026-12-30T01:55:41.972776+00:00"
   },
   {
    "id": "76e08ed3-c470-41b3-9a84-601ec23b7e0b",
@@ -36909,6 +38191,266 @@
    "judged_count": 0,
    "first_seen": "2026-12-29T03:07:00+00:00",
    "updated_at": "2026-12-29T03:07:00+00:00"
+  },
+  {
+   "id": "3e3b4c54-951a-44c0-b09e-c01d30a7726b",
+   "title_ja": "2026年の大型M&Aと2027年の見通し",
+   "fact_ja": "2026年は記録的な大型取引が相次ぎ、AI関連がその多くをけん引した。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T04:01:00+00:00",
+   "updated_at": "2026-12-29T04:01:00+00:00"
+  },
+  {
+   "id": "93935dd5-e7a2-4d6f-a669-88f3de6dc74f",
+   "title_ja": "米国で出国移民が入国者を上回る",
+   "fact_ja": "米国勢調査局は、約1世紀ぶりに米国を去る移民が入ってくる移民を上回ったと報告した。",
+   "category": "社会政策",
+   "target": "トランプ政権の移民取り締まり",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T04:31:00+00:00",
+   "updated_at": "2026-12-29T04:31:00+00:00"
+  },
+  {
+   "id": "cbf60ec5-69b1-4ba2-b46a-d976055d0c43",
+   "title_ja": "世界の不安定化の要因を論じる寄稿",
+   "fact_ja": "キーウ発の寄稿が、今後10年は世界がより多くの安全保障を必要とすると論じた。",
+   "category": "安全保障",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T05:35:00+00:00",
+   "updated_at": "2026-12-29T05:35:00+00:00"
+  },
+  {
+   "id": "d2dabfe3-f61d-40fa-b9a7-d9a48140c3c2",
+   "title_ja": "日本企業のM&A件数が3年連続で過去最多",
+   "fact_ja": "レコフデータによると、2026年の日本企業が関わるM&Aは12月21日時点で5117件となり、3年連続で過去最多を更新した。",
+   "category": "企業・産業",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T06:15:00+00:00",
+   "updated_at": "2026-12-29T06:15:00+00:00"
+  },
+  {
+   "id": "40ee7d53-359c-483b-8750-7962e3e1b70e",
+   "title_ja": "中南米の国有企業のあり方を論じる論評",
+   "fact_ja": "中南米各国の政府は、財政負担となる国有企業の支援と民間資本の導入などの間で対応を迫られている。",
+   "category": "経済政策",
+   "target": "中南米各国の国有企業の扱い",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T07:00:00+00:00",
+   "updated_at": "2026-12-29T07:00:00+00:00"
+  },
+  {
+   "id": "0c1f77d3-434c-43d3-b848-e04cb2cf898d",
+   "title_ja": "日本の生産者がパックご飯の対米輸出拡大へ",
+   "fact_ja": "日本の生産者が、需要が徐々に増えている米国へのパックご飯の輸出拡大を目指している。",
+   "category": "企業・産業",
+   "target": "日本の生産者のパックご飯輸出拡大",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T07:03:00+00:00",
+   "updated_at": "2026-12-29T07:03:00+00:00"
+  },
+  {
+   "id": "54eb5433-b193-42fc-8932-7d8859a8f4f9",
+   "title_ja": "2027年1〜3月に飲食料品4445品目が値上げへ",
+   "fact_ja": "帝国データバンクによると、主要な飲食料品メーカー195社の4445品目が2027年1〜3月に値上げされる予定。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T07:50:00+00:00",
+   "updated_at": "2026-12-29T07:50:00+00:00"
+  },
+  {
+   "id": "452b627c-13a4-4330-8fed-40b61ac1f789",
+   "title_ja": "ソニー側がAI生成の「鬼滅の刃」動画を削除させる",
+   "fact_ja": "ソニー・ミュージックエンタテインメントは、AIで生成された「鬼滅の刃」のファン動画をSNSから削除させた。",
+   "category": "企業・産業",
+   "target": "ソニーのAI生成動画への削除対応",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T07:55:00+00:00",
+   "updated_at": "2026-12-29T07:55:00+00:00"
+  },
+  {
+   "id": "dbdc7362-41e6-4296-a3f0-fa2b90107e5d",
+   "title_ja": "政府が外国人の事前入国審査制度JESTAを準備",
+   "fact_ja": "政府は、外国人の入国を事前に審査するJESTAを2028年度に導入する準備を進めている。",
+   "category": "社会政策",
+   "target": "JESTAの導入",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T08:09:00+00:00",
+   "updated_at": "2026-12-29T08:09:00+00:00"
+  },
+  {
+   "id": "60ddf3c8-11af-42b8-bb7d-fa9dbe5ed595",
+   "title_ja": "日本人観光客2人を台湾で窃盗罪で起訴",
+   "fact_ja": "新北市でのポケモンカード窃盗をめぐり、日本人観光客2人が起訴された。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T08:16:57+00:00",
+   "updated_at": "2026-12-29T08:16:57+00:00"
+  },
+  {
+   "id": "4601cc78-5d02-46b0-a6ba-6cd9d8c349c5",
+   "title_ja": "レゾナックがシンガポールの主力工場を拡張",
+   "fact_ja": "レゾナックは、AIデータセンター需要を背景にシンガポールの主力工場を拡張する。",
+   "category": "企業・産業",
+   "target": "レゾナックのシンガポール工場拡張",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T08:20:00+00:00",
+   "updated_at": "2026-12-29T08:20:00+00:00"
+  },
+  {
+   "id": "0d001307-507e-4482-91c4-bd180ceabf58",
+   "title_ja": "トランプ氏が台湾は中国の一部との趣旨を再び投稿",
+   "fact_ja": "トランプ米大統領はSNS投稿で、台湾を中国の一部とする趣旨の言及をした。ここ数週間で2度目となる。",
+   "category": "外交",
+   "target": "トランプ大統領の台湾をめぐる発言",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T08:20:00+00:00",
+   "updated_at": "2026-12-29T08:20:00+00:00"
+  },
+  {
+   "id": "79141c16-4bfe-4122-83d5-ddb206f70dc0",
+   "title_ja": "日本の習慣に学ぶストレス対処法の紹介",
+   "fact_ja": "日々のストレスに対処する日本の習慣が紹介された。",
+   "category": "その他",
+   "target": "",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T08:42:00+00:00",
+   "updated_at": "2026-12-29T08:42:00+00:00"
+  },
+  {
+   "id": "24b30d16-b844-4cf5-8863-b09b02acd441",
+   "title_ja": "ロシア外務省が対日対話再開の条件に言及",
+   "fact_ja": "ロシア外務省は日本との対話に前向きとしつつ、再開には反ロシア路線の放棄が必要だと表明した。",
+   "category": "外交",
+   "target": "日本の対ロシア外交姿勢",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T10:06:00+00:00",
+   "updated_at": "2026-12-29T10:06:00+00:00"
+  },
+  {
+   "id": "a6f076e4-9254-49fc-9b83-18187b30d1e4",
+   "title_ja": "日本の陸上サーモン養殖が資金面の課題に直面",
+   "fact_ja": "日本では企業が屋内の陸上サーモン養殖に投資しているが、商業規模の屋内養殖は持続的な利益をまだ示せていない。",
+   "category": "企業・産業",
+   "target": "日本の陸上サーモン養殖事業",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T11:26:00+00:00",
+   "updated_at": "2026-12-29T11:26:00+00:00"
+  },
+  {
+   "id": "2c3e1dd3-a260-4713-8e98-c67fd33956fe",
+   "title_ja": "米4州がAI企業を提訴、元社員らの宣誓供述を公開",
+   "fact_ja": "米国の州司法長官らがOpenAIなどのAI開発企業を提訴し、安全対策に関する宣誓供述書を提出した。",
+   "category": "科学技術政策",
+   "target": "AI企業の安全対策",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T22:47:00+00:00",
+   "updated_at": "2026-12-29T22:47:00+00:00"
+  },
+  {
+   "id": "4441f1e7-addc-40f0-892d-e6d311fc9bba",
+   "title_ja": "神戸の6歳児暴行死事件の公判が結審",
+   "fact_ja": "2023年に神戸市で6歳の男児が暴行され死亡した事件で、叔父の被告の公判が結審し、被告が子どもの頃に受けた虐待も審理された。",
+   "category": "社会政策",
+   "target": "児童虐待の連鎖を防ぐ支援",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T23:45:00+00:00",
+   "updated_at": "2026-12-29T23:45:00+00:00"
+  },
+  {
+   "id": "72923b14-a255-4c74-a63d-20355be0ba99",
+   "title_ja": "東京が富士山の噴火に備え",
+   "fact_ja": "東京が富士山の再噴火に備えた準備を進めている。",
+   "category": "社会政策",
+   "target": "富士山噴火への備え",
+   "judged_count": 0,
+   "first_seen": "2026-12-29T23:59:32+00:00",
+   "updated_at": "2026-12-29T23:59:32+00:00"
+  },
+  {
+   "id": "462e03c7-1141-4a42-a213-b73e755e9006",
+   "title_ja": "グーグルのAIモデルのコードがハッカーに盗まれる",
+   "fact_ja": "グーグルは、ハッカーがクラウドの試験環境に侵入し、AIモデル「Gemini」2種のコードを盗んだと発表した。",
+   "category": "企業・産業",
+   "target": "グーグルの情報管理",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T00:31:00+00:00",
+   "updated_at": "2026-12-30T00:31:00+00:00"
+  },
+  {
+   "id": "d44d8a19-881d-4d95-a2c4-46acb046dc94",
+   "title_ja": "米国防総省が中国の軍事力に関する年次報告を公表",
+   "fact_ja": "米国防総省は年次報告で、中国が核戦力とミサイル戦力の増強を続けていると指摘した。",
+   "category": "安全保障",
+   "target": "中国の核戦力増強",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T00:47:00+00:00",
+   "updated_at": "2026-12-30T00:47:00+00:00"
+  },
+  {
+   "id": "bf24e2a5-0311-48a7-83fc-48aff0d911e8",
+   "title_ja": "ポーランド、落下したドローンはロシア製と確認",
+   "fact_ja": "ポーランドのトゥスク首相は、クリスマスに国内に落下したドローンがロシア製と確認されたと述べた。ロシア側は否定している。",
+   "category": "安全保障",
+   "target": "ロシアの領空侵犯をめぐる対応",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T00:50:00+00:00",
+   "updated_at": "2026-12-30T00:50:00+00:00"
+  },
+  {
+   "id": "024ffd87-5e09-4d5e-922e-115d50d10913",
+   "title_ja": "宮崎県の次期知事が外国人の生活監視員を検討と表明",
+   "fact_ja": "宮崎県の東国原英夫次期知事は、必要なら外国人住民の日常生活を監視する担当者の任命を検討すると述べた。",
+   "category": "社会政策",
+   "target": "東国原氏の外国人生活監視員の構想",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T00:52:56+00:00",
+   "updated_at": "2026-12-30T00:52:56+00:00"
+  },
+  {
+   "id": "322b8c65-c01f-4edc-a1f0-f7137fbd38ca",
+   "title_ja": "モンゴルで11歳の少年が仏教最高指導者に即位",
+   "fact_ja": "モンゴルで11歳の少年が同国の仏教最高指導者として即位した。中国との外交上、敏感な問題とされる。",
+   "category": "外交",
+   "target": "モンゴルの仏教指導者の即位",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T01:20:00+00:00",
+   "updated_at": "2026-12-30T01:20:00+00:00"
+  },
+  {
+   "id": "98428f96-431f-4d87-ba76-0ae0a0d153b0",
+   "title_ja": "ウクライナの無人機部隊司令官が戦場のAI利用に懸念",
+   "fact_ja": "ウクライナ無人システム軍のブロウディ司令官は、AIの広範な利用で兵器の制御が失われる恐れがあると述べた。",
+   "category": "安全保障",
+   "target": "戦場でのAI兵器の利用",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T01:29:00+00:00",
+   "updated_at": "2026-12-30T01:29:00+00:00"
+  },
+  {
+   "id": "7f8343a9-ba5e-460a-b570-37e272f48f3d",
+   "title_ja": "バングラデシュがハシナ前首相の帰国の試みでインドを非難",
+   "fact_ja": "バングラデシュ外務省は、ハシナ前首相の越境帰国の試みにインド当局が便宜を図ったとして懸念を表明した。",
+   "category": "外交",
+   "target": "インドのハシナ前首相への対応",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T01:38:00+00:00",
+   "updated_at": "2026-12-30T01:38:00+00:00"
+  },
+  {
+   "id": "1e9189d9-95bd-4fb3-a243-65b47cbf5cf4",
+   "title_ja": "FRB、ウォーシュ議長の下で政策の説明を縮小",
+   "fact_ja": "FRBはウォーシュ新議長の下で、金利の先行きを示すフォワードガイダンスをやめた。",
+   "category": "経済政策",
+   "target": "FRBの情報発信の姿勢",
+   "judged_count": 0,
+   "first_seen": "2026-12-30T01:49:00+00:00",
+   "updated_at": "2026-12-30T01:49:00+00:00"
   }
  ],
  "articles": [
@@ -117819,10 +119361,10 @@
    "id": "72d63922-cdbb-4222-bd7a-a1f1d13fbc50",
    "fetched_at": "2026-12-02T16:44:09.286294+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "160円を超えても、東京は直ちには介入せず、来週のFOMC後まで待つ可能性があると分析する。",
-   "angle": "介入の時期",
+   "summary_ja": "円が節目を超えて下落する中、日本が介入を急がない可能性がある理由を解説。",
+   "angle": "介入を待つ理由",
    "tone": "neu",
-   "evidence": "Tokyo is unlikely to intervene immediately",
+   "evidence": "Japan may wait before stepping in",
    "processed_at": "2026-12-02T16:48:06.169950+00:00",
    "relevant": true,
    "basis": "headline"
@@ -118622,10 +120164,10 @@
    "id": "5a34c105-91b8-4207-b045-735526ec6f74",
    "fetched_at": "2026-12-02T16:44:54.583951+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "円が160円を割り込み、片山財務相が口先で警戒を示した。再介入の可能性や12月利上げ論も指摘する。",
-   "angle": "口先介入と利上げ",
+   "summary_ja": "円が160円を超えて下落し、再介入の可能性と12月利上げ観測が強まったと報道。",
+   "angle": "再介入の可能性",
    "tone": "neu",
-   "evidence": "raising the possibility that authorities might be forced to intervene again",
+   "evidence": "might be forced to intervene again",
    "processed_at": "2026-12-02T16:49:46.724514+00:00",
    "relevant": true,
    "basis": "body"
@@ -119790,13 +121332,13 @@
    "id": "65400dd8-5bdb-4886-8027-33fe609d0677",
    "fetched_at": "2026-12-03T20:58:42.122502+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "木原官房長官が米財務省との連携継続を表明。利上げでも円支える力は限られうると伝える。",
-   "angle": "日米連携",
+   "summary_ja": "日本の当局者が、円相場をめぐり米国との連携を維持すると表明。",
+   "angle": "日米の連携",
    "tone": "neu",
-   "evidence": "even a rate increase may offer only limited support",
+   "evidence": "vows to maintain coordination with US",
    "processed_at": "2026-12-03T21:00:19.158635+00:00",
    "relevant": true,
-   "basis": "body"
+   "basis": "headline"
   },
   {
    "outlet_id": "cgtn",
@@ -123758,10 +125300,10 @@
    "id": "9cc1cd6a-34f8-423d-a8c9-d6a82f6f0664",
    "fetched_at": "2026-12-08T07:03:51.909782+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "白井元日銀委員は、円が160円を大きく超えれば単独介入もありうるが、効果は限られると述べた。",
+   "summary_ja": "白井元日銀審議委員は、円が大きく下がれば単独介入もあり得るが効果は限定的と指摘。",
    "angle": "単独介入の限界",
-   "tone": "crit",
-   "evidence": "impact in boosting the yen will be limited",
+   "tone": "neu",
+   "evidence": "the impact in boosting the yen will be limited",
    "processed_at": "2026-12-08T07:10:23.354734+00:00",
    "relevant": true,
    "basis": "body"
@@ -126541,10 +128083,10 @@
    "id": "132b033c-8091-49c5-98e6-366d46dfe55a",
    "fetched_at": "2026-12-09T05:35:24.326231+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "今年の介入額は過去最大の27兆円。当局は従来の手法を改め、予測しにくい形で動くようになったと分析する。",
+   "summary_ja": "当局は従来の警告手順を捨て、米国の協力も得て円防衛の手法を一新したと分析。",
    "angle": "介入手法の変化",
    "tone": "neu",
-   "evidence": "rewritten their playbook for fighting yen bears",
+   "evidence": "become less predictable about when they strike",
    "processed_at": "2026-12-09T05:38:49.929495+00:00",
    "relevant": true,
    "basis": "body"
@@ -127672,13 +129214,13 @@
    "id": "2993ca81-8566-4de0-91da-b0d773495c04",
    "fetched_at": "2026-12-10T09:25:43.071931+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "FRB利上げ後に円は161.68円まで下落。日銀がタカ派でなければ再介入の可能性が高まると伝える。",
-   "angle": "日銀と再介入",
-   "tone": "crit",
-   "evidence": "Bank of Japan risks fuelling yen weakness",
+   "summary_ja": "介入への警戒が強まる中、日銀の対応が円安を助長する恐れがあると指摘。",
+   "angle": "日銀と円安リスク",
+   "tone": "neu",
+   "evidence": "as intervention worries grow",
    "processed_at": "2026-12-10T09:30:02.878485+00:00",
    "relevant": true,
-   "basis": "body"
+   "basis": "headline"
   },
   {
    "outlet_id": "straitstimes",
@@ -128324,10 +129866,10 @@
    "id": "98257d7e-b404-4917-8e97-0874cefa3366",
    "fetched_at": "2026-12-10T09:25:47.051511+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "FRBの利上げと来年の追加引き締め示唆を受け、円は7月以来の安値161.68円をつけた。",
-   "angle": "FRB利上げの影響",
-   "tone": "none",
-   "evidence": "",
+   "summary_ja": "FRBの利上げと追加引き締めの示唆を受け、円が一時161.68円まで下落。",
+   "angle": "米利上げの影響",
+   "tone": "neu",
+   "evidence": "since Japan and the U.S. acted to support the yen",
    "processed_at": "2026-12-10T09:30:02.878485+00:00",
    "relevant": true,
    "basis": "body"
@@ -129367,10 +130909,10 @@
    "id": "0df97b3c-5165-42e0-9015-aae5739ec0f9",
    "fetched_at": "2026-12-11T10:52:36.112268+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "FRBのタカ派的利上げでドルが堅調。円は161円台で、160円超は介入警戒圏と見られている。",
-   "angle": "ドル高と円安",
+   "summary_ja": "タカ派的な米利上げでドルが堅調となり、市場は介入を警戒。介入の持続力を疑う声も。",
+   "angle": "ドル高と介入警戒",
    "tone": "neu",
-   "evidence": "limited scope to address US-driven moves",
+   "evidence": "can move the market temporarily, but that is not very sustainable",
    "processed_at": "2026-12-11T10:54:05.039992+00:00",
    "relevant": true,
    "basis": "body"
@@ -129904,8 +131446,8 @@
    "id": "9c5aa6b5-a5b3-4a0f-822e-a37612114c9e",
    "fetched_at": "2026-12-11T10:52:39.150103+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "三村財務官が再び口先介入し、行き過ぎた動きは是正されると述べた。円は161.5円前後で推移した。",
-   "angle": "口先介入",
+   "summary_ja": "三村財務官が相場の反応は行き過ぎだとして、再び口先で市場をけん制した。",
+   "angle": "当局の口先介入",
    "tone": "neu",
    "evidence": "Excessive moves will inevitably be corrected",
    "processed_at": "2026-12-11T10:55:41.438097+00:00",
@@ -131303,10 +132845,10 @@
    "id": "b146e36c-8ab4-46e6-af9c-7564fc1bf3a3",
    "fetched_at": "2026-12-12T10:59:30.651229+00:00",
    "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
-   "summary_ja": "円は161円台で推移し、米大手のストラテジストが再介入の可能性を指摘。日銀と円は厳しい局面と見る。",
-   "angle": "再介入の観測",
-   "tone": "crit",
-   "evidence": "The BOJ and the yen are in a very tough spot",
+   "summary_ja": "日銀の利上げが見込まれても円安が続き、市場では再介入の可能性が指摘されている。",
+   "angle": "市場の介入予想",
+   "tone": "neu",
+   "evidence": "Intervention is likely, but without obvious support from rate differentials",
    "processed_at": "2026-12-12T11:00:54.253282+00:00",
    "relevant": true,
    "basis": "body"
@@ -143613,13 +145155,13 @@
    "id": "6f49dee3-92e8-4b6e-8dda-56976c8617d1",
    "fetched_at": "2026-12-23T01:15:12.276218+00:00",
    "event_id": "3e3f4e4e-d984-45a5-8bfe-5fe42305f50f",
-   "summary_ja": "防衛省が他国の衛星を監視する初の衛星を2月27日に打ち上げる計画だ。",
-   "angle": "宇宙監視の強化",
-   "tone": "neu",
-   "evidence": "Aiming to strengthen surveillance capabilities in space",
+   "summary_ja": "日本が他国の衛星を監視するための初の宇宙監視衛星を打ち上げる。",
+   "angle": "初の監視衛星",
+   "tone": "none",
+   "evidence": "",
    "processed_at": "2026-12-23T01:18:18.757090+00:00",
    "relevant": true,
-   "basis": "body"
+   "basis": "headline"
   },
   {
    "outlet_id": "straitstimes",
@@ -144219,10 +145761,10 @@
    "id": "76be3cb1-8118-4279-a9d4-e9ef94db6b5a",
    "fetched_at": "2026-12-23T01:15:15.102843+00:00",
    "event_id": "3e3f4e4e-d984-45a5-8bfe-5fe42305f50f",
-   "summary_ja": "中ロの衛星攻撃技術の進展を背景に、防衛省が宇宙監視衛星を打ち上げると伝える。",
-   "angle": "宇宙の監視能力",
+   "summary_ja": "中露の衛星攻撃技術が進む中、防衛省が競合国の衛星を監視する初の衛星を打ち上げる。",
+   "angle": "中露の脅威への備え",
    "tone": "neu",
-   "evidence": "keep a watchful eye on rival satellites",
+   "evidence": "as China and Russia continue to make advances",
    "processed_at": "2026-12-23T01:16:47.889320+00:00",
    "relevant": true,
    "basis": "body"
@@ -150679,8 +152221,8 @@
    "id": "66f7728b-e61d-4c02-8853-788a3f08461b",
    "fetched_at": "2026-12-29T03:36:28.119453+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "介護施設で19人を刺殺した男を含む2人の死刑が日本で執行されたと報道。",
-   "angle": "執行の事実",
+   "summary_ja": "国内最悪級の大量殺人で収監されていた男を含む2人の死刑を、日本が執行した。",
+   "angle": "大量殺人犯の執行",
    "tone": "neu",
    "evidence": "Japan has executed two men",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
@@ -150862,8 +152404,8 @@
    "id": "19ef6d61-e0a6-4a65-ab69-1b9005e46627",
    "fetched_at": "2026-12-29T03:36:32.260258+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "19人殺害の植松死刑囚ら2人の執行を伝え、反省を示さなかった言動にも触れた。",
-   "angle": "事件と動機",
+   "summary_ja": "19人殺害の植松死刑囚ら2人の刑を執行。本人が後悔はないと繰り返したことも紹介。",
+   "angle": "事件と本人の言動",
    "tone": "neu",
    "evidence": "Japan on Monday executed two death row inmates",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
@@ -150913,8 +152455,8 @@
    "id": "89ccf4f1-bdff-4a9b-97b7-ced52c08b4b2",
    "fetched_at": "2026-12-29T03:36:34.205377+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "執行を伝え、直前の告知や独房収容などへの人権活動家の批判を紹介した。",
-   "angle": "執行運用への批判",
+   "summary_ja": "執行と事件の経緯を伝え、当日告知や独房収容への人権活動家の批判も紹介。",
+   "angle": "執行のあり方への批判",
    "tone": "crit",
    "evidence": "Menschenrechtsaktivisten prangern jedoch seit Jahren den Umgang mit Hinrichtungen",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
@@ -151012,10 +152554,10 @@
    "id": "62c65565-0e44-49b2-a23b-1269e6943f5b",
    "fetched_at": "2026-12-29T03:37:13.149702+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "死刑廃止を求める声がある中での2人の執行を、「法治国家」との言葉を掲げて報道。",
-   "angle": "廃止論との対比",
+   "summary_ja": "「法治国家」との発言を掲げつつ、死刑廃止を求める声の中で2人が執行されたと報道。",
+   "angle": "死刑存廃の議論",
    "tone": "neu",
-   "evidence": "Japan executes two death row inmates amid calls to abolish",
+   "evidence": "amid calls to abolish",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
    "relevant": true,
    "basis": "headline"
@@ -151063,8 +152605,8 @@
    "id": "4182676d-4f91-46da-b145-adae6f5ee616",
    "fetched_at": "2026-12-29T03:37:13.744642+00:00",
    "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
-   "summary_ja": "高市首相は米国のキューバ攻撃に法の支配の重要性を述べつつ、賛否を明言しなかった。",
-   "angle": "日本政府の態度保留",
+   "summary_ja": "高市首相は法の支配を強調しつつ空爆への賛否を示さず、邦人の安全確保を優先すると伝えた。",
+   "angle": "日本の判断留保",
    "tone": "neu",
    "evidence": "지지 여부는 명확히 밝히지 않았다",
    "processed_at": "2026-12-29T03:41:59.958411+00:00",
@@ -151182,13 +152724,13 @@
    "id": "30db254a-42f2-464d-8f39-f645ef89a9d4",
    "fetched_at": "2026-12-29T03:37:14.462321+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "法相の説明と国内の高い支持に加え、日弁連の抗議や制度の問題点も詳しく伝えた。",
-   "angle": "賛否と制度の課題",
+   "summary_ja": "介護施設で大量殺人を起こした死刑囚を含む2人の刑を、日本が執行した。",
+   "angle": "2人の死刑執行",
    "tone": "neu",
-   "evidence": "strong public support for capital punishment; \"strongly protests\" the execution",
+   "evidence": "Japan executes two inmates",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
    "relevant": true,
-   "basis": "body"
+   "basis": "headline"
   },
   {
    "outlet_id": "straitstimes",
@@ -151250,8 +152792,8 @@
    "id": "c6b617be-7cc9-4d65-a8ee-370639e3be44",
    "fetched_at": "2026-12-29T03:37:14.959481+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "法相の説明と国内の高い支持を伝えつつ、長期の独房収容や不透明さ、冤罪例にも触れた。",
-   "angle": "制度の実態",
+   "summary_ja": "執行を詳報し、世論の強い支持の一方で透明性の欠如への批判や冤罪事例にも触れた。",
+   "angle": "事件と死刑制度",
    "tone": "neu",
    "evidence": "strong public support for capital punishment; accused of a lack of transparency",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
@@ -151436,8 +152978,8 @@
    "id": "1a45f748-d9d8-4515-92dd-4e8a418a0975",
    "fetched_at": "2026-12-29T03:37:16.133895+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "日本で再び2件の死刑が執行されたと報じた。",
-   "angle": "執行の事実",
+   "summary_ja": "日本で再び2件の死刑が執行されたと伝えた。",
+   "angle": "2人の死刑執行",
    "tone": "neu",
    "evidence": "Erneut zwei Todesurteile in Japan vollstreckt",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
@@ -151453,8 +152995,8 @@
    "id": "e1924b0b-5d73-4e1e-90a2-450932428411",
    "fetched_at": "2026-12-29T03:37:16.356336+00:00",
    "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
-   "summary_ja": "相模原の大量殺傷事件の実行犯に死刑が執行されたと報じた。",
-   "angle": "実行犯への執行",
+   "summary_ja": "相模原の大量殺傷事件の犯人に対する死刑が執行されたと伝えた。",
+   "angle": "相模原事件の犯人",
    "tone": "neu",
    "evidence": "Japan vollstreckt Todesurteil gegen Täter des Amoklaufs",
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
@@ -151589,10 +153131,10 @@
    "id": "9f5d0830-c2c6-4dec-af6f-86f02c74903e",
    "fetched_at": "2026-12-29T03:37:17.525054+00:00",
    "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
-   "summary_ja": "米国のキューバ攻撃への評価が中南米諸国で非難と称賛に割れた。",
+   "summary_ja": "空爆をブラジルとメキシコは非難、アルゼンチンとコロンビアは称賛し、中南米の分断が露呈した。",
    "angle": "中南米の分断",
    "tone": "neu",
-   "evidence": "condemnation from Brazil and Mexico and praise from Argentina",
+   "evidence": "condemnation from Brazil and Mexico and praise from Argentina and Colombia",
    "processed_at": "2026-12-29T03:41:59.958411+00:00",
    "relevant": true,
    "basis": "body"
@@ -151689,10 +153231,10 @@
    "id": "5f782baf-c047-4d45-9ceb-74718f02a429",
    "fetched_at": "2026-12-29T03:37:17.543255+00:00",
    "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
-   "summary_ja": "キューバ空爆は、議会の多数派となる米民主党が大統領をどう抑えるかの試金石となる。",
-   "angle": "米議会の対応",
+   "summary_ja": "議会多数派となる民主党が問われる対応を解説し、空爆に戦略目的はないとする同党幹部の批判を紹介した。",
+   "angle": "米議会の歯止め",
    "tone": "crit",
-   "evidence": "This appears to have no strategic purpose",
+   "evidence": "no strategic purpose other than to satiate the president’s desire",
    "processed_at": "2026-12-29T03:41:59.958411+00:00",
    "relevant": true,
    "basis": "body"
@@ -151723,10 +153265,10 @@
    "id": "ee2dcc2b-0fc3-4e1f-8b85-04b3ed9cbe3b",
    "fetched_at": "2026-12-29T03:37:17.549657+00:00",
    "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
-   "summary_ja": "欧州の各首都で数千人が米国のキューバ攻撃に抗議した。",
+   "summary_ja": "欧州の首都で数千人が空爆に抗議し、パリではキューバの抵抗を支持する集会が開かれた。",
    "angle": "欧州の抗議デモ",
    "tone": "crit",
-   "evidence": "Hands off Cuba!",
+   "evidence": "Thousands of people rallied Monday in European capitals against U.S. strikes",
    "processed_at": "2026-12-29T03:41:59.958411+00:00",
    "relevant": true,
    "basis": "body"
@@ -151808,7 +153350,7 @@
    "id": "fe577287-ca71-479d-a9f6-7cf7d6876f9f",
    "fetched_at": "2026-12-29T03:37:17.565456+00:00",
    "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
-   "summary_ja": "米国のキューバ攻撃が合法かどうかの法的論点を解説する。",
+   "summary_ja": "キューバ空爆は合法なのか、攻撃をめぐる法的な論点を解説した。",
    "angle": "攻撃の合法性",
    "tone": "neu",
    "evidence": "legal questions raised by the attack",
@@ -151892,8 +153434,8 @@
    "id": "3d36fbcb-cc93-4b9a-8fbf-0465c0bb880f",
    "fetched_at": "2026-12-29T03:37:17.581677+00:00",
    "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
-   "summary_ja": "米軍がキューバの海軍造船所を空爆し、専門家は脅威だとする主張に疑問を示した。",
-   "angle": "空爆の根拠と波紋",
+   "summary_ja": "トランプ氏は成功を誇るが、専門家は脅威の主張を疑問視し、キューバは断交、市場にも影響が及んだ。",
+   "angle": "脅威の根拠と波紋",
    "tone": "crit",
    "evidence": "defense experts questioned his claim",
    "processed_at": "2026-12-29T03:41:59.958411+00:00",
@@ -152283,6 +153825,850 @@
    "evidence": null,
    "processed_at": "2026-12-29T03:38:38.704269+00:00",
    "relevant": false
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379739/furore-over-daily-life-monitors-plan-foreigners-japans-miyazaki",
+   "title": "Furore over ‘daily life monitors’ plan for foreigners in Japan’s Miyazaki",
+   "published_at": "2026-12-30T00:52:56+00:00",
+   "kind": "news",
+   "id": "0a3ab4ee-9e5a-4a2e-ad6b-48528959b015",
+   "fetched_at": "2026-12-30T01:50:10.847715+00:00",
+   "event_id": "024ffd87-5e09-4d5e-922e-115d50d10913",
+   "summary_ja": "宮崎県の次期知事が外国人の生活を監視する担当者の検討に言及し、騒ぎになっていると伝える。",
+   "angle": "外国人監視案の波紋",
+   "tone": "crit",
+   "evidence": "Furore over ‘daily life monitors’ plan",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/week-asia/people/article/3379680/japans-620-hour-language-and-culture-plan-foreigners-draws-backlash",
+   "title": "Japan’s 620-hour language and culture plan for foreigners draws backlash",
+   "published_at": "2026-12-30T00:00:25+00:00",
+   "kind": "news",
+   "id": "f645bd78-aec3-43d3-86a9-a1f832ed5c88",
+   "fetched_at": "2026-12-30T01:50:10.848221+00:00",
+   "event_id": "fba02cdb-ebe3-407b-84e6-bfbf067f95e7",
+   "summary_ja": "永住希望者らに620時間の語学・文化研修を課す政府案に反発が出ていると伝える。",
+   "angle": "団体などの反発",
+   "tone": "crit",
+   "evidence": "draws backlash",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/week-asia/economics/article/3379625/tourist-disputes-bar-bill-thailand-japans-word-ai-job-fears-7-asia-highlights",
+   "title": "Tourist disputes bar bill in Thailand, Japan’s word for AI job fears: 7 Asia highlights",
+   "published_at": "2026-12-29T07:15:11+00:00",
+   "kind": "news",
+   "id": "5d726672-97dd-4c8f-9ab5-32facdb16768",
+   "fetched_at": "2026-12-30T01:50:10.848724+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "scmp",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379607/japan-launch-first-military-satellite-detect-threats-space",
+   "title": "Japan to launch first military satellite to detect threats in space",
+   "published_at": "2026-12-29T05:00:10+00:00",
+   "kind": "news",
+   "id": "5b50691f-e26b-4d2c-8add-31f3782cde47",
+   "fetched_at": "2026-12-30T01:50:10.849213+00:00",
+   "event_id": "3e3f4e4e-d984-45a5-8bfe-5fe42305f50f",
+   "summary_ja": "日本初の軍事衛星は中露の宇宙機の接近を知らせ、退避の時間を稼げると専門家はみる。",
+   "angle": "中露の接近警戒",
+   "tone": "fav",
+   "evidence": "could give operators time to manoeuvre a threatened spacecraft",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "globaltimes",
+   "url": "https://www.globaltimes.cn/page/202612/1377100.shtml",
+   "title": "Do the US military strikes on Cuba count as 'changing the status quo by force'? Takaichi gets cold feet",
+   "published_at": "2026-12-29T03:15:12+00:00",
+   "kind": "news",
+   "id": "950facbb-ead4-44bb-9695-f82c4b066ce5",
+   "fetched_at": "2026-12-30T01:50:44.338427+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "高市首相が米国を批判しないのは、法の支配を掲げる日本の二重基準だと強く非難した。",
+   "angle": "日本の二重基準",
+   "tone": "crit",
+   "evidence": "an unmistakable act of hegemonism",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "focustaiwan",
+   "url": "https://focustaiwan.tw/society/202612290014",
+   "title": "2 Japanese tourists indicted over theft of Pokémon cards in New Taipei",
+   "published_at": "2026-12-29T08:16:57+00:00",
+   "kind": "news",
+   "id": "8b448ba5-c45d-4440-a030-a0e3b75cbf91",
+   "fetched_at": "2026-12-30T01:50:45.536136+00:00",
+   "event_id": "60ddf3c8-11af-42b8-bb7d-fa9dbe5ed595",
+   "summary_ja": "新北市のポケモンカード窃盗で日本人観光客2人が起訴された。",
+   "angle": "日本人の起訴",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/japans-not-so-sleeping-giant-tokyo-prepares-for-day-mount-fuji-erupts-again/articleshow/137154744.cms",
+   "title": "Japan’s not so sleeping giant: Tokyo prepares for day Mount Fuji erupts again",
+   "published_at": "2026-12-29T23:59:32+00:00",
+   "kind": "news",
+   "id": "112e4ce9-f2bc-4416-b171-050d086b559c",
+   "fetched_at": "2026-12-30T01:50:46.475153+00:00",
+   "event_id": "72923b14-a255-4c74-a63d-20355be0ba99",
+   "summary_ja": "東京が富士山の再噴火に備えていると伝える。",
+   "angle": "噴火への備え",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQRFN0cDBUNFBQakhrNm4yeWJMVmhJcnBCcDNDdnJocGJwMTdVUjM5eWdnUFE5TVUxekZPY185Q3JTemloS1hiZWpHdzhiVTV4MGVRZ2s1NGtBUnZhbU5JZE9ZeW45Y2F3OGFrQVd2eDN1QTR6Q0c1eXZEekxMR2F3RTVIN1JJSFBadFBlZk1zakFmZWs1ZkRlS3ptOExlSldicTR4czlSQVZ4b0h6b0pvTUxFY2UwemFpS2dNQXZ3YkpLY0s2Zl9TMFBtM19xazgyZG1GbnEweW9GUktsY293cXR6c0NmUFJ0aVRPMG1mR2pNYzNsY0Fncm1UYm12S0tIdXRqNjEybVVScTMzTlI0VjEyRGJXeS1OdXZtOFFFT04wb1pkcUNUY2ZkTmtSUWwwVUHSAbcCQVVfeXFMUFBoOFRfdjdNZjNxdmFKbkJUWTM4SHN0eTQ0Z2ZGVktpMEtqZTB1Y2NNNG8yY0ljbWFsTGM0Y3B3dWZmNWsxQU02TUQ4a2lNaUhTY0ZXVDhuRmNSQnV5TkhRZUFhQVBrM1dQQUNHaGdfTFZHOWpHWUdMLU9rYXYwUmRRVVczaGQ5d0Vxd3NheWlCMTlSUTRlaFozYUVQOER1NlJ2Y1BKXzdFRi1lYkxKRUMwVy00WThiR0RiTjNXSVcwTXBleUZQWERNbWZ6WF9nWnFHc0cwMVBZTjVnUW8tcVh0Y091eFpWdXZrTl8tWGl0M1BabG4xYVpDNGVHdW9jcnVwZWZpbDIyZVJpU1FDdnZoOXdMX2tCWDlBV2d3MGhQQkdHV3U5S3VOb0VsR1ZrWnBHUGVXQU0?oc=5",
+   "title": "Tomoyuki Sugano heads back to Japan after his MLB stint; why is the former Colorado Rockies pitcher retur",
+   "published_at": "2026-12-29T16:30:00+00:00",
+   "kind": "news",
+   "id": "696b88e0-77ca-47e5-8c4a-51e61ef01a6d",
+   "fetched_at": "2026-12-30T01:50:46.479854+00:00",
+   "event_id": "bd348a65-0a74-4133-8ae8-d1a9f7302c00",
+   "summary_ja": "菅野智之投手がMLBでのプレーを経て日本に戻ると伝える。",
+   "angle": "日本復帰の理由",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "toi",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNS0hSWFN6VEZIcW5lM1JCWDBxZWpfZXlfeFNOVHd4R2JwaFJZWm04UmVwSXJKYVJCblpsdmF4aENNZGtreXp0UFlHbS1qS3Zub0NXLVpHTGFPUHN0UXFSa1Q3QngtMFhNNW5Dd2NESUxuWTJsRVFSaUZPVURyUmlGX0hFVExNeFhWSXpiaVdkZDF0NkVrNE14bGUzM1EtaklINlBSM2dVUWpCNzRsM2tYakF1TnA3eC04VWJPVUhrM1ctdkF2VmZRd25TUDJfRmFNRDFuZFl6b281c3VCRlk1TmdjVWRKLTVya0NJdmpxdDV6Q3VaS2ZicVFUMzB3MVppRWxXbVpRNlZqTU9fQnVB0gGUAkFVX3lxTE4xMmdxZTFnbUE3TFV0ejRXMWVWenI3UmdXS0YxYnBJM3loR2cyenRlcDJnWDhtYzFrWjI3Q1VkalN6dmlMLU1xNDNKWFNiSzlsVkNfbEE4c2hfdnhXR3QwRmVNWmNFZkNqRkt5Qlllc3IyRkdMV3RuRm0tT05jZ0phUlV1NTh3blV4VWd6RmloTlE5VmJWb29DYW1LbUZwSEd0SkYwVGFJb2hOdU5BZUd0bVhlelRseHlJQ3hoV3FBVE9jTTJlWWNaY1NLdnctYUItOF9DWkY5YmpTb3dzWkhab1ZZdVZ6bzR1U1dpQXhrWnBYWDNvWGJOMGhqM3d3amVoaTRFQWhNR1RyY1c0NmRRcW00Mg?oc=5",
+   "title": "Why your brain never rests even when you sit down: Japanese practices to deal with day-to-day stress",
+   "published_at": "2026-12-29T08:42:00+00:00",
+   "kind": "news",
+   "id": "17bcd7d9-9a44-4869-ad79-a22ebbec3318",
+   "fetched_at": "2026-12-30T01:50:46.480384+00:00",
+   "event_id": "79141c16-4bfe-4122-83d5-ddb206f70dc0",
+   "summary_ja": "日々のストレスに対処する日本の習慣を紹介する。",
+   "angle": "ストレス対処法",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/international/international_general/2026/12/29/MFQTOYRWHEYWMMJRMVQTAZBYMM/",
+   "title": "NHK “한일 정상, 내달 8~9일 日 후쿠이현서 셔틀외교 전망”",
+   "published_at": "2026-12-29T06:27:54+00:00",
+   "kind": "news",
+   "id": "87def131-91ca-4f5b-b3d1-7f8817727ba7",
+   "fetched_at": "2026-12-30T01:50:47.023038+00:00",
+   "event_id": "28caacb7-9dc8-4e7d-a585-18596146f170",
+   "summary_ja": "日韓首脳が1月8〜9日に福井県でシャトル外交を行う見通しと報じる。",
+   "angle": "会談日程と議題",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/politics/politics_general/2026/12/29/I5I3UPDM2FCZVFBDFJ2TPKCDIU/",
+   "title": "靑 “한일 정상, 다음 달 일본서 만난다...일정 조율 중”",
+   "published_at": "2026-12-29T05:58:45+00:00",
+   "kind": "news",
+   "id": "62c739a6-bb7c-4dc0-a249-be33e299ce42",
+   "fetched_at": "2026-12-30T01:50:47.025497+00:00",
+   "event_id": "28caacb7-9dc8-4e7d-a585-18596146f170",
+   "summary_ja": "韓国大統領府が1月の日本での首脳会談を調整中と明らかにした。",
+   "angle": "日程の調整",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "chosun",
+   "url": "https://www.chosun.com/economy/science/2026/12/30/MM3WIOLBHAZTCODBMNRDQYJVMM/",
+   "title": "韓, 구리 산화물 반도체 특허출원 증가율 세계 1위… 연평균 39.7%",
+   "published_at": "2026-12-30T01:13:55+00:00",
+   "kind": "news",
+   "id": "aaeae155-6479-4ffa-8ff5-acbc313e1f7c",
+   "fetched_at": "2026-12-30T01:50:47.026472+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "straitstimes",
+   "url": "https://www.straitstimes.com/asia/east-asia/japans-resonac-expands-flagship-singapore-plant-to-ride-ai-data-centre-boom",
+   "title": "Japan’s Resonac expands flagship Singapore plant to ride AI data centre boom",
+   "published_at": "2026-12-29T08:20:00+00:00",
+   "kind": "news",
+   "id": "65da4a8b-e0eb-4772-b4be-5c3670da1ac0",
+   "fetched_at": "2026-12-30T01:50:47.736577+00:00",
+   "event_id": "4601cc78-5d02-46b0-a6ba-6cd9d8c349c5",
+   "summary_ja": "レゾナックがAIデータセンター需要を見込みシンガポール工場を拡張する。",
+   "angle": "AI需要の取り込み",
+   "tone": "neu",
+   "evidence": "expands flagship Singapore plant",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-29/news-1TgMKVksJaw/p.html",
+   "title": "JAPAN FOREIGN MINISTER MOTEGI: GIVEN CURRENT SEVERE LIVING CONDITIONS FACED BY PEOPLE IN CUBA, WE HOPE EFFORTS WILL MOVE FORWARD TO IMPROVE LIVES OF CUBAN PEOPLE",
+   "published_at": "2026-12-29T08:15:00+00:00",
+   "kind": "news",
+   "id": "591ced1c-180d-4ba2-bc69-6ea40e91dec2",
+   "fetched_at": "2026-12-30T01:50:49.449696+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "茂木外相が、厳しい生活状況にあるキューバ国民の暮らしの改善に向けた取り組みに期待を示した。",
+   "angle": "市民生活の改善",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-29/news-1TgMLkuw800/p.html",
+   "title": "JAPAN FOREIGN MINISTER MOTEGI: IMPORTANT THAT BOTH US AND CUBA AVOID ANY FURTHER ESCALATION AND AIM FOR AN EARLY EASING OF TENSIONS THROUGH DIPLOMACY",
+   "published_at": "2026-12-29T08:15:00+00:00",
+   "kind": "news",
+   "id": "ea245be3-cd17-492c-9588-169f866d5ca0",
+   "fetched_at": "2026-12-30T01:50:49.450290+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "茂木外相が、米キューバ双方は激化を避け、外交で早期の緊張緩和を目指すことが重要だと述べた。",
+   "angle": "日本の緊張緩和要請",
+   "tone": "neu",
+   "evidence": "AVOID ANY FURTHER ESCALATION",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "cgtn",
+   "url": "https://news.cgtn.com/news/2026-12-29/news-1TgUIoa8uha/p.html",
+   "title": "Moscow is open to dialogue with Tokyo, but for its resumption, Japan must abandon its anti-Russian course, according to a statement from the Russian Foreign Ministry. - Russian media",
+   "published_at": "2026-12-29T10:06:00+00:00",
+   "kind": "news",
+   "id": "27f9426e-2d92-4cfc-87e2-879f88ffcde6",
+   "fetched_at": "2026-12-30T01:50:49.450886+00:00",
+   "event_id": "24b30d16-b844-4cf5-8863-b09b02acd441",
+   "summary_ja": "ロシア外務省が、対話再開には日本の反ロシア路線放棄が必要だと表明した。",
+   "angle": "対話再開の条件",
+   "tone": "crit",
+   "evidence": "Japan must abandon its anti-Russian course",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "sz",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWlRHZ2hwYkQxbHVxMXZ1VjdQOEVBdVAwaGNObWNyYmtQTk9GNHBweHdZVlVib3I3Q2pBRWhjSnNIYklJZW9XcHdDa3d2R3FZcHNTbmY4UWhUc3NqTDVTZ1ZmWGVIUmpEXy1acm82bElySUlFbGt0THJQRDMwdnFaZ2k0YzZhTjQyN29JR0xieVhvY3ZMOVE?oc=5",
+   "title": "Japan: Massenmörder Satoshi Uematsu hingerichtet – Doch was bleibt nach seinem Tod? - Panorama - SZ.de",
+   "published_at": "2026-12-29T10:31:22+00:00",
+   "kind": "news",
+   "id": "179ce970-d137-4cd5-80e0-46251c7781af",
+   "fetched_at": "2026-12-30T01:50:49.852962+00:00",
+   "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
+   "summary_ja": "植松死刑囚の執行を受け、その死の後に何が残るのかを問いかけた。",
+   "angle": "執行後に残る課題",
+   "tone": "neu",
+   "evidence": "Doch was bleibt nach seinem Tod?",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "faz",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVdZUlNnVDFYRC1PTUNubElKdjZyc1BtM2p3dzMza0dfSWhBUFNVQTlFTUN5cVZtaWVmV0xsdmwtbGVMTWo0WVVEZ00tOUpqTm1kbFJ3QnJjNEJ4WXlueHlIYXlrdEJRREpZNWpieFk3blN3ZVpaZVZFR2VoNExtYmxLTi0tbG5RV2FtR1hOeEJRc0ExV1o1blNfVktYNjJBZVBR?oc=5",
+   "title": "Erneut zwei Todesurteile in Japan vollstreckt",
+   "published_at": "2026-12-28T02:52:13+00:00",
+   "kind": "news",
+   "id": "d7ba0766-7019-438c-996e-181fcc4435b5",
+   "fetched_at": "2026-12-30T01:50:50.063990+00:00",
+   "event_id": "cfb062d5-5dfc-44a0-8c08-414151c54f17",
+   "summary_ja": "日本で再び2件の死刑が執行されたと伝えた。",
+   "angle": "2人の死刑執行",
+   "tone": "neu",
+   "evidence": "Erneut zwei Todesurteile in Japan vollstreckt",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "headline"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
+   "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+   "published_at": "2026-12-30T01:49:00+00:00",
+   "kind": "opinion",
+   "id": "45acf922-5bd0-4b6f-96aa-0f7d81fec9c0",
+   "fetched_at": "2026-12-30T01:50:51.291490+00:00",
+   "event_id": "1e9189d9-95bd-4fb3-a243-65b47cbf5cf4",
+   "summary_ja": "政策課題が増すなか、FRBが新議長の下で透明性を後退させていると論じる。",
+   "angle": "FRBの透明性後退",
+   "tone": "crit",
+   "evidence": "the Fed is moving in the opposite direction",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/",
+   "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+   "published_at": "2026-12-30T01:41:00+00:00",
+   "kind": "news",
+   "id": "b788e263-0493-4feb-96ac-d0f55fa7153c",
+   "fetched_at": "2026-12-30T01:50:51.293235+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "茂木外相は緊張激化の回避を求め国際法重視を強調したが、米国を名指しした批判は避けた。",
+   "angle": "米批判を避ける日本",
+   "tone": "neu",
+   "evidence": "steered clear of criticizing Washington",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+   "title": "Bangladesh lashes out at India over ex-leader’s return bid",
+   "published_at": "2026-12-30T01:38:00+00:00",
+   "kind": "news",
+   "id": "93c4b99b-20c9-4d5e-bec2-642ff47068b4",
+   "fetched_at": "2026-12-30T01:50:51.294922+00:00",
+   "event_id": "7f8343a9-ba5e-460a-b570-37e272f48f3d",
+   "summary_ja": "ハシナ前首相の帰国の試みをめぐり、バングラデシュがインドの関与を非難した。",
+   "angle": "両国の外交対立",
+   "tone": "crit",
+   "evidence": "a matter of grave concern",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/",
+   "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
+   "published_at": "2026-12-30T01:29:00+00:00",
+   "kind": "news",
+   "id": "2ad3afa3-05ce-4e5a-add2-aecbff34b3d7",
+   "fetched_at": "2026-12-30T01:50:51.296611+00:00",
+   "event_id": "98428f96-431f-4d87-ba76-0ae0a0d153b0",
+   "summary_ja": "ウクライナの無人機部隊司令官が、AIによる兵器の制御喪失に懸念を示した。",
+   "angle": "AI兵器の制御喪失",
+   "tone": "crit",
+   "evidence": "lead to a loss of control over weapons",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+   "title": "Mongolia enthrones boy as Buddhist leader, risking China ire",
+   "published_at": "2026-12-30T01:20:00+00:00",
+   "kind": "news",
+   "id": "6961dbbd-5c30-44f2-8ddc-0dfa18748aaa",
+   "fetched_at": "2026-12-30T01:50:51.298294+00:00",
+   "event_id": "322b8c65-c01f-4edc-a1f0-f7137fbd38ca",
+   "summary_ja": "モンゴルで少年が仏教最高指導者に即位し、中国の反発を招く恐れがあると伝える。",
+   "angle": "対中関係への影響",
+   "tone": "neu",
+   "evidence": "diplomatic sensitivities with China",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/us-criticism-cuba-un-trump/",
+   "title": "U.S. faces broad criticism over Cuba at U.N., leaving Trump isolated",
+   "published_at": "2026-12-30T00:59:00+00:00",
+   "kind": "news",
+   "id": "34c5d001-6f18-4d6e-9b8a-30063bac493b",
+   "fetched_at": "2026-12-30T01:50:51.299953+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "国連安保理の緊急会合で米国への支持は乏しく、国際法違反との批判が相次いだと伝えた。",
+   "angle": "国連で孤立する米国",
+   "tone": "crit",
+   "evidence": "scant support among 31 nations",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/",
+   "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+   "published_at": "2026-12-30T00:50:00+00:00",
+   "kind": "news",
+   "id": "50839fe3-8e1d-4048-a6c8-e7155a261294",
+   "fetched_at": "2026-12-30T01:50:51.301574+00:00",
+   "event_id": "bf24e2a5-0311-48a7-83fc-48aff0d911e8",
+   "summary_ja": "ポーランド首相が、ロシアは領空侵犯への対応を変えてNATOの分断を図っていると警告した。",
+   "angle": "NATO分断への警戒",
+   "tone": "crit",
+   "evidence": "Moscow was trying to divide NATO allies",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+   "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+   "published_at": "2026-12-30T00:47:00+00:00",
+   "kind": "news",
+   "id": "ef33fcdc-fe9b-4abc-808a-dc67683bccdf",
+   "fetched_at": "2026-12-30T01:50:51.303303+00:00",
+   "event_id": "d44d8a19-881d-4d95-a2c4-46acb046dc94",
+   "summary_ja": "中国が核戦力の増強を続ける一方、増加ペースは鈍った可能性があるとの米報告を伝える。",
+   "angle": "中国の核増強",
+   "tone": "crit",
+   "evidence": "continued to aggressively expand and modernize",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/",
+   "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+   "published_at": "2026-12-30T00:35:00+00:00",
+   "kind": "news",
+   "id": "6d0a2886-8a5b-4b06-97c3-40b4efa40b27",
+   "fetched_at": "2026-12-30T01:50:51.305068+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "トランプ氏はイスラエルからキューバのドローン脅威情報を得ていたが、専門家らは脅威を疑問視している。",
+   "angle": "空爆判断の情報源",
+   "tone": "neu",
+   "evidence": "have cast doubt on that supposed national security threat",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "published_at": "2026-12-30T00:31:00+00:00",
+   "kind": "news",
+   "id": "b081bae1-e375-4ef4-a399-f75a7fbcb4cc",
+   "fetched_at": "2026-12-30T01:50:51.306778+00:00",
+   "event_id": "462e03c7-1141-4a42-a213-b73e755e9006",
+   "summary_ja": "グーグルのAIモデル2種のコードがハッカーに盗まれたと伝える。",
+   "angle": "AI技術の流出",
+   "tone": "neu",
+   "evidence": "first disclosed theft of AI technology",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/openai-anthropic-researchers-safety/",
+   "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show",
+   "published_at": "2026-12-29T22:47:00+00:00",
+   "kind": "news",
+   "id": "6ef09055-dd0b-44ee-a003-789612376487",
+   "fetched_at": "2026-12-30T01:50:51.308542+00:00",
+   "event_id": "2c3e1dd3-a260-4713-8e98-c67fd33956fe",
+   "summary_ja": "米大手AI企業が安全審査を省くなどしたとする元社員らの供述を紹介している。",
+   "angle": "安全軽視の告発",
+   "tone": "crit",
+   "evidence": "waived safety reviews, failed to establish meaningful safeguards",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/japan-salmon-dream-cash-crunch/",
+   "title": "Japan’s land-based salmon farming dream challenged by a cash crunch",
+   "published_at": "2026-12-29T11:26:00+00:00",
+   "kind": "news",
+   "id": "0a2c7ff1-c23c-47de-ad81-be35da890c97",
+   "fetched_at": "2026-12-30T01:50:51.310322+00:00",
+   "event_id": "a6f076e4-9254-49fc-9b83-18187b30d1e4",
+   "summary_ja": "追い風が吹く日本の陸上サーモン養殖が、資金難という壁に直面していると伝える。",
+   "angle": "資金繰りの壁",
+   "tone": "crit",
+   "evidence": "dream challenged by a cash crunch",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/",
+   "title": "Experts warn against kids’ excessive smartphone use during winter break",
+   "published_at": "2026-12-29T11:11:00+00:00",
+   "kind": "news",
+   "id": "9b59cf16-35d4-4b79-ac3e-28107c39e8a8",
+   "fetched_at": "2026-12-30T01:50:51.312088+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/",
+   "title": "Strategists downplay yen intervention risk despite weakness",
+   "published_at": "2026-12-29T11:08:00+00:00",
+   "kind": "news",
+   "id": "a14d4420-911b-49be-95cf-07867de9323d",
+   "fetched_at": "2026-12-30T01:50:51.313815+00:00",
+   "event_id": "639ac0b3-3807-4710-8200-28c0892f306f",
+   "summary_ja": "円が162.91円まで下げたが、当局はさらなる円安まで介入を待つとの見方が出ている。",
+   "angle": "介入は当面見送りか",
+   "tone": "neu",
+   "evidence": "Some strategists question whether recent moves warrant action",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/29/film/vivant-avengers-doomsday-blockbuster-cinema/",
+   "title": "Box-office clout isn’t the only thing ‘Vivant’ and ‘Avengers’ have in common",
+   "published_at": "2026-12-29T09:30:00+00:00",
+   "kind": "news",
+   "id": "6332ed12-5c96-48b5-82a3-8fcd254be3b1",
+   "fetched_at": "2026-12-30T01:50:51.315641+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/japan-digital-agency-hacked/",
+   "title": "Digital Agency confirms possible data leak of public officials’ personal info",
+   "published_at": "2026-12-29T08:31:00+00:00",
+   "kind": "news",
+   "id": "e693a56d-ee36-4b0d-94a2-88eef835cda0",
+   "fetched_at": "2026-12-30T01:50:51.318968+00:00",
+   "event_id": "44d60ba8-520d-45c9-b12e-39a6430f2136",
+   "summary_ja": "政府の共有サービスへの不正アクセスで約6.1万件流出の恐れがあり、公表の遅れも指摘する。",
+   "angle": "公表の遅れ",
+   "tone": "crit",
+   "evidence": "not clear why the agency waited more than a month",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/",
+   "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+   "published_at": "2026-12-29T08:20:00+00:00",
+   "kind": "news",
+   "id": "ddf53100-d746-4d6c-83af-ec17e0c6b65f",
+   "fetched_at": "2026-12-30T01:50:51.320734+00:00",
+   "event_id": "0d001307-507e-4482-91c4-bd180ceabf58",
+   "summary_ja": "キューバ攻撃の陰で、トランプ氏の台湾発言が台北の懸念を増していると報じる。",
+   "angle": "台湾への影響",
+   "tone": "crit",
+   "evidence": "added to headaches for Taipei",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/crime-legal/sister-setagaya-murder-grief/",
+   "title": "Sister of victim in Setagaya family murder case speaks of grief 26 years on",
+   "published_at": "2026-12-29T08:10:00+00:00",
+   "kind": "news",
+   "id": "e97597d1-bc8d-45d0-951c-0836c2e1357e",
+   "fetched_at": "2026-12-30T01:50:51.324103+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/jesta-entry-screening-system/",
+   "title": "Japan preparing for rollout of entry screening system for foreign nationals",
+   "published_at": "2026-12-29T08:09:00+00:00",
+   "kind": "news",
+   "id": "cd939b8b-4103-4d08-bb8e-8487c55654d2",
+   "fetched_at": "2026-12-30T01:50:51.325886+00:00",
+   "event_id": "dbdc7362-41e6-4296-a3f0-fa2b90107e5d",
+   "summary_ja": "政府が2028年度の外国人向け事前入国審査制度の導入を準備している。",
+   "angle": "入国管理と効率化",
+   "tone": "neu",
+   "evidence": "tighten the country’s immigration controls while streamlining procedures",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
+   "title": "Sony cracks down on viral AI-generated ‘Demon Slayer’ fan movie",
+   "published_at": "2026-12-29T07:55:00+00:00",
+   "kind": "news",
+   "id": "13715cf1-6f10-4d96-90d1-732511f02914",
+   "fetched_at": "2026-12-30T01:50:51.327718+00:00",
+   "event_id": "452b627c-13a4-4330-8fed-40b61ac1f789",
+   "summary_ja": "ソニー側が、拡散したAI生成の「鬼滅の刃」ファン映画を削除させた。",
+   "angle": "AI動画の削除",
+   "tone": "neu",
+   "evidence": "cracks down on viral AI-generated",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/economy/japan-food-prices-hike-january-march/",
+   "title": "Prices of 4,445 food and drink products set to rise in first quarter of 2027",
+   "published_at": "2026-12-29T07:50:00+00:00",
+   "kind": "news",
+   "id": "a192b4f9-7ae6-4823-9406-38180b629a2d",
+   "fetched_at": "2026-12-30T01:50:51.329554+00:00",
+   "event_id": "54eb5433-b193-42fc-8932-7d8859a8f4f9",
+   "summary_ja": "2027年1〜3月の飲食料品値上げは4445品目と、前年同期の約3倍になる。",
+   "angle": "値上げの急増",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/japan-packed-rise-us-sale/",
+   "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+   "published_at": "2026-12-29T07:03:00+00:00",
+   "kind": "news",
+   "id": "a793b080-9c84-44c1-ada9-eb926f3f4eaa",
+   "fetched_at": "2026-12-30T01:50:51.331332+00:00",
+   "event_id": "0c1f77d3-434c-43d3-b848-e04cb2cf898d",
+   "summary_ja": "日本食ブームと手軽さで需要が増える米国へ、パックご飯の輸出拡大を目指す。",
+   "angle": "米国での需要増",
+   "tone": "fav",
+   "evidence": "demand is gradually increasing",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/latin-america-state-companies-cash-cows/",
+   "title": "How Latin America can turn its state companies into cash cows",
+   "published_at": "2026-12-29T07:00:00+00:00",
+   "kind": "opinion",
+   "id": "d32bd0f8-0f10-4bd9-8067-a72df6bc48e2",
+   "fetched_at": "2026-12-30T01:50:51.333133+00:00",
+   "event_id": "40ee7d53-359c-483b-8750-7962e3e1b70e",
+   "summary_ja": "中南米で財政負担となる国有企業の扱いをめぐる議論が再燃していると論じる。",
+   "angle": "財政負担と改革",
+   "tone": "crit",
+   "evidence": "increasingly costly liabilities",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/2026-japan-firms-ma-deals/",
+   "title": "Japan M&A deals hit record high for third consecutive year",
+   "published_at": "2026-12-29T06:15:00+00:00",
+   "kind": "news",
+   "id": "d7ad72af-3f0c-4ef5-9a2b-4315fcea6573",
+   "fetched_at": "2026-12-30T01:50:51.334880+00:00",
+   "event_id": "d2dabfe3-f61d-40fa-b9a7-d9a48140c3c2",
+   "summary_ja": "2026年の日本のM&A件数が3年連続で最多となる一方、総額は減少した。",
+   "angle": "件数と金額",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/drivers-global-insecurity/",
+   "title": "Global insecurity is being driven by four elements",
+   "published_at": "2026-12-29T05:35:00+00:00",
+   "kind": "opinion",
+   "id": "d3b2a35c-e24f-4776-a811-bf3e29aa393e",
+   "fetched_at": "2026-12-30T01:50:51.336693+00:00",
+   "event_id": "cbf60ec5-69b1-4ba2-b46a-d976055d0c43",
+   "summary_ja": "世界の不安定化を進める4つの要素があり、安全保障への負担が増すと論じる。",
+   "angle": "不安定化の要因",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/lions-giants-mnf/",
+   "title": "Lions down Giants to set up Bears showdown",
+   "published_at": "2026-12-29T05:15:00+00:00",
+   "kind": "news",
+   "id": "846b98d9-30e6-40a3-9ea7-1ff587de8ae6",
+   "fetched_at": "2026-12-30T01:50:51.338477+00:00",
+   "event_id": null,
+   "summary_ja": null,
+   "angle": null,
+   "tone": null,
+   "evidence": null,
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": false
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-cuba-voter-midterm/",
+   "title": "Trump’s Cuba strikes defy voters’ midterm rebuke",
+   "published_at": "2026-12-29T04:45:00+00:00",
+   "kind": "news",
+   "id": "20915cc8-3d2c-4a57-81c2-cef8d1c275d5",
+   "fetched_at": "2026-12-30T01:50:51.340359+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "中間選挙の大敗や世論の懐疑にもかかわらず、トランプ氏が軍事介入に踏み切ったと伝えた。",
+   "angle": "世論に反する介入",
+   "tone": "crit",
+   "evidence": "Trump’s Cuba strikes defy voters’ midterm rebuke",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/us-legal-immigration-dwindling/",
+   "title": "Legal immigration is dwindling. That threatens America’s future.",
+   "published_at": "2026-12-29T04:31:00+00:00",
+   "kind": "opinion",
+   "id": "ea243816-988a-4381-842e-76ec845ad8e3",
+   "fetched_at": "2026-12-30T01:50:51.342207+00:00",
+   "event_id": "93935dd5-e7a2-4d6f-a669-88f3de6dc74f",
+   "summary_ja": "米国の合法移民の減少は、強制送還より大きな長期的経済課題だと論じる。",
+   "angle": "経済への長期影響",
+   "tone": "crit",
+   "evidence": "That threatens America’s future",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/nyt-deals-2026-2027/",
+   "title": "Big deals dominated 2026. Can 2027 repeat that success?",
+   "published_at": "2026-12-29T04:01:00+00:00",
+   "kind": "news",
+   "id": "c81f6ff8-0e8a-4d0f-9e83-5d75cd17c8ee",
+   "fetched_at": "2026-12-30T01:50:51.343994+00:00",
+   "event_id": "3e3b4c54-951a-44c0-b09e-c01d30a7726b",
+   "summary_ja": "2026年の記録的な大型取引の勢いが来年も続くかは不透明だと指摘する。",
+   "angle": "ブームの持続性",
+   "tone": "none",
+   "evidence": "",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japantimes",
+   "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/trumps-cuba-strikes/",
+   "title": "Trump’s Cuba strikes: Power without legal restraint",
+   "published_at": "2026-12-29T02:05:00+00:00",
+   "kind": "opinion",
+   "id": "ff739ad1-0474-4dbc-97e5-f73f7e2212f5",
+   "fetched_at": "2026-12-30T01:50:51.365221+00:00",
+   "event_id": "f2fc89d9-3c5d-4600-a70f-8bb622171db3",
+   "summary_ja": "安保理の承認なき武力行使を問題視し、安全保障上の懸念だけでは法的根拠にならないと論じた。",
+   "angle": "法的根拠の欠如",
+   "tone": "crit",
+   "evidence": "Power without legal restraint",
+   "processed_at": "2026-12-30T01:52:14.616850+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/kobe-boy-death-trial-defendant-abusive-childhood/",
+   "title": "Kobe Boy's Death: Trial Examines Defendant's Abusive Childhood",
+   "published_at": "2026-12-29T23:45:00+00:00",
+   "kind": "news",
+   "id": "e27386de-fee6-4762-ac28-ba0b0862e8d6",
+   "fetched_at": "2026-12-30T01:50:51.469155+00:00",
+   "event_id": "4441f1e7-addc-40f0-892d-e6d311fc9bba",
+   "summary_ja": "神戸の男児死亡事件の公判を基に、虐待の世代間連鎖と支援の必要性を伝える。",
+   "angle": "虐待の連鎖と支援",
+   "tone": "neu",
+   "evidence": "requires support not only for individuals but also from society",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
+  },
+  {
+   "outlet_id": "japanforward",
+   "url": "https://japan-forward.com/china-foreign-property-purchases-sensitive-sites/",
+   "title": "China Tops Foreign Property Purchases Near Sensitive Sites in Japan",
+   "published_at": "2026-12-29T23:15:00+00:00",
+   "kind": "news",
+   "id": "f83f1362-75a1-4075-8c8f-8701ad9f942b",
+   "fetched_at": "2026-12-30T01:50:51.469632+00:00",
+   "event_id": "3ccc176a-37d9-49a3-bc30-4e9b00be2732",
+   "summary_ja": "重要施設周辺の外国人による不動産取得の約46%が中国勢だったとの政府調査を伝える。",
+   "angle": "中国勢の取得割合",
+   "tone": "neu",
+   "evidence": "pledged to maintain close oversight of land use",
+   "processed_at": "2026-12-30T01:53:19.877822+00:00",
+   "relevant": true,
+   "basis": "body"
   }
  ]
 }
